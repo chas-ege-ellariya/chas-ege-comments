@@ -1334,6 +1334,52 @@
       },
       "performed_via_github_app": null,
       "minimized": null
+    },
+    {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7334012553",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/1857#issuecomment-7334012553",
+      "issue_url": "https://api.github.com/repos/nickkolok/chas-ege/issues/1857",
+      "id": 7334012553,
+      "node_id": "IC_kwDOAK4Q5s8AAAABtSQmiQ",
+      "user": {
+        "login": "chas-ege-taskbot",
+        "id": 318619693,
+        "node_id": "U_kgDOEv3ALQ",
+        "avatar_url": "https://avatars.githubusercontent.com/u/318619693?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/chas-ege-taskbot",
+        "html_url": "https://github.com/chas-ege-taskbot",
+        "followers_url": "https://api.github.com/users/chas-ege-taskbot/followers",
+        "following_url": "https://api.github.com/users/chas-ege-taskbot/following{/other_user}",
+        "gists_url": "https://api.github.com/users/chas-ege-taskbot/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/chas-ege-taskbot/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/chas-ege-taskbot/subscriptions",
+        "organizations_url": "https://api.github.com/users/chas-ege-taskbot/orgs",
+        "repos_url": "https://api.github.com/users/chas-ege-taskbot/repos",
+        "events_url": "https://api.github.com/users/chas-ege-taskbot/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/chas-ege-taskbot/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "created_at": "2026-12-02T03:34:00Z",
+      "updated_at": "2026-12-02T03:34:00Z",
+      "body": "<details>\n<summary>ПРИМЕРЫ_ЗАДАЧ `zdn/matoge2024/15/348593.js` 7593f0f7d55f8eef540f99ad919ac685f5c06f50 сборка f5a6de3151acbbf10f000315962900ff87e81394</summary>\n\n## Пример 1\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/8d395011-89b3-462c-83cc-af139f49fa17)\n\n\nВ треугольнике $GHI$ известно, что $GI=HI$, $\\angle GIH = 29^{\\circ}$. Найдите угол $HGI$. Ответ дайте в градусах.\n\nОтвет:\n\n75,5\n\n---\n\n## Пример 2\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/11f34fd1-230e-48bb-b2bb-0006382ddb34)\n\n\nВ треугольнике $PDW$ известно, что $PW=DW$, $\\angle PWD = 35^{\\circ}$. Найдите угол $DPW$. Ответ дайте в градусах.\n\nОтвет:\n\n72,5\n\n---\n\n## Пример 3\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/19168be9-dd15-4215-91c5-5f4e99fca5d9)\n\n\nВ треугольнике $UYB$ известно, что $UB=YB$, $\\angle UBY = 35^{\\circ}$. Найдите угол $YUB$. Ответ дайте в градусах.\n\nОтвет:\n\n72,5\n\n---\n\n## Пример 4\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/fd9ba0a6-a529-48fe-b808-155a52b683bb)\n\n\nВ треугольнике $PBN$ известно, что $PN=BN$, $\\angle PNB = 29^{\\circ}$. Найдите угол $BPN$. Ответ дайте в градусах.\n\nОтвет:\n\n75,5\n\n---\n\n## Пример 5\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/ccd2531f-85ef-4b2b-a877-51485da4f68a)\n\n\nВ треугольнике $NSL$ известно, что $NL=SL$, $\\angle NLS = 37^{\\circ}$. Найдите угол $SNL$. Ответ дайте в градусах.\n\nОтвет:\n\n71,5\n\n</details>",
+      "author_association": "COLLABORATOR",
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7334012553/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "performed_via_github_app": null,
+      "minimized": null
     }
   ]
 }

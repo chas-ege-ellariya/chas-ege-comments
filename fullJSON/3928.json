@@ -1,4 +1,97 @@
 {
   "pr_number": 3928,
-  "comments": []
+  "comments": [
+    {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7340650213",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/3928#issuecomment-7340650213",
+      "issue_url": "https://api.github.com/repos/nickkolok/chas-ege/issues/3928",
+      "id": 7340650213,
+      "node_id": "IC_kwDOAK4Q5s8AAAABtYlu5Q",
+      "user": {
+        "login": "chas-ege-taskbot",
+        "id": 318619693,
+        "node_id": "U_kgDOEv3ALQ",
+        "avatar_url": "https://avatars.githubusercontent.com/u/318619693?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/chas-ege-taskbot",
+        "html_url": "https://github.com/chas-ege-taskbot",
+        "followers_url": "https://api.github.com/users/chas-ege-taskbot/followers",
+        "following_url": "https://api.github.com/users/chas-ege-taskbot/following{/other_user}",
+        "gists_url": "https://api.github.com/users/chas-ege-taskbot/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/chas-ege-taskbot/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/chas-ege-taskbot/subscriptions",
+        "organizations_url": "https://api.github.com/users/chas-ege-taskbot/orgs",
+        "repos_url": "https://api.github.com/users/chas-ege-taskbot/repos",
+        "events_url": "https://api.github.com/users/chas-ege-taskbot/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/chas-ege-taskbot/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "created_at": "2026-12-02T09:16:56Z",
+      "updated_at": "2026-12-02T09:16:56Z",
+      "body": "<details>\n<summary>ПРИМЕРЫ_ЗАДАЧ `zdn/matege2024b/21/226618.js` da781dbc63d696a057caf668631f32bc527c564b сборка f5a6de3151acbbf10f000315962900ff87e81394</summary>\n\n## Пример 1\n\nТекст задания:\n\nИз книги выпало несколько идущих подряд листов. Номер последней страницы перед выпавшими листами — $120$, номер первой страницы после выпавших листов записывается теми же цифрами, но в другом порядке. Сколько листов выпало?\n\nОтвет:\n\n40\n\n---\n\n## Пример 2\n\nТекст задания:\n\nИз книги выпало несколько идущих подряд листов. Номер последней страницы перед выпавшими листами — $588$, номер первой страницы после выпавших листов записывается теми же цифрами, но в другом порядке. Сколько листов выпало?\n\nОтвет:\n\n148\n\n---\n\n## Пример 3\n\nТекст задания:\n\nИз книги выпало несколько идущих подряд листов. Номер последней страницы перед выпавшими листами — $104$, номер первой страницы после выпавших листов записывается теми же цифрами, но в другом порядке. Сколько листов выпало?\n\nОтвет:\n\n148\n\n---\n\n## Пример 4\n\nТекст задания:\n\nИз книги выпало несколько идущих подряд листов. Номер последней страницы перед выпавшими листами — $708$, номер первой страницы после выпавших листов записывается теми же цифрами, но в другом порядке. Сколько листов выпало?\n\nОтвет:\n\n49\n\n---\n\n## Пример 5\n\nТекст задания:\n\nИз книги выпало несколько идущих подряд листов. Номер последней страницы перед выпавшими листами — $780$, номер первой страницы после выпавших листов записывается теми же цифрами, но в другом порядке. Сколько листов выпало?\n\nОтвет:\n\n13\n\n</details>",
+      "author_association": "COLLABORATOR",
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7340650213/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "performed_via_github_app": null,
+      "minimized": null
+    },
+    {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7340827450",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/3928#issuecomment-7340827450",
+      "issue_url": "https://api.github.com/repos/nickkolok/chas-ege/issues/3928",
+      "id": 7340827450,
+      "node_id": "IC_kwDOAK4Q5s8AAAABtYwjOg",
+      "user": {
+        "login": "chas-ege-yuliya",
+        "id": 346114189,
+        "node_id": "U_kgDOFKFIjQ",
+        "avatar_url": "https://avatars.githubusercontent.com/u/346114189?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/chas-ege-yuliya",
+        "html_url": "https://github.com/chas-ege-yuliya",
+        "followers_url": "https://api.github.com/users/chas-ege-yuliya/followers",
+        "following_url": "https://api.github.com/users/chas-ege-yuliya/following{/other_user}",
+        "gists_url": "https://api.github.com/users/chas-ege-yuliya/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/chas-ege-yuliya/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/chas-ege-yuliya/subscriptions",
+        "organizations_url": "https://api.github.com/users/chas-ege-yuliya/orgs",
+        "repos_url": "https://api.github.com/users/chas-ege-yuliya/repos",
+        "events_url": "https://api.github.com/users/chas-ege-yuliya/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/chas-ege-yuliya/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "created_at": "2026-12-02T09:23:48Z",
+      "updated_at": "2026-12-02T09:37:13Z",
+      "body": "**Ревью PR #3928** (все выводы перепроверены с сырыми файлами на head-коммите `da781db`, не по отрендеренному диффу).\n\n1. **Три коммита вместо одного.** `3ceffb4` (файл шаблона), `73e580f` (`main.js`), `da781db` (`fipi.js`) — все три с одинаковым сообщением `[zdn][new] 226618`. По `md/git_recommendations.md` («Добавление нового шаблона») сам шаблон, строка в `main.js` и строка в `fipi.js` добавляются **одним коммитом**; описание PR это тоже декларирует, но фактически коммитов три. Прошу сквашить.\n\n2. **Порядок номеров в списках.** `226618,` дописан в конец обоих файлов, хотя до этого PR списки в `zdn/matege2024b/21` шли по возрастанию:\n   - `main.js`: было `2434, 77350, 77351, 506292, …, 5472777, 14476108` — новый номер должен стоять между `77351,` и `506292,`, а оказался после `14476108,`;\n   - `fipi.js`: получилось `[506292, 226618]` — здесь `226618,` должен быть первой строкой.\n\n3. **Двойной шаг в `sluchch`.** `let lastBefore = sluchch(26, 400, 2) * 2;` — шаг 2 плюс умножение на 2 дают только числа, кратные 4 (52, 56, …, 800), тогда как комментарий говорит лишь «всегда чётный», т.е. подойти должно любое чётное (58, 62, 66…). Похоже, имелось в виду `sluchch(26, 400) * 2` или `sluchch(52, 800, 2)` — сейчас генератор вдвое уже задуманного.\n\n4. **Мелочь: всегда истинное условие.** В `if (value % 2 && value != number && result.indexOf(value) == -1)` сравнение `value != number` сработать не может: `number` (= `lastBefore`) чётный, а `value` после фильтра `value % 2` нечётный. Не ошибка, но проверка лишняя.\n\nОстальное проверено посимвольно и чисто: невидимых символов и мягких переносов нет, бэкслэшей (проблем экранирования LaTeX) нет, кавычки во всём файле однородно одинарные, кириллица только в строках и комментариях, отступы как у соседнего `515842.js`, пробелы на стыках склеиваемых строк текста на месте, опечаток в именах переменных и в тексте задачи нет, лишних скобок, присваиваний вместо вызовов и повторных присваиваний подряд нет; строки в `main.js`/`fipi.js` добавлены с табом, как соседние.",
+      "author_association": "NONE",
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7340827450/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "performed_via_github_app": null,
+      "minimized": null
+    }
+  ]
 }

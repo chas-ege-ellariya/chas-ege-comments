@@ -966,6 +966,52 @@
       },
       "performed_via_github_app": null,
       "minimized": null
+    },
+    {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7334020056",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/1592#issuecomment-7334020056",
+      "issue_url": "https://api.github.com/repos/nickkolok/chas-ege/issues/1592",
+      "id": 7334020056,
+      "node_id": "IC_kwDOAK4Q5s8AAAABtSRD2A",
+      "user": {
+        "login": "chas-ege-taskbot",
+        "id": 318619693,
+        "node_id": "U_kgDOEv3ALQ",
+        "avatar_url": "https://avatars.githubusercontent.com/u/318619693?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/chas-ege-taskbot",
+        "html_url": "https://github.com/chas-ege-taskbot",
+        "followers_url": "https://api.github.com/users/chas-ege-taskbot/followers",
+        "following_url": "https://api.github.com/users/chas-ege-taskbot/following{/other_user}",
+        "gists_url": "https://api.github.com/users/chas-ege-taskbot/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/chas-ege-taskbot/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/chas-ege-taskbot/subscriptions",
+        "organizations_url": "https://api.github.com/users/chas-ege-taskbot/orgs",
+        "repos_url": "https://api.github.com/users/chas-ege-taskbot/repos",
+        "events_url": "https://api.github.com/users/chas-ege-taskbot/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/chas-ege-taskbot/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "created_at": "2026-12-02T03:34:27Z",
+      "updated_at": "2026-12-02T03:34:27Z",
+      "body": "<details>\n<summary>ПРИМЕРЫ_ЗАДАЧ `zdn/matege2024p/3/271921445.js` 1132f106ec0a40180856e79d3627209656cc8116 сборка f5a6de3151acbbf10f000315962900ff87e81394</summary>\n\n## Пример 1\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/08bccbbd-fa31-4d3a-8f75-66c88db46ff8)\n\n\nНайдите объём многогранника, изображённого на рисунке (все двугранные углы – прямые).\n\nОтвет:\n\n4498\n\n---\n\n## Пример 2\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/7e156732-2d3a-4922-a713-d737d9450745)\n\n\nНайдите площадь поверхности многогранника, изображённого на рисунке (все двугранные углы – прямые).\n\nОтвет:\n\n1334\n\n---\n\n## Пример 3\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/faec5532-e23f-4baf-a410-c0dca7a3b4b2)\n\n\nНайдите площадь поверхности многогранника, изображённого на рисунке (все двугранные углы – прямые).\n\nОтвет:\n\n1464\n\n---\n\n## Пример 4\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/ff6a2830-2748-4d4e-96f4-8b4bb39949a5)\n\n\nНайдите площадь поверхности многогранника, изображённого на рисунке (все двугранные углы – прямые).\n\nОтвет:\n\n2616,2\n\n---\n\n## Пример 5\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/8da2dee9-5016-470e-9cdf-bcc195f04c8f)\n\n\nНайдите площадь поверхности многогранника, изображённого на рисунке (все двугранные углы – прямые).\n\nОтвет:\n\n2120\n\n</details>",
+      "author_association": "COLLABORATOR",
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7334020056/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "performed_via_github_app": null,
+      "minimized": null
     }
   ]
 }

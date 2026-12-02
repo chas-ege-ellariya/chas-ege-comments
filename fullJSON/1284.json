@@ -690,6 +690,52 @@
       },
       "performed_via_github_app": null,
       "minimized": null
+    },
+    {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7334027336",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/1284#issuecomment-7334027336",
+      "issue_url": "https://api.github.com/repos/nickkolok/chas-ege/issues/1284",
+      "id": 7334027336,
+      "node_id": "IC_kwDOAK4Q5s8AAAABtSRgSA",
+      "user": {
+        "login": "chas-ege-taskbot",
+        "id": 318619693,
+        "node_id": "U_kgDOEv3ALQ",
+        "avatar_url": "https://avatars.githubusercontent.com/u/318619693?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/chas-ege-taskbot",
+        "html_url": "https://github.com/chas-ege-taskbot",
+        "followers_url": "https://api.github.com/users/chas-ege-taskbot/followers",
+        "following_url": "https://api.github.com/users/chas-ege-taskbot/following{/other_user}",
+        "gists_url": "https://api.github.com/users/chas-ege-taskbot/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/chas-ege-taskbot/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/chas-ege-taskbot/subscriptions",
+        "organizations_url": "https://api.github.com/users/chas-ege-taskbot/orgs",
+        "repos_url": "https://api.github.com/users/chas-ege-taskbot/repos",
+        "events_url": "https://api.github.com/users/chas-ege-taskbot/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/chas-ege-taskbot/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "created_at": "2026-12-02T03:34:53Z",
+      "updated_at": "2026-12-02T03:34:53Z",
+      "body": "<details>\n<summary>ПРИМЕРЫ_ЗАДАЧ `zdn/matege2024p/3/27068001.js` 8540fdb1ff3fb1486da7e969044f1c26574141dd сборка f5a6de3151acbbf10f000315962900ff87e81394</summary>\n\n## Пример 1\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/e5f07b53-149e-48b2-81ee-eba8d281f997)\n\n\nЧерез среднюю линию основания треугольной призмы проведена плоскость, параллельная боковому ребру. Найдите объём призмы, у которой в основании трапеция, если объём отсечённой треугольной призмы равен 31.\n\nОтвет:\n\n93\n\n---\n\n## Пример 2\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/62c745b9-32cc-4663-a877-534f4278458d)\n\n\nЧерез среднюю линию основания треугольной призмы проведена плоскость, параллельная боковому ребру. Найдите объём призмы, у которой в основании трапеция, если объём исходной треугольной призмы равен 99.\n\nОтвет:\n\n74,25\n\n---\n\n## Пример 3\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/aa648c1e-32de-44ff-80b7-94f97a16802e)\n\n\nЧерез среднюю линию основания треугольной призмы проведена плоскость, параллельная боковому ребру. Найдите объём призмы, у которой в основании трапеция, если объём исходной треугольной призмы равен 56.\n\nОтвет:\n\n42\n\n---\n\n## Пример 4\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/70d81ae4-2c1d-46b7-ba57-4e0f441a6490)\n\n\nЧерез среднюю линию основания треугольной призмы проведена плоскость, параллельная боковому ребру. Найдите объём призмы, у которой в основании трапеция, если объём отсечённой треугольной призмы равен 22.\n\nОтвет:\n\n66\n\n---\n\n## Пример 5\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/5b955b1b-33db-4a1f-9680-0fdc51030b78)\n\n\nЧерез среднюю линию основания треугольной призмы проведена плоскость, параллельная боковому ребру. Найдите объём призмы, у которой в основании трапеция, если объём отсечённой треугольной призмы равен 89.\n\nОтвет:\n\n267\n\n</details>",
+      "author_association": "COLLABORATOR",
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7334027336/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "performed_via_github_app": null,
+      "minimized": null
     }
   ]
 }

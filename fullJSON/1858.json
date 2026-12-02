@@ -1012,6 +1012,52 @@
       },
       "performed_via_github_app": null,
       "minimized": null
+    },
+    {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7333644439",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/1858#issuecomment-7333644439",
+      "issue_url": "https://api.github.com/repos/nickkolok/chas-ege/issues/1858",
+      "id": 7333644439,
+      "node_id": "IC_kwDOAK4Q5s8AAAABtR6Ilw",
+      "user": {
+        "login": "chas-ege-taskbot",
+        "id": 318619693,
+        "node_id": "U_kgDOEv3ALQ",
+        "avatar_url": "https://avatars.githubusercontent.com/u/318619693?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/chas-ege-taskbot",
+        "html_url": "https://github.com/chas-ege-taskbot",
+        "followers_url": "https://api.github.com/users/chas-ege-taskbot/followers",
+        "following_url": "https://api.github.com/users/chas-ege-taskbot/following{/other_user}",
+        "gists_url": "https://api.github.com/users/chas-ege-taskbot/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/chas-ege-taskbot/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/chas-ege-taskbot/subscriptions",
+        "organizations_url": "https://api.github.com/users/chas-ege-taskbot/orgs",
+        "repos_url": "https://api.github.com/users/chas-ege-taskbot/repos",
+        "events_url": "https://api.github.com/users/chas-ege-taskbot/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/chas-ege-taskbot/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "created_at": "2026-12-02T03:12:20Z",
+      "updated_at": "2026-12-02T03:12:20Z",
+      "body": "<details>\n<summary>ПРИМЕРЫ_ЗАДАЧ `zdn/matoge2024/15/311680.js` 4b28cf72d197843d2e5f45e3d1e1a4cfd32e4ec2 сборка f5a6de3151acbbf10f000315962900ff87e81394</summary>\n\n## Пример 1\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/ad478f5c-8eb7-4b63-b048-52fbdc6173d5)\n\n\nВ равнобедренном треугольнике $UBF$ с основанием $UB$ внешний угол при вершине $B$ равен $104^{\\circ}$. Найдите величину угла $UFB$. Ответ дайте в градусах.\n\nОтвет:\n\n28\n\n---\n\n## Пример 2\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/6fa61cb3-e067-4e95-8761-7d429e3239a7)\n\n\nВ равнобедренном треугольнике $WUD$ с основанием $WU$ внешний угол при вершине $U$ равен $109^{\\circ}$. Найдите величину угла $WDU$. Ответ дайте в градусах.\n\nОтвет:\n\n38\n\n---\n\n## Пример 3\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/f9341409-a53a-4f4b-ab36-67e494646ee5)\n\n\nВ равнобедренном треугольнике $BED$ с основанием $BE$ внешний угол при вершине $E$ равен $99^{\\circ}$. Найдите величину угла $BDE$. Ответ дайте в градусах.\n\nОтвет:\n\n18\n\n---\n\n## Пример 4\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/ed4205af-b07b-431a-b476-f9bfac438398)\n\n\nВ равнобедренном треугольнике $SRF$ с основанием $SR$ внешний угол при вершине $R$ равен $109^{\\circ}$. Найдите величину угла $RFS$. Ответ дайте в градусах.\n\nОтвет:\n\n38\n\n---\n\n## Пример 5\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/0750ff76-771c-49f0-95e8-7ff2fb53778e)\n\n\nВ равнобедренном треугольнике $NKY$ с основанием $NK$ внешний угол при вершине $K$ равен $112^{\\circ}$. Найдите величину угла $KYN$. Ответ дайте в градусах.\n\nОтвет:\n\n44\n\n</details>",
+      "author_association": "COLLABORATOR",
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7333644439/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "performed_via_github_app": null,
+      "minimized": null
     }
   ]
 }

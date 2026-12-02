@@ -1794,6 +1794,52 @@
       },
       "performed_via_github_app": null,
       "minimized": null
+    },
+    {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7331895272",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/2296#issuecomment-7331895272",
+      "issue_url": "https://api.github.com/repos/nickkolok/chas-ege/issues/2296",
+      "id": 7331895272,
+      "node_id": "IC_kwDOAK4Q5s8AAAABtQPX6A",
+      "user": {
+        "login": "chas-ege-taskbot",
+        "id": 318619693,
+        "node_id": "U_kgDOEv3ALQ",
+        "avatar_url": "https://avatars.githubusercontent.com/u/318619693?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/chas-ege-taskbot",
+        "html_url": "https://github.com/chas-ege-taskbot",
+        "followers_url": "https://api.github.com/users/chas-ege-taskbot/followers",
+        "following_url": "https://api.github.com/users/chas-ege-taskbot/following{/other_user}",
+        "gists_url": "https://api.github.com/users/chas-ege-taskbot/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/chas-ege-taskbot/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/chas-ege-taskbot/subscriptions",
+        "organizations_url": "https://api.github.com/users/chas-ege-taskbot/orgs",
+        "repos_url": "https://api.github.com/users/chas-ege-taskbot/repos",
+        "events_url": "https://api.github.com/users/chas-ege-taskbot/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/chas-ege-taskbot/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "created_at": "2026-12-02T01:36:18Z",
+      "updated_at": "2026-12-02T01:36:18Z",
+      "body": "<details>\n<summary>ПРИМЕРЫ_ЗАДАЧ `zdn/matege2024b/12/11302.js` 88264a4c191002b48f629d1ed7554b6ef199913c сборка f5a6de3151acbbf10f000315962900ff87e81394</summary>\n\n## Пример 1\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/3d3b8ff8-eda3-4f48-847b-a5a54c35e01f)\n\n\nВ равнобедренном треугольнике $WJU$ высота $UE$, проведённая к основанию, равна $22$, а $\\tg W = 1$. Найдите площадь треугольника $WJU$.\n\nОтвет:\n\n484\n\n---\n\n## Пример 2\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/2f91a081-55f6-46bb-b572-d1131a784626)\n\n\nВ равнобедренном треугольнике $BTX$ высота $XH$, проведённая к основанию, равна $16$, а $\\tg B =  0{,}5$. Найдите площадь треугольника $BTX$.\n\nОтвет:\n\n512\n\n---\n\n## Пример 3\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/d1efc887-f1e1-468c-a7d1-232e04b16c81)\n\n\nВ равнобедренном треугольнике $FPT$ высота $TL$, проведённая к основанию, равна $7$, а $\\tg F =  1{,}75$. Найдите площадь треугольника $FPT$.\n\nОтвет:\n\n28\n\n---\n\n## Пример 4\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/4434506d-eaaa-4bc5-8b3a-4f4995208273)\n\n\nВ равнобедренном треугольнике $HJM$ высота $MA$, проведённая к основанию, равна $10$, а $\\tg H =  0{,}2$. Найдите площадь треугольника $HJM$.\n\nОтвет:\n\n500\n\n---\n\n## Пример 5\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/6b703642-6f7d-430f-9fde-0b168ee8da37)\n\n\nВ равнобедренном треугольнике $SHQ$ высота $QU$, проведённая к основанию, равна $10$, а $\\tg S =  0{,}2$. Найдите площадь треугольника $SHQ$.\n\nОтвет:\n\n500\n\n</details>",
+      "author_association": "COLLABORATOR",
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7331895272/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "performed_via_github_app": null,
+      "minimized": null
     }
   ]
 }

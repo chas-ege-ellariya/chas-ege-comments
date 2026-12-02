@@ -2438,6 +2438,52 @@
       },
       "performed_via_github_app": null,
       "minimized": null
+    },
+    {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7332397507",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/3571#issuecomment-7332397507",
+      "issue_url": "https://api.github.com/repos/nickkolok/chas-ege/issues/3571",
+      "id": 7332397507,
+      "node_id": "IC_kwDOAK4Q5s8AAAABtQuBww",
+      "user": {
+        "login": "chas-ege-taskbot",
+        "id": 318619693,
+        "node_id": "U_kgDOEv3ALQ",
+        "avatar_url": "https://avatars.githubusercontent.com/u/318619693?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/chas-ege-taskbot",
+        "html_url": "https://github.com/chas-ege-taskbot",
+        "followers_url": "https://api.github.com/users/chas-ege-taskbot/followers",
+        "following_url": "https://api.github.com/users/chas-ege-taskbot/following{/other_user}",
+        "gists_url": "https://api.github.com/users/chas-ege-taskbot/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/chas-ege-taskbot/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/chas-ege-taskbot/subscriptions",
+        "organizations_url": "https://api.github.com/users/chas-ege-taskbot/orgs",
+        "repos_url": "https://api.github.com/users/chas-ege-taskbot/repos",
+        "events_url": "https://api.github.com/users/chas-ege-taskbot/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/chas-ege-taskbot/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "created_at": "2026-12-02T02:02:31Z",
+      "updated_at": "2026-12-02T02:02:31Z",
+      "body": "<details>\n<summary>ПРИМЕРЫ_ЗАДАЧ `zdn/mat2014/B6/320190.js` f7f685eba6a8e2c79e3a03cbdc895efe9c23ba9f сборка f5a6de3151acbbf10f000315962900ff87e81394</summary>\n\n## Пример 1\n\nТекст задания:\n\nНа борту самолёта 17 мест рядом с запасными выходами и 16 мест за перегородками, разделяющими салоны. Все эти места удобны для пассажира высокого роста. Остальные места неудобны. Пассажир Ш. высокого роста. Найдите вероятность того, что на регистрации при случайном выборе места пассажиру Ш. достанется удобное место, если всего в самолёте 500 мест.\n\nОтвет:\n\n0,066\n\n---\n\n## Пример 2\n\nТекст задания:\n\nНа борту самолёта 14 мест расположены рядом с запасными выходами и 20 мест — за перегородками, разделяющими салоны. Все эти места удобны для пассажира высокого роста. Остальные места неудобны. Пассажир Л. высокого роста. Найдите вероятность того, что на регистрации при случайном выборе места пассажиру Л. достанется удобное место, если всего в самолёте 250 мест.\n\nОтвет:\n\n0,136\n\n---\n\n## Пример 3\n\nТекст задания:\n\nНа борту самолёта 28 мест расположены рядом с запасными выходами и 19 мест — за перегородками, разделяющими салоны. Все эти места удобны для пассажира высокого роста. Остальные места неудобны. Пассажир К. высокого роста. Найдите вероятность того, что на регистрации при случайном выборе места пассажиру К. достанется удобное место, если всего в самолёте 235 мест.\n\nОтвет:\n\n0,2\n\n---\n\n## Пример 4\n\nТекст задания:\n\nНа борту самолёта 20 мест расположены рядом с запасными выходами и 11 мест — за перегородками, разделяющими салоны. Все эти места удобны для пассажира высокого роста. Остальные места неудобны. Пассажир Л. высокого роста. Найдите вероятность того, что на регистрации при случайном выборе места пассажиру Л. достанется удобное место, если всего в самолёте 100 мест.\n\nОтвет:\n\n0,31\n\n---\n\n## Пример 5\n\nТекст задания:\n\nНа борту самолёта 19 мест рядом с запасными выходами и 30 мест за перегородками, разделяющими салоны. Все эти места удобны для пассажира высокого роста. Остальные места неудобны. Пассажир Н. высокого роста. Найдите вероятность того, что на регистрации при случайном выборе места пассажиру Н. достанется удобное место, если всего в самолёте 175 мест.\n\nОтвет:\n\n0,28\n\n</details>",
+      "author_association": "COLLABORATOR",
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7332397507/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "performed_via_github_app": null,
+      "minimized": null
     }
   ]
 }

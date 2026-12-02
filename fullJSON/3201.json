@@ -966,6 +966,52 @@
       },
       "performed_via_github_app": null,
       "minimized": null
+    },
+    {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7334883665",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/3201#issuecomment-7334883665",
+      "issue_url": "https://api.github.com/repos/nickkolok/chas-ege/issues/3201",
+      "id": 7334883665,
+      "node_id": "IC_kwDOAK4Q5s8AAAABtTFxUQ",
+      "user": {
+        "login": "chas-ege-taskbot",
+        "id": 318619693,
+        "node_id": "U_kgDOEv3ALQ",
+        "avatar_url": "https://avatars.githubusercontent.com/u/318619693?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/chas-ege-taskbot",
+        "html_url": "https://github.com/chas-ege-taskbot",
+        "followers_url": "https://api.github.com/users/chas-ege-taskbot/followers",
+        "following_url": "https://api.github.com/users/chas-ege-taskbot/following{/other_user}",
+        "gists_url": "https://api.github.com/users/chas-ege-taskbot/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/chas-ege-taskbot/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/chas-ege-taskbot/subscriptions",
+        "organizations_url": "https://api.github.com/users/chas-ege-taskbot/orgs",
+        "repos_url": "https://api.github.com/users/chas-ege-taskbot/repos",
+        "events_url": "https://api.github.com/users/chas-ege-taskbot/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/chas-ege-taskbot/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "created_at": "2026-12-02T04:24:54Z",
+      "updated_at": "2026-12-02T04:24:54Z",
+      "body": "<details>\n<summary>ПРИМЕРЫ_ЗАДАЧ `zdn/matege2025p/16/509583.js` 4628be02f9cba54751b93c2f59d4bf846c3588e2 сборка f5a6de3151acbbf10f000315962900ff87e81394</summary>\n\n## Пример 1\n\nТекст задания:\n\nСергей взял в банке кредит  на срок 18 месяцев. По договору каждый месяц общая сумма долга возрастает на 16\\%, а затем уменьшается на сумму, уплаченную клиентом в конце месяца. Суммы выплат подбираются так, чтобы сумма долга уменьшалась равномерно, то есть на одну и ту же величину каждый месяц. Сколько процентов от суммы кредита составила сумма, уплаченная клиентом банку?\n\nОтвет:\n\n252\n\n---\n\n## Пример 2\n\nТекст задания:\n\nДиана взяла в банке кредит  на срок 21 месяц. По договору каждый месяц общая сумма долга возрастает на 19\\%, а затем уменьшается на сумму, уплаченную клиентом в конце месяца. Суммы выплат подбираются так, чтобы сумма долга уменьшалась равномерно, то есть на одну и ту же величину каждый месяц. Сколько процентов от суммы кредита составила сумма, уплаченная Дианой банку сверх кредита?\n\nОтвет:\n\n209\n\n---\n\n## Пример 3\n\nТекст задания:\n\nВиктор взял в банке кредит 6 300 000 рублей на срок 42 месяца. По договору каждый месяц общая сумма долга возрастает на 6\\%, а затем уменьшается на сумму, уплаченную клиентом в конце месяца. Суммы выплат подбираются так, чтобы сумма долга уменьшалась равномерно, то есть на одну и ту же величину каждый месяц. Какую сумму Виктор выплатит банку в течение первых 21 месяц кредитования? Ответ дайте в рублях.\n\nОтвет:\n\n9198000\n\n---\n\n## Пример 4\n\nТекст задания:\n\nАлла взяла в банке кредит  на срок 6 месяцев. По договору каждый месяц общая сумма долга возрастает на 14\\%, а затем уменьшается на сумму, уплаченную клиентом в конце месяца. Суммы выплат подбираются так, чтобы сумма долга уменьшалась равномерно, то есть на одну и ту же величину каждый месяц. Сколько процентов от суммы кредита составила сумма, уплаченная клиентом банку?\n\nОтвет:\n\n149\n\n---\n\n## Пример 5\n\nТекст задания:\n\nОлег взял в банке кредит  на срок 6 месяцев. По договору каждый месяц общая сумма долга возрастает на 14\\%, а затем уменьшается на сумму, уплаченную Олегом в конце месяца. Суммы выплат подбираются так, чтобы сумма долга уменьшалась равномерно, то есть на одну и ту же величину каждый месяц. Сколько процентов от суммы кредита составила сумма, уплаченная Олегом банку?\n\nОтвет:\n\n149\n\n</details>",
+      "author_association": "COLLABORATOR",
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7334883665/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "performed_via_github_app": null,
+      "minimized": null
     }
   ]
 }

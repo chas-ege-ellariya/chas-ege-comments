@@ -2668,6 +2668,52 @@
       },
       "performed_via_github_app": null,
       "minimized": null
+    },
+    {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7334702290",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/1697#issuecomment-7334702290",
+      "issue_url": "https://api.github.com/repos/nickkolok/chas-ege/issues/1697",
+      "id": 7334702290,
+      "node_id": "IC_kwDOAK4Q5s8AAAABtS6s0g",
+      "user": {
+        "login": "chas-ege-taskbot",
+        "id": 318619693,
+        "node_id": "U_kgDOEv3ALQ",
+        "avatar_url": "https://avatars.githubusercontent.com/u/318619693?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/chas-ege-taskbot",
+        "html_url": "https://github.com/chas-ege-taskbot",
+        "followers_url": "https://api.github.com/users/chas-ege-taskbot/followers",
+        "following_url": "https://api.github.com/users/chas-ege-taskbot/following{/other_user}",
+        "gists_url": "https://api.github.com/users/chas-ege-taskbot/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/chas-ege-taskbot/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/chas-ege-taskbot/subscriptions",
+        "organizations_url": "https://api.github.com/users/chas-ege-taskbot/orgs",
+        "repos_url": "https://api.github.com/users/chas-ege-taskbot/repos",
+        "events_url": "https://api.github.com/users/chas-ege-taskbot/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/chas-ege-taskbot/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "created_at": "2026-12-02T04:14:19Z",
+      "updated_at": "2026-12-02T04:14:19Z",
+      "body": "<details>\n<summary>ПРИМЕРЫ_ЗАДАЧ `zdn/matege2024p/12/77455.js` 0ab4084b3a5e60f594cc0605d50109792c38829c сборка f5a6de3151acbbf10f000315962900ff87e81394</summary>\n\n## Пример 1 [pow]\n\nТекст задания:\n\nНайдите точку минимума функции $y=3~{ x}^{\\frac{3}{2}}+66-18~ x$.\n\nОтвет:\n\n16\n\n---\n\n## Пример 2 [pow]\n\nТекст задания:\n\nНайдите точку минимума функции $y=24+4~{ x}^{\\frac{3}{2}}-12~ x$.\n\nОтвет:\n\n4\n\n---\n\n## Пример 3 [pow]\n\nТекст задания:\n\nНайдите точку максимума функции $y=8+9~ x-2~{ x}^{\\frac{3}{2}}$.\n\nОтвет:\n\n9\n\n---\n\n## Пример 4 [pow]\n\nТекст задания:\n\nНайдите точку минимума функции $y=-16-6~ x+{ x}^{\\frac{3}{2}}$.\n\nОтвет:\n\n16\n\n---\n\n## Пример 5 [pow]\n\nТекст задания:\n\nНайдите точку максимума функции $y=18~ x-62-2~{ x}^{\\frac{3}{2}}$.\n\nОтвет:\n\n36\n\n---\n\n## Пример 6 [sqrt]\n\nТекст задания:\n\nНайдите точку максимума функции $y=-\\left( x~\\sqrt{ x}\\right)-40+18~ x$.\n\nОтвет:\n\n144\n\n---\n\n## Пример 7 [sqrt]\n\nТекст задания:\n\nНайдите точку максимума функции $y=68+9~ x-3~ x~\\sqrt{ x}$.\n\nОтвет:\n\n4\n\n---\n\n## Пример 8 [sqrt]\n\nТекст задания:\n\nНайдите точку минимума функции $y=-18~ x-68+3~ x~\\sqrt{ x}$.\n\nОтвет:\n\n16\n\n---\n\n## Пример 9 [sqrt]\n\nТекст задания:\n\nНайдите точку максимума функции $y=15~ x+17-2~ x~\\sqrt{ x}$.\n\nОтвет:\n\n25\n\n---\n\n## Пример 10 [sqrt]\n\nТекст задания:\n\nНайдите точку минимума функции $y=3~ x~\\sqrt{ x}+86-9~ x$.\n\nОтвет:\n\n4\n\n</details>\n\n---\n\n<details>\n<summary>ПРИМЕРЫ_ЗАДАЧ `zdn/matege2024p/12/77460.js` 0ab4084b3a5e60f594cc0605d50109792c38829c сборка f5a6de3151acbbf10f000315962900ff87e81394</summary>\n\n## Пример 1 [pow]\n\nТекст задания:\n\nНайдите наименьшее значение функции $y={ x}^{\\frac{3}{2}}+ 23{,}5 - 11{,}5 ~ x$ на отрезке $\\left[11 ; 36\\right]$.\n\nОтвет:\n\n-174,5\n\nРешение:\n\nПроизводная функции: $y' = \\frac{3}{2}\\cdot{ x}^{\\frac{3}{2}-1}+0- 11{,}5$\n\n---\n\n## Пример 2 [pow]\n\nТекст задания:\n\nНайдите наименьшее значение функции $y= 24{,}5 ~ x+21-{ x}^{\\frac{3}{2}}$ на отрезке $\\left[4 ; 16\\right]$.\n\nОтвет:\n\n111\n\nРешение:\n\nПроизводная функции: $y' =  24{,}5 -\\frac{3}{2}\\cdot{ x}^{\\frac{3}{2}-1}$\n\n---\n\n## Пример 3 [pow]\n\nТекст задания:\n\nНайдите наименьшее значение функции $y=12~ x- 19{,}5 -{ x}^{\\frac{3}{2}}$ на полуинтервале $\\left[4 ; 33\\right)$.\n\nОтвет:\n\n20,5\n\nРешение:\n\nПроизводная функции: $y' = 12-\\frac{3}{2}\\cdot{ x}^{\\frac{3}{2}-1}$\n\n---\n\n## Пример 4 [pow]\n\nТекст задания:\n\nНайдите наименьшее значение функции $y=-2- 7{,}5 ~ x+{ x}^{\\frac{3}{2}}$ на отрезке $\\left[12 ; 29\\right]$.\n\nОтвет:\n\n-64,5\n\nРешение:\n\nПроизводная функции: $y' = 0- 7{,}5 +\\frac{3}{2}\\cdot{ x}^{\\frac{3}{2}-1}$\n\n---\n\n## Пример 5 [pow]\n\nТекст задания:\n\nНайдите наибольшее значение функции $y={ x}^{\\frac{3}{2}}+ 27{,}5 - 5{,}5 ~ x$ на полуинтервале $\\left[9 ; 15\\right)$.\n\nОтвет:\n\n5\n\nРешение:\n\nПроизводная функции: $y' = \\frac{3}{2}\\cdot{ x}^{\\frac{3}{2}-1}+0- 5{,}5$\n\n---\n\n## Пример 6 [sqrt]\n\nТекст задания:\n\nНайдите наименьшее значение функции $y=29+20~ x- x~\\sqrt{ x}$ на полуинтервале $\\left[1 ; 10\\right)$.\n\nОтвет:\n\n48\n\nРешение:\n\nПроизводная функции: $y' = 20-\\left(\\sqrt{ x}+ x\\cdot\\frac{1}{2\\cdot\\sqrt{ x}}\\right)$\n\n---\n\n## Пример 7 [sqrt]\n\nТекст задания:\n\nНайдите наибольшее значение функции $y=13~ x-13- x~\\sqrt{ x}$ на полуинтервале $\\left(6 ; 16\\right]$.\n\nОтвет:\n\n131\n\nРешение:\n\nПроизводная функции: $y' = 13-\\left(\\sqrt{ x}+ x\\cdot\\frac{1}{2\\cdot\\sqrt{ x}}\\right)$\n\n---\n\n## Пример 8 [sqrt]\n\nТекст задания:\n\nНайдите наибольшее значение функции $y=5+9~ x- x~\\sqrt{ x}$ на отрезке $\\left[10 ; 37\\right]$.\n\nОтвет:\n\n113\n\nРешение:\n\nПроизводная функции: $y' = 9-\\left(\\sqrt{ x}+ x\\cdot\\frac{1}{2\\cdot\\sqrt{ x}}\\right)$\n\n---\n\n## Пример 9 [sqrt]\n\nТекст задания:\n\nНайдите наименьшее значение функции $y=-2- 4{,}5 ~ x+ x~\\sqrt{ x}$ на интервале $\\left(5 ; 20\\right)$.\n\nОтвет:\n\n-15,5\n\nРешение:\n\nПроизводная функции: $y' = 0- 4{,}5 +\\sqrt{ x}+ x\\cdot\\frac{1}{2\\cdot\\sqrt{ x}}$\n\n---\n\n## Пример 10 [sqrt]\n\nТекст задания:\n\nНайдите наибольшее значение функции $y= 4{,}5 - 21{,}5 ~ x+ x~\\sqrt{ x}$ на отрезке $\\left[4 ; 34\\right]$.\n\nОтвет:\n\n-73,5\n\nРешение:\n\nПроизводная функции: $y' = 0- 21{,}5 +\\sqrt{ x}+ x\\cdot\\frac{1}{2\\cdot\\sqrt{ x}}$\n\n</details>",
+      "author_association": "COLLABORATOR",
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7334702290/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "performed_via_github_app": null,
+      "minimized": null
     }
   ]
 }

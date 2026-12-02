@@ -1,4 +1,97 @@
 {
   "pr_number": 3938,
-  "comments": []
+  "comments": [
+    {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7339408149",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/3938#issuecomment-7339408149",
+      "issue_url": "https://api.github.com/repos/nickkolok/chas-ege/issues/3938",
+      "id": 7339408149,
+      "node_id": "IC_kwDOAK4Q5s8AAAABtXZ7FQ",
+      "user": {
+        "login": "chas-ege-taskbot",
+        "id": 318619693,
+        "node_id": "U_kgDOEv3ALQ",
+        "avatar_url": "https://avatars.githubusercontent.com/u/318619693?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/chas-ege-taskbot",
+        "html_url": "https://github.com/chas-ege-taskbot",
+        "followers_url": "https://api.github.com/users/chas-ege-taskbot/followers",
+        "following_url": "https://api.github.com/users/chas-ege-taskbot/following{/other_user}",
+        "gists_url": "https://api.github.com/users/chas-ege-taskbot/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/chas-ege-taskbot/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/chas-ege-taskbot/subscriptions",
+        "organizations_url": "https://api.github.com/users/chas-ege-taskbot/orgs",
+        "repos_url": "https://api.github.com/users/chas-ege-taskbot/repos",
+        "events_url": "https://api.github.com/users/chas-ege-taskbot/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/chas-ege-taskbot/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "created_at": "2026-12-02T08:24:39Z",
+      "updated_at": "2026-12-02T08:24:39Z",
+      "body": "<details>\n<summary>ПРИМЕРЫ_ЗАДАЧ `zdn/matege2024b/21/229395.js` 88e41ce39688a91edc7f9116a806cc8e91e6dab2 сборка f5a6de3151acbbf10f000315962900ff87e81394</summary>\n\n## Пример 1\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/889f2331-4c94-4a85-9628-fa8dd5f6002e)\n\n\nПрямоугольник разбит на четыре меньших прямоугольника двумя прямолинейными разрезами. Периметры трёх из них (см. рис.) равны 18, 28 и 42. Найдите периметр четвёртого прямоугольника.\n\nОтвет:\n\n32\n\n---\n\n## Пример 2\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/e5e9fe3e-1dd8-4492-bf45-a2f3062d3dad)\n\n\nПрямоугольник разбит на четыре меньших прямоугольника двумя прямолинейными разрезами. Периметры трёх из них (см. рис.) равны 16, 32 и 36. Найдите периметр четвёртого прямоугольника.\n\nОтвет:\n\n20\n\n---\n\n## Пример 3\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/bec9181c-d7b8-4b96-a54b-54b4fddddeba)\n\n\nПрямоугольник разбит на четыре меньших прямоугольника двумя прямолинейными разрезами. Периметры трёх из них (см. рис.) равны 22, 24 и 32. Найдите периметр четвёртого прямоугольника.\n\nОтвет:\n\n30\n\n---\n\n## Пример 4\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/8293ad5d-50d2-41f1-afa1-7f0135c24ee7)\n\n\nПрямоугольник разбит на четыре меньших прямоугольника двумя прямолинейными разрезами. Периметры трёх из них (см. рис.) равны 14, 6 и 12. Найдите периметр четвёртого прямоугольника.\n\nОтвет:\n\n20\n\n---\n\n## Пример 5\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/9778ecfe-ef5d-4192-8833-76a82086be84)\n\n\nПрямоугольник разбит на четыре меньших прямоугольника двумя прямолинейными разрезами. Периметры трёх из них (см. рис.) равны 36, 32 и 26. Найдите периметр четвёртого прямоугольника.\n\nОтвет:\n\n30\n\n</details>",
+      "author_association": "COLLABORATOR",
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7339408149/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "performed_via_github_app": null,
+      "minimized": null
+    },
+    {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7339483490",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/3938#issuecomment-7339483490",
+      "issue_url": "https://api.github.com/repos/nickkolok/chas-ege/issues/3938",
+      "id": 7339483490,
+      "node_id": "IC_kwDOAK4Q5s8AAAABtXehYg",
+      "user": {
+        "login": "chas-ege-yuliya",
+        "id": 346114189,
+        "node_id": "U_kgDOFKFIjQ",
+        "avatar_url": "https://avatars.githubusercontent.com/u/346114189?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/chas-ege-yuliya",
+        "html_url": "https://github.com/chas-ege-yuliya",
+        "followers_url": "https://api.github.com/users/chas-ege-yuliya/followers",
+        "following_url": "https://api.github.com/users/chas-ege-yuliya/following{/other_user}",
+        "gists_url": "https://api.github.com/users/chas-ege-yuliya/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/chas-ege-yuliya/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/chas-ege-yuliya/subscriptions",
+        "organizations_url": "https://api.github.com/users/chas-ege-yuliya/orgs",
+        "repos_url": "https://api.github.com/users/chas-ege-yuliya/repos",
+        "events_url": "https://api.github.com/users/chas-ege-yuliya/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/chas-ege-yuliya/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "created_at": "2026-12-02T08:27:46Z",
+      "updated_at": "2026-12-02T08:27:46Z",
+      "body": "Привет! В целом шаблон выглядит отлично, логика генерации и отрисовки корректная.\nЕсть только одна мелочь:\n* В файле `zdn/matege2024b/21/229395.js` на 28-й строке объявлена переменная `let ctx;`, но она нигде не используется (внутри функции `paint: function (ctx)` аргумент её экранирует). Предлагаю эту строку удалить.",
+      "author_association": "NONE",
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7339483490/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "performed_via_github_app": null,
+      "minimized": null
+    }
+  ]
 }

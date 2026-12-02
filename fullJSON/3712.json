@@ -1150,6 +1150,52 @@
       },
       "performed_via_github_app": null,
       "minimized": null
+    },
+    {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7336626942",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/3712#issuecomment-7336626942",
+      "issue_url": "https://api.github.com/repos/nickkolok/chas-ege/issues/3712",
+      "id": 7336626942,
+      "node_id": "IC_kwDOAK4Q5s8AAAABtUwK_g",
+      "user": {
+        "login": "chas-ege-taskbot",
+        "id": 318619693,
+        "node_id": "U_kgDOEv3ALQ",
+        "avatar_url": "https://avatars.githubusercontent.com/u/318619693?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/chas-ege-taskbot",
+        "html_url": "https://github.com/chas-ege-taskbot",
+        "followers_url": "https://api.github.com/users/chas-ege-taskbot/followers",
+        "following_url": "https://api.github.com/users/chas-ege-taskbot/following{/other_user}",
+        "gists_url": "https://api.github.com/users/chas-ege-taskbot/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/chas-ege-taskbot/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/chas-ege-taskbot/subscriptions",
+        "organizations_url": "https://api.github.com/users/chas-ege-taskbot/orgs",
+        "repos_url": "https://api.github.com/users/chas-ege-taskbot/repos",
+        "events_url": "https://api.github.com/users/chas-ege-taskbot/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/chas-ege-taskbot/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "created_at": "2026-12-02T06:05:37Z",
+      "updated_at": "2026-12-02T06:05:37Z",
+      "body": "<details>\n<summary>ПРИМЕРЫ_ЗАДАЧ `zdn/matege2024b/11/510136.js` 3abf56a36125c0b8ba4425c24d066f7bac2979d5 сборка f5a6de3151acbbf10f000315962900ff87e81394</summary>\n\n## Пример 1 [объём]\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/67e47bfe-10b4-4d83-a0d5-4c5d0f372c38)\n\n\nДеталь имеет форму изображённого на рисунке многогранника (все двугранные углы прямые). Числа на рисунке обозначают длины рёбер в сантиметрах. Найдите объём этой детали. Ответ дайте в кубических сантиметрах.\n\nОтвет:\n\n50\n\n---\n\n## Пример 2 [объём]\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/e72206f8-1d9c-41bf-a6b3-e3ed76da2082)\n\n\nДеталь имеет форму изображённого на рисунке многогранника (все двугранные углы прямые). Числа на рисунке обозначают длины рёбер в сантиметрах. Найдите объём этой детали. Ответ дайте в кубических сантиметрах.\n\nОтвет:\n\n130\n\n---\n\n## Пример 3 [объём]\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/e0fb57a5-ce04-4302-8103-f552bde84b07)\n\n\nДеталь имеет форму изображённого на рисунке многогранника (все двугранные углы прямые). Числа на рисунке обозначают длины рёбер в сантиметрах. Найдите объём этой детали. Ответ дайте в кубических сантиметрах.\n\nОтвет:\n\n8\n\n---\n\n## Пример 4 [объём]\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/3a7bb3ee-4ce9-46ee-a928-0863fc6870f1)\n\n\nДеталь имеет форму изображённого на рисунке многогранника (все двугранные углы прямые). Числа на рисунке обозначают длины рёбер в сантиметрах. Найдите объём этой детали. Ответ дайте в кубических сантиметрах.\n\nОтвет:\n\n9\n\n---\n\n## Пример 5 [объём]\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/de4a45dd-de56-490a-a853-ed2eb21a430e)\n\n\nДеталь имеет форму изображённого на рисунке многогранника (все двугранные углы прямые). Числа на рисунке обозначают длины рёбер в сантиметрах. Найдите объём этой детали. Ответ дайте в кубических сантиметрах.\n\nОтвет:\n\n16\n\n---\n\n## Пример 6 [площадь поверхности]\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/ecd792dc-be1c-4270-bd13-3e9ac402b5b8)\n\n\nДеталь имеет форму изображённого на рисунке многогранника (все двугранные углы прямые). Числа на рисунке обозначают длины рёбер в сантиметрах. Найдите площадь поверхности этой детали. Ответ дайте в квадратных сантиметрах.\n\nОтвет:\n\n78\n\n---\n\n## Пример 7 [площадь поверхности]\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/b408aa27-1abb-4000-ab7d-f558e24e6807)\n\n\nДеталь имеет форму изображённого на рисунке многогранника (все двугранные углы прямые). Числа на рисунке обозначают длины рёбер в сантиметрах. Найдите площадь поверхности этой детали. Ответ дайте в квадратных сантиметрах.\n\nОтвет:\n\n64\n\n---\n\n## Пример 8 [площадь поверхности]\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/bc3c5bc2-eabd-4309-9085-54cc6a839b0e)\n\n\nДеталь имеет форму изображённого на рисунке многогранника (все двугранные углы прямые). Числа на рисунке обозначают длины рёбер в сантиметрах. Найдите площадь поверхности этой детали. Ответ дайте в квадратных сантиметрах.\n\nОтвет:\n\n44\n\n---\n\n## Пример 9 [площадь поверхности]\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/bcb4d43c-7da9-4080-87ed-d7810589002a)\n\n\nДеталь имеет форму изображённого на рисунке многогранника (все двугранные углы прямые). Числа на рисунке обозначают длины рёбер в сантиметрах. Найдите площадь поверхности этой детали. Ответ дайте в квадратных сантиметрах.\n\nОтвет:\n\n70\n\n---\n\n## Пример 10 [площадь поверхности]\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/8e95a7bf-196a-45a3-9e33-4497594d1d3b)\n\n\nДеталь имеет форму изображённого на рисунке многогранника (все двугранные углы прямые). Числа на рисунке обозначают длины рёбер в сантиметрах. Найдите площадь поверхности этой детали. Ответ дайте в квадратных сантиметрах.\n\nОтвет:\n\n72\n\n</details>",
+      "author_association": "COLLABORATOR",
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7336626942/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "performed_via_github_app": null,
+      "minimized": null
     }
   ]
 }

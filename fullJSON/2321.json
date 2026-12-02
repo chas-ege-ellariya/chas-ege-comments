@@ -1518,6 +1518,52 @@
       },
       "performed_via_github_app": null,
       "minimized": null
+    },
+    {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7335428015",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/2321#issuecomment-7335428015",
+      "issue_url": "https://api.github.com/repos/nickkolok/chas-ege/issues/2321",
+      "id": 7335428015,
+      "node_id": "IC_kwDOAK4Q5s8AAAABtTm_rw",
+      "user": {
+        "login": "chas-ege-taskbot",
+        "id": 318619693,
+        "node_id": "U_kgDOEv3ALQ",
+        "avatar_url": "https://avatars.githubusercontent.com/u/318619693?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/chas-ege-taskbot",
+        "html_url": "https://github.com/chas-ege-taskbot",
+        "followers_url": "https://api.github.com/users/chas-ege-taskbot/followers",
+        "following_url": "https://api.github.com/users/chas-ege-taskbot/following{/other_user}",
+        "gists_url": "https://api.github.com/users/chas-ege-taskbot/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/chas-ege-taskbot/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/chas-ege-taskbot/subscriptions",
+        "organizations_url": "https://api.github.com/users/chas-ege-taskbot/orgs",
+        "repos_url": "https://api.github.com/users/chas-ege-taskbot/repos",
+        "events_url": "https://api.github.com/users/chas-ege-taskbot/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/chas-ege-taskbot/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "created_at": "2026-12-02T04:57:14Z",
+      "updated_at": "2026-12-02T04:57:14Z",
+      "body": "<details>\n<summary>ПРИМЕРЫ_ЗАДАЧ `zdn/matege2024b/12/11452.js` 4e14039a8df7b29a7cfdce2af586524190f5c830 сборка f5a6de3151acbbf10f000315962900ff87e81394</summary>\n\n## Пример 1\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/793c9095-a85f-430a-993a-a5ab6b9b03f0)\n\n\nВ треугольнике $UTA$ внешние углы при вершинах $U$ и $T$ равны $150^\\circ$, $UA=10$. Найдите длину биссектрисы $AV$.\n\nОтвет:\n\n5\n\n---\n\n## Пример 2\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/4d309a69-9c9d-4460-b45a-745fe3026649)\n\n\nВ треугольнике $ZFQ$ внешние углы при вершинах $Z$ и $F$ равны $150^\\circ$, $ZQ=7$. Найдите длину биссектрисы $QN$.\n\nОтвет:\n\n3,5\n\n---\n\n## Пример 3\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/e42e525b-8bc9-4ba0-ae9d-7a96f4a81cfa)\n\n\nВ треугольнике $ZDY$ внешние углы при вершинах $Z$ и $D$ равны $150^\\circ$, $ZY=10$. Найдите длину биссектрисы $YX$.\n\nОтвет:\n\n5\n\n---\n\n## Пример 4\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/02e878fb-f554-4673-831c-dde5c80848f0)\n\n\nВ треугольнике $DRO$ внешние углы при вершинах $D$ и $R$ равны $150^\\circ$, $DO=6$. Найдите длину биссектрисы $OQ$.\n\nОтвет:\n\n3\n\n---\n\n## Пример 5\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/3b51d951-f82f-4641-acff-f26bd5664c4e)\n\n\nВ треугольнике $MIJ$ внешние углы при вершинах $M$ и $I$ равны $150^\\circ$, $MJ=6$. Найдите длину биссектрисы $JS$.\n\nОтвет:\n\n3\n\n</details>",
+      "author_association": "COLLABORATOR",
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7335428015/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "performed_via_github_app": null,
+      "minimized": null
     }
   ]
 }

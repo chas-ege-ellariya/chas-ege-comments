@@ -1932,6 +1932,52 @@
       },
       "performed_via_github_app": null,
       "minimized": null
+    },
+    {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7336178887",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/3584#issuecomment-7336178887",
+      "issue_url": "https://api.github.com/repos/nickkolok/chas-ege/issues/3584",
+      "id": 7336178887,
+      "node_id": "IC_kwDOAK4Q5s8AAAABtUU0xw",
+      "user": {
+        "login": "chas-ege-taskbot",
+        "id": 318619693,
+        "node_id": "U_kgDOEv3ALQ",
+        "avatar_url": "https://avatars.githubusercontent.com/u/318619693?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/chas-ege-taskbot",
+        "html_url": "https://github.com/chas-ege-taskbot",
+        "followers_url": "https://api.github.com/users/chas-ege-taskbot/followers",
+        "following_url": "https://api.github.com/users/chas-ege-taskbot/following{/other_user}",
+        "gists_url": "https://api.github.com/users/chas-ege-taskbot/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/chas-ege-taskbot/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/chas-ege-taskbot/subscriptions",
+        "organizations_url": "https://api.github.com/users/chas-ege-taskbot/orgs",
+        "repos_url": "https://api.github.com/users/chas-ege-taskbot/repos",
+        "events_url": "https://api.github.com/users/chas-ege-taskbot/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/chas-ege-taskbot/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "created_at": "2026-12-02T05:40:39Z",
+      "updated_at": "2026-12-02T05:40:39Z",
+      "body": "<details>\n<summary>ПРИМЕРЫ_ЗАДАЧ `zdn/mat2014/B1/25.js` 6bdf1af0363e99c509494c0eb27a3bfb35ad9a57 сборка f5a6de3151acbbf10f000315962900ff87e81394</summary>\n\n## Пример 1\n\nТекст задания:\n\nУстановка двух счётчиков воды (холодной и горячей) стоит 2647 рублей. До установки счётчиков за воду платили 997 рублей ежемесячно. После установки счётчиков ежемесячная оплата воды стала составлять 663 рубля. Через какое наименьшее количество месяцев экономия по оплате воды превысит затраты на установку счётчиков, если тарифы на воду не изменятся?\n\nОтвет:\n\n8\n\n---\n\n## Пример 2\n\nТекст задания:\n\nУстановка двух счётчиков воды (холодной и горячей) стоит 1553 рубля. До установки счётчиков за воду платили 973 рубля ежемесячно. После установки счётчиков ежемесячная оплата воды стала составлять 433 рубля. Через какое наименьшее количество месяцев экономия по оплате воды превысит затраты на установку счётчиков, если тарифы на воду не изменятся?\n\nОтвет:\n\n3\n\n---\n\n## Пример 3\n\nТекст задания:\n\nУстановка двух счётчиков воды (холодной и горячей) стоит 2711 рублей. До установки счётчиков за воду платили 896 рублей ежемесячно. После установки счётчиков ежемесячная оплата воды стала составлять 652 рубля. Через какое наименьшее количество месяцев экономия по оплате воды превысит затраты на установку счётчиков, если тарифы на воду не изменятся?\n\nОтвет:\n\n12\n\n---\n\n## Пример 4\n\nТекст задания:\n\nУстановка двух счётчиков воды (холодной и горячей) стоит 2179 рублей. До установки счётчиков за воду платили 927 рублей ежемесячно. После установки счётчиков ежемесячная оплата воды стала составлять 415 рублей. Через какое наименьшее количество месяцев экономия по оплате воды превысит затраты на установку счётчиков, если тарифы на воду не изменятся?\n\nОтвет:\n\n5\n\n---\n\n## Пример 5\n\nТекст задания:\n\nУстановка двух счётчиков воды (холодной и горячей) стоит 2112 рублей. До установки счётчиков за воду платили 1040 рублей ежемесячно. После установки счётчиков ежемесячная оплата воды стала составлять 491 рубль. Через какое наименьшее количество месяцев экономия по оплате воды превысит затраты на установку счётчиков, если тарифы на воду не изменятся?\n\nОтвет:\n\n4\n\n</details>",
+      "author_association": "COLLABORATOR",
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7336178887/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "performed_via_github_app": null,
+      "minimized": null
     }
   ]
 }

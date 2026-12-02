@@ -2392,6 +2392,52 @@
       },
       "performed_via_github_app": null,
       "minimized": null
+    },
+    {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7333118165",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/3468#issuecomment-7333118165",
+      "issue_url": "https://api.github.com/repos/nickkolok/chas-ege/issues/3468",
+      "id": 7333118165,
+      "node_id": "IC_kwDOAK4Q5s8AAAABtRaA1Q",
+      "user": {
+        "login": "chas-ege-taskbot",
+        "id": 318619693,
+        "node_id": "U_kgDOEv3ALQ",
+        "avatar_url": "https://avatars.githubusercontent.com/u/318619693?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/chas-ege-taskbot",
+        "html_url": "https://github.com/chas-ege-taskbot",
+        "followers_url": "https://api.github.com/users/chas-ege-taskbot/followers",
+        "following_url": "https://api.github.com/users/chas-ege-taskbot/following{/other_user}",
+        "gists_url": "https://api.github.com/users/chas-ege-taskbot/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/chas-ege-taskbot/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/chas-ege-taskbot/subscriptions",
+        "organizations_url": "https://api.github.com/users/chas-ege-taskbot/orgs",
+        "repos_url": "https://api.github.com/users/chas-ege-taskbot/repos",
+        "events_url": "https://api.github.com/users/chas-ege-taskbot/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/chas-ege-taskbot/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "created_at": "2026-12-02T02:42:40Z",
+      "updated_at": "2026-12-02T02:42:40Z",
+      "body": "<details>\n<summary>ПРИМЕРЫ_ЗАДАЧ `zdn/matege2024b/21/2121218.js` 6ca63b9ee5aaab95e5bc3f82e755dd2300cf5b70 сборка f5a6de3151acbbf10f000315962900ff87e81394</summary>\n\n## Пример 1\n\nТекст задания:\n\nКлетки таблицы 7$\\times$9 раскрашены в чёрный и белый цвета так, что получилась $51$ пара соседних клеток разного цвета и $42$ пары соседних клеток чёрного цвета. (Клетки считаются соседними, если у них есть общая сторона.) Сколько пар соседних клеток белого цвета?\n\nОтвет:\n\n17\n\n---\n\n## Пример 2\n\nТекст задания:\n\nКлетки таблицы 9$\\times$10 раскрашены в чёрный и белый цвета так, что получилось $80$ пар соседних клеток разного цвета и $34$ пары соседних клеток чёрного цвета. (Клетки считаются соседними, если у них есть общая сторона.) Сколько пар соседних клеток белого цвета?\n\nОтвет:\n\n47\n\n---\n\n## Пример 3\n\nТекст задания:\n\nКлетки таблицы 9$\\times$9 раскрашены в чёрный и белый цвета так, что получилось $74$ пары соседних клеток разного цвета и $45$ пар соседних клеток чёрного цвета. (Клетки считаются соседними, если у них есть общая сторона.) Сколько пар соседних клеток белого цвета?\n\nОтвет:\n\n25\n\n---\n\n## Пример 4\n\nТекст задания:\n\nКлетки таблицы 7$\\times$8 раскрашены в чёрный и белый цвета так, что получилось $48$ пар соседних клеток разного цвета и $37$ пар соседних клеток чёрного цвета. (Клетки считаются соседними, если у них есть общая сторона.) Сколько пар соседних клеток белого цвета?\n\nОтвет:\n\n12\n\n---\n\n## Пример 5\n\nТекст задания:\n\nКлетки таблицы 6$\\times$11 раскрашены в чёрный и белый цвета так, что получилось $64$ пары соседних клеток разного цвета и $30$ пар соседних клеток чёрного цвета. (Клетки считаются соседними, если у них есть общая сторона.) Сколько пар соседних клеток белого цвета?\n\nОтвет:\n\n21\n\n</details>",
+      "author_association": "COLLABORATOR",
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7333118165/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "performed_via_github_app": null,
+      "minimized": null
     }
   ]
 }

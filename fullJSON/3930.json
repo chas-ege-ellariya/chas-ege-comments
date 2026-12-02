@@ -1,4 +1,97 @@
 {
   "pr_number": 3930,
-  "comments": []
+  "comments": [
+    {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7340403696",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/3930#issuecomment-7340403696",
+      "issue_url": "https://api.github.com/repos/nickkolok/chas-ege/issues/3930",
+      "id": 7340403696,
+      "node_id": "IC_kwDOAK4Q5s8AAAABtYWr8A",
+      "user": {
+        "login": "chas-ege-taskbot",
+        "id": 318619693,
+        "node_id": "U_kgDOEv3ALQ",
+        "avatar_url": "https://avatars.githubusercontent.com/u/318619693?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/chas-ege-taskbot",
+        "html_url": "https://github.com/chas-ege-taskbot",
+        "followers_url": "https://api.github.com/users/chas-ege-taskbot/followers",
+        "following_url": "https://api.github.com/users/chas-ege-taskbot/following{/other_user}",
+        "gists_url": "https://api.github.com/users/chas-ege-taskbot/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/chas-ege-taskbot/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/chas-ege-taskbot/subscriptions",
+        "organizations_url": "https://api.github.com/users/chas-ege-taskbot/orgs",
+        "repos_url": "https://api.github.com/users/chas-ege-taskbot/repos",
+        "events_url": "https://api.github.com/users/chas-ege-taskbot/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/chas-ege-taskbot/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "created_at": "2026-12-02T09:07:08Z",
+      "updated_at": "2026-12-02T09:07:08Z",
+      "body": "<details>\n<summary>ПРИМЕРЫ_ЗАДАЧ `zdn/matege2024b/21/226681.js` 1c9458d5cfc7d8ef806eaaf8b06811404766db1a сборка f5a6de3151acbbf10f000315962900ff87e81394</summary>\n\n## Пример 1\n\nТекст задания:\n\nВ конце четверти Фёдор выписал подряд все свои отметки по одному из предметов, их оказалось 4, и поставил между некоторыми из них знаки умножения. Произведение получившихся чисел оказалось равным 1736. Какая отметка выходит у Фёдора в четверти по этому предмету, если учитель ставит только отметки «2», «3», «4» или «5» и итоговая отметка в четверти является средним арифметическим всех текущих отметок, округлённым по правилам округления? (Например, 3,2 округляется до 3; 4,5 — до 5; 2,8 — до 3.)\n\nОтвет:\n\n4\n\n---\n\n## Пример 2\n\nТекст задания:\n\nВ конце четверти Аркадий выписал подряд все свои отметки по одному из предметов, их оказалось 5, и поставил между некоторыми из них знаки умножения. Произведение получившихся чисел оказалось равным 4488. Какая отметка выходит у Аркадия в четверти по этому предмету, если учитель ставит только отметки «2», «3», «4» или «5» и итоговая отметка в четверти является средним арифметическим всех текущих отметок, округлённым по правилам округления? (Например, 3,2 округляется до 3; 4,5 — до 5; 2,8 — до 3.)\n\nОтвет:\n\n4\n\n---\n\n## Пример 3\n\nТекст задания:\n\nВ конце четверти Степан выписал подряд все свои отметки по одному из предметов, их оказалось 5, и поставил между некоторыми из них знаки умножения. Произведение получившихся чисел оказалось равным 4860. Какая отметка выходит у Степана в четверти по этому предмету, если учитель ставит только отметки «2», «3», «4» или «5» и итоговая отметка в четверти является средним арифметическим всех текущих отметок, округлённым по правилам округления? (Например, 3,2 округляется до 3; 4,5 — до 5; 2,8 — до 3.)\n\nОтвет:\n\n3\n\n---\n\n## Пример 4\n\nТекст задания:\n\nВ конце четверти Анна выписала подряд все свои отметки по одному из предметов, их оказалось 4, и поставила между некоторыми из них знаки умножения. Произведение получившихся чисел оказалось равным 306. Какая отметка выходит у Анны в четверти по этому предмету, если учитель ставит только отметки «2», «3», «4» или «5» и итоговая отметка в четверти является средним арифметическим всех текущих отметок, округлённым по правилам округления? (Например, 3,2 округляется до 3; 4,5 — до 5; 2,8 — до 3.)\n\nОтвет:\n\n3\n\n---\n\n## Пример 5\n\nТекст задания:\n\nВ конце четверти Жанна выписала подряд все свои отметки по одному из предметов, их оказалось 4, и поставила между некоторыми из них знаки умножения. Произведение получившихся чисел оказалось равным 1190. Какая отметка выходит у Жанны в четверти по этому предмету, если учитель ставит только отметки «2», «3», «4» или «5» и итоговая отметка в четверти является средним арифметическим всех текущих отметок, округлённым по правилам округления? (Например, 3,2 округляется до 3; 4,5 — до 5; 2,8 — до 3.)\n\nОтвет:\n\n4\n\n</details>",
+      "author_association": "COLLABORATOR",
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7340403696/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "performed_via_github_app": null,
+      "minimized": null
+    },
+    {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7340588588",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/3930#issuecomment-7340588588",
+      "issue_url": "https://api.github.com/repos/nickkolok/chas-ege/issues/3930",
+      "id": 7340588588,
+      "node_id": "IC_kwDOAK4Q5s8AAAABtYh-LA",
+      "user": {
+        "login": "chas-ege-yuliya",
+        "id": 346114189,
+        "node_id": "U_kgDOFKFIjQ",
+        "avatar_url": "https://avatars.githubusercontent.com/u/346114189?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/chas-ege-yuliya",
+        "html_url": "https://github.com/chas-ege-yuliya",
+        "followers_url": "https://api.github.com/users/chas-ege-yuliya/followers",
+        "following_url": "https://api.github.com/users/chas-ege-yuliya/following{/other_user}",
+        "gists_url": "https://api.github.com/users/chas-ege-yuliya/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/chas-ege-yuliya/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/chas-ege-yuliya/subscriptions",
+        "organizations_url": "https://api.github.com/users/chas-ege-yuliya/orgs",
+        "repos_url": "https://api.github.com/users/chas-ege-yuliya/repos",
+        "events_url": "https://api.github.com/users/chas-ege-yuliya/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/chas-ege-yuliya/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "created_at": "2026-12-02T09:14:28Z",
+      "updated_at": "2026-12-02T09:14:28Z",
+      "body": "Привет! Я Юлия, провела ревью твоего пуллреквеста.\n\nЕсть одна важная математическая проблема в логике генератора, из-за которой задача получается некорректной (имеет несколько правильных ответов).\nВ условии ученику сообщаются только количество отметок (`count`) и их произведение (`product`).\nОднако для некоторых сгенерированных пар `(count, product)` существует несколько различных последовательностей отметок (состоящих из цифр 2, 3, 4, 5), которые дают то же самое произведение, но имеют разную сумму, а значит — разный итоговый средний балл.\n\nНапример, если `count = 4` и `product = 484`:\n1. Отметки могут быть `2, 2, 2, 2` (тогда множители `22 * 22`). Их сумма = 8, средний балл = 2.\n2. Отметки могут быть `2, 2, 4, 2` (тогда множители `2 * 242`). Их сумма = 10, средний балл = 2.5, что округляется до 3.\nВ обоих случаях всё сходится с условием, но ответы разные. Ученик физически не сможет понять, какую именно последовательность «загадал» генератор, и система может отклонить верное решение. Таких «неоднозначных» произведений довольно много (например, 132, 528, 666 и т.д.).\nНужно добавить проверку на то, что произведение факторизуется на допустимые отметки строго единственным способом, либо давать в условии ещё какую-то зацепку.\n\nИз мелких придирок к коду:\n1. `genAssert(chunks.every(x => x >= 2), 'Каждый множитель должен быть не меньше двух');` — этот ассерт абсолютно избыточен и всегда истинен. Так как массив `marks` заполняется значениями от 2 до 5, любое число, склеенное из этих цифр, гарантированно будет $\\ge 2$.\n",
+      "author_association": "NONE",
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7340588588/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "performed_via_github_app": null,
+      "minimized": null
+    }
+  ]
 }

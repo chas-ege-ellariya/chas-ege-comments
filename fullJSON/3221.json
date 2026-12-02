@@ -920,6 +920,52 @@
       },
       "performed_via_github_app": null,
       "minimized": null
+    },
+    {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7334473181",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/3221#issuecomment-7334473181",
+      "issue_url": "https://api.github.com/repos/nickkolok/chas-ege/issues/3221",
+      "id": 7334473181,
+      "node_id": "IC_kwDOAK4Q5s8AAAABtSst3Q",
+      "user": {
+        "login": "chas-ege-taskbot",
+        "id": 318619693,
+        "node_id": "U_kgDOEv3ALQ",
+        "avatar_url": "https://avatars.githubusercontent.com/u/318619693?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/chas-ege-taskbot",
+        "html_url": "https://github.com/chas-ege-taskbot",
+        "followers_url": "https://api.github.com/users/chas-ege-taskbot/followers",
+        "following_url": "https://api.github.com/users/chas-ege-taskbot/following{/other_user}",
+        "gists_url": "https://api.github.com/users/chas-ege-taskbot/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/chas-ege-taskbot/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/chas-ege-taskbot/subscriptions",
+        "organizations_url": "https://api.github.com/users/chas-ege-taskbot/orgs",
+        "repos_url": "https://api.github.com/users/chas-ege-taskbot/repos",
+        "events_url": "https://api.github.com/users/chas-ege-taskbot/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/chas-ege-taskbot/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "created_at": "2026-12-02T04:01:13Z",
+      "updated_at": "2026-12-02T04:01:13Z",
+      "body": "<details>\n<summary>ПРИМЕРЫ_ЗАДАЧ `zdn/matege2023p/2/27118.js` 77a9ccdc4c1a66b2f2a591e77e1ec8d8eb24037e сборка f5a6de3151acbbf10f000315962900ff87e81394</summary>\n\n## Пример 1 [wider, taller]\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/10bbaee4-817e-4de8-82a4-75397273b4bf)\n\n\n Первая цилиндрическая кружка в 10 раз выше второй, а вторая в 8 раз шире первой. Найдите отношение объёма первой кружки к объёму второй.\n\nОтвет:\n\n6,4\n\n---\n\n## Пример 2 [wider, taller]\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/c436d85c-b0ef-41fd-aa20-68b4fc3c701d)\n\n\n Первая цилиндрическая кружка в 7 раз шире второй, а вторая в 5 раз выше первой. Найдите отношение объёма первой кружки к объёму второй.\n\nОтвет:\n\n9,8\n\n---\n\n## Пример 3 [wider, taller]\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/64ae592e-f72b-4555-94ce-6d6d525cfc5a)\n\n\n Первая цилиндрическая кружка в 6,5 раза шире второй, а вторая в 2 раза выше первой. Найдите отношение объёма первой кружки к объёму второй.\n\nОтвет:\n\n21,125\n\n---\n\n## Пример 4 [wider, taller]\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/07c9ee1e-8fef-486d-871f-7eab3da32a7f)\n\n\n Первая цилиндрическая кружка в 6 раз шире второй, а вторая в 3 раза выше первой. Найдите отношение объёма первой кружки к объёму второй.\n\nОтвет:\n\n12\n\n---\n\n## Пример 5 [wider, taller]\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/12a5c437-7b3c-4277-9548-e08bd369fa84)\n\n\n Первая цилиндрическая кружка в 4,5 раза выше второй, а вторая в 6 раз шире первой. Найдите отношение объёма первой кружки к объёму второй.\n\nОтвет:\n\n8\n\n---\n\n## Пример 6 [wider, lower]\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/2d3c3b4d-174c-43e2-bdca-5f6000cfecb3)\n\n\n Первая цилиндрическая кружка в 7,5 раза ниже второй, а вторая в 6,5 раза шире первой. Найдите отношение объёма первой кружки к объёму второй.\n\nОтвет:\n\n316,875\n\n---\n\n## Пример 7 [wider, lower]\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/b2c2da5d-343f-4db1-9145-3cc1fb5035ad)\n\n\n Первая цилиндрическая кружка в 7 раз ниже второй, а вторая в 8,5 раза шире первой. Найдите отношение объёма первой кружки к объёму второй.\n\nОтвет:\n\n505,75\n\n---\n\n## Пример 8 [wider, lower]\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/bf1c942b-8d77-4c17-8c8c-d15c19674a31)\n\n\n Первая цилиндрическая кружка в 6 раз шире второй, а вторая в 5,5 раза ниже первой. Найдите отношение объёма первой кружки к объёму второй.\n\nОтвет:\n\n198\n\n---\n\n## Пример 9 [wider, lower]\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/131f0f45-1993-4151-b228-808f8d2bead2)\n\n\n Первая цилиндрическая кружка в 5 раз шире второй, а вторая в 8 раз ниже первой. Найдите отношение объёма второй кружки к объёму первой.\n\nОтвет:\n\n0,005\n\n---\n\n## Пример 10 [wider, lower]\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/6673cb87-54e7-4d6c-9d71-237f0ccaaf27)\n\n\n Первая цилиндрическая кружка в 4 раза шире второй, а вторая в 4,5 раза ниже первой. Найдите отношение объёма первой кружки к объёму второй.\n\nОтвет:\n\n72\n\n---\n\n## Пример 11 [narrower, taller]\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/cbe79787-b80e-451d-89f3-d56bc96a6697)\n\n\n Первая цилиндрическая кружка в 4,5 раза уже второй, а вторая в 9 раз выше первой. Найдите отношение объёма второй кружки к объёму первой.\n\nОтвет:\n\n182,25\n\n---\n\n## Пример 12 [narrower, taller]\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/a7d0f2dd-a75d-4f79-a8fa-cad01f3d09df)\n\n\n Первая цилиндрическая кружка в 2 раза уже второй, а вторая в 9 раз выше первой. Найдите отношение объёма второй кружки к объёму первой.\n\nОтвет:\n\n36\n\n---\n\n## Пример 13 [narrower, taller]\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/a264d867-c723-49cd-999f-af4586430a54)\n\n\n Первая цилиндрическая кружка в 5,5 раза выше второй, а вторая в 9,5 раза уже первой. Найдите отношение объёма второй кружки к объёму первой.\n\nОтвет:\n\n496,375\n\n---\n\n## Пример 14 [narrower, taller]\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/8785cac3-55ae-4010-b385-4f120e35b040)\n\n\n Первая цилиндрическая кружка в 6 раз уже второй, а вторая в 5,5 раза выше первой. Найдите отношение объёма второй кружки к объёму первой.\n\nОтвет:\n\n198\n\n---\n\n## Пример 15 [narrower, taller]\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/b20bdf0a-cf7e-48db-a450-3bb4bda0edb8)\n\n\n Первая цилиндрическая кружка в 9 раз выше второй, а вторая в 7 раз уже первой. Найдите отношение объёма второй кружки к объёму первой.\n\nОтвет:\n\n441\n\n---\n\n## Пример 16 [narrower, lower]\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/d64950ee-5a67-46da-a11f-34e0c7d151f9)\n\n\n Первая цилиндрическая кружка в 3 раза ниже второй, а вторая в 5 раз уже первой. Найдите отношение объёма первой кружки к объёму второй.\n\nОтвет:\n\n0,12\n\n---\n\n## Пример 17 [narrower, lower]\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/e26bdd8f-a906-457d-a0bd-d36cece21c3d)\n\n\n Первая цилиндрическая кружка в 4,5 раза уже второй, а вторая в 6 раз ниже первой. Найдите отношение объёма второй кружки к объёму первой.\n\nОтвет:\n\n3,375\n\n---\n\n## Пример 18 [narrower, lower]\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/dd767a3d-3734-4dec-a007-e8f1881cf604)\n\n\n Первая цилиндрическая кружка в 2,5 раза ниже второй, а вторая в 5 раз уже первой. Найдите отношение объёма первой кружки к объёму второй.\n\nОтвет:\n\n0,1\n\n---\n\n## Пример 19 [narrower, lower]\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/ee76dab7-e319-48fd-9326-26df4cdd71be)\n\n\n Первая цилиндрическая кружка в 4 раза уже второй, а вторая в 5 раз ниже первой. Найдите отношение объёма второй кружки к объёму первой.\n\nОтвет:\n\n3,2\n\n---\n\n## Пример 20 [narrower, lower]\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/5d9c7c81-0947-423d-8a39-afeb514f01f3)\n\n\n Первая цилиндрическая кружка в 5 раз уже второй, а вторая в 2,5 раза ниже первой. Найдите отношение объёма первой кружки к объёму второй.\n\nОтвет:\n\n0,1\n\n</details>",
+      "author_association": "COLLABORATOR",
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7334473181/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "performed_via_github_app": null,
+      "minimized": null
     }
   ]
 }

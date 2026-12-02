@@ -1334,6 +1334,52 @@
       },
       "performed_via_github_app": null,
       "minimized": null
+    },
+    {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7332881542",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/1462#issuecomment-7332881542",
+      "issue_url": "https://api.github.com/repos/nickkolok/chas-ege/issues/1462",
+      "id": 7332881542,
+      "node_id": "IC_kwDOAK4Q5s8AAAABtRLkhg",
+      "user": {
+        "login": "chas-ege-taskbot",
+        "id": 318619693,
+        "node_id": "U_kgDOEv3ALQ",
+        "avatar_url": "https://avatars.githubusercontent.com/u/318619693?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/chas-ege-taskbot",
+        "html_url": "https://github.com/chas-ege-taskbot",
+        "followers_url": "https://api.github.com/users/chas-ege-taskbot/followers",
+        "following_url": "https://api.github.com/users/chas-ege-taskbot/following{/other_user}",
+        "gists_url": "https://api.github.com/users/chas-ege-taskbot/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/chas-ege-taskbot/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/chas-ege-taskbot/subscriptions",
+        "organizations_url": "https://api.github.com/users/chas-ege-taskbot/orgs",
+        "repos_url": "https://api.github.com/users/chas-ege-taskbot/repos",
+        "events_url": "https://api.github.com/users/chas-ege-taskbot/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/chas-ege-taskbot/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "created_at": "2026-12-02T02:29:14Z",
+      "updated_at": "2026-12-02T02:29:14Z",
+      "body": "<details>\n<summary>ПРИМЕРЫ_ЗАДАЧ `zdn/matege2024p/8/38.js` 1ae15461846ca4da2110f70fa4bd71e0b8430c51 сборка f5a6de3151acbbf10f000315962900ff87e81394</summary>\n\n## Пример 1\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/ebdf50f9-d030-4442-8150-774a003643bc)\n\n\nНа рисунке изображён график $y=f'(x)$ — производной функции $f(x)$, определенной на интервале $(-8;2)$. Найдите точку максимума функции $f(x)$.\n\nОтвет:\n\n-7\n\n---\n\n## Пример 2\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/977c9f76-aafa-4b02-8952-05fe31193e5a)\n\n\nНа рисунке изображён график $y=f'(x)$ — производной функции $f(x)$, определенной на интервале $(-7;2)$. Найдите точку максимума функции $f(x)$.\n\nОтвет:\n\n-2\n\n---\n\n## Пример 3\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/240f72d2-d052-4fb4-a4f6-1587144069c9)\n\n\nНа рисунке изображён график $y=f'(x)$ — производной функции $f(x)$, определенной на интервале $(-7;1)$. Найдите точку максимума функции $f(x)$.\n\nОтвет:\n\n-2\n\n---\n\n## Пример 4\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/b9a82daa-7f29-4f57-b20b-369bda6f4647)\n\n\nНа рисунке изображён график $y=f'(x)$ — производной функции $f(x)$, определенной на интервале $(-6;2)$. Найдите точку максимума функции $f(x)$.\n\nОтвет:\n\n-1\n\n---\n\n## Пример 5\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/3f564bea-a8cb-4e6e-86d4-22d4723f473f)\n\n\nНа рисунке изображён график $y=f'(x)$ — производной функции $f(x)$, определенной на интервале $(-7;3)$. Найдите точку минимума функции $f(x)$.\n\nОтвет:\n\n-4\n\n</details>",
+      "author_association": "COLLABORATOR",
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7332881542/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "performed_via_github_app": null,
+      "minimized": null
     }
   ]
 }

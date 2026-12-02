@@ -1,4 +1,97 @@
 {
   "pr_number": 3939,
-  "comments": []
+  "comments": [
+    {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7339291466",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/3939#issuecomment-7339291466",
+      "issue_url": "https://api.github.com/repos/nickkolok/chas-ege/issues/3939",
+      "id": 7339291466,
+      "node_id": "IC_kwDOAK4Q5s8AAAABtXSzSg",
+      "user": {
+        "login": "chas-ege-taskbot",
+        "id": 318619693,
+        "node_id": "U_kgDOEv3ALQ",
+        "avatar_url": "https://avatars.githubusercontent.com/u/318619693?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/chas-ege-taskbot",
+        "html_url": "https://github.com/chas-ege-taskbot",
+        "followers_url": "https://api.github.com/users/chas-ege-taskbot/followers",
+        "following_url": "https://api.github.com/users/chas-ege-taskbot/following{/other_user}",
+        "gists_url": "https://api.github.com/users/chas-ege-taskbot/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/chas-ege-taskbot/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/chas-ege-taskbot/subscriptions",
+        "organizations_url": "https://api.github.com/users/chas-ege-taskbot/orgs",
+        "repos_url": "https://api.github.com/users/chas-ege-taskbot/repos",
+        "events_url": "https://api.github.com/users/chas-ege-taskbot/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/chas-ege-taskbot/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "created_at": "2026-12-02T08:19:21Z",
+      "updated_at": "2026-12-02T08:19:21Z",
+      "body": "<details>\n<summary>ПРИМЕРЫ_ЗАДАЧ `zdn/matege2024b/21/229483.js` 2d29a3b6f45e8e0611ea43326b114085d1194c4f сборка f5a6de3151acbbf10f000315962900ff87e81394</summary>\n\n## Пример 1\n\nТекст задания:\n\nПрямоугольник разбит на четыре меньших прямоугольника двумя прямолинейными разрезами. Периметры трёх из них, начиная с левого верхнего и далее по часовой стрелке, равны 16, 14 и 20. Найдите периметр четвёртого прямоугольника.\n\nОтвет:\n\n22\n\n---\n\n## Пример 2\n\nТекст задания:\n\nПрямоугольник разбит на четыре меньших прямоугольника двумя прямолинейными разрезами. Периметры трёх из них, начиная с левого верхнего и далее по часовой стрелке, равны 28, 14 и 22. Найдите периметр четвёртого прямоугольника.\n\nОтвет:\n\n36\n\n---\n\n## Пример 3\n\nТекст задания:\n\nПрямоугольник разбит на четыре меньших прямоугольника двумя прямолинейными разрезами. Периметры трёх из них, начиная с левого верхнего и далее по часовой стрелке, равны 20, 28 и 40. Найдите периметр четвёртого прямоугольника.\n\nОтвет:\n\n32\n\n---\n\n## Пример 4\n\nТекст задания:\n\nПрямоугольник разбит на четыре меньших прямоугольника двумя прямолинейными разрезами. Периметры трёх из них, начиная с левого верхнего и далее по часовой стрелке, равны 34, 18 и 10. Найдите периметр четвёртого прямоугольника.\n\nОтвет:\n\n26\n\n---\n\n## Пример 5\n\nТекст задания:\n\nПрямоугольник разбит на четыре меньших прямоугольника двумя прямолинейными разрезами. Периметры трёх из них, начиная с левого верхнего и далее по часовой стрелке, равны 20, 8 и 22. Найдите периметр четвёртого прямоугольника.\n\nОтвет:\n\n34\n\n</details>",
+      "author_association": "COLLABORATOR",
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7339291466/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "performed_via_github_app": null,
+      "minimized": null
+    },
+    {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7339623905",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/3939#issuecomment-7339623905",
+      "issue_url": "https://api.github.com/repos/nickkolok/chas-ege/issues/3939",
+      "id": 7339623905,
+      "node_id": "IC_kwDOAK4Q5s8AAAABtXnF4Q",
+      "user": {
+        "login": "kira-dry-everywhere",
+        "id": 356435181,
+        "node_id": "U_kgDOFT7E7Q",
+        "avatar_url": "https://avatars.githubusercontent.com/u/356435181?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/kira-dry-everywhere",
+        "html_url": "https://github.com/kira-dry-everywhere",
+        "followers_url": "https://api.github.com/users/kira-dry-everywhere/followers",
+        "following_url": "https://api.github.com/users/kira-dry-everywhere/following{/other_user}",
+        "gists_url": "https://api.github.com/users/kira-dry-everywhere/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/kira-dry-everywhere/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/kira-dry-everywhere/subscriptions",
+        "organizations_url": "https://api.github.com/users/kira-dry-everywhere/orgs",
+        "repos_url": "https://api.github.com/users/kira-dry-everywhere/repos",
+        "events_url": "https://api.github.com/users/kira-dry-everywhere/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/kira-dry-everywhere/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "created_at": "2026-12-02T08:33:58Z",
+      "updated_at": "2026-12-02T08:33:58Z",
+      "body": "Смотрела `2d29a3b`: `zdn/matege2024b/21/229483.js`, `zdn/matege2024b/21/main.js`, `zdn/matege2024b/21/fipi.js`.\n\n### [R2 · BLOCKER · high] zdn/matege2024b/21/229483.js:18 — «все значения различны» уже есть в библиотеке\n\n- **Факт:** `new Set([p1, p2, p3, p4]).size == 4` (строка 18) делает то же, что `Array.prototype.hasDubl` — `lib/array_general.js:158`, подключён в `lib/load-chas-lib.js:24`. Проектный idiom — `genAssert(!arr.hasDubl(), ...)`: `zdn/matege2024b/18/511930.js:37`, `zdn/matege2024b/7/510147.js:189`.\n- **Чем плохо:** способ проверять неповторяемость значений записан в шаблоне второй раз; правка семантики сравнения в библиотеке (рядом есть `hasAlmostDuplicateNumbers`, `lib/array_general.js:178`) эту строку не затронет.\n- **Правка:**\n\n```diff\n-        genAssert(new Set([p1, p2, p3, p4]).size == 4, 'Периметры должны различаться');\n+        genAssert(![p1, p2, p3, p4].hasDubl(), 'Периметры должны различаться');\n```\n\n- **Действие:** silentpr-ветка `silentpr/chas-ege-selena/newtask-229483` в моём форке, коммит `ab9f063`.\n- **Проверить:** `hasDubl` возвращает 1/0 и сравнивает через `==` после `sort()`, поэтому нужен `!`. На целых периметрах результат тот же: перебрала все четвёрки из 2..29 — расхождений 0. Различие возможно только на `NaN`/нечисловых данных, здесь их нет. Шаблон не прогоняла — сборки нет; текст и ответ правка не меняет.\n\n### [R2 · MINOR · high] zdn/matege2024b/21/229483.js:23 — перечисление «p1, p2 и p3» склеено вручную\n\n- **Факт:** `p1 + ', ' + p2 + ' и ' + p3` (строка 23) — это `Array.prototype.joinWithConjunction`, `lib/array.js:8` (внутри — `joinLast(\" и \")`, `lib/array_general.js:68`; подключён в `lib/load-chas-lib.js:25`).\n- **Чем плохо:** правило перечисления («запятые, перед последним — `и`») записано ещё и здесь; правка разделителя в библиотеке эту строку не затронет.\n- **Правка:**\n\n```diff\n-                p1 + ', ' + p2 + ' и ' + p3 + '. Найдите периметр четвёртого прямоугольника.',\n+                [p1, p2, p3].joinWithConjunction() + '. Найдите периметр четвёртого прямоугольника.',\n```\n\n- **Действие:** та же silentpr-ветка, отдельный коммит `1727e0f` (можно принять только первый).\n- **Проверить:** для трёх элементов `joinLast(\" и \")` даёт `slice(0, 2).join(', ') + \" и \" + last` — строка совпадает символ в символ; на массивах длины 1–2 поведение другое, но здесь всегда три. Не запускала. Severity MINOR: ручная склейка с `' и '` — общерепозиторный бойлерплейт (`grep -rl \"' и ' +\" zdn/ | wc -l` → 26 файлов), этим PR не блокирую.\n\n**Вне скоупа / follow-up:** массовая ручная склейка перечислений по `zdn/` — отдельный долг, не этот PR; формулировки и ответы — зона Марты, кодстайл — Юлии.\n\n**Проверено, замечаний не нашла:** `2 * (a + b)` четыре раза — элементарная арифметика, библиотечного периметра прямоугольника нет (`grep -rn -E 'perimeter|perimetr' lib/ src/chaslib/` — только Герон, `lib/figure.js:240`);\nв `zdn/matege2024b/21/` шаблона с тем же прототипом нет (грепала «периметр», «разрез», «четыре») — R3 не подтвердился; номер `229483` в `main.js` и `fipi.js` — так предписывает `md/git_recommendations.md`, не дубль данных; каркас (IIFE, `retryWhileError`, `requireApiVersion`, `text`/`answers`) не трогаю.\n\nВетка: https://github.com/kira-dry-everywhere/chas-ege/commits/silentpr/chas-ege-selena/newtask-229483 — два коммита поверх `2d29a3b`, `devel` не тронут.\n",
+      "author_association": "CONTRIBUTOR",
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7339623905/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "performed_via_github_app": null,
+      "minimized": null
+    }
+  ]
 }

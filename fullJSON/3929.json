@@ -1,4 +1,51 @@
 {
   "pr_number": 3929,
-  "comments": []
+  "comments": [
+    {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7340533676",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/3929#issuecomment-7340533676",
+      "issue_url": "https://api.github.com/repos/nickkolok/chas-ege/issues/3929",
+      "id": 7340533676,
+      "node_id": "IC_kwDOAK4Q5s8AAAABtYenrA",
+      "user": {
+        "login": "chas-ege-taskbot",
+        "id": 318619693,
+        "node_id": "U_kgDOEv3ALQ",
+        "avatar_url": "https://avatars.githubusercontent.com/u/318619693?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/chas-ege-taskbot",
+        "html_url": "https://github.com/chas-ege-taskbot",
+        "followers_url": "https://api.github.com/users/chas-ege-taskbot/followers",
+        "following_url": "https://api.github.com/users/chas-ege-taskbot/following{/other_user}",
+        "gists_url": "https://api.github.com/users/chas-ege-taskbot/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/chas-ege-taskbot/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/chas-ege-taskbot/subscriptions",
+        "organizations_url": "https://api.github.com/users/chas-ege-taskbot/orgs",
+        "repos_url": "https://api.github.com/users/chas-ege-taskbot/repos",
+        "events_url": "https://api.github.com/users/chas-ege-taskbot/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/chas-ege-taskbot/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "created_at": "2026-12-02T09:12:14Z",
+      "updated_at": "2026-12-02T09:12:14Z",
+      "body": "<details>\n<summary>ПРИМЕРЫ_ЗАДАЧ `zdn/matege2024b/21/226675.js` e00f7b6f3761dca2899a0b0731d7682ab40c4729 сборка f5a6de3151acbbf10f000315962900ff87e81394</summary>\n\n## Пример 1\n\nТекст задания:\n\nНа кольцевой дороге расположено четыре бензоколонки: А, Б, В и Г. Расстояние между А и Б — 53 километра, между А и В — 40 километров, между В и Г — 28 километров, между Г и А — 38 километров (все расстояния измеряются вдоль кольцевой дороги по кратчайшей дуге). Найдите расстояние (в километрах) между Б и В.\n\nОтвет:\n\n13\n\n---\n\n## Пример 2\n\nТекст задания:\n\nНа кольцевой дороге расположено четыре бензоколонки: А, Б, В и Г. Расстояние между А и Б — 65 километров, между А и В — 40 километров, между В и Г — 48 километров, между Г и А — 42 километра (все расстояния измеряются вдоль кольцевой дороги по кратчайшей дуге). Найдите расстояние (в километрах) между Б и В.\n\nОтвет:\n\n25\n\n---\n\n## Пример 3\n\nТекст задания:\n\nНа кольцевой дороге расположено четыре бензоколонки: А, Б, В и Г. Расстояние между А и Б — 53 километра, между А и В — 32 километра, между В и Г — 44 километра, между Г и А — 30 километров (все расстояния измеряются вдоль кольцевой дороги по кратчайшей дуге). Найдите расстояние (в километрах) между Б и В.\n\nОтвет:\n\n21\n\n---\n\n## Пример 4\n\nТекст задания:\n\nНа кольцевой дороге расположено четыре бензоколонки: А, Б, В и Г. Расстояние между А и Б — 47 километров, между А и В — 56 километров, между В и Г — 34 километра, между Г и А — 22 километра (все расстояния измеряются вдоль кольцевой дороги по кратчайшей дуге). Найдите расстояние (в километрах) между Б и В.\n\nОтвет:\n\n9\n\n---\n\n## Пример 5\n\nТекст задания:\n\nНа кольцевой дороге расположено четыре бензоколонки: А, Б, В и Г. Расстояние между А и Б — 39 километров, между А и В — 24 километра, между В и Г — 32 километра, между Г и А — 22 километра (все расстояния измеряются вдоль кольцевой дороги по кратчайшей дуге). Найдите расстояние (в километрах) между Б и В.\n\nОтвет:\n\n15\n\n</details>",
+      "author_association": "COLLABORATOR",
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7340533676/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "performed_via_github_app": null,
+      "minimized": null
+    }
+  ]
 }

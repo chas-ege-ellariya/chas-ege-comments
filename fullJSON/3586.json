@@ -1656,6 +1656,52 @@
       },
       "performed_via_github_app": null,
       "minimized": null
+    },
+    {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7337540558",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/3586#issuecomment-7337540558",
+      "issue_url": "https://api.github.com/repos/nickkolok/chas-ege/issues/3586",
+      "id": 7337540558,
+      "node_id": "IC_kwDOAK4Q5s8AAAABtVn7zg",
+      "user": {
+        "login": "chas-ege-taskbot",
+        "id": 318619693,
+        "node_id": "U_kgDOEv3ALQ",
+        "avatar_url": "https://avatars.githubusercontent.com/u/318619693?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/chas-ege-taskbot",
+        "html_url": "https://github.com/chas-ege-taskbot",
+        "followers_url": "https://api.github.com/users/chas-ege-taskbot/followers",
+        "following_url": "https://api.github.com/users/chas-ege-taskbot/following{/other_user}",
+        "gists_url": "https://api.github.com/users/chas-ege-taskbot/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/chas-ege-taskbot/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/chas-ege-taskbot/subscriptions",
+        "organizations_url": "https://api.github.com/users/chas-ege-taskbot/orgs",
+        "repos_url": "https://api.github.com/users/chas-ege-taskbot/repos",
+        "events_url": "https://api.github.com/users/chas-ege-taskbot/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/chas-ege-taskbot/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "created_at": "2026-12-02T06:54:17Z",
+      "updated_at": "2026-12-02T06:54:17Z",
+      "body": "<details>\n<summary>ПРИМЕРЫ_ЗАДАЧ `zdn/matoge2024/16/348961.js` 09c25660b93524ab596b090f2ef91ce8d48c7d8b сборка f5a6de3151acbbf10f000315962900ff87e81394</summary>\n\n## Пример 1\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/97963827-551c-4c73-b2b1-3f80fe8571e7)\n\n\nЦентр окружности, описанной около треугольника $LIU$, лежит на стороне $LI$. Радиус окружности равен $4\\sqrt{3}$. Найдите $LU$, если $IU=4\\sqrt{3}$.\n\nОтвет:\n\n12\n\n---\n\n## Пример 2\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/a203c5bc-d845-4f17-9cb1-b58821ecf2ac)\n\n\nЦентр окружности, описанной около треугольника $ZPO$, лежит на стороне $ZP$. Радиус окружности равен $3\\sqrt{3}$. Найдите $ZO$, если $PO=3\\sqrt{3}$.\n\nОтвет:\n\n9\n\n---\n\n## Пример 3\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/a70c2ae7-2c50-42c8-b091-842256eb377c)\n\n\nЦентр окружности, описанной около треугольника $KVN$, лежит на стороне $KV$. Радиус окружности равен $18$. Найдите $KN$, если $VN=6\\sqrt{11}$.\n\nОтвет:\n\n30\n\n---\n\n## Пример 4\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/4e0c344c-8a12-47d5-b447-ba584bfdce80)\n\n\nЦентр окружности, описанной около треугольника $CHT$, лежит на стороне $CH$. Радиус окружности равен $11\\sqrt{3}$. Найдите $CT$, если $HT=11\\sqrt{3}$.\n\nОтвет:\n\n33\n\n---\n\n## Пример 5\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/fd90bdc3-98f0-4ff7-a330-52b21d7f6931)\n\n\nЦентр окружности, описанной около треугольника $LKQ$, лежит на стороне $LK$. Радиус окружности равен $10\\sqrt{3}$. Найдите $LQ$, если $KQ=10\\sqrt{3}$.\n\nОтвет:\n\n30\n\n</details>",
+      "author_association": "COLLABORATOR",
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7337540558/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "performed_via_github_app": null,
+      "minimized": null
     }
   ]
 }

@@ -460,6 +460,52 @@
       },
       "performed_via_github_app": null,
       "minimized": null
+    },
+    {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7335945847",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/3840#issuecomment-7335945847",
+      "issue_url": "https://api.github.com/repos/nickkolok/chas-ege/issues/3840",
+      "id": 7335945847,
+      "node_id": "IC_kwDOAK4Q5s8AAAABtUGmdw",
+      "user": {
+        "login": "chas-ege-taskbot",
+        "id": 318619693,
+        "node_id": "U_kgDOEv3ALQ",
+        "avatar_url": "https://avatars.githubusercontent.com/u/318619693?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/chas-ege-taskbot",
+        "html_url": "https://github.com/chas-ege-taskbot",
+        "followers_url": "https://api.github.com/users/chas-ege-taskbot/followers",
+        "following_url": "https://api.github.com/users/chas-ege-taskbot/following{/other_user}",
+        "gists_url": "https://api.github.com/users/chas-ege-taskbot/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/chas-ege-taskbot/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/chas-ege-taskbot/subscriptions",
+        "organizations_url": "https://api.github.com/users/chas-ege-taskbot/orgs",
+        "repos_url": "https://api.github.com/users/chas-ege-taskbot/repos",
+        "events_url": "https://api.github.com/users/chas-ege-taskbot/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/chas-ege-taskbot/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "created_at": "2026-12-02T05:27:00Z",
+      "updated_at": "2026-12-02T05:27:00Z",
+      "body": "<details>\n<summary>ПРИМЕРЫ_ЗАДАЧ `zdn/physoge2026/6/3510.js` 69cd6114932eacf61549d828afd68c0f27d3baaf сборка f5a6de3151acbbf10f000315962900ff87e81394</summary>\n\n## Пример 1 [speed]\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/9295acf8-9b46-4144-b41d-986048f811e0)\n\n\nНа рисунке представлен график зависимости координаты от времени для тела, движущегося вдоль оси Ox. С какой по модулю скоростью двигалось тело в интервале времени от 2 до 4 с? Ответ запишите в метрах в секунду.\n\nОтвет:\n\n5\n\nРешение:\n\nНа участке от 2 до 4 с график — прямая, движение равномерное. Модуль скорости равен модулю углового коэффициента: \n```math\nv = \\frac{|\\Delta x|}{\\Delta t} = \\frac{|10 - (20)|}{2} = 5 \\text{ м/с}.\n```\n\n\n---\n\n## Пример 2 [speed]\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/ae25cbb3-5d5e-44c1-a442-b451b8e883a0)\n\n\nНа рисунке представлен график зависимости координаты от времени для тела, движущегося вдоль оси Ox. С какой по модулю скоростью двигалось тело в интервале времени от 4 до 6 с? Ответ запишите в метрах в секунду.\n\nОтвет:\n\n5\n\nРешение:\n\nНа участке от 4 до 6 с график — прямая, движение равномерное. Модуль скорости равен модулю углового коэффициента: \n```math\nv = \\frac{|\\Delta x|}{\\Delta t} = \\frac{|0 - (10)|}{2} = 5 \\text{ м/с}.\n```\n\n\n---\n\n## Пример 3 [speed]\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/1889c70d-4fc4-4e3f-8792-a580badf1bf0)\n\n\nНа рисунке представлен график зависимости координаты от времени для тела, движущегося вдоль оси Ox. С какой по модулю скоростью двигалось тело в интервале времени от 2 до 4 с? Ответ запишите в метрах в секунду.\n\nОтвет:\n\n5\n\nРешение:\n\nНа участке от 2 до 4 с график — прямая, движение равномерное. Модуль скорости равен модулю углового коэффициента: \n```math\nv = \\frac{|\\Delta x|}{\\Delta t} = \\frac{|-10 - (0)|}{2} = 5 \\text{ м/с}.\n```\n\n\n---\n\n## Пример 4 [speed]\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/f23472eb-e45f-4a82-9f24-fbbb2ba9c460)\n\n\nНа рисунке представлен график зависимости координаты от времени для тела, движущегося вдоль оси Ox. С какой по модулю скоростью двигалось тело в интервале времени от 2 до 4 с? Ответ запишите в метрах в секунду.\n\nОтвет:\n\n5\n\nРешение:\n\nНа участке от 2 до 4 с график — прямая, движение равномерное. Модуль скорости равен модулю углового коэффициента: \n```math\nv = \\frac{|\\Delta x|}{\\Delta t} = \\frac{|10 - (20)|}{2} = 5 \\text{ м/с}.\n```\n\n\n---\n\n## Пример 5 [speed]\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/1fc8a4a7-16a3-4c56-b679-cecbe78b2713)\n\n\nНа рисунке представлен график зависимости координаты от времени для тела, движущегося вдоль оси Ox. С какой по модулю скоростью двигалось тело в интервале времени от 4 до 6 с? Ответ запишите в метрах в секунду.\n\nОтвет:\n\n20\n\nРешение:\n\nНа участке от 4 до 6 с график — прямая, движение равномерное. Модуль скорости равен модулю углового коэффициента: \n```math\nv = \\frac{|\\Delta x|}{\\Delta t} = \\frac{|30 - (-10)|}{2} = 20 \\text{ м/с}.\n```\n\n\n---\n\n## Пример 6 [displacement]\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/891d0ff1-33ad-4c05-9080-29bafce2548d)\n\n\nНа рисунке представлен график зависимости координаты от времени для тела, движущегося вдоль оси Ox. Чему равен модуль перемещения тела за 6 с от начала движения? Ответ запишите в метрах.\n\nОтвет:\n\n20\n\nРешение:\n\nМодуль перемещения равен модулю разности конечной и начальной координат: \n```math\n|\\Delta x| = |x(6) - x(0)| = |0 - (20)| = 20 \\text{ м}.\n```\n\n\n---\n\n## Пример 7 [displacement]\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/12af1529-66ee-4675-a5ed-8ac68ddfef89)\n\n\nНа рисунке представлен график зависимости координаты от времени для тела, движущегося вдоль оси Ox. Чему равен модуль перемещения тела за 6 с от начала движения? Ответ запишите в метрах.\n\nОтвет:\n\n20\n\nРешение:\n\nМодуль перемещения равен модулю разности конечной и начальной координат: \n```math\n|\\Delta x| = |x(6) - x(0)| = |20 - (0)| = 20 \\text{ м}.\n```\n\n\n---\n\n## Пример 8 [displacement]\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/402add43-b783-4013-8f79-0815d319a38a)\n\n\nНа рисунке представлен график зависимости координаты от времени для тела, движущегося вдоль оси Ox. Чему равен модуль перемещения тела за 4 с от начала движения? Ответ запишите в метрах.\n\nОтвет:\n\n20\n\nРешение:\n\nМодуль перемещения равен модулю разности конечной и начальной координат: \n```math\n|\\Delta x| = |x(4) - x(0)| = |10 - (30)| = 20 \\text{ м}.\n```\n\n\n---\n\n## Пример 9 [displacement]\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/fe8dbb07-7d17-4fb8-96d5-8002c1267ccf)\n\n\nНа рисунке представлен график зависимости координаты от времени для тела, движущегося вдоль оси Ox. Чему равен модуль перемещения тела за 6 с от начала движения? Ответ запишите в метрах.\n\nОтвет:\n\n20\n\nРешение:\n\nМодуль перемещения равен модулю разности конечной и начальной координат: \n```math\n|\\Delta x| = |x(6) - x(0)| = |30 - (10)| = 20 \\text{ м}.\n```\n\n\n---\n\n## Пример 10 [displacement]\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/9610b030-290e-479a-9dfb-f332053e8792)\n\n\nНа рисунке представлен график зависимости координаты от времени для тела, движущегося вдоль оси Ox. Чему равен модуль перемещения тела за 6 с от начала движения? Ответ запишите в метрах.\n\nОтвет:\n\n30\n\nРешение:\n\nМодуль перемещения равен модулю разности конечной и начальной координат: \n```math\n|\\Delta x| = |x(6) - x(0)| = |0 - (30)| = 30 \\text{ м}.\n```\n\n\n---\n\n## Пример 11 [path]\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/7af861d8-69bb-4e1b-9aa6-71a368a44404)\n\n\nНа рисунке представлен график зависимости координаты от времени для тела, движущегося вдоль оси Ox. Чему равен путь тела за 6 с от начала движения? Ответ запишите в метрах.\n\nОтвет:\n\n40\n\nРешение:\n\nПуть равен сумме модулей приращений координаты на каждом участке: \n```math\ns = |10 - (0)| + |0 - (10)| + |20 - (0)| = 40 \\text{ м}.\n```\n\n\n---\n\n## Пример 12 [path]\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/811037f6-071e-4972-bd37-b4c25be26460)\n\n\nНа рисунке представлен график зависимости координаты от времени для тела, движущегося вдоль оси Ox. Чему равен путь тела за 6 с от начала движения? Ответ запишите в метрах.\n\nОтвет:\n\n50\n\nРешение:\n\nПуть равен сумме модулей приращений координаты на каждом участке: \n```math\ns = |20 - (10)| + |0 - (20)| + |20 - (0)| = 50 \\text{ м}.\n```\n\n\n---\n\n## Пример 13 [path]\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/b1175b8b-5990-42f9-b0e5-65840e70cec5)\n\n\nНа рисунке представлен график зависимости координаты от времени для тела, движущегося вдоль оси Ox. Чему равен путь тела за 6 с от начала движения? Ответ запишите в метрах.\n\nОтвет:\n\n60\n\nРешение:\n\nПуть равен сумме модулей приращений координаты на каждом участке: \n```math\ns = |10 - (10)| + |-10 - (10)| + |30 - (-10)| = 60 \\text{ м}.\n```\n\n\n---\n\n## Пример 14 [path]\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/e79a30d9-43c8-4a19-b8d6-519bb7dfba89)\n\n\nНа рисунке представлен график зависимости координаты от времени для тела, движущегося вдоль оси Ox. Чему равен путь тела за 6 с от начала движения? Ответ запишите в метрах.\n\nОтвет:\n\n20\n\nРешение:\n\nПуть равен сумме модулей приращений координаты на каждом участке: \n```math\ns = |20 - (30)| + |20 - (20)| + |10 - (20)| = 20 \\text{ м}.\n```\n\n\n---\n\n## Пример 15 [path]\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/8ae1f48c-5233-4b6f-81d4-68269d54283a)\n\n\nНа рисунке представлен график зависимости координаты от времени для тела, движущегося вдоль оси Ox. Чему равен путь тела за 6 с от начала движения? Ответ запишите в метрах.\n\nОтвет:\n\n10\n\nРешение:\n\nПуть равен сумме модулей приращений координаты на каждом участке: \n```math\ns = |20 - (20)| + |20 - (20)| + |10 - (20)| = 10 \\text{ м}.\n```\n\n\n</details>",
+      "author_association": "COLLABORATOR",
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7335945847/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "performed_via_github_app": null,
+      "minimized": null
     }
   ]
 }
