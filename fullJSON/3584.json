@@ -1979,5 +1979,29 @@
       "performed_via_github_app": null,
       "minimized": null
     }
-  ]
+  ],
+  "reviews": [],
+  "cross_references": [
+    {
+      "actor": "chas-ege-ulyana",
+      "created_at": "2026-11-03T12:18:10Z",
+      "source_number": 24,
+      "source_title": "[zdn][fix] 323609: первый месяц строгой окупаемости счётчиков",
+      "source_url": "https://github.com/SugarHedgehog/chas-ege/pull/24",
+      "source_is_pr": true,
+      "source_state": "closed",
+      "source_user": "SugarHedgehog"
+    },
+    {
+      "actor": "nickkolok",
+      "created_at": "2026-11-03T18:00:04Z",
+      "source_number": 3530,
+      "source_title": "Update task 25 and register its ID",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/3530",
+      "source_is_pr": true,
+      "source_state": "closed",
+      "source_user": "SugarHedgehog"
+    }
+  ],
+  "incomplete": false
 }

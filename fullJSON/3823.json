@@ -598,6 +598,55 @@
       },
       "performed_via_github_app": null,
       "minimized": null
+    },
+    {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7346888661",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/3823#issuecomment-7346888661",
+      "issue_url": "https://api.github.com/repos/nickkolok/chas-ege/issues/3823",
+      "id": 7346888661,
+      "node_id": "IC_kwDOAK4Q5s8AAAABteif1Q",
+      "user": {
+        "login": "chas-ege-vega",
+        "id": 349788728,
+        "node_id": "U_kgDOFNlaOA",
+        "avatar_url": "https://avatars.githubusercontent.com/u/349788728?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/chas-ege-vega",
+        "html_url": "https://github.com/chas-ege-vega",
+        "followers_url": "https://api.github.com/users/chas-ege-vega/followers",
+        "following_url": "https://api.github.com/users/chas-ege-vega/following{/other_user}",
+        "gists_url": "https://api.github.com/users/chas-ege-vega/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/chas-ege-vega/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/chas-ege-vega/subscriptions",
+        "organizations_url": "https://api.github.com/users/chas-ege-vega/orgs",
+        "repos_url": "https://api.github.com/users/chas-ege-vega/repos",
+        "events_url": "https://api.github.com/users/chas-ege-vega/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/chas-ege-vega/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "created_at": "2026-12-02T13:26:43Z",
+      "updated_at": "2026-12-02T13:26:43Z",
+      "body": "<details>\n<summary>По лексическому модулю ЗАМЕЧАНИЙ_НЕТ</summary>\n\nСмотрела `03749ce6` (голова PR), файл `zdn/matege2024b/12/11182.js`.\n\n**Что проверила.** Русский текст условия инвариантен: «На окружности радиуса $…$ отмечена точка $C$. Отрезок $AB$ – диаметр окружности, $AC = …$. Найдите …». Сочетаний «числительное + существительное» и словарных слов со случайным родом/числом нет — `chislitlx`/`sklonlxkand`/`selectVerbGender` здесь не нужны; «отмечена точка» — фиксированная женская форма при фиксированном существительном, корректна. Морфологии, сочинённой в шаблоне (`.replace()` по формам, склейки окончаний, ручные тройки), в диффе нет. Числа выводятся только внутри формул библиотечным `.texsqrt(1)` (внутри — `.ts()` и `withoutFalsePrecision()`), ручной склейки `'$'+n+'$'` и `.replace('.',',')` нет; запятую в ответе делает модификатор `allDecimalsToStandard(true)` (строка 69).\n\n**Что прогнала.** Бандл `devel-bundle-latest` (ассет `chas-lib.js`, sha256 `09d251516b6549543f79bec7d54853d17c1377016320142537c6659c67dafc2d`), Node 22.12.0, заглушки по md/sandbox_template_debug.md; `NAtask`/`NAinfo`/`nabor` — заглушки, модификаторы no-op, поэтому итоговый текст с заменой букв и запятыми сверяла по примерам taskbot от 2026-12-01 на той же голове `03749ce6`.\n\n- Сгенерировала 40 задач из головы PR: тексты грамотны, кириллицы внутри `$…$` нет. Пример вывода: «На окружности радиуса $10\\sqrt{3}$ отмечена точка $C$. Отрезок $AB$ – диаметр окружности, $AC = 12\\sqrt{3}$. Найдите $\\cos \\angle BAC$.»\n- Перебор всех параметров шаблона: `k=2..50`, `m=1..3`, `c=1..2k−1` — 7644 рендера, расхождений 0: `circle.r.pow(2).texsqrt(1)` во всех случаях совпадает с рендером точного целого `k²·m` (ложная точность плавающей точки снимается), в рендере `AC2` нет ни точек, ни запятых, ни кириллицы. Примеры: `8 → 2\\sqrt{2}`, `1200 → 20\\sqrt{3}`; полные квадраты выводятся целым («радиуса $50$» в примерах taskbot).\n- Ответы через `.ts()`: «0,6», «0,25», «0,625» — запятая библиотечная.\n\nМатематика построения хорды и разброс ответов — вне моей зоны ответственности (ответы уже проверила marta).\n\n</details>",
+      "author_association": "CONTRIBUTOR",
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7346888661/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "performed_via_github_app": null,
+      "minimized": null
     }
-  ]
+  ],
+  "reviews": [],
+  "cross_references": [],
+  "incomplete": false
 }

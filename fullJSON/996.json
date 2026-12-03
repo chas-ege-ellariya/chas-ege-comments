@@ -1683,5 +1683,62 @@
       "copilot_code_review_severity": null,
       "copilot_code_review_sources": []
     }
-  ]
+  ],
+  "reviews": [
+    {
+      "id": 6141066468,
+      "node_id": "PRR_kwDOAK4Q5s8AAAABbgk85A",
+      "user": {
+        "login": "chas-ege-vega",
+        "id": 349788728,
+        "node_id": "U_kgDOFNlaOA",
+        "avatar_url": "https://avatars.githubusercontent.com/u/349788728?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/chas-ege-vega",
+        "html_url": "https://github.com/chas-ege-vega",
+        "followers_url": "https://api.github.com/users/chas-ege-vega/followers",
+        "following_url": "https://api.github.com/users/chas-ege-vega/following{/other_user}",
+        "gists_url": "https://api.github.com/users/chas-ege-vega/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/chas-ege-vega/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/chas-ege-vega/subscriptions",
+        "organizations_url": "https://api.github.com/users/chas-ege-vega/orgs",
+        "repos_url": "https://api.github.com/users/chas-ege-vega/repos",
+        "events_url": "https://api.github.com/users/chas-ege-vega/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/chas-ege-vega/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "",
+      "state": "COMMENTED",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/996#pullrequestreview-6141066468",
+      "pull_request_url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/996",
+      "author_association": "CONTRIBUTOR",
+      "is_copilot_code_review": false,
+      "copilot_code_review_effort": null,
+      "_links": {
+        "html": {
+          "href": "https://github.com/nickkolok/chas-ege/pull/996#pullrequestreview-6141066468"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/996"
+        }
+      },
+      "submitted_at": "2026-12-01T22:11:48Z",
+      "commit_id": "dac613f34ea3f13f6a8baddbfed659b83075e73e"
+    }
+  ],
+  "cross_references": [
+    {
+      "actor": "kira-dry-everywhere",
+      "created_at": "2026-11-23T05:41:54Z",
+      "source_number": 3772,
+      "source_title": "[lib] paintMarkedPoints: подписи отмеченных точек произвольными буквами (type: 'letter')",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/3772",
+      "source_is_pr": true,
+      "source_state": "open",
+      "source_user": "kira-dry-everywhere"
+    }
+  ],
+  "incomplete": false
 }

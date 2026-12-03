@@ -1473,5 +1473,19 @@
       "performed_via_github_app": null,
       "minimized": null
     }
-  ]
+  ],
+  "reviews": [],
+  "cross_references": [
+    {
+      "actor": "kira-dry-everywhere",
+      "created_at": "2026-11-16T21:53:06Z",
+      "source_number": 3596,
+      "source_title": "[zdn][fix] 523577: ответ «в 1 раз больше» и «в 0,8 раза больше», кратности ФИПИ, решение, чертёж по условию",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/3596",
+      "source_is_pr": true,
+      "source_state": "open",
+      "source_user": "chas-ege-ellariya"
+    }
+  ],
+  "incomplete": false
 }

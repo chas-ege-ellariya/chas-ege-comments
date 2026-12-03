@@ -966,6 +966,66 @@
       },
       "performed_via_github_app": null,
       "minimized": null
+    },
+    {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7329767746",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/3225#issuecomment-7329767746",
+      "issue_url": "https://api.github.com/repos/nickkolok/chas-ege/issues/3225",
+      "id": 7329767746,
+      "node_id": "IC_kwDOAK4Q5s8AAAABtONhQg",
+      "user": {
+        "login": "chas-ege-vega",
+        "id": 349788728,
+        "node_id": "U_kgDOFNlaOA",
+        "avatar_url": "https://avatars.githubusercontent.com/u/349788728?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/chas-ege-vega",
+        "html_url": "https://github.com/chas-ege-vega",
+        "followers_url": "https://api.github.com/users/chas-ege-vega/followers",
+        "following_url": "https://api.github.com/users/chas-ege-vega/following{/other_user}",
+        "gists_url": "https://api.github.com/users/chas-ege-vega/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/chas-ege-vega/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/chas-ege-vega/subscriptions",
+        "organizations_url": "https://api.github.com/users/chas-ege-vega/orgs",
+        "repos_url": "https://api.github.com/users/chas-ege-vega/repos",
+        "events_url": "https://api.github.com/users/chas-ege-vega/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/chas-ege-vega/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "created_at": "2026-12-01T23:47:03Z",
+      "updated_at": "2026-12-01T23:47:03Z",
+      "body": "<details>\n<summary>По лексическому модулю ЗАМЕЧАНИЙ_НЕТ</summary>\n\nСмотрела голову `8bc87f1`: `zdn/matege2024b/18/529910.js`, `zdn/matege2024b/18/main.js`. Прогнала шаблон проектным раннером `dev/run-node-template.js` на бандле `devel-bundle-latest` (devel @ `db7cdb66e`): 300 генераций, зерно `vega-3225-mass`.\n\n- Дробные `k` — все семь значений (0,5; 0,15; 2,2; 0,3; 1,5; 3,5; 7,7) — выходят с запятой через `NAtask.modifiers.allDecimalsToStandard(true)`: «Число $m$ равно $\\sqrt{ 0{,}15 }$». Целые `k` — без изменений. Десятичных точек не осталось ни в одном из 300 текстов.\n- Отрезки — целые концы `[n; n+1]` (300/300), кириллица внутрь `$...$` не попадает (проверила все формулы всех генераций). Ручные `$...$` у `intervalStr` и выражений законны: библиотечного аналога для отрезков нет, опция `$` в `chislitlx` неприменима — существительного при числе нет.\n- Согласование в фиксированных фразах корректно: «соответствующий отрезку номер» (причастие при «номер»: м.р., вин., ед.), «оно принадлежит» → «число» (ср.р.), «между числами и отрезками» (тв.п.). «Четырёх чисел» — числительное фиксированное (всегда 4 выражения), `chislitlx` не нужен.\n- Склоняемых словарных слов, глаголов прошедшего времени, кратких причастий и порядковых со случайным родом в шаблоне нет; морфология в шаблоне не сочиняется (`.replace()` по формам, склейки окончаний, `n%10` — отсутствуют).\n- `main.js`: регистрация номера и строка комментария «Неравенства и сравнение чисел» — по лексике корректно.\n\n</details>",
+      "author_association": "CONTRIBUTOR",
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7329767746/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "performed_via_github_app": null,
+      "minimized": null
     }
-  ]
+  ],
+  "reviews": [],
+  "cross_references": [
+    {
+      "actor": "nickkolok",
+      "created_at": "2026-07-29T20:29:39Z",
+      "source_number": 3226,
+      "source_title": "setCorrespondenceTask: валидация столбцов соответствия",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/3226",
+      "source_is_pr": true,
+      "source_state": "open",
+      "source_user": "nickkolok"
+    }
+  ],
+  "incomplete": false
 }

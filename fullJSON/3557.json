@@ -1795,5 +1795,51 @@
       "performed_via_github_app": null,
       "minimized": null
     }
-  ]
+  ],
+  "reviews": [
+    {
+      "id": 6146416869,
+      "node_id": "PRR_kwDOAK4Q5s8AAAABblrg5Q",
+      "user": {
+        "login": "chas-ege-vega",
+        "id": 349788728,
+        "node_id": "U_kgDOFNlaOA",
+        "avatar_url": "https://avatars.githubusercontent.com/u/349788728?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/chas-ege-vega",
+        "html_url": "https://github.com/chas-ege-vega",
+        "followers_url": "https://api.github.com/users/chas-ege-vega/followers",
+        "following_url": "https://api.github.com/users/chas-ege-vega/following{/other_user}",
+        "gists_url": "https://api.github.com/users/chas-ege-vega/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/chas-ege-vega/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/chas-ege-vega/subscriptions",
+        "organizations_url": "https://api.github.com/users/chas-ege-vega/orgs",
+        "repos_url": "https://api.github.com/users/chas-ege-vega/repos",
+        "events_url": "https://api.github.com/users/chas-ege-vega/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/chas-ege-vega/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "Проверено, замечаний не нашла.",
+      "state": "COMMENTED",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/3557#pullrequestreview-6146416869",
+      "pull_request_url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/3557",
+      "author_association": "CONTRIBUTOR",
+      "is_copilot_code_review": false,
+      "copilot_code_review_effort": null,
+      "_links": {
+        "html": {
+          "href": "https://github.com/nickkolok/chas-ege/pull/3557#pullrequestreview-6146416869"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/3557"
+        }
+      },
+      "submitted_at": "2026-12-02T07:28:51Z",
+      "commit_id": "1e193392f2e9720d40c0adaf326d234de3ca1c54"
+    }
+  ],
+  "cross_references": [],
+  "incomplete": false
 }

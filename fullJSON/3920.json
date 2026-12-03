@@ -92,6 +92,55 @@
       },
       "performed_via_github_app": null,
       "minimized": null
+    },
+    {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7342502369",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/3920#issuecomment-7342502369",
+      "issue_url": "https://api.github.com/repos/nickkolok/chas-ege/issues/3920",
+      "id": 7342502369,
+      "node_id": "IC_kwDOAK4Q5s8AAAABtaWx4Q",
+      "user": {
+        "login": "kira-dry-everywhere",
+        "id": 356435181,
+        "node_id": "U_kgDOFT7E7Q",
+        "avatar_url": "https://avatars.githubusercontent.com/u/356435181?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/kira-dry-everywhere",
+        "html_url": "https://github.com/kira-dry-everywhere",
+        "followers_url": "https://api.github.com/users/kira-dry-everywhere/followers",
+        "following_url": "https://api.github.com/users/kira-dry-everywhere/following{/other_user}",
+        "gists_url": "https://api.github.com/users/kira-dry-everywhere/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/kira-dry-everywhere/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/kira-dry-everywhere/subscriptions",
+        "organizations_url": "https://api.github.com/users/kira-dry-everywhere/orgs",
+        "repos_url": "https://api.github.com/users/kira-dry-everywhere/repos",
+        "events_url": "https://api.github.com/users/kira-dry-everywhere/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/kira-dry-everywhere/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "created_at": "2026-12-02T10:27:40Z",
+      "updated_at": "2026-12-02T10:27:40Z",
+      "body": "Смотрела `bcf0723` (голова PR): `zdn/matege2024b/21/226102.js`, `zdn/matege2024b/21/fipi.js`, `zdn/matege2024b/21/main.js`. Полные файлы всех 16 шаблонов папки и `lib/func.js`, `lib/namealias.js`, `lib/func_assert.js`, `lib/arithm_progression.js`, `lib/number.js`, `lib/osnmas.js`, `lib/math_functions.js` брала через GitHub API — zip ветки в этой среде не скачался.\n\n### [R3 · MAJOR · high] zdn/matege2024b/21/226102.js:10–28 — тот же прототип уже реализован в 514914.js этой же папки\n- **Факт:** формула ответа записана дважды: `226102.js:17` `(count + 1) * newAverage - count * oldAverage` и `514914.js:15` `secondCountNumber * secondArithmeticSum - firstCountNumber * firstArithmeticSum` — одно и то же `(n+1)·m2 − n·m1`. Схема генерации совпадает: `226102.js:10–13` (n; m1; m2 = m1 + delta) против `514914.js:6–9` (n; m1 = n + sluchch(1,25); m2 = m1 + sluchch(1,25)). Текст `226102.js:25–27` — та же формулировка, что `514914.js:13–14` («Среднее арифметическое … натуральных чисел равно … этих чисел и … числа … Чему равно … число?»). Оба номера активны в `main.js`.\n- **Чем плохо:** знание о прототипе (формулировка + связь сумм) теперь в двух местах: правка прототипа потребует синхронных изменений в двух шаблонах. По `md/repo_structure.md:51` один шаблон может покрывать несколько задач («остальные просто перечисляются в конце»), а родственные формулировки по `md/create_a_task.md` («Механизм предпочтений») разводятся через `preference`.\n- **Различия называю явно:** в 226102 числа прописью и «различных» всегда, с `genAssert` (`:15`); в 514914 числа цифрами, «различных» опционально (`:10`), без проверки; диапазоны 4–10 / 4–25 / 1–5 против 6–20 / (n+1…n+25) / 1–25. Словари словоформ `226102.js:20–22` — зона Веги, сам механизм не оцениваю.\n- **Правка:** предлагаю покрыть 226102 из 514914.js значением `preference` (цифры/пропись) и перечислить оба номера в конце 514914.js — либо, если автор считает это разными прототипами, обосновать в комментарии. Объединение меняет генерацию и тексты, поэтому молча не правлю.\n- **Действие:** нужно решение автора; при объединении ответы сверяет Марта.\n- **Проверить:** при объединении прогнать у taskbot обе формулировки; диапазоны и условие «различных» сохранить осознанно.\n\n**Вне скоупа / follow-up:** словари `countWords`/`ordinalWords`/`ordinalNeuter` и индексация `count - 4` (`226102.js:20–27`) — лексический модуль, зона Веги.\n\n**Проверено, замечаний не нашла:** `sl`/`sluchch` (`:10–11`) — одна и та же функция (`lib/namealias.js:4`), не дубль; `count * (count + 1) / 2` (`:15`) — элементарная замкнутая формула суммы 1…n, объект `ArithmeticProgression` (`lib/arithm_progression.js:14`) здесь ни к чему; каркас (`retryWhileError`, `genAssert`, `setTask`) и регистрация в `main.js`/`fipi.js` штатные; примеры taskbot приложены — генерация подтверждена.",
+      "author_association": "CONTRIBUTOR",
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7342502369/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "performed_via_github_app": null,
+      "minimized": null
     }
-  ]
+  ],
+  "reviews": [],
+  "cross_references": [],
+  "incomplete": false
 }

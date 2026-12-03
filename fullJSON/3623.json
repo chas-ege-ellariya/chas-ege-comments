@@ -2209,5 +2209,29 @@
       "performed_via_github_app": null,
       "minimized": null
     }
-  ]
+  ],
+  "reviews": [],
+  "cross_references": [
+    {
+      "actor": "kira-dry-everywhere",
+      "created_at": "2026-11-17T17:38:06Z",
+      "source_number": 3686,
+      "source_title": "[lib] polygonAreaAndPerimeter: площадь и периметр многоугольника по вершинам",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/3686",
+      "source_is_pr": true,
+      "source_state": "closed",
+      "source_user": "kira-dry-everywhere"
+    },
+    {
+      "actor": "kira-dry-everywhere",
+      "created_at": "2026-11-29T11:49:31Z",
+      "source_number": 3858,
+      "source_title": "[lib] RectilinearSolid.sectionPolygon: сечение детали как многоугольник, чтобы не записывать профиль вторым списком",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/3858",
+      "source_is_pr": true,
+      "source_state": "open",
+      "source_user": "kira-dry-everywhere"
+    }
+  ],
+  "incomplete": false
 }

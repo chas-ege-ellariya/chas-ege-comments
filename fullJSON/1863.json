@@ -968,6 +968,52 @@
       "minimized": null
     },
     {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7347564398",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/1863#issuecomment-7347564398",
+      "issue_url": "https://api.github.com/repos/nickkolok/chas-ege/issues/1863",
+      "id": 7347564398,
+      "node_id": "IC_kwDOAK4Q5s8AAAABtfLvbg",
+      "user": {
+        "login": "chas-ege-yuliya",
+        "id": 346114189,
+        "node_id": "U_kgDOFKFIjQ",
+        "avatar_url": "https://avatars.githubusercontent.com/u/346114189?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/chas-ege-yuliya",
+        "html_url": "https://github.com/chas-ege-yuliya",
+        "followers_url": "https://api.github.com/users/chas-ege-yuliya/followers",
+        "following_url": "https://api.github.com/users/chas-ege-yuliya/following{/other_user}",
+        "gists_url": "https://api.github.com/users/chas-ege-yuliya/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/chas-ege-yuliya/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/chas-ege-yuliya/subscriptions",
+        "organizations_url": "https://api.github.com/users/chas-ege-yuliya/orgs",
+        "repos_url": "https://api.github.com/users/chas-ege-yuliya/repos",
+        "events_url": "https://api.github.com/users/chas-ege-yuliya/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/chas-ege-yuliya/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "created_at": "2026-12-02T13:51:08Z",
+      "updated_at": "2026-12-02T13:51:08Z",
+      "body": "<details>\n<summary>По мелочам в коде ЗАМЕЧАНИЙ_НЕТ</summary>\n\nВсе предыдущие замечания исправлены, код чистый, генерация работает корректно. Новый коммит содержит только добавление строк с ФИПИ-кодами, правок в логике нет.\n</details>",
+      "author_association": "NONE",
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7347564398/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "performed_via_github_app": null,
+      "minimized": null
+    },
+    {
       "url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/1945224852",
       "pull_request_review_id": 2599555724,
       "id": 1945224852,
@@ -1183,5 +1229,177 @@
       "copilot_code_review_severity": null,
       "copilot_code_review_sources": []
     }
-  ]
+  ],
+  "reviews": [
+    {
+      "id": 2599555724,
+      "node_id": "PRR_kwDOAK4Q5s6a8hKM",
+      "user": {
+        "login": "nickkolok",
+        "id": 5008131,
+        "node_id": "MDQ6VXNlcjUwMDgxMzE=",
+        "avatar_url": "https://avatars.githubusercontent.com/u/5008131?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/nickkolok",
+        "html_url": "https://github.com/nickkolok",
+        "followers_url": "https://api.github.com/users/nickkolok/followers",
+        "following_url": "https://api.github.com/users/nickkolok/following{/other_user}",
+        "gists_url": "https://api.github.com/users/nickkolok/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/nickkolok/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/nickkolok/subscriptions",
+        "organizations_url": "https://api.github.com/users/nickkolok/orgs",
+        "repos_url": "https://api.github.com/users/nickkolok/repos",
+        "events_url": "https://api.github.com/users/nickkolok/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/nickkolok/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "",
+      "state": "COMMENTED",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/1863#pullrequestreview-2599555724",
+      "pull_request_url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/1863",
+      "author_association": "OWNER",
+      "is_copilot_code_review": false,
+      "copilot_code_review_effort": null,
+      "_links": {
+        "html": {
+          "href": "https://github.com/nickkolok/chas-ege/pull/1863#pullrequestreview-2599555724"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/1863"
+        }
+      },
+      "submitted_at": "2025-02-06T18:22:20Z",
+      "commit_id": "ce57d22269535847edc85e04d4dbe2e711c0c2f4"
+    },
+    {
+      "id": 2599556687,
+      "node_id": "PRR_kwDOAK4Q5s6a8hZP",
+      "user": {
+        "login": "nickkolok",
+        "id": 5008131,
+        "node_id": "MDQ6VXNlcjUwMDgxMzE=",
+        "avatar_url": "https://avatars.githubusercontent.com/u/5008131?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/nickkolok",
+        "html_url": "https://github.com/nickkolok",
+        "followers_url": "https://api.github.com/users/nickkolok/followers",
+        "following_url": "https://api.github.com/users/nickkolok/following{/other_user}",
+        "gists_url": "https://api.github.com/users/nickkolok/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/nickkolok/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/nickkolok/subscriptions",
+        "organizations_url": "https://api.github.com/users/nickkolok/orgs",
+        "repos_url": "https://api.github.com/users/nickkolok/repos",
+        "events_url": "https://api.github.com/users/nickkolok/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/nickkolok/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "",
+      "state": "COMMENTED",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/1863#pullrequestreview-2599556687",
+      "pull_request_url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/1863",
+      "author_association": "OWNER",
+      "is_copilot_code_review": false,
+      "copilot_code_review_effort": null,
+      "_links": {
+        "html": {
+          "href": "https://github.com/nickkolok/chas-ege/pull/1863#pullrequestreview-2599556687"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/1863"
+        }
+      },
+      "submitted_at": "2025-02-06T18:22:48Z",
+      "commit_id": "ce57d22269535847edc85e04d4dbe2e711c0c2f4"
+    },
+    {
+      "id": 2599559725,
+      "node_id": "PRR_kwDOAK4Q5s6a8iIt",
+      "user": {
+        "login": "nickkolok",
+        "id": 5008131,
+        "node_id": "MDQ6VXNlcjUwMDgxMzE=",
+        "avatar_url": "https://avatars.githubusercontent.com/u/5008131?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/nickkolok",
+        "html_url": "https://github.com/nickkolok",
+        "followers_url": "https://api.github.com/users/nickkolok/followers",
+        "following_url": "https://api.github.com/users/nickkolok/following{/other_user}",
+        "gists_url": "https://api.github.com/users/nickkolok/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/nickkolok/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/nickkolok/subscriptions",
+        "organizations_url": "https://api.github.com/users/nickkolok/orgs",
+        "repos_url": "https://api.github.com/users/nickkolok/repos",
+        "events_url": "https://api.github.com/users/nickkolok/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/nickkolok/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "",
+      "state": "COMMENTED",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/1863#pullrequestreview-2599559725",
+      "pull_request_url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/1863",
+      "author_association": "OWNER",
+      "is_copilot_code_review": false,
+      "copilot_code_review_effort": null,
+      "_links": {
+        "html": {
+          "href": "https://github.com/nickkolok/chas-ege/pull/1863#pullrequestreview-2599559725"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/1863"
+        }
+      },
+      "submitted_at": "2025-02-06T18:24:25Z",
+      "commit_id": "ce57d22269535847edc85e04d4dbe2e711c0c2f4"
+    },
+    {
+      "id": 2599568301,
+      "node_id": "PRR_kwDOAK4Q5s6a8kOt",
+      "user": {
+        "login": "nickkolok",
+        "id": 5008131,
+        "node_id": "MDQ6VXNlcjUwMDgxMzE=",
+        "avatar_url": "https://avatars.githubusercontent.com/u/5008131?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/nickkolok",
+        "html_url": "https://github.com/nickkolok",
+        "followers_url": "https://api.github.com/users/nickkolok/followers",
+        "following_url": "https://api.github.com/users/nickkolok/following{/other_user}",
+        "gists_url": "https://api.github.com/users/nickkolok/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/nickkolok/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/nickkolok/subscriptions",
+        "organizations_url": "https://api.github.com/users/nickkolok/orgs",
+        "repos_url": "https://api.github.com/users/nickkolok/repos",
+        "events_url": "https://api.github.com/users/nickkolok/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/nickkolok/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "То ли лыжи не едут, то ли я не под рутом.\r\n\r\n![изображение](https://github.com/user-attachments/assets/1d5be329-29dd-4b67-836a-4126b6eafac7)\r\n",
+      "state": "CHANGES_REQUESTED",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/1863#pullrequestreview-2599568301",
+      "pull_request_url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/1863",
+      "author_association": "OWNER",
+      "is_copilot_code_review": false,
+      "copilot_code_review_effort": null,
+      "_links": {
+        "html": {
+          "href": "https://github.com/nickkolok/chas-ege/pull/1863#pullrequestreview-2599568301"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/1863"
+        }
+      },
+      "submitted_at": "2025-02-06T18:28:04Z",
+      "commit_id": "ce57d22269535847edc85e04d4dbe2e711c0c2f4"
+    }
+  ],
+  "cross_references": [],
+  "incomplete": false
 }

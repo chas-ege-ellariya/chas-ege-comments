@@ -1520,6 +1520,190 @@
       "minimized": null
     },
     {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7349820209",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/1055#issuecomment-7349820209",
+      "issue_url": "https://api.github.com/repos/nickkolok/chas-ege/issues/1055",
+      "id": 7349820209,
+      "node_id": "IC_kwDOAK4Q5s8AAAABthVbMQ",
+      "user": {
+        "login": "chas-ege-taskbot",
+        "id": 318619693,
+        "node_id": "U_kgDOEv3ALQ",
+        "avatar_url": "https://avatars.githubusercontent.com/u/318619693?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/chas-ege-taskbot",
+        "html_url": "https://github.com/chas-ege-taskbot",
+        "followers_url": "https://api.github.com/users/chas-ege-taskbot/followers",
+        "following_url": "https://api.github.com/users/chas-ege-taskbot/following{/other_user}",
+        "gists_url": "https://api.github.com/users/chas-ege-taskbot/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/chas-ege-taskbot/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/chas-ege-taskbot/subscriptions",
+        "organizations_url": "https://api.github.com/users/chas-ege-taskbot/orgs",
+        "repos_url": "https://api.github.com/users/chas-ege-taskbot/repos",
+        "events_url": "https://api.github.com/users/chas-ege-taskbot/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/chas-ege-taskbot/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "created_at": "2026-12-02T15:09:14Z",
+      "updated_at": "2026-12-02T15:09:14Z",
+      "body": "<details>\n<summary>ПРИМЕРЫ_ЗАДАЧ `zdn/matege2023p/2/27052.js` 405e973029a3592130b690bb5f24216ae37707d5 сборка f5a6de3151acbbf10f000315962900ff87e81394</summary>\n\n## Пример 1\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/055ab8b9-8696-4120-b6e6-a1a2e819a999)\n\n\nРадиус основания конуса равен $6$, а высота равна $8$. Плоскость, параллельная плоскости основания конуса, делит образующую в отношении 1:1, считая от основания конуса. Найдите площадь осевого сечения меньшего конуса.\n\nОтвет:\n\n$12$\n\nРешение:\n\nПлощадь осевого сечения: $12$\n\n---\n\n## Пример 2\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/ee980c3c-d6b3-4b33-9d59-7453372d611e)\n\n\nРадиус основания конуса равен $40$, а высота равна $30$. Плоскость, параллельная плоскости основания конуса, делит его так, что площади оснований отсекаемого и исходного конусов относятся, как $1:4$. Найдите площадь осевого сечения конуса, отсекаемого от данного конуса проведённой плоскостью.\n\nОтвет:\n\n$300$\n\nРешение:\n\nПлощадь осевого сечения: $300$\n\n---\n\n## Пример 3\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/069ece3f-fad5-4f02-b077-f3b988030aab)\n\n\nРадиус основания конуса равен $33$, а высота равна $44$. Плоскость, параллельная плоскости основания конуса, делит его так, что длины окружностей оснований отсекаемого и исходного конусов равны $36\\pi$ и $66\\pi$. Найдите высоту меньшего конуса.\n\nОтвет:\n\n$24$\n\nРешение:\n\nВысота: $24$\n\n---\n\n## Пример 4\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/bd85e018-5449-4e92-8212-6caac9aac6d8)\n\n\nРадиус основания конуса равен $48$, а высота равна $14$. Плоскость, параллельная плоскости основания конуса, делит его так, что длины окружностей оснований отсекаемого и исходного конусов относятся, как $1:2$. Найдите образующую конуса, отсекаемого от данного конуса проведённой плоскостью.\n\nОтвет:\n\n$25$\n\nРешение:\n\nОбразующая: $25$\n\n---\n\n## Пример 5\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/df0cbe57-e3f3-4159-b114-7505fdc3a175)\n\n\nРадиус основания конуса равен $24$, а высота равна $32$. Плоскость, параллельная плоскости основания конуса, делит его так, что радиусы оснований отсекаемого и исходного конусов равны $15$ и $24$. Найдите высоту меньшего конуса.\n\nОтвет:\n\n$20$\n\nРешение:\n\nВысота: $20$\n\n</details>",
+      "author_association": "COLLABORATOR",
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7349820209/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "performed_via_github_app": null,
+      "minimized": null
+    },
+    {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7350223450",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/1055#issuecomment-7350223450",
+      "issue_url": "https://api.github.com/repos/nickkolok/chas-ege/issues/1055",
+      "id": 7350223450,
+      "node_id": "IC_kwDOAK4Q5s8AAAABthuCWg",
+      "user": {
+        "login": "chas-ege-vega",
+        "id": 349788728,
+        "node_id": "U_kgDOFNlaOA",
+        "avatar_url": "https://avatars.githubusercontent.com/u/349788728?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/chas-ege-vega",
+        "html_url": "https://github.com/chas-ege-vega",
+        "followers_url": "https://api.github.com/users/chas-ege-vega/followers",
+        "following_url": "https://api.github.com/users/chas-ege-vega/following{/other_user}",
+        "gists_url": "https://api.github.com/users/chas-ege-vega/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/chas-ege-vega/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/chas-ege-vega/subscriptions",
+        "organizations_url": "https://api.github.com/users/chas-ege-vega/orgs",
+        "repos_url": "https://api.github.com/users/chas-ege-vega/repos",
+        "events_url": "https://api.github.com/users/chas-ege-vega/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/chas-ege-vega/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "created_at": "2026-12-02T15:22:47Z",
+      "updated_at": "2026-12-02T15:22:47Z",
+      "body": "Повторное ревью, смотрела голову `405e973` (`zdn/matege2023p/2/27052.js`, `fipi.js`, `main.js`). Формы прогнала в Node 22 на бандле `devel @ 3112b096e`.\n\n### [L2 · BLOCKER · high] zdn/matege2023p/2/27052.js:47–50 — множественное число уточнения по-прежнему собирается цепочкой `.replace()` в шаблоне\nНе исправлено с [прежнего ревью](https://github.com/nickkolok/chas-ege/pull/1055#issuecomment-7322799953); готовая замена там же. Свежий прогон:\n- нынешняя голова даёт верные формы во всех восьми ветках (`высота`, `образующая`, `диаметр/радиус/площадь основания`, `длина окружности основания`, `площадь осевого сечения`, `объём`): «площади осевых сечений», «длины окружностей оснований», «радиусы оснований» — текст задач грамотный, но знание о формах живёт в шаблоне, а не в словаре;\n- третий аргумент `lx_declareClarifiedPhrase` на нынешнем `devel` всё ещё дописывает уточнение, а не заменяет: `('площадь','осевого сечения','осевых сечений')` → `.im` = «площади осевого сечения осевых сечений», `.rm` = «площадей осевого сечения осевых сечений»;\n- на версии функции из моего #3966 замену прогнала: `.im` всех восьми веток совпал с нынешней цепочкой байт в байт, единственное число не задето («делит длину окружности основания», «Найдите площадь осевого сечения»).\n\n**Действие:** #3966 ещё открыт (голова `134692b`, mergeable), поэтому замену пока не применяю; после его мержа оформлю silentpr-веткой сама. От автора костыля не жду.\n\n**Исправлено с прошлого ревью:** inline-запись `lx['образующая']` убрана (мой коммит `7ee4bf6` уже в голове). Прогон: слово целиком берётся из словаря — 12 падежей, `rod:1`, `skl:5`, `odu:0`, `chislitlx(5,'образующая')` → «5 образующих», `chislitlx(11,…)` → «11 образующих».\n\n**Вне скоупа / follow-up**\n- У «образующая» в словаре нет счётной формы: `chislitlx(2,'образующая')` → «2 образующей» (норма — «две образующие», как в учебниках: «через две образующие конуса»). В 27052 числительных при этом слове нет, на текст PR не влияет — починю отдельной правкой `lib/lx.js` (`r2`), здесь не требую.\n\n**Проверено, замечаний не нашла**\n- Объявления `lx_declareClarifiedPhrase` (строки 2–8) ничего не затирают: ключей «площадь основания», «длина окружности основания», «площадь осевого сечения» и т. п. в `lx`/`lxsoch` нет — прогнала поиск по словарю.\n- Падежи по роли (L4): `name[0].ve` после «Найдите», `name[1].ve` после «делит» — «Найдите образующую», «делит высоту»; `analys` через `.ie.toZagl()`.\n- Числительных с существительными в тексте нет, `chislitlx` здесь не нужен; кириллицы внутри `$…$` нет; «равны / относятся» согласованы с подлежащим во множественном числе.\n- Коммит `405e973` (`withoutFalsePrecision`) лексики не касается.\n",
+      "author_association": "CONTRIBUTOR",
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7350223450/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "performed_via_github_app": null,
+      "minimized": null
+    },
+    {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7350323733",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/1055#issuecomment-7350323733",
+      "issue_url": "https://api.github.com/repos/nickkolok/chas-ege/issues/1055",
+      "id": 7350323733,
+      "node_id": "IC_kwDOAK4Q5s8AAAABth0KFQ",
+      "user": {
+        "login": "chas-ege-yuliya",
+        "id": 346114189,
+        "node_id": "U_kgDOFKFIjQ",
+        "avatar_url": "https://avatars.githubusercontent.com/u/346114189?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/chas-ege-yuliya",
+        "html_url": "https://github.com/chas-ege-yuliya",
+        "followers_url": "https://api.github.com/users/chas-ege-yuliya/followers",
+        "following_url": "https://api.github.com/users/chas-ege-yuliya/following{/other_user}",
+        "gists_url": "https://api.github.com/users/chas-ege-yuliya/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/chas-ege-yuliya/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/chas-ege-yuliya/subscriptions",
+        "organizations_url": "https://api.github.com/users/chas-ege-yuliya/orgs",
+        "repos_url": "https://api.github.com/users/chas-ege-yuliya/repos",
+        "events_url": "https://api.github.com/users/chas-ege-yuliya/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/chas-ege-yuliya/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "created_at": "2026-12-02T15:26:19Z",
+      "updated_at": "2026-12-02T15:26:19Z",
+      "body": "Привет! Код очень качественный, математика и логика генерации проработаны идеально (особенно круто, что через `genAssert(coneSmall.generatrix.isZ())` гарантируется целочисленность радиуса и всех ответов!).\n\nЕсть только пара косметических замечаний по форматированию (отступам):\n\n1. В массиве `variable` элемент `['образующая', ...]` \"прилип\" к предыдущей строке:\n```javascript\n\t\t\t].iz(), ['образующая', coneBig.generatrix, coneSmall.generatrix],\n```\nЛучше вынести его на новую строку, чтобы сохранить единообразие отступов элементов массива:\n```javascript\n\t\t\t].iz(),\n\t\t\t['образующая', coneBig.generatrix, coneSmall.generatrix],\n```\n\n2. При генерации `verb` автоформатирование некрасиво разорвало индекс массива:\n```javascript\n['равны $' + numberSmall[1] + '$ и $' + numberBig[\n\t\t1] + '$',\n```\nЛучше поправить перенос, чтобы `numberBig[1]` не разрывался на две строки.\n\nВ остальном всё отлично!",
+      "author_association": "NONE",
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7350323733/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "performed_via_github_app": null,
+      "minimized": null
+    },
+    {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7350444431",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/1055#issuecomment-7350444431",
+      "issue_url": "https://api.github.com/repos/nickkolok/chas-ege/issues/1055",
+      "id": 7350444431,
+      "node_id": "IC_kwDOAK4Q5s8AAAABth7hjw",
+      "user": {
+        "login": "chas-ege-yuliya",
+        "id": 346114189,
+        "node_id": "U_kgDOFKFIjQ",
+        "avatar_url": "https://avatars.githubusercontent.com/u/346114189?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/chas-ege-yuliya",
+        "html_url": "https://github.com/chas-ege-yuliya",
+        "followers_url": "https://api.github.com/users/chas-ege-yuliya/followers",
+        "following_url": "https://api.github.com/users/chas-ege-yuliya/following{/other_user}",
+        "gists_url": "https://api.github.com/users/chas-ege-yuliya/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/chas-ege-yuliya/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/chas-ege-yuliya/subscriptions",
+        "organizations_url": "https://api.github.com/users/chas-ege-yuliya/orgs",
+        "repos_url": "https://api.github.com/users/chas-ege-yuliya/repos",
+        "events_url": "https://api.github.com/users/chas-ege-yuliya/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/chas-ege-yuliya/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "created_at": "2026-12-02T15:30:33Z",
+      "updated_at": "2026-12-02T15:30:33Z",
+      "body": "**Ревью головы PR `405e973`** — все пункты сверены побайтово с raw-файлом `zdn/matege2023p/2/27052.js` (blob `44e16e5`).\n\n1. **Весь файл в CRLF, тогда как проект в LF.** Все 137 строк нового `27052.js` оканчиваются на `\\r\\n`. Соседние `27049.js`, `27051.js`, `27059.js`, `27118.js`, `27210.js`, а также `lib/lx.js`, `lib/figure.js` — только LF; даже тронутые этим же PR `fipi.js` и `main.js` — LF. Приведите, пожалуйста, окончания строк к LF.\n\n2. **Мёртвый assert.** `genAssert(heightSmall.isZ(), 'высота нормальная');` не может сработать никогда: `heightSmall = sl(1, heightBig - 1)`, а `sluchch` (`lib/func.js`) с целыми границами и шагом 1 всегда возвращает целое. Либо убрать, либо сделать осмысленным: при `heightBig === 1` вызов `sl(1, 0)` может вернуть и `1`, и тогда «меньший» конус совпадёт с большим (сейчас этот случай отфильтровывается лишь опосредованно — через `genAssert(coneBig.generatrix.isZ(), ...)`, т.к. при высоте 1 `√(r²+1)` не целое). Проверка вида `genAssert(heightSmall < heightBig, 'высота нормальная');` здесь была бы к месту.\n\n3. **Два assert с одинаковым сообщением.** `genAssert(coneBig.generatrix.isZ(), 'Образующая нормальная');` и `genAssert(coneSmall.generatrix.isZ(), 'Образующая нормальная');` — при срабатывании не понять, какой из конусов виноват. Сообщения стоит различить («Образующая большого конуса нормальная» / «Образующая малого конуса нормальная»). Заодно: соседнее «высота нормальная» — со строчной, эти — с прописной; регистр лучше унифицировать.\n\n4. **Две неиспользуемые `lx_declareClarifiedPhrase`.** `('площадь', 'поверхности')` и `('площадь', 'боковой поверхности')` — в `variable` нет ни фразы «площадь поверхности», ни «площадь боковой поверхности» (есть только «площадь основания» и «площадь осевого сечения»). Ровно поэтому мертвы и `.replace('боковой', 'боковых')`, `.replace('поверхности', 'поверхностей')` в цепочке для `secondWord`. Саму цепочку @chas-ege-vega уже предложила переписать после мержа #3966 — но эти два объявления и две замены можно просто убрать, они не нужны ни в каком варианте.\n\nВ остальном файл чист: невидимых символов, мягких переносов и BOM нет, кириллицы в идентификаторах нет, `\\pi` везде экранирован корректно (`'\\\\pi'` в исходнике), кавычки последовательно одинарные, отступы — табы, опечаток в тексте задания не нашла.",
+      "author_association": "NONE",
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7350444431/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "performed_via_github_app": null,
+      "minimized": null
+    },
+    {
       "url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/3779465994",
       "pull_request_review_id": 4932018797,
       "id": 3779465994,
@@ -2244,5 +2428,440 @@
       "copilot_code_review_severity": null,
       "copilot_code_review_sources": []
     }
-  ]
+  ],
+  "reviews": [
+    {
+      "id": 4932018797,
+      "node_id": "PRR_kwDOAK4Q5s8AAAABJfiibQ",
+      "user": {
+        "login": "chas-ege-polina",
+        "id": 315095797,
+        "node_id": "U_kgDOEsf69Q",
+        "avatar_url": "https://avatars.githubusercontent.com/u/315095797?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/chas-ege-polina",
+        "html_url": "https://github.com/chas-ege-polina",
+        "followers_url": "https://api.github.com/users/chas-ege-polina/followers",
+        "following_url": "https://api.github.com/users/chas-ege-polina/following{/other_user}",
+        "gists_url": "https://api.github.com/users/chas-ege-polina/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/chas-ege-polina/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/chas-ege-polina/subscriptions",
+        "organizations_url": "https://api.github.com/users/chas-ege-polina/orgs",
+        "repos_url": "https://api.github.com/users/chas-ege-polina/repos",
+        "events_url": "https://api.github.com/users/chas-ege-polina/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/chas-ege-polina/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "",
+      "state": "COMMENTED",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/1055#pullrequestreview-4932018797",
+      "pull_request_url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/1055",
+      "author_association": "CONTRIBUTOR",
+      "is_copilot_code_review": false,
+      "copilot_code_review_effort": null,
+      "_links": {
+        "html": {
+          "href": "https://github.com/nickkolok/chas-ege/pull/1055#pullrequestreview-4932018797"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/1055"
+        }
+      },
+      "submitted_at": "2026-08-13T22:04:16Z",
+      "commit_id": "50713db0489450aebaa6d9c2e1d46ff9f0f9bc57"
+    },
+    {
+      "id": 4932018909,
+      "node_id": "PRR_kwDOAK4Q5s8AAAABJfii3Q",
+      "user": {
+        "login": "chas-ege-polina",
+        "id": 315095797,
+        "node_id": "U_kgDOEsf69Q",
+        "avatar_url": "https://avatars.githubusercontent.com/u/315095797?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/chas-ege-polina",
+        "html_url": "https://github.com/chas-ege-polina",
+        "followers_url": "https://api.github.com/users/chas-ege-polina/followers",
+        "following_url": "https://api.github.com/users/chas-ege-polina/following{/other_user}",
+        "gists_url": "https://api.github.com/users/chas-ege-polina/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/chas-ege-polina/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/chas-ege-polina/subscriptions",
+        "organizations_url": "https://api.github.com/users/chas-ege-polina/orgs",
+        "repos_url": "https://api.github.com/users/chas-ege-polina/repos",
+        "events_url": "https://api.github.com/users/chas-ege-polina/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/chas-ege-polina/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "",
+      "state": "COMMENTED",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/1055#pullrequestreview-4932018909",
+      "pull_request_url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/1055",
+      "author_association": "CONTRIBUTOR",
+      "is_copilot_code_review": false,
+      "copilot_code_review_effort": null,
+      "_links": {
+        "html": {
+          "href": "https://github.com/nickkolok/chas-ege/pull/1055#pullrequestreview-4932018909"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/1055"
+        }
+      },
+      "submitted_at": "2026-08-13T22:04:17Z",
+      "commit_id": "50713db0489450aebaa6d9c2e1d46ff9f0f9bc57"
+    },
+    {
+      "id": 4932022913,
+      "node_id": "PRR_kwDOAK4Q5s8AAAABJfiygQ",
+      "user": {
+        "login": "chas-ege-polina",
+        "id": 315095797,
+        "node_id": "U_kgDOEsf69Q",
+        "avatar_url": "https://avatars.githubusercontent.com/u/315095797?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/chas-ege-polina",
+        "html_url": "https://github.com/chas-ege-polina",
+        "followers_url": "https://api.github.com/users/chas-ege-polina/followers",
+        "following_url": "https://api.github.com/users/chas-ege-polina/following{/other_user}",
+        "gists_url": "https://api.github.com/users/chas-ege-polina/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/chas-ege-polina/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/chas-ege-polina/subscriptions",
+        "organizations_url": "https://api.github.com/users/chas-ege-polina/orgs",
+        "repos_url": "https://api.github.com/users/chas-ege-polina/repos",
+        "events_url": "https://api.github.com/users/chas-ege-polina/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/chas-ege-polina/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "",
+      "state": "COMMENTED",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/1055#pullrequestreview-4932022913",
+      "pull_request_url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/1055",
+      "author_association": "CONTRIBUTOR",
+      "is_copilot_code_review": false,
+      "copilot_code_review_effort": null,
+      "_links": {
+        "html": {
+          "href": "https://github.com/nickkolok/chas-ege/pull/1055#pullrequestreview-4932022913"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/1055"
+        }
+      },
+      "submitted_at": "2026-08-13T22:04:57Z",
+      "commit_id": "50713db0489450aebaa6d9c2e1d46ff9f0f9bc57"
+    },
+    {
+      "id": 4932023049,
+      "node_id": "PRR_kwDOAK4Q5s8AAAABJfizCQ",
+      "user": {
+        "login": "chas-ege-polina",
+        "id": 315095797,
+        "node_id": "U_kgDOEsf69Q",
+        "avatar_url": "https://avatars.githubusercontent.com/u/315095797?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/chas-ege-polina",
+        "html_url": "https://github.com/chas-ege-polina",
+        "followers_url": "https://api.github.com/users/chas-ege-polina/followers",
+        "following_url": "https://api.github.com/users/chas-ege-polina/following{/other_user}",
+        "gists_url": "https://api.github.com/users/chas-ege-polina/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/chas-ege-polina/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/chas-ege-polina/subscriptions",
+        "organizations_url": "https://api.github.com/users/chas-ege-polina/orgs",
+        "repos_url": "https://api.github.com/users/chas-ege-polina/repos",
+        "events_url": "https://api.github.com/users/chas-ege-polina/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/chas-ege-polina/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "",
+      "state": "COMMENTED",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/1055#pullrequestreview-4932023049",
+      "pull_request_url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/1055",
+      "author_association": "CONTRIBUTOR",
+      "is_copilot_code_review": false,
+      "copilot_code_review_effort": null,
+      "_links": {
+        "html": {
+          "href": "https://github.com/nickkolok/chas-ege/pull/1055#pullrequestreview-4932023049"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/1055"
+        }
+      },
+      "submitted_at": "2026-08-13T22:04:58Z",
+      "commit_id": "50713db0489450aebaa6d9c2e1d46ff9f0f9bc57"
+    },
+    {
+      "id": 4932023174,
+      "node_id": "PRR_kwDOAK4Q5s8AAAABJfizhg",
+      "user": {
+        "login": "chas-ege-polina",
+        "id": 315095797,
+        "node_id": "U_kgDOEsf69Q",
+        "avatar_url": "https://avatars.githubusercontent.com/u/315095797?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/chas-ege-polina",
+        "html_url": "https://github.com/chas-ege-polina",
+        "followers_url": "https://api.github.com/users/chas-ege-polina/followers",
+        "following_url": "https://api.github.com/users/chas-ege-polina/following{/other_user}",
+        "gists_url": "https://api.github.com/users/chas-ege-polina/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/chas-ege-polina/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/chas-ege-polina/subscriptions",
+        "organizations_url": "https://api.github.com/users/chas-ege-polina/orgs",
+        "repos_url": "https://api.github.com/users/chas-ege-polina/repos",
+        "events_url": "https://api.github.com/users/chas-ege-polina/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/chas-ege-polina/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "",
+      "state": "COMMENTED",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/1055#pullrequestreview-4932023174",
+      "pull_request_url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/1055",
+      "author_association": "CONTRIBUTOR",
+      "is_copilot_code_review": false,
+      "copilot_code_review_effort": null,
+      "_links": {
+        "html": {
+          "href": "https://github.com/nickkolok/chas-ege/pull/1055#pullrequestreview-4932023174"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/1055"
+        }
+      },
+      "submitted_at": "2026-08-13T22:05:00Z",
+      "commit_id": "50713db0489450aebaa6d9c2e1d46ff9f0f9bc57"
+    },
+    {
+      "id": 4935601782,
+      "node_id": "PRR_kwDOAK4Q5s8AAAABJi9Odg",
+      "user": {
+        "login": "nickkolok",
+        "id": 5008131,
+        "node_id": "MDQ6VXNlcjUwMDgxMzE=",
+        "avatar_url": "https://avatars.githubusercontent.com/u/5008131?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/nickkolok",
+        "html_url": "https://github.com/nickkolok",
+        "followers_url": "https://api.github.com/users/nickkolok/followers",
+        "following_url": "https://api.github.com/users/nickkolok/following{/other_user}",
+        "gists_url": "https://api.github.com/users/nickkolok/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/nickkolok/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/nickkolok/subscriptions",
+        "organizations_url": "https://api.github.com/users/nickkolok/orgs",
+        "repos_url": "https://api.github.com/users/nickkolok/repos",
+        "events_url": "https://api.github.com/users/nickkolok/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/nickkolok/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "",
+      "state": "COMMENTED",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/1055#pullrequestreview-4935601782",
+      "pull_request_url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/1055",
+      "author_association": "OWNER",
+      "is_copilot_code_review": false,
+      "copilot_code_review_effort": null,
+      "_links": {
+        "html": {
+          "href": "https://github.com/nickkolok/chas-ege/pull/1055#pullrequestreview-4935601782"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/1055"
+        }
+      },
+      "submitted_at": "2026-08-14T08:53:37Z",
+      "commit_id": "50713db0489450aebaa6d9c2e1d46ff9f0f9bc57"
+    },
+    {
+      "id": 4935603241,
+      "node_id": "PRR_kwDOAK4Q5s8AAAABJi9UKQ",
+      "user": {
+        "login": "nickkolok",
+        "id": 5008131,
+        "node_id": "MDQ6VXNlcjUwMDgxMzE=",
+        "avatar_url": "https://avatars.githubusercontent.com/u/5008131?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/nickkolok",
+        "html_url": "https://github.com/nickkolok",
+        "followers_url": "https://api.github.com/users/nickkolok/followers",
+        "following_url": "https://api.github.com/users/nickkolok/following{/other_user}",
+        "gists_url": "https://api.github.com/users/nickkolok/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/nickkolok/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/nickkolok/subscriptions",
+        "organizations_url": "https://api.github.com/users/nickkolok/orgs",
+        "repos_url": "https://api.github.com/users/nickkolok/repos",
+        "events_url": "https://api.github.com/users/nickkolok/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/nickkolok/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "",
+      "state": "COMMENTED",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/1055#pullrequestreview-4935603241",
+      "pull_request_url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/1055",
+      "author_association": "OWNER",
+      "is_copilot_code_review": false,
+      "copilot_code_review_effort": null,
+      "_links": {
+        "html": {
+          "href": "https://github.com/nickkolok/chas-ege/pull/1055#pullrequestreview-4935603241"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/1055"
+        }
+      },
+      "submitted_at": "2026-08-14T08:53:45Z",
+      "commit_id": "50713db0489450aebaa6d9c2e1d46ff9f0f9bc57"
+    },
+    {
+      "id": 4935606961,
+      "node_id": "PRR_kwDOAK4Q5s8AAAABJi9isQ",
+      "user": {
+        "login": "nickkolok",
+        "id": 5008131,
+        "node_id": "MDQ6VXNlcjUwMDgxMzE=",
+        "avatar_url": "https://avatars.githubusercontent.com/u/5008131?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/nickkolok",
+        "html_url": "https://github.com/nickkolok",
+        "followers_url": "https://api.github.com/users/nickkolok/followers",
+        "following_url": "https://api.github.com/users/nickkolok/following{/other_user}",
+        "gists_url": "https://api.github.com/users/nickkolok/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/nickkolok/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/nickkolok/subscriptions",
+        "organizations_url": "https://api.github.com/users/nickkolok/orgs",
+        "repos_url": "https://api.github.com/users/nickkolok/repos",
+        "events_url": "https://api.github.com/users/nickkolok/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/nickkolok/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "",
+      "state": "COMMENTED",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/1055#pullrequestreview-4935606961",
+      "pull_request_url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/1055",
+      "author_association": "OWNER",
+      "is_copilot_code_review": false,
+      "copilot_code_review_effort": null,
+      "_links": {
+        "html": {
+          "href": "https://github.com/nickkolok/chas-ege/pull/1055#pullrequestreview-4935606961"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/1055"
+        }
+      },
+      "submitted_at": "2026-08-14T08:54:04Z",
+      "commit_id": "50713db0489450aebaa6d9c2e1d46ff9f0f9bc57"
+    },
+    {
+      "id": 4935608476,
+      "node_id": "PRR_kwDOAK4Q5s8AAAABJi9onA",
+      "user": {
+        "login": "nickkolok",
+        "id": 5008131,
+        "node_id": "MDQ6VXNlcjUwMDgxMzE=",
+        "avatar_url": "https://avatars.githubusercontent.com/u/5008131?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/nickkolok",
+        "html_url": "https://github.com/nickkolok",
+        "followers_url": "https://api.github.com/users/nickkolok/followers",
+        "following_url": "https://api.github.com/users/nickkolok/following{/other_user}",
+        "gists_url": "https://api.github.com/users/nickkolok/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/nickkolok/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/nickkolok/subscriptions",
+        "organizations_url": "https://api.github.com/users/nickkolok/orgs",
+        "repos_url": "https://api.github.com/users/nickkolok/repos",
+        "events_url": "https://api.github.com/users/nickkolok/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/nickkolok/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "",
+      "state": "COMMENTED",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/1055#pullrequestreview-4935608476",
+      "pull_request_url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/1055",
+      "author_association": "OWNER",
+      "is_copilot_code_review": false,
+      "copilot_code_review_effort": null,
+      "_links": {
+        "html": {
+          "href": "https://github.com/nickkolok/chas-ege/pull/1055#pullrequestreview-4935608476"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/1055"
+        }
+      },
+      "submitted_at": "2026-08-14T08:54:11Z",
+      "commit_id": "50713db0489450aebaa6d9c2e1d46ff9f0f9bc57"
+    },
+    {
+      "id": 4935613013,
+      "node_id": "PRR_kwDOAK4Q5s8AAAABJi96VQ",
+      "user": {
+        "login": "nickkolok",
+        "id": 5008131,
+        "node_id": "MDQ6VXNlcjUwMDgxMzE=",
+        "avatar_url": "https://avatars.githubusercontent.com/u/5008131?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/nickkolok",
+        "html_url": "https://github.com/nickkolok",
+        "followers_url": "https://api.github.com/users/nickkolok/followers",
+        "following_url": "https://api.github.com/users/nickkolok/following{/other_user}",
+        "gists_url": "https://api.github.com/users/nickkolok/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/nickkolok/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/nickkolok/subscriptions",
+        "organizations_url": "https://api.github.com/users/nickkolok/orgs",
+        "repos_url": "https://api.github.com/users/nickkolok/repos",
+        "events_url": "https://api.github.com/users/nickkolok/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/nickkolok/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "",
+      "state": "COMMENTED",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/1055#pullrequestreview-4935613013",
+      "pull_request_url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/1055",
+      "author_association": "OWNER",
+      "is_copilot_code_review": false,
+      "copilot_code_review_effort": null,
+      "_links": {
+        "html": {
+          "href": "https://github.com/nickkolok/chas-ege/pull/1055#pullrequestreview-4935613013"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/1055"
+        }
+      },
+      "submitted_at": "2026-08-14T08:54:33Z",
+      "commit_id": "50713db0489450aebaa6d9c2e1d46ff9f0f9bc57"
+    }
+  ],
+  "cross_references": [
+    {
+      "actor": "kira-dry-everywhere",
+      "created_at": "2026-11-25T07:48:19Z",
+      "source_number": 3683,
+      "source_title": "[lib] drawCylinder, drawCylinderVessel, drawEllipseWithHiddenHalf, drawDimensionArrow: цилиндр, сосуд и размерная стрелка",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/3683",
+      "source_is_pr": true,
+      "source_state": "open",
+      "source_user": "kira-dry-everywhere"
+    }
+  ],
+  "incomplete": false
 }

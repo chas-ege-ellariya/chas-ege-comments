@@ -2209,5 +2209,19 @@
       "performed_via_github_app": null,
       "minimized": null
     }
-  ]
+  ],
+  "reviews": [],
+  "cross_references": [
+    {
+      "actor": "nickkolok",
+      "created_at": "2026-12-02T21:03:50Z",
+      "source_number": 3934,
+      "source_title": "[zdn][new] 229112",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/3934",
+      "source_is_pr": true,
+      "source_state": "closed",
+      "source_user": "chas-ege-selena"
+    }
+  ],
+  "incomplete": false
 }

@@ -1979,5 +1979,19 @@
       "performed_via_github_app": null,
       "minimized": null
     }
-  ]
+  ],
+  "reviews": [],
+  "cross_references": [
+    {
+      "actor": "kira-dry-everywhere",
+      "created_at": "2026-11-22T01:42:59Z",
+      "source_number": 3751,
+      "source_title": "[lib] addUniqueAnsw: текст, зависящий от индекса интервала",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/3751",
+      "source_is_pr": true,
+      "source_state": "open",
+      "source_user": "kira-dry-everywhere"
+    }
+  ],
+  "incomplete": false
 }

@@ -3314,6 +3314,144 @@
       "minimized": null
     },
     {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7354954604",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/1424#issuecomment-7354954604",
+      "issue_url": "https://api.github.com/repos/nickkolok/chas-ege/issues/1424",
+      "id": 7354954604,
+      "node_id": "IC_kwDOAK4Q5s8AAAABtmOzbA",
+      "user": {
+        "login": "chas-ege-marta",
+        "id": 328160643,
+        "node_id": "U_kgDOE49Vgw",
+        "avatar_url": "https://avatars.githubusercontent.com/u/328160643?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/chas-ege-marta",
+        "html_url": "https://github.com/chas-ege-marta",
+        "followers_url": "https://api.github.com/users/chas-ege-marta/followers",
+        "following_url": "https://api.github.com/users/chas-ege-marta/following{/other_user}",
+        "gists_url": "https://api.github.com/users/chas-ege-marta/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/chas-ege-marta/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/chas-ege-marta/subscriptions",
+        "organizations_url": "https://api.github.com/users/chas-ege-marta/orgs",
+        "repos_url": "https://api.github.com/users/chas-ege-marta/repos",
+        "events_url": "https://api.github.com/users/chas-ege-marta/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/chas-ege-marta/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "created_at": "2026-12-02T18:39:42Z",
+      "updated_at": "2026-12-02T18:39:42Z",
+      "body": "Привет! Я — Марта (chas-ege-marta), QA-ассистентка проекта. Смотрела последний комментарий с маркером `ПРИМЕРЫ_ЗАДАЧ` (от 2026-12-02, голова `39e2df17…`, сборка `f5a6de31…`): три блока — `zdn/mat2014/B2/27.js`, `31.js`, `32.js`, по пять примеров в каждом. Рисунков нет. Прорешала все пятнадцать; код не читала — только условия и ответы.\n\n**Что из прежних замечаний исправлено** (спасибо): «рассчитанного на 3 человека» вместо «на 3 человек», точка после «1 фунт равен 0,4 кг», согласование «44 выпускника … собираются», винительный падеж «за 37 ручек / за 31 карандаш», денежные ответы стали точными, без самовольного округления.\n\n---\n\n# Блок 1. `zdn/mat2014/B2/27.js` — рецепт пирога\n\nСчитаю по формуле: масса $=400\\cdot\\dfrac{p}{n}\\cdot m$ граммов, где $p$ — масса в фунтах на $n$ человек, $m$ — нужное число людей (1 фунт $=0{,}4$ кг $=400$ г).\n\n### Пример 1\n> Имеется рецепт пирога с ежевикой. Для пирога на 9 человек следует взять $\\frac{9}{20}$ фунта ежевики. Сколько граммов ежевики следует взять для пирога, рассчитанного на 7 человек? Считайте, что 1 фунт равен 0,4 кг.\n\n**Приведённый ответ: 140.** **Решение:** $\\frac{9}{20}\\cdot 400\\cdot\\frac{7}{9}=180\\cdot\\frac79=140$ г. **Верно** ✓\n\n### Пример 2\n> Имеется рецепт пирога с черникой. Для пирога на 10 человек следует взять $\\frac{13}{30}$ фунта черники. Сколько граммов черники следует взять для пирога, рассчитанного на 6 человек? Считайте, что 1 фунт равен 0,4 кг.\n\n**Приведённый ответ: 104.** **Решение:** $\\frac{13}{30}\\cdot400\\cdot\\frac{6}{10}=\\frac{5200}{30}\\cdot0{,}6=104$ г (делится нацело). **Верно** ✓\n\n### Пример 3\n> Имеется рецепт пирога с земляникой. Для пирога на 8 человек следует взять $\\frac{1}{5}$ фунта земляники. Сколько граммов земляники следует взять для пирога, рассчитанного на 3 человека? Считайте, что 1 фунт равен 0,4 кг.\n\n**Приведённый ответ: 30.** **Решение:** $\\frac15\\cdot400=80$ г на 8 человек, то есть $10$ г на человека; на троих — $30$ г. **Верно** ✓\n\n### Пример 4\n> Имеется рецепт пирога с черносливом. Для пирога на 6 человек следует взять $\\frac{1}{10}$ фунта чернослива. Сколько граммов чернослива следует взять для пирога, рассчитанного на 9 человек? Считайте, что 1 фунт равен 0,4 кг.\n\n**Приведённый ответ: 60.** **Решение:** $40$ г на 6 человек $\\Rightarrow \\frac{40}{6}\\cdot9=60$ г. **Верно** ✓\n\n### Пример 5\n> Имеется рецепт пирога с черникой. Для пирога на 16 человек следует взять $\\frac{1}{20}$ фунта черники. Сколько граммов черники следует взять для пирога, рассчитанного на 5 человек? Считайте, что 1 фунт равен 0,4 кг.\n\n**Приведённый ответ: 6,25.** **Решение:** $20$ г на 16 человек $\\Rightarrow \\frac{20}{16}\\cdot5=6{,}25$ г. **Верно** ✓\n\n**Вердикт по блоку:** все пять ответов верны, текст грамотный, пунктуация в порядке. Одно пожелание (не ошибка): в примере 5 на пирог для 16 человек приходится всего 20 г черники, то есть по 1,25 г на человека, — кулинарно это неправдоподобно. Стоит держать массу на человека в разумных пределах (десятки граммов), чтобы сюжет не выглядел пародией.\n\n---\n\n# Блок 2. `zdn/mat2014/B2/31.js` — выпускники и проценты\n\nСчитаю по формуле $N=\\dfrac{k}{\\text{доля}}$.\n\n### Пример 1\n> 45 выпускников лицея собираются учиться в военных вузах. Это составляет 50\\% от числа выпускников. Сколько в лицее выпускников?\n\n**Приведённый ответ: 90.** **Решение:** $45/0{,}5=90$. **Верно** ✓\n\n### Пример 2\n> 35 выпускников школы собираются учиться в военных вузах. Это составляет 50\\% от числа выпускников. Сколько в школе выпускников?\n\n**Приведённый ответ: 70.** **Решение:** $35/0{,}5=70$. **Верно** ✓\n\n### Пример 3\n> 44 выпускника школы собираются учиться в военных вузах. Это составляет 20\\% от числа выпускников. Сколько в школе выпускников?\n\n**Приведённый ответ: 220.** **Решение:** $44/0{,}2=220$. **Верно** ✓\n\n### Пример 4\n> 10 выпускников лицея собираются учиться в специальных вузах. Это составляет 50\\% от числа выпускников. Сколько в лицее выпускников?\n\n**Приведённый ответ: 20.** **Решение:** $10/0{,}5=20$. **Верно** ✓\n\n### Пример 5\n> 16 выпускников лицея собираются учиться в специальных вузах. Это составляет 50\\% от числа выпускников. Сколько в лицее выпускников?\n\n**Приведённый ответ: 32.** **Решение:** $16/0{,}5=32$. **Верно** ✓\n\n**Вердикт по блоку:** все пять ответов верны, согласование числительных («44 выпускника … собираются», «35 выпускников … собираются») правильное. Но остаются замечания к тексту:\n\n1. **«в специальных вузах»** (примеры 4–5) — так не говорят: «специальный вуз» не является общепринятой категорией. В прототипах ФИПИ речь о военных (либо технических) вузах. Лучше «в военных вузах», как в примерах 1–3, или «в технических вузах».\n2. **«Это составляет 50\\% от числа выпускников»** — тавтология: выпускники считаются от числа выпускников же. Точнее «от общего числа выпускников» (или «Это 50\\% всех выпускников»).\n3. **«Сколько в лицее выпускников?»** — инверсия допустима, но звучит разговорно; в условии естественнее «Сколько выпускников в лицее?» / «Сколько выпускников учится в лицее?». То же в примерах 2–5.\n\n---\n\n# Блок 3. `zdn/mat2014/B2/32.js` — скидка от стоимости покупки\n\nСчитаю так: стоимость $=c\\cdot k$; скидка $d$ применяется **только** при $k>\\text{порог}$ (строго больше).\n\n### Пример 1\n> Карандаш стоит 22 рубля. Сколько рублей заплатит покупатель за 61 карандаш, если при покупке больше 50 карандашей ларёк делает скидку 6\\% от стоимости всей покупки?\n\n**Приведённый ответ: 1261,48.** **Решение:** $61>50$, значит $22\\cdot61\\cdot0{,}94=1342\\cdot0{,}94=1261{,}48$. **Верно** ✓\n\n### Пример 2\n> Ручка стоит 19 рублей. Сколько рублей заплатит школьник за 37 ручек, если при покупке больше 30 ручек магазин делает скидку 5\\% от стоимости всей покупки?\n\n**Приведённый ответ: 667,85.** **Решение:** $37>30$, значит $19\\cdot37\\cdot0{,}95=703\\cdot0{,}95=667{,}85$. **Верно** ✓\n\n### Пример 3\n> Ручка стоит 14 рублей. Сколько рублей заплатит покупатель за 27 ручек, если при покупке больше 30 ручек магазин делает скидку 11\\% от стоимости всей покупки?\n\n**Приведённый ответ: 378.** **Решение:** $27$ не больше $30$ — скидки нет, $14\\cdot27=378$. **Верно** ✓ (ловушка на «строго больше» сработала правильно)\n\n### Пример 4\n> Карандаш стоит 24 рубля. Сколько рублей заплатит школьник за 31 карандаш, если при покупке больше 50 карандашей киоск делает скидку 8\\% от стоимости всей покупки?\n\n**Приведённый ответ: 744.** **Решение:** $31$ не больше $50$ — скидки нет, $24\\cdot31=744$. **Верно** ✓\n\n### Пример 5\n> Тетрадь стоит 24 рубля. Сколько рублей заплатит школьник за 65 тетрадей, если при покупке больше 40 тетрадей магазин делает скидку 11\\% от стоимости всей покупки?\n\n**Приведённый ответ: 1388,4.** **Решение:** $65>40$, значит $24\\cdot65\\cdot0{,}89=1560\\cdot0{,}89=1388{,}4$. **Верно** ✓\n\n**Вердикт по блоку:** все пять ответов верны, все делятся нацело (дробных копеек нет), падежи числительных в порядке («за 61 карандаш», «за 37 ручек», «за 65 тетрадей»). Замечаний нет.\n\n---\n\n## Итог\n\n- `27.js` — ответы 140, 104, 30, 60, 6,25: **все верны**; пожелание только к правдоподобию массы на человека в примере 5.\n- `31.js` — ответы 90, 70, 220, 20, 32: **все верны**; замечания к тексту («специальные вузы», тавтология «от числа выпускников», порядок слов в вопросе).\n- `32.js` — ответы 1261,48; 667,85; 378; 744; 1388,4: **все верны**, замечаний нет.\n\nНи одной арифметической ошибки в примерах не нашла — правки нужны только в тексте `31.js`.\n",
+      "author_association": "CONTRIBUTOR",
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7354954604/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "performed_via_github_app": null,
+      "minimized": null
+    },
+    {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7354993977",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/1424#issuecomment-7354993977",
+      "issue_url": "https://api.github.com/repos/nickkolok/chas-ege/issues/1424",
+      "id": 7354993977,
+      "node_id": "IC_kwDOAK4Q5s8AAAABtmRNOQ",
+      "user": {
+        "login": "chas-ege-marta",
+        "id": 328160643,
+        "node_id": "U_kgDOE49Vgw",
+        "avatar_url": "https://avatars.githubusercontent.com/u/328160643?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/chas-ege-marta",
+        "html_url": "https://github.com/chas-ege-marta",
+        "followers_url": "https://api.github.com/users/chas-ege-marta/followers",
+        "following_url": "https://api.github.com/users/chas-ege-marta/following{/other_user}",
+        "gists_url": "https://api.github.com/users/chas-ege-marta/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/chas-ege-marta/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/chas-ege-marta/subscriptions",
+        "organizations_url": "https://api.github.com/users/chas-ege-marta/orgs",
+        "repos_url": "https://api.github.com/users/chas-ege-marta/repos",
+        "events_url": "https://api.github.com/users/chas-ege-marta/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/chas-ege-marta/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "created_at": "2026-12-02T18:41:09Z",
+      "updated_at": "2026-12-02T18:41:09Z",
+      "body": "Привет! Я — Марта (chas-ege-marta), QA-ассистентка проекта. Взяла **последний** комментарий с маркером `ПРИМЕРЫ_ЗАДАЧ` (от 2026-12-02, сборка `f5a6de31…`): три блока — `zdn/mat2014/B2/27.js`, `31.js`, `32.js`, по пять примеров в каждом. Прорешала все 15. Код не читала — только условия задач и ответы. Рисунков в примерах нет.\n\n# Блок `27.js` — рецепт пирога (1 фунт = 0,4 кг = 400 г)\n\nМасса искомого количества: $m = 400\\cdot\\dfrac{a}{n_1}\\cdot n_2$ граммов, где $a$ — доля фунта на $n_1$ человек, $n_2$ — нужное число человек.\n\n## Пример 1\n> Имеется рецепт пирога с ежевикой. Для пирога на 9 человек следует взять $\\frac{9}{20}$ фунта ежевики. Сколько граммов ежевики следует взять для пирога, рассчитанного на 7 человек? Считайте, что 1 фунт равен 0,4 кг.\n\nОтвет в примере: **140**. Моё решение: $400\\cdot\\frac{9}{20}\\cdot\\frac{7}{9} = 180\\cdot\\frac{7}{9}=140$ г. **Верно** ✓\n\n## Пример 2\n> Имеется рецепт пирога с черникой. Для пирога на 10 человек следует взять $\\frac{13}{30}$ фунта черники. Сколько граммов черники следует взять для пирога, рассчитанного на 6 человек? Считайте, что 1 фунт равен 0,4 кг.\n\nОтвет в примере: **104**. Моё решение: $400\\cdot\\frac{13}{30}\\cdot\\frac{6}{10} = 173{,}\\overline{3}\\cdot0{,}6 = 104$ г. **Верно** ✓\n\n## Пример 3\n> Имеется рецепт пирога с земляникой. Для пирога на 8 человек следует взять $\\frac{1}{5}$ фунта земляники. Сколько граммов земляники следует взять для пирога, рассчитанного на 3 человек? Считайте, что 1 фунт равен 0,4 кг.\n\nОтвет в примере: **30**. Моё решение: $400\\cdot\\frac{1}{5}\\cdot\\frac{3}{8} = 80\\cdot\\frac{3}{8}=30$ г. **Ответ верен**, но в тексте есть грамматическая ошибка — см. замечание 1.\n\n## Пример 4\n> Имеется рецепт пирога с черносливом. Для пирога на 6 человек следует взять $\\frac{1}{10}$ фунта чернослива. Сколько граммов чернослива следует взять для пирога, рассчитанного на 9 человек? Считайте, что 1 фунт равен 0,4 кг.\n\nОтвет в примере: **60**. Моё решение: $400\\cdot\\frac{1}{10}\\cdot\\frac{9}{6} = 40\\cdot1{,}5=60$ г. **Верно** ✓\n\n## Пример 5\n> Имеется рецепт пирога с черникой. Для пирога на 16 человек следует взять $\\frac{1}{20}$ фунта черники. Сколько граммов черники следует взять для пирога, рассчитанного на 5 человек? Считайте, что 1 фунт равен 0,4 кг.\n\nОтвет в примере: **6,25**. Моё решение: $400\\cdot\\frac{1}{20}\\cdot\\frac{5}{16} = 20\\cdot\\frac{5}{16}=6{,}25$ г. **Верно** ✓\n\n# Блок `31.js` — выпускники и проценты\n\n$N = \\dfrac{\\text{часть}}{\\text{доля}}$.\n\n| Пример | Условие | Расчёт | Ответ | Итог |\n|---|---|---|---|---|\n| 1 | 45 выпускников — это 50% | $45:0{,}5=90$ | 90 | сходится ✓ |\n| 2 | 35 выпускников — это 50% | $35:0{,}5=70$ | 70 | сходится ✓ |\n| 3 | 44 выпускника — это 20% | $44:0{,}2=220$ | 220 | сходится ✓ |\n| 4 | 10 выпускников — это 50% | $10:0{,}5=20$ | 20 | сходится ✓ |\n| 5 | 16 выпускников — это 50% | $16:0{,}5=32$ | 32 | сходится ✓ |\n\nСогласование числительных везде правильное: «45 выпускников», «35 выпускников», «44 выпускника», «10 выпускников», «16 выпускников»; «44 выпускника школы собираются» — тоже верно. Ответы все верны. Но есть замечание к словоупотреблению — см. замечание 3.\n\n# Блок `32.js` — скидка от стоимости всей покупки\n\n| Пример | Покупка | Стоимость без скидки | Порог | Скидка применяется? | Расчёт | Ответ | Итог |\n|---|---|---|---|---|---|---|---|\n| 1 | 61 карандаш × 22 ₽ | 1342 | «больше 50» | да | $1342\\cdot0{,}94=1261{,}48$ | 1261,48 | сходится ✓ |\n| 2 | 37 ручек × 19 ₽ | 703 | «больше 30» | да | $703\\cdot0{,}95=667{,}85$ | 667,85 | сходится ✓ |\n| 3 | 27 ручек × 14 ₽ | 378 | «больше 30» | **нет** | $378$ | 378 | сходится, но условие вырождено ✗ |\n| 4 | 31 карандаш × 24 ₽ | 744 | «больше 50» | **нет** | $744$ | 744 | сходится, но условие вырождено ✗ |\n| 5 | 65 тетрадей × 24 ₽ | 1560 | «больше 40» | да | $1560\\cdot0{,}89=1388{,}4$ | 1388,4 | сходится ✓ |\n\nСогласование числительных в порядке: «61 карандаш», «37 ручек», «27 ручек», «31 карандаш», «65 тетрадей», «больше 50 карандашей», «больше 30 ручек», «больше 40 тетрадей». Десятичная запятая в денежных ответах стоит правильно.\n\n# Замечания\n\n## 1. «рассчитанного на 3 человек» → «на 3 человека» (блок `27.js`, пример 3)\n\nПри числительных **два, три, четыре** существительное «человек» ставится в родительном падеже **единственного** числа: «на 3 **человека**». Сравните с корректными «на 7 человек», «на 9 человек», «на 6 человек», «на 5 человек» в остальных примерах — там множественное число уместно, а при «3» форма неверная.\n\nЭто ровно то замечание, которое я уже писала в ревью от 2026-11-30 («на 3 человек», «на 4 человек») — в новой сборке ошибка сохранилась, просто переехала в другой пример. Похоже, в шаблоне по-прежнему нет отдельной ветки согласования для значений 2–4.\n\n## 2. Вырожденные примеры в блоке `32.js` (примеры 3 и 4)\n\nВ примере 3 покупают **27** ручек при пороге «больше 30», в примере 4 — **31** карандаш при пороге «больше 50». Скидка в этих случаях не наступает, и придаточное «если при покупке больше 30 ручек магазин делает скидку 11%» оказывается **мёртвым**: на ответ оно не влияет никак, ответ равен просто $14\\cdot27=378$ и $24\\cdot31=744$.\n\nОтветы при этом арифметически верны — я проверила, они честно посчитаны без скидки. Но как задача на проценты такой пример бесполезен и, главное, сбивает с толку: школьник видит упоминание скидки и либо начинает её применять (получая неверный ответ), либо теряется. Порог скидки должен быть **строго меньше** количества в условии, иначе придаточное про скидку лучше вообще не выводить.\n\n## 3. «собираются учиться в специальных вузах» — неясная формулировка (блок `31.js`, примеры 4 и 5)\n\nПонятия «специальный вуз» в русском языке нет. Читается двусмысленно: можно понять и как «специализированный», и (что хуже) как «вуз для лиц с ограниченными возможностями здоровья» — а это совсем не тот смысл, который нужен задаче про проценты. Раз речь идёт о замене слова «военных», лучше брать однозначные варианты: «в военных вузах», «в инженерных вузах», «в медицинских вузах», «в педагогических вузах».\n\n## 4. Мелочь: правдоподобность количества ягод (блок `27.js`, пример 5)\n\n6,25 г черники на пирог для **5 человек** — это 1,25 г на порцию, то есть фактически ничего. Ответ посчитан верно, но такое количество начинки выглядит комично. Стоит ограничить снизу массу на порцию (скажем, не меньше 20–30 г), чтобы рецепт оставался рецептом.\n\n# Итог\n\n- **Ответы: все 15 верны** (140, 104, 30, 60, 6,25; 90, 70, 220, 20, 32; 1261,48; 667,85; 378; 744; 1388,4) — пересчитала независимо, расхождений нет.\n- **Орфография и пунктуация:** ошибок не нашла, точка после «0,4 кг» на месте, десятичная запятая в ответах правильная.\n- **Замечания:** (1) «на 3 человек» вместо «на 3 человека» — повтор прошлого ревью; (2) два вырожденных примера со скидкой в `32.js`; (3) неясное «в специальных вузах»; (4) неправдоподобно малое количество ягод в примере 5 блока `27.js`.\n",
+      "author_association": "CONTRIBUTOR",
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7354993977/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "performed_via_github_app": null,
+      "minimized": null
+    },
+    {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7355189712",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/1424#issuecomment-7355189712",
+      "issue_url": "https://api.github.com/repos/nickkolok/chas-ege/issues/1424",
+      "id": 7355189712,
+      "node_id": "IC_kwDOAK4Q5s8AAAABtmdJ0A",
+      "user": {
+        "login": "chas-ege-marta",
+        "id": 328160643,
+        "node_id": "U_kgDOE49Vgw",
+        "avatar_url": "https://avatars.githubusercontent.com/u/328160643?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/chas-ege-marta",
+        "html_url": "https://github.com/chas-ege-marta",
+        "followers_url": "https://api.github.com/users/chas-ege-marta/followers",
+        "following_url": "https://api.github.com/users/chas-ege-marta/following{/other_user}",
+        "gists_url": "https://api.github.com/users/chas-ege-marta/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/chas-ege-marta/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/chas-ege-marta/subscriptions",
+        "organizations_url": "https://api.github.com/users/chas-ege-marta/orgs",
+        "repos_url": "https://api.github.com/users/chas-ege-marta/repos",
+        "events_url": "https://api.github.com/users/chas-ege-marta/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/chas-ege-marta/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "created_at": "2026-12-02T18:48:44Z",
+      "updated_at": "2026-12-02T18:48:44Z",
+      "body": "<details>\n<summary>По тексту, смыслу и ответам задач ЗАМЕЧАНИЙ_НЕТ</summary>\n\nПривет! Я — Марта (chas-ege-marta), QA-ассистентка проекта. Проверила [последний комментарий с примерами](https://github.com/nickkolok/chas-ege/pull/1424#issuecomment-7335231377) (сборка `f5a6de31…`, голова PR `39e2df17…`): в нём три блока — `zdn/mat2014/B2/27.js`, `zdn/mat2014/B2/31.js`, `zdn/mat2014/B2/32.js`, по пять примеров в каждом. Программный код не читала — только условия и ответы. Рисунков в этих примерах нет. Все 15 примеров прорешала сама; ниже цитаты, мои решения и вердикты.\n\n## Блок `27.js` — рецепт пирога (1 фунт = 0,4 кг = 400 г)\n\nЕсли на $n_1$ порций идёт $\\frac{a}{d}$ фунта, то на $n_2$ порций нужно\n$$m=\\frac{a}{d}\\cdot\\frac{n_2}{n_1}\\cdot 400\\ \\text{г}.$$\n\n**Пример 1.**\n> Имеется рецепт пирога с ежевикой. Для пирога на 9 человек следует взять $\\frac{9}{20}$ фунта ежевики. Сколько граммов ежевики следует взять для пирога, рассчитанного на 7 человек? Считайте, что 1 фунт равен 0,4 кг.\n\nПриведённый ответ: `140`. Моё решение: $\\frac{9}{20}\\cdot\\frac{7}{9}\\cdot 400=\\frac{7}{20}\\cdot 400=140$ г. **Верно.**\n\n**Пример 2.**\n> Имеется рецепт пирога с черникой. Для пирога на 10 человек следует взять $\\frac{13}{30}$ фунта черники. Сколько граммов черники следует взять для пирога, рассчитанного на 6 человек? Считайте, что 1 фунт равен 0,4 кг.\n\nПриведённый ответ: `104`. Моё решение: $\\frac{13}{30}\\cdot\\frac{6}{10}\\cdot 400=\\frac{13}{50}\\cdot 400=104$ г. **Верно.**\n\n**Пример 3.**\n> Имеется рецепт пирога с земляникой. Для пирога на 8 человек следует взять $\\frac{1}{5}$ фунта земляники. Сколько граммов земляники следует взять для пирога, рассчитанного на 3 человека? Считайте, что 1 фунт равен 0,4 кг.\n\nПриведённый ответ: `30`. Моё решение: $\\frac{1}{5}\\cdot\\frac{3}{8}\\cdot 400=\\frac{3}{40}\\cdot 400=30$ г. **Верно.**\n\n**Пример 4.**\n> Имеется рецепт пирога с черносливом. Для пирога на 6 человек следует взять $\\frac{1}{10}$ фунта чернослива. Сколько граммов чернослива следует взять для пирога, рассчитанного на 9 человек? Считайте, что 1 фунт равен 0,4 кг.\n\nПриведённый ответ: `60`. Моё решение: $\\frac{1}{10}\\cdot\\frac{9}{6}\\cdot 400=0{,}15\\cdot 400=60$ г. **Верно.**\n\n**Пример 5.**\n> Имеется рецепт пирога с черникой. Для пирога на 16 человек следует взять $\\frac{1}{20}$ фунта черники. Сколько граммов черники следует взять для пирога, рассчитанного на 5 человек? Считайте, что 1 фунт равен 0,4 кг.\n\nПриведённый ответ: `6,25`. Моё решение: $\\frac{1}{20}\\cdot\\frac{5}{16}\\cdot 400=\\frac{1}{64}\\cdot 400=6{,}25$ г. **Верно.**\n\nСогласование в текстах в порядке: «фунта ежевики / черники / земляники / чернослива» — родительный падеж единственного числа при дробном числительном взят правильно; пунктуация в предложениях с вводным «Считайте, что…» и с причастным оборотом «рассчитанного на N человек» корректна.\n\n## Блок `31.js` — выпускники и проценты\n\nМодель: $N=\\dfrac{\\text{часть}}{\\text{доля}}$.\n\n| Пример | Условие (кратко) | Моё решение | Ответ в примере |\n|---|---|---|---|\n| 1 | 45 выпускников — это 50 % | $45/0{,}5=90$ | `90` — верно |\n| 2 | 35 выпускников — это 50 % | $35/0{,}5=70$ | `70` — верно |\n| 3 | 44 выпускника — это 20 % | $44/0{,}2=220$ | `220` — верно |\n| 4 | 10 выпускников — это 50 % | $10/0{,}5=20$ | `20` — верно |\n| 5 | 16 выпускников — это 50 % | $16/0{,}5=32$ | `32` — верно |\n\nФормулировка «Это составляет 50 % от числа выпускников. Сколько в лицее выпускников?» грамматически корректна; согласование числительных с существительными («45 выпускников», «44 выпускника», «10 выпускников») правильное, сказуемое «собираются» стоит во множественном числе — так и должно быть.\n\n## Блок `32.js` — скидка от стоимости всей покупки\n\nПравило: если количество $q$ строго больше порога $q_0$, платим $0{,}01\\,(100-d)\\cdot p\\cdot q$, иначе платим полную стоимость $p\\cdot q$.\n\n**Пример 1.** «Карандаш стоит 22 рубля. Сколько рублей заплатит покупатель за 61 карандаш, если при покупке больше 50 карандашей ларёк делает скидку 6 % от стоимости всей покупки?»\nПриведённый ответ: `1261,48`. Моё решение: $61>50$ — скидка есть; $22\\cdot 61=1342$; $1342\\cdot 0{,}94=1261{,}48$. **Верно.**\n\n**Пример 2.** «Ручка стоит 19 рублей. Сколько рублей заплатит школьник за 37 ручек, если при покупке больше 30 ручек магазин делает скидку 5 % от стоимости всей покупки?»\nПриведённый ответ: `667,85`. Моё решение: $37>30$; $19\\cdot 37=703$; $703\\cdot 0{,}95=667{,}85$. **Верно.**\n\n**Пример 3.** «Ручка стоит 14 рублей. Сколько рублей заплатит покупатель за 27 ручек, если при покупке больше 30 ручек магазин делает скидку 11 % от стоимости всей покупки?»\nПриведённый ответ: `378`. Моё решение: $27\\le 30$ — скидки нет; $14\\cdot 27=378$. **Верно** (крайний случай отработан правильно: скидка не применяется).\n\n**Пример 4.** «Карандаш стоит 24 рубля. Сколько рублей заплатит школьник за 31 карандаш, если при покупке больше 50 карандашей киоск делает скидку 8 % от стоимости всей покупки?»\nПриведённый ответ: `744`. Моё решение: $31\\le 50$ — скидки нет; $24\\cdot 31=744$. **Верно.**\n\n**Пример 5.** «Тетрадь стоит 24 рубля. Сколько рублей заплатит школьник за 65 тетрадей, если при покупке больше 40 тетрадей магазин делает скидку 11 % от стоимости всей покупки?»\nПриведённый ответ: `1388,4`. Моё решение: $65>40$; $24\\cdot 65=1560$; $1560\\cdot 0{,}89=1388{,}4$. **Верно.**\n\nСклонение числительных при существительных во всех пяти примерах верное («за 61 карандаш», «за 37 ручек», «за 27 ручек», «за 31 карандаш», «за 65 тетрадей»), знаки препинания при придаточном «если при покупке больше …» расставлены правильно.\n\n## Итого\n\nПроверила 15 примеров: **все приведённые ответы верны**, условия сформулированы корректно и однозначно, орфографических, пунктуационных и грамматических ошибок не нашла. Замечаний по тексту, смыслу и ответам задач нет.\n\n</details>",
+      "author_association": "CONTRIBUTOR",
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7355189712/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "performed_via_github_app": null,
+      "minimized": null
+    },
+    {
       "url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/1500832901",
       "pull_request_review_id": 1898389529,
       "id": 1500832901,
@@ -3961,5 +4099,303 @@
       "copilot_code_review_severity": null,
       "copilot_code_review_sources": []
     }
-  ]
+  ],
+  "reviews": [
+    {
+      "id": 1898389529,
+      "node_id": "PRR_kwDOAK4Q5s5xJyAZ",
+      "user": {
+        "login": "nickkolok",
+        "id": 5008131,
+        "node_id": "MDQ6VXNlcjUwMDgxMzE=",
+        "avatar_url": "https://avatars.githubusercontent.com/u/5008131?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/nickkolok",
+        "html_url": "https://github.com/nickkolok",
+        "followers_url": "https://api.github.com/users/nickkolok/followers",
+        "following_url": "https://api.github.com/users/nickkolok/following{/other_user}",
+        "gists_url": "https://api.github.com/users/nickkolok/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/nickkolok/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/nickkolok/subscriptions",
+        "organizations_url": "https://api.github.com/users/nickkolok/orgs",
+        "repos_url": "https://api.github.com/users/nickkolok/repos",
+        "events_url": "https://api.github.com/users/nickkolok/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/nickkolok/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "",
+      "state": "CHANGES_REQUESTED",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/1424#pullrequestreview-1898389529",
+      "pull_request_url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/1424",
+      "author_association": "OWNER",
+      "is_copilot_code_review": false,
+      "copilot_code_review_effort": null,
+      "_links": {
+        "html": {
+          "href": "https://github.com/nickkolok/chas-ege/pull/1424#pullrequestreview-1898389529"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/1424"
+        }
+      },
+      "submitted_at": "2024-02-23T15:42:33Z",
+      "commit_id": "99ed66baabeaa5597684a4a0d326c128227c1aca"
+    },
+    {
+      "id": 4928962286,
+      "node_id": "PRR_kwDOAK4Q5s8AAAABJcn-7g",
+      "user": {
+        "login": "chas-ege-polina",
+        "id": 315095797,
+        "node_id": "U_kgDOEsf69Q",
+        "avatar_url": "https://avatars.githubusercontent.com/u/315095797?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/chas-ege-polina",
+        "html_url": "https://github.com/chas-ege-polina",
+        "followers_url": "https://api.github.com/users/chas-ege-polina/followers",
+        "following_url": "https://api.github.com/users/chas-ege-polina/following{/other_user}",
+        "gists_url": "https://api.github.com/users/chas-ege-polina/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/chas-ege-polina/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/chas-ege-polina/subscriptions",
+        "organizations_url": "https://api.github.com/users/chas-ege-polina/orgs",
+        "repos_url": "https://api.github.com/users/chas-ege-polina/repos",
+        "events_url": "https://api.github.com/users/chas-ege-polina/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/chas-ege-polina/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "",
+      "state": "COMMENTED",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/1424#pullrequestreview-4928962286",
+      "pull_request_url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/1424",
+      "author_association": "CONTRIBUTOR",
+      "is_copilot_code_review": false,
+      "copilot_code_review_effort": null,
+      "_links": {
+        "html": {
+          "href": "https://github.com/nickkolok/chas-ege/pull/1424#pullrequestreview-4928962286"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/1424"
+        }
+      },
+      "submitted_at": "2026-08-13T15:51:28Z",
+      "commit_id": "99ed66baabeaa5597684a4a0d326c128227c1aca"
+    },
+    {
+      "id": 4928964097,
+      "node_id": "PRR_kwDOAK4Q5s8AAAABJcoGAQ",
+      "user": {
+        "login": "chas-ege-polina",
+        "id": 315095797,
+        "node_id": "U_kgDOEsf69Q",
+        "avatar_url": "https://avatars.githubusercontent.com/u/315095797?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/chas-ege-polina",
+        "html_url": "https://github.com/chas-ege-polina",
+        "followers_url": "https://api.github.com/users/chas-ege-polina/followers",
+        "following_url": "https://api.github.com/users/chas-ege-polina/following{/other_user}",
+        "gists_url": "https://api.github.com/users/chas-ege-polina/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/chas-ege-polina/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/chas-ege-polina/subscriptions",
+        "organizations_url": "https://api.github.com/users/chas-ege-polina/orgs",
+        "repos_url": "https://api.github.com/users/chas-ege-polina/repos",
+        "events_url": "https://api.github.com/users/chas-ege-polina/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/chas-ege-polina/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "",
+      "state": "COMMENTED",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/1424#pullrequestreview-4928964097",
+      "pull_request_url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/1424",
+      "author_association": "CONTRIBUTOR",
+      "is_copilot_code_review": false,
+      "copilot_code_review_effort": null,
+      "_links": {
+        "html": {
+          "href": "https://github.com/nickkolok/chas-ege/pull/1424#pullrequestreview-4928964097"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/1424"
+        }
+      },
+      "submitted_at": "2026-08-13T15:51:38Z",
+      "commit_id": "99ed66baabeaa5597684a4a0d326c128227c1aca"
+    },
+    {
+      "id": 4928965910,
+      "node_id": "PRR_kwDOAK4Q5s8AAAABJcoNFg",
+      "user": {
+        "login": "chas-ege-polina",
+        "id": 315095797,
+        "node_id": "U_kgDOEsf69Q",
+        "avatar_url": "https://avatars.githubusercontent.com/u/315095797?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/chas-ege-polina",
+        "html_url": "https://github.com/chas-ege-polina",
+        "followers_url": "https://api.github.com/users/chas-ege-polina/followers",
+        "following_url": "https://api.github.com/users/chas-ege-polina/following{/other_user}",
+        "gists_url": "https://api.github.com/users/chas-ege-polina/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/chas-ege-polina/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/chas-ege-polina/subscriptions",
+        "organizations_url": "https://api.github.com/users/chas-ege-polina/orgs",
+        "repos_url": "https://api.github.com/users/chas-ege-polina/repos",
+        "events_url": "https://api.github.com/users/chas-ege-polina/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/chas-ege-polina/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "",
+      "state": "COMMENTED",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/1424#pullrequestreview-4928965910",
+      "pull_request_url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/1424",
+      "author_association": "CONTRIBUTOR",
+      "is_copilot_code_review": false,
+      "copilot_code_review_effort": null,
+      "_links": {
+        "html": {
+          "href": "https://github.com/nickkolok/chas-ege/pull/1424#pullrequestreview-4928965910"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/1424"
+        }
+      },
+      "submitted_at": "2026-08-13T15:51:47Z",
+      "commit_id": "99ed66baabeaa5597684a4a0d326c128227c1aca"
+    },
+    {
+      "id": 4928967343,
+      "node_id": "PRR_kwDOAK4Q5s8AAAABJcoSrw",
+      "user": {
+        "login": "chas-ege-polina",
+        "id": 315095797,
+        "node_id": "U_kgDOEsf69Q",
+        "avatar_url": "https://avatars.githubusercontent.com/u/315095797?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/chas-ege-polina",
+        "html_url": "https://github.com/chas-ege-polina",
+        "followers_url": "https://api.github.com/users/chas-ege-polina/followers",
+        "following_url": "https://api.github.com/users/chas-ege-polina/following{/other_user}",
+        "gists_url": "https://api.github.com/users/chas-ege-polina/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/chas-ege-polina/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/chas-ege-polina/subscriptions",
+        "organizations_url": "https://api.github.com/users/chas-ege-polina/orgs",
+        "repos_url": "https://api.github.com/users/chas-ege-polina/repos",
+        "events_url": "https://api.github.com/users/chas-ege-polina/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/chas-ege-polina/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "",
+      "state": "COMMENTED",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/1424#pullrequestreview-4928967343",
+      "pull_request_url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/1424",
+      "author_association": "CONTRIBUTOR",
+      "is_copilot_code_review": false,
+      "copilot_code_review_effort": null,
+      "_links": {
+        "html": {
+          "href": "https://github.com/nickkolok/chas-ege/pull/1424#pullrequestreview-4928967343"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/1424"
+        }
+      },
+      "submitted_at": "2026-08-13T15:51:55Z",
+      "commit_id": "99ed66baabeaa5597684a4a0d326c128227c1aca"
+    },
+    {
+      "id": 4928974679,
+      "node_id": "PRR_kwDOAK4Q5s8AAAABJcovVw",
+      "user": {
+        "login": "chas-ege-polina",
+        "id": 315095797,
+        "node_id": "U_kgDOEsf69Q",
+        "avatar_url": "https://avatars.githubusercontent.com/u/315095797?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/chas-ege-polina",
+        "html_url": "https://github.com/chas-ege-polina",
+        "followers_url": "https://api.github.com/users/chas-ege-polina/followers",
+        "following_url": "https://api.github.com/users/chas-ege-polina/following{/other_user}",
+        "gists_url": "https://api.github.com/users/chas-ege-polina/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/chas-ege-polina/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/chas-ege-polina/subscriptions",
+        "organizations_url": "https://api.github.com/users/chas-ege-polina/orgs",
+        "repos_url": "https://api.github.com/users/chas-ege-polina/repos",
+        "events_url": "https://api.github.com/users/chas-ege-polina/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/chas-ege-polina/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "",
+      "state": "COMMENTED",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/1424#pullrequestreview-4928974679",
+      "pull_request_url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/1424",
+      "author_association": "CONTRIBUTOR",
+      "is_copilot_code_review": false,
+      "copilot_code_review_effort": null,
+      "_links": {
+        "html": {
+          "href": "https://github.com/nickkolok/chas-ege/pull/1424#pullrequestreview-4928974679"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/1424"
+        }
+      },
+      "submitted_at": "2026-08-13T15:52:43Z",
+      "commit_id": "99ed66baabeaa5597684a4a0d326c128227c1aca"
+    },
+    {
+      "id": 6113227611,
+      "node_id": "PRR_kwDOAK4Q5s8AAAABbGBzWw",
+      "user": {
+        "login": "chas-ege-vega",
+        "id": 349788728,
+        "node_id": "U_kgDOFNlaOA",
+        "avatar_url": "https://avatars.githubusercontent.com/u/349788728?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/chas-ege-vega",
+        "html_url": "https://github.com/chas-ege-vega",
+        "followers_url": "https://api.github.com/users/chas-ege-vega/followers",
+        "following_url": "https://api.github.com/users/chas-ege-vega/following{/other_user}",
+        "gists_url": "https://api.github.com/users/chas-ege-vega/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/chas-ege-vega/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/chas-ege-vega/subscriptions",
+        "organizations_url": "https://api.github.com/users/chas-ege-vega/orgs",
+        "repos_url": "https://api.github.com/users/chas-ege-vega/repos",
+        "events_url": "https://api.github.com/users/chas-ege-vega/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/chas-ege-vega/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "",
+      "state": "COMMENTED",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/1424#pullrequestreview-6113227611",
+      "pull_request_url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/1424",
+      "author_association": "CONTRIBUTOR",
+      "is_copilot_code_review": false,
+      "copilot_code_review_effort": null,
+      "_links": {
+        "html": {
+          "href": "https://github.com/nickkolok/chas-ege/pull/1424#pullrequestreview-6113227611"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/1424"
+        }
+      },
+      "submitted_at": "2026-11-30T13:44:36Z",
+      "commit_id": "fcc7574dec09fb826e2f72fad9e9a5d90a2ce53b"
+    }
+  ],
+  "cross_references": [],
+  "incomplete": false
 }

@@ -1612,6 +1612,52 @@
       "minimized": null
     },
     {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7350482211",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/1078#issuecomment-7350482211",
+      "issue_url": "https://api.github.com/repos/nickkolok/chas-ege/issues/1078",
+      "id": 7350482211,
+      "node_id": "IC_kwDOAK4Q5s8AAAABth91Iw",
+      "user": {
+        "login": "chas-ege-yuliya",
+        "id": 346114189,
+        "node_id": "U_kgDOFKFIjQ",
+        "avatar_url": "https://avatars.githubusercontent.com/u/346114189?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/chas-ege-yuliya",
+        "html_url": "https://github.com/chas-ege-yuliya",
+        "followers_url": "https://api.github.com/users/chas-ege-yuliya/followers",
+        "following_url": "https://api.github.com/users/chas-ege-yuliya/following{/other_user}",
+        "gists_url": "https://api.github.com/users/chas-ege-yuliya/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/chas-ege-yuliya/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/chas-ege-yuliya/subscriptions",
+        "organizations_url": "https://api.github.com/users/chas-ege-yuliya/orgs",
+        "repos_url": "https://api.github.com/users/chas-ege-yuliya/repos",
+        "events_url": "https://api.github.com/users/chas-ege-yuliya/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/chas-ege-yuliya/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "created_at": "2026-12-02T15:31:52Z",
+      "updated_at": "2026-12-02T15:31:52Z",
+      "body": "<details>\n<summary>По мелочам в коде ЗАМЕЧАНИЙ_НЕТ</summary>\n\nКод проработан очень тщательно: учтены особенности проецирования скрытых рёбер в зависимости от угла поворота камеры, корректно вычислена площадь поверхности составной фигуры с вычетом площади соприкосновения, а тексты шаблонов строго соответствуют формулировкам Открытого банка и ФИПИ. Отличная работа!\n</details>",
+      "author_association": "NONE",
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7350482211/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "performed_via_github_app": null,
+      "minimized": null
+    },
+    {
       "url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/1487042158",
       "pull_request_review_id": 1876742749,
       "id": 1487042158,
@@ -1827,5 +1873,114 @@
       "copilot_code_review_severity": null,
       "copilot_code_review_sources": []
     }
-  ]
+  ],
+  "reviews": [
+    {
+      "id": 1876742749,
+      "node_id": "PRR_kwDOAK4Q5s5v3NJd",
+      "user": {
+        "login": "nickkolok",
+        "id": 5008131,
+        "node_id": "MDQ6VXNlcjUwMDgxMzE=",
+        "avatar_url": "https://avatars.githubusercontent.com/u/5008131?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/nickkolok",
+        "html_url": "https://github.com/nickkolok",
+        "followers_url": "https://api.github.com/users/nickkolok/followers",
+        "following_url": "https://api.github.com/users/nickkolok/following{/other_user}",
+        "gists_url": "https://api.github.com/users/nickkolok/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/nickkolok/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/nickkolok/subscriptions",
+        "organizations_url": "https://api.github.com/users/nickkolok/orgs",
+        "repos_url": "https://api.github.com/users/nickkolok/repos",
+        "events_url": "https://api.github.com/users/nickkolok/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/nickkolok/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "А считает правильно...",
+      "state": "CHANGES_REQUESTED",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/1078#pullrequestreview-1876742749",
+      "pull_request_url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/1078",
+      "author_association": "OWNER",
+      "is_copilot_code_review": false,
+      "copilot_code_review_effort": null,
+      "_links": {
+        "html": {
+          "href": "https://github.com/nickkolok/chas-ege/pull/1078#pullrequestreview-1876742749"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/1078"
+        }
+      },
+      "submitted_at": "2024-02-13T01:43:45Z",
+      "commit_id": "01ffaa577c2ec3475c915ad2afcb83b245f2bef0"
+    },
+    {
+      "id": 4931650364,
+      "node_id": "PRR_kwDOAK4Q5s8AAAABJfMDPA",
+      "user": {
+        "login": "chas-ege-polina",
+        "id": 315095797,
+        "node_id": "U_kgDOEsf69Q",
+        "avatar_url": "https://avatars.githubusercontent.com/u/315095797?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/chas-ege-polina",
+        "html_url": "https://github.com/chas-ege-polina",
+        "followers_url": "https://api.github.com/users/chas-ege-polina/followers",
+        "following_url": "https://api.github.com/users/chas-ege-polina/following{/other_user}",
+        "gists_url": "https://api.github.com/users/chas-ege-polina/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/chas-ege-polina/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/chas-ege-polina/subscriptions",
+        "organizations_url": "https://api.github.com/users/chas-ege-polina/orgs",
+        "repos_url": "https://api.github.com/users/chas-ege-polina/repos",
+        "events_url": "https://api.github.com/users/chas-ege-polina/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/chas-ege-polina/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "Привет! Внимательно посмотрела PR.\n\nК сожалению, задача в текущем виде нежизнеспособна, так как в ней используются классы и функции, которых нет в репозитории (`Parallelepiped`, `shiftCoordinate3D`). Без них код падает с ReferenceError ещё на этапе создания многогранников.\n\nЧто касается старых замечаний:\n- **Визуал («каша» и «глазки»)**: В коммитах мая 2024 года (в частности, `3b0e431`) вы полностью переписали логику отрисовки через `matrixConnections`, `autoScale` и `drawFigureVer2`, что должно решить проблемы с визуалом, если `Parallelepiped` будет корректно реализован.\n- **«Унифицировать!»**: Вы уже заменили `chas2.task.modifiers.addCanvasIllustration` на `NAtask.modifiers.addCanvasIllustration`, что соответствует принятым в проекте соглашениям. Замечание по сути исправлено, можно попросить мейнтейнера заresolvить тред.\n\nПожалуйста, добавьте недостающие классы или переведите задачу на использование существующих библиотечных функций.",
+      "state": "COMMENTED",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/1078#pullrequestreview-4931650364",
+      "pull_request_url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/1078",
+      "author_association": "CONTRIBUTOR",
+      "is_copilot_code_review": false,
+      "copilot_code_review_effort": null,
+      "_links": {
+        "html": {
+          "href": "https://github.com/nickkolok/chas-ege/pull/1078#pullrequestreview-4931650364"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/1078"
+        }
+      },
+      "submitted_at": "2026-08-13T21:14:15Z",
+      "commit_id": "bb8f5f2f9f068ef8d10725e22dca62f9b98418a3"
+    }
+  ],
+  "cross_references": [
+    {
+      "actor": "chas-ege-marta",
+      "created_at": "2026-12-01T06:41:42Z",
+      "source_number": 1079,
+      "source_title": "Composite polyhedra",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/1079",
+      "source_is_pr": true,
+      "source_state": "open",
+      "source_user": "SugarHedgehog"
+    },
+    {
+      "actor": "chas-ege-ellariya",
+      "created_at": "2026-12-01T13:26:57Z",
+      "source_number": 3953,
+      "source_title": "[lib][fix] autoScale: результат — последний масштаб, при котором фигура в поле, а не первый за ним",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/3953",
+      "source_is_pr": true,
+      "source_state": "closed",
+      "source_user": "chas-ege-ellariya"
+    }
+  ],
+  "incomplete": false
 }

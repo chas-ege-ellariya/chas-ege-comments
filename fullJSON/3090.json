@@ -645,5 +645,49 @@
       "performed_via_github_app": null,
       "minimized": null
     }
-  ]
+  ],
+  "reviews": [],
+  "cross_references": [
+    {
+      "actor": "kira-dry-everywhere",
+      "created_at": "2026-11-21T03:40:06Z",
+      "source_number": 3729,
+      "source_title": "[lib] getSelectedPreferenceFromList: алиасы старых имён preference",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/3729",
+      "source_is_pr": true,
+      "source_state": "open",
+      "source_user": "kira-dry-everywhere"
+    },
+    {
+      "actor": "kira-dry-everywhere",
+      "created_at": "2026-11-21T03:41:42Z",
+      "source_number": 3552,
+      "source_title": "Update task 507035 in category 4",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/3552",
+      "source_is_pr": true,
+      "source_state": "open",
+      "source_user": "SugarHedgehog"
+    },
+    {
+      "actor": "kira-dry-everywhere",
+      "created_at": "2026-11-21T21:03:25Z",
+      "source_number": 3570,
+      "source_title": "Add task 320183 to category 5",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/3570",
+      "source_is_pr": true,
+      "source_state": "open",
+      "source_user": "SugarHedgehog"
+    },
+    {
+      "actor": "kira-dry-everywhere",
+      "created_at": "2026-12-01T17:52:00Z",
+      "source_number": 2354,
+      "source_title": "[zdn] [new] - 10952",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/2354",
+      "source_is_pr": true,
+      "source_state": "open",
+      "source_user": "SugarHedgehog"
+    }
+  ],
+  "incomplete": false
 }

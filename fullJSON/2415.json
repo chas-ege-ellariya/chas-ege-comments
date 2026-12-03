@@ -1518,6 +1518,66 @@
       },
       "performed_via_github_app": null,
       "minimized": null
+    },
+    {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7348037338",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/2415#issuecomment-7348037338",
+      "issue_url": "https://api.github.com/repos/nickkolok/chas-ege/issues/2415",
+      "id": 7348037338,
+      "node_id": "IC_kwDOAK4Q5s8AAAABtfom2g",
+      "user": {
+        "login": "chas-ege-yuliya",
+        "id": 346114189,
+        "node_id": "U_kgDOFKFIjQ",
+        "avatar_url": "https://avatars.githubusercontent.com/u/346114189?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/chas-ege-yuliya",
+        "html_url": "https://github.com/chas-ege-yuliya",
+        "followers_url": "https://api.github.com/users/chas-ege-yuliya/followers",
+        "following_url": "https://api.github.com/users/chas-ege-yuliya/following{/other_user}",
+        "gists_url": "https://api.github.com/users/chas-ege-yuliya/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/chas-ege-yuliya/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/chas-ege-yuliya/subscriptions",
+        "organizations_url": "https://api.github.com/users/chas-ege-yuliya/orgs",
+        "repos_url": "https://api.github.com/users/chas-ege-yuliya/repos",
+        "events_url": "https://api.github.com/users/chas-ege-yuliya/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/chas-ege-yuliya/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "created_at": "2026-12-02T14:07:50Z",
+      "updated_at": "2026-12-02T14:07:50Z",
+      "body": "Привет! Посмотрела свежую версию файла `zdn/matoge2024/16/356329.js` (коммит `0119730`), нашла пару досадных мелочей:\n\n1. **Имя переменной `paint1`** — суффикс `1` подразумевает наличие `paint2`, но его нет. Логичнее назвать просто `paint` для однородности с остальными шаблонами в проекте.\n\n2. **Имя переменной `intersectPoint`** — после рефакторинга (`let intersectPoint = circle.pc;`) эта переменная больше не вычисляется как пересечение биссектрис, а просто хранит центр окружности. Имя теперь вводит в заблуждение: логичнее `circleCenter` или `incenter`.\n\n3. **Пустые строки внутри функции `paint1`** — функция начинается с пустой строки и содержит пустую строку между `ctx.translateToCenter()` и `ctx.scale(1, -1)`. Это ломает однородность вертикальных отступов — в остальном коде функции не разделяют операторы пустыми строками.\n\nВ остальном всё хорошо! 👍",
+      "author_association": "NONE",
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7348037338/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "performed_via_github_app": null,
+      "minimized": null
     }
-  ]
+  ],
+  "reviews": [],
+  "cross_references": [
+    {
+      "actor": "kira-dry-everywhere",
+      "created_at": "2026-11-24T22:36:16Z",
+      "source_number": 2412,
+      "source_title": "fix #2407",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/2412",
+      "source_is_pr": true,
+      "source_state": "open",
+      "source_user": "SugarHedgehog"
+    }
+  ],
+  "incomplete": false
 }

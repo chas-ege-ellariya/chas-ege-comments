@@ -139,5 +139,19 @@
       "performed_via_github_app": null,
       "minimized": null
     }
-  ]
+  ],
+  "reviews": [],
+  "cross_references": [
+    {
+      "actor": "kira-dry-everywhere",
+      "created_at": "2026-12-02T10:04:22Z",
+      "source_number": 3978,
+      "source_title": "[lib] productIncrease: прирост произведения при увеличении обоих множителей на k (из ревью #3921)",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/3978",
+      "source_is_pr": true,
+      "source_state": "open",
+      "source_user": "kira-dry-everywhere"
+    }
+  ],
+  "incomplete": false
 }

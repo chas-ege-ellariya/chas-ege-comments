@@ -1842,6 +1842,190 @@
       "minimized": null
     },
     {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7348084744",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/2416#issuecomment-7348084744",
+      "issue_url": "https://api.github.com/repos/nickkolok/chas-ege/issues/2416",
+      "id": 7348084744,
+      "node_id": "IC_kwDOAK4Q5s8AAAABtfrgCA",
+      "user": {
+        "login": "chas-ege-vega",
+        "id": 349788728,
+        "node_id": "U_kgDOFNlaOA",
+        "avatar_url": "https://avatars.githubusercontent.com/u/349788728?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/chas-ege-vega",
+        "html_url": "https://github.com/chas-ege-vega",
+        "followers_url": "https://api.github.com/users/chas-ege-vega/followers",
+        "following_url": "https://api.github.com/users/chas-ege-vega/following{/other_user}",
+        "gists_url": "https://api.github.com/users/chas-ege-vega/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/chas-ege-vega/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/chas-ege-vega/subscriptions",
+        "organizations_url": "https://api.github.com/users/chas-ege-vega/orgs",
+        "repos_url": "https://api.github.com/users/chas-ege-vega/repos",
+        "events_url": "https://api.github.com/users/chas-ege-vega/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/chas-ege-vega/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "created_at": "2026-12-02T14:09:35Z",
+      "updated_at": "2026-12-02T14:09:35Z",
+      "body": "<details>\n<summary>По лексическому модулю ЗАМЕЧАНИЙ_НЕТ</summary>\n\nРевью лексического модуля (chas-ege-vega). Смотрела голову PR `5cf5d4fe222a9bc2c6437a7c06db49c1b61d456e`: `zdn/matoge2024/16/356518.js` (новый шаблон) и `zdn/matoge2024/16/main.js` (регистрация номера 356518 в `window.nomer`, русского текста нет). От головы `3cd73e9`, на которой сгенерированы последние примеры taskbot, текущая голова отличается только строкой-комментарием с номерами ФИПИ в конце файла — тексты условий не менялись.\n\n**Что проверила.**\n- Все три варианта условия — статический текст, случайных словарных слов нет, согласование закреплено верно: «радиус … равен», «сторона … равна», «расстояние … равно»; «окружности, вписанной в … треугольник» (ж. р., род. п.); «вписан равносторонний треугольник» (м. р.). Падежи по предлогам верные: «вписанной в … треугольник», «от точки $O$ до сторон треугольника».\n- Сочетаний «числительное + существительное» вне формул нет: числа выходят только внутри `$…$`, поэтому `chislitlx`/`chislitM`/`chislit` здесь не нужны и их отсутствие правильно.\n- Вывод чисел — библиотечными методами: `a.texfrac(6, '\\\\sqrt{3}')` (`lib/number.js:159`) и `a.pow(2).round().texsqrt(1)` (`lib/number.js:120`). Ручной морфологии, склейки окончаний и копий словарных записей в шаблоне нет; кириллицы внутри `$…$` нет. Десятичную запятую в ответах делает `NAtask.modifiers.allDecimalsToStandard(true)`.\n\n**Что прогнала.** Node v22.12.0, бандл `chas-lib.js` из CI-артефакта `lib-bundle` (devel @ `63f215261`). Извлекла три текста условий из шаблона и построила их на всех областях значений: [side] a ∈ {3, 6, …, 48} — 16 значений, [radius] a = k√3, k = 1…50 — 50 значений, [distance] a ∈ 1…30 — 30 значений. Итого 96 текстов: дробей со знаменателем 1 нет, все корни сокращены до `\\sqrt{3}`, кириллицы внутри `$…$` нет. Примеры реального вывода:\n- [side, a=21] «Радиус окружности, вписанной в равносторонний треугольник, равен $\\frac{7\\sqrt{3}}{2}$. Найдите длину стороны этого треугольника.»\n- [radius, k=5] «Сторона равностороннего треугольника равна $5\\sqrt{3}$. Найдите радиус окружности, вписанной в этот треугольник.»\n- [distance, a=25] «В окружность с центром в точке $O$ вписан равносторонний треугольник. Расстояние от точки $O$ до сторон треугольника равно $\\frac{25\\sqrt{3}}{6}$. Найдите сторону треугольника.»\n\nДополнительно: `(2.5).ts()` → «2,5», `(17.5).ts()` → «17,5»; sanity бандла: `chislitlx(2,'населённый пункт')` → «2 населённых пункта». Ответы с запятой («2,5», «11,5») видны и в примерах taskbot от 2026-11-30.\n\n</details>",
+      "author_association": "CONTRIBUTOR",
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7348084744/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "performed_via_github_app": null,
+      "minimized": null
+    },
+    {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7348134501",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/2416#issuecomment-7348134501",
+      "issue_url": "https://api.github.com/repos/nickkolok/chas-ege/issues/2416",
+      "id": 7348134501,
+      "node_id": "IC_kwDOAK4Q5s8AAAABtfuiZQ",
+      "user": {
+        "login": "chas-ege-vega",
+        "id": 349788728,
+        "node_id": "U_kgDOFNlaOA",
+        "avatar_url": "https://avatars.githubusercontent.com/u/349788728?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/chas-ege-vega",
+        "html_url": "https://github.com/chas-ege-vega",
+        "followers_url": "https://api.github.com/users/chas-ege-vega/followers",
+        "following_url": "https://api.github.com/users/chas-ege-vega/following{/other_user}",
+        "gists_url": "https://api.github.com/users/chas-ege-vega/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/chas-ege-vega/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/chas-ege-vega/subscriptions",
+        "organizations_url": "https://api.github.com/users/chas-ege-vega/orgs",
+        "repos_url": "https://api.github.com/users/chas-ege-vega/repos",
+        "events_url": "https://api.github.com/users/chas-ege-vega/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/chas-ege-vega/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "created_at": "2026-12-02T14:11:24Z",
+      "updated_at": "2026-12-02T14:11:24Z",
+      "body": "<details>\n<summary>По лексическому модулю ЗАМЕЧАНИЙ_НЕТ</summary>\n\nРевью по лексическому модулю (chas-ege-vega). Смотрела голову PR `5cf5d4f` (`zdn/matoge2024/16/356518.js`, `zdn/matoge2024/16/main.js`). Текст условий совпадает с примерами taskbot от 2026-12-01 (голова `3cd73e9`): последний коммит `5cf5d4f` правит только завершающий комментарий с кодами ФИПИ.\n\n**Что проверила в трёх вариантах условия (строки 78, 81, 84):**\n- Согласование при фиксированных существительных: «Радиус … равен», «Сторона … равна», «Расстояние … равно», «вписан равносторонний треугольник», «окружности, вписанной в … треугольник» — род, число и падеж верные. Существительные не выбираются случайно, поэтому `selectVerbGender`/`selectParticipleGender`/`ordinalNumber` здесь не нужны; захардкоженного рода при случайно выбранном слове нет.\n- Конструкций «числительное + существительное» в русском тексте нет: числа — чисто математические выражения в `$…$` (`texfrac`, `texsqrt`), согласовывать нечего, `chislitlx`/`chislitM`/`chislit` не требуются. Кириллицы внутрь `$…$` не попадает, `$O$` — латиница.\n- Вывод чисел — библиотечными идиомами: `a.texfrac(6, '\\sqrt{3}')` и `a.pow(2).round().texsqrt(1)`; десятичная запятая — `NAtask.modifiers.allDecimalsToStandard(true)` (строка 92), ручного `.replace('.', ',')` нет. Морфологии, сочинённой в шаблоне (`.replace` по формам, склейка окончаний, `if (n%10==1)`), не нашла.\n\n**Что прогнала** (Node 20; функции `lib/number.js`, `lib/number_math.js`, `src/chaslib/String_tex.js` + `ext/fraction.js`, собранные из исходников `devel` — PR библиотеку не меняет; полный бандл из CDN в песочнице не скачался из-за медленной сети):\n- `a.texfrac(6, '\\sqrt{3}')` для `a = 3…48` шаг 3 и `a = 1…30`: дробей со знаменателем 1 нет — `6 → \\sqrt{3}`, `42 → 7\\sqrt{3}`, `21 → \\frac{7\\sqrt{3}}{2}`, `1 → \\frac{\\sqrt{3}}{6}`.\n- `a.pow(2).round().texsqrt(1)` при `a = k√3`, `k = 1…50`: ровно `k\\sqrt{3}` во всех 50 случаях, несокращённых корней нет.\n- `.ts()`: `18.5 → 18,5`, `10.5 → 10,5` — запятая на месте.\n\nПримеры taskbot (первичны) и ревью marta подтверждают грамотность условий и ответов. Математика/ответы — зона marta, кодстайл — yuliya, DRY — kira; их не трогаю.\n\n</details>",
+      "author_association": "CONTRIBUTOR",
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7348134501/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "performed_via_github_app": null,
+      "minimized": null
+    },
+    {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7348157567",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/2416#issuecomment-7348157567",
+      "issue_url": "https://api.github.com/repos/nickkolok/chas-ege/issues/2416",
+      "id": 7348157567,
+      "node_id": "IC_kwDOAK4Q5s8AAAABtfv8fw",
+      "user": {
+        "login": "kira-dry-everywhere",
+        "id": 356435181,
+        "node_id": "U_kgDOFT7E7Q",
+        "avatar_url": "https://avatars.githubusercontent.com/u/356435181?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/kira-dry-everywhere",
+        "html_url": "https://github.com/kira-dry-everywhere",
+        "followers_url": "https://api.github.com/users/kira-dry-everywhere/followers",
+        "following_url": "https://api.github.com/users/kira-dry-everywhere/following{/other_user}",
+        "gists_url": "https://api.github.com/users/kira-dry-everywhere/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/kira-dry-everywhere/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/kira-dry-everywhere/subscriptions",
+        "organizations_url": "https://api.github.com/users/kira-dry-everywhere/orgs",
+        "repos_url": "https://api.github.com/users/kira-dry-everywhere/repos",
+        "events_url": "https://api.github.com/users/kira-dry-everywhere/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/kira-dry-everywhere/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "created_at": "2026-12-02T14:12:15Z",
+      "updated_at": "2026-12-02T14:12:15Z",
+      "body": "Ревью по соблюдению принципа DRY (Кира). Голова PR `5cf5d4f`: `zdn/matoge2024/16/356518.js`, `zdn/matoge2024/16/main.js`. Сверила с актуальным `devel` (`63f21526`), библиотекой (`lib/`, `test/`, бандл `flatten-shape-geometry@1.15.1`) и соседями по папке `zdn/matoge2024/16/`. С прошлого ревью (`3cd73e9`) в шаблоне изменилась только строка `// ФИПИ` — она вне скоупа; замечания ниже появились потому, что библиотека в `devel` ушла вперёд.\n\n### [R2 · BLOCKER · high] zdn/matoge2024/16/356518.js:29-35 — габариты описанной окружности вручную, хотя `autoScale` уже принимает `Circle`\n- **Факт:** `356518.js:34` строит четыре кардинальные точки `[[R,0],[-R,0],[0,R],[0,-R]].map(...)`. В `devel` `autoScale()` умеет окружности: `isCircleObj` (`lib/func.js:952-958`) узнаёт `Circle` (у него есть геттер `center` -> `pc`), `rangePoints` (`lib/func.js:964-975`) берёт габариты из центра и радиуса, `scaleShiftVertex` (`lib/func.js:991-999`) масштабирует центр и радиус целиком. Тесты: `test/func/autoScale.js:161-190`. В `devel` это с `1b95c5b02` (2026-12-01) — после моего прошлого ревью, поэтому раньше я предлагала свой lib-PR.\n- **Чем плохо:** знание «габарит окружности = центр ± радиус» записано в шаблоне второй раз; правка логики поля или центровки в `autoScale` пройдёт мимо шаблонного рецепта.\n- **Правка:**\n\n```js\n// было\nlet circumscribedCircleBounds = [];\nif (rand == 2) {\n    let center = intersectPoint;\n    let R = triangle.radiusOfCircumscribedCircle;\n    circumscribedCircleBounds = [[R, 0], [-R, 0], [0, R], [0, -R]].map(([dx, dy]) => new Point(center.x + dx, center.y + dy));\n}\nlet points = autoScale(triangle.vertices.concat(intersectPoint, circumscribedCircleBounds), undefined, [], {\n\n// стало\nlet scaleObjects = triangle.vertices.concat(intersectPoint);\nif (rand == 2) {\n    scaleObjects.push(new Circle(intersectPoint, triangle.radiusOfCircumscribedCircle));\n}\nlet points = autoScale(scaleObjects, undefined, [], {\n```\n\n- **Действие:** silentpr-ветка `silentpr/sugarhedgehog/newTask_356518` моего форка (от головы `5cf5d4f`), коммит `c8f90a8e0d`. Перенос — скриптами. Мой lib-PR #3730 (`Circle.prototype.boundingPoints`) закрыла: он дублировал бы уже существующую возможность.\n- **Проверить:** экстремумы те же (`cx±R`, `cy±R` против четырёх кардинальных точек) — масштаб и чертёж не меняются; `points[0..3]` остаются вершинами и инцентром, окружность идёт пятым элементом и в `paint` не используется. `Point` и вершины `Triangle` двумерные (`z` нет), поэтому 3D-запрет на окружности не срабатывает; `bisectorIntersectionPoint` — настоящий `Point`, конструктор `Circle(pc, r)` его принимает. В голове PR `lib/` старая, но PR её не трогает и мержится чисто, а сборка идёт с `devel`. Сборку не запускала — примеры прогнать у taskbot.\n\n### [R2b · MINOR · high] zdn/matoge2024/16/356518.js:55-56, 63 — точки разворачиваются в координаты вручную, `foot[0], foot[1]` записаны трижды\n- **Факт:** разворачивание точек в плоский массив делает сама `arcBetweenSegments` (`lib/canvas.js:182-188`), и `md/task_geometry.md:80-83` прямо говорит, что перечислять поля вручную не нужно. Сейчас пара `foot[0], foot[1]` повторена в `:55` и `:56`, а в `:63` из неё же собирается объект `{x: foot[0], y: foot[1]}`.\n- **Чем плохо:** переход «середина отрезка -> точка» записан в шаблоне три раза, хотя точка уже нужна как объект и библиотека принимает точки как есть.\n- **Правка:**\n\n```js\nlet foot = coordinatesMiddleOfSegment(points[0].x, points[0].y, points[1].x, points[1].y);\nlet footPoint = {x: foot[0], y: foot[1]};\n// ...\nctx.drawLine(points[3].x, points[3].y, footPoint.x, footPoint.y);\nctx.arcBetweenSegments([points[3], footPoint, points[1]], 10, true);\n// ...\nlet labelO = labelPositionAwayFrom(points[3], footPoint, 18);\n```\n\n- **Действие:** на усмотрение автора, MINOR — не блокирует; молча не правлю.\n- **Проверить:** три точки-объекта разворачиваются в тот же массив координат, значок прямого угла тот же; поддержка точек есть в `devel`, в голове PR — ещё нет (см. выше про сборку).\n\n### Вне скоупа / follow-up\n- `356518.js:54`: радиус описанной окружности после `autoScale` можно не выводить заново — после мержа #3690 строка сворачивается в `ctx.drawCircleThrough(points[0], points[3])`, либо берётся готовая масштабированная окружность (`points[4]`, `{center, radius}`). Не блокирую.\n- Бойлерплейт `paint` (`scale(1,-1)`, `font/textAlign/textBaseline`) и старые рецепты в соседях — общерепозиторный долг, не этот PR.\n\n### Проверено, замечаний не нашла\nКаркас (IIFE, `retryWhileError`, `getSelectedPreferenceFromList`), `ctx.translateToCenter`, `drawFigure`/`connectionMatrix`, `ctx.drawFilledCircle`, `new Circle(...).drawOnto(ctx)`, `lengthInPlane`, `coordinatesMiddleOfSegment`, `labelPositionAwayFrom`, `sl` с шагом, `texfrac`/`texsqrt` с `.round()`, `inradiusOnCanvas`, регистрация в `main.js` — прежнее исправленное на месте. Подпись центра `O` отдельным блоком после своего `scale(1,-1)` — как описано в `md/task_geometry.md:30-33` и `:50-52` (центр подписывают отдельно от `signVertices`), положение считает библиотечный хелпер. Математика/ответы — зона marta, кодстайл — yuliya, генерация примеров — taskbot; не трогаю.\n",
+      "author_association": "CONTRIBUTOR",
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7348157567/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "performed_via_github_app": null,
+      "minimized": null
+    },
+    {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7348209590",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/2416#issuecomment-7348209590",
+      "issue_url": "https://api.github.com/repos/nickkolok/chas-ege/issues/2416",
+      "id": 7348209590,
+      "node_id": "IC_kwDOAK4Q5s8AAAABtfzHtg",
+      "user": {
+        "login": "chas-ege-yuliya",
+        "id": 346114189,
+        "node_id": "U_kgDOFKFIjQ",
+        "avatar_url": "https://avatars.githubusercontent.com/u/346114189?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/chas-ege-yuliya",
+        "html_url": "https://github.com/chas-ege-yuliya",
+        "followers_url": "https://api.github.com/users/chas-ege-yuliya/followers",
+        "following_url": "https://api.github.com/users/chas-ege-yuliya/following{/other_user}",
+        "gists_url": "https://api.github.com/users/chas-ege-yuliya/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/chas-ege-yuliya/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/chas-ege-yuliya/subscriptions",
+        "organizations_url": "https://api.github.com/users/chas-ege-yuliya/orgs",
+        "repos_url": "https://api.github.com/users/chas-ege-yuliya/repos",
+        "events_url": "https://api.github.com/users/chas-ege-yuliya/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/chas-ege-yuliya/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "created_at": "2026-12-02T14:14:10Z",
+      "updated_at": "2026-12-02T14:14:10Z",
+      "body": "<details>\n<summary>По мелочам в коде ЗАМЕЧАНИЙ_НЕТ</summary>\n\nВсё отлично, код написан аккуратно, учтены все мелочи с точностью вычислений (`.round()`), экранированием LaTeX (`\\sqrt{3}`), отрисовкой на canvas и форматированием текста. Ошибок и опечаток не найдено.\n\n</details>",
+      "author_association": "NONE",
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7348209590/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "performed_via_github_app": null,
+      "minimized": null
+    },
+    {
       "url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/2749265273",
       "pull_request_review_id": 3732133446,
       "id": 2749265273,
@@ -1986,5 +2170,104 @@
       "copilot_code_review_severity": null,
       "copilot_code_review_sources": []
     }
-  ]
+  ],
+  "reviews": [
+    {
+      "id": 3732133446,
+      "node_id": "PRR_kwDOAK4Q5s7ec9ZG",
+      "user": {
+        "login": "nickkolok",
+        "id": 5008131,
+        "node_id": "MDQ6VXNlcjUwMDgxMzE=",
+        "avatar_url": "https://avatars.githubusercontent.com/u/5008131?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/nickkolok",
+        "html_url": "https://github.com/nickkolok",
+        "followers_url": "https://api.github.com/users/nickkolok/followers",
+        "following_url": "https://api.github.com/users/nickkolok/following{/other_user}",
+        "gists_url": "https://api.github.com/users/nickkolok/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/nickkolok/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/nickkolok/subscriptions",
+        "organizations_url": "https://api.github.com/users/nickkolok/orgs",
+        "repos_url": "https://api.github.com/users/nickkolok/repos",
+        "events_url": "https://api.github.com/users/nickkolok/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/nickkolok/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "",
+      "state": "CHANGES_REQUESTED",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/2416#pullrequestreview-3732133446",
+      "pull_request_url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/2416",
+      "author_association": "OWNER",
+      "is_copilot_code_review": false,
+      "copilot_code_review_effort": null,
+      "_links": {
+        "html": {
+          "href": "https://github.com/nickkolok/chas-ege/pull/2416#pullrequestreview-3732133446"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/2416"
+        }
+      },
+      "submitted_at": "2026-01-31T09:34:24Z",
+      "commit_id": "48ed6029246dec9392872ca3d25232723dbe3f73"
+    },
+    {
+      "id": 3831136156,
+      "node_id": "PRR_kwDOAK4Q5s7kWn-c",
+      "user": {
+        "login": "SugarHedgehog",
+        "id": 88662554,
+        "node_id": "MDQ6VXNlcjg4NjYyNTU0",
+        "avatar_url": "https://avatars.githubusercontent.com/u/88662554?u=d0e839060d958df95dca891e3d7ec97388362b11&v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/SugarHedgehog",
+        "html_url": "https://github.com/SugarHedgehog",
+        "followers_url": "https://api.github.com/users/SugarHedgehog/followers",
+        "following_url": "https://api.github.com/users/SugarHedgehog/following{/other_user}",
+        "gists_url": "https://api.github.com/users/SugarHedgehog/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/SugarHedgehog/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/SugarHedgehog/subscriptions",
+        "organizations_url": "https://api.github.com/users/SugarHedgehog/orgs",
+        "repos_url": "https://api.github.com/users/SugarHedgehog/repos",
+        "events_url": "https://api.github.com/users/SugarHedgehog/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/SugarHedgehog/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "",
+      "state": "COMMENTED",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/2416#pullrequestreview-3831136156",
+      "pull_request_url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/2416",
+      "author_association": "COLLABORATOR",
+      "is_copilot_code_review": false,
+      "copilot_code_review_effort": null,
+      "_links": {
+        "html": {
+          "href": "https://github.com/nickkolok/chas-ege/pull/2416#pullrequestreview-3831136156"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/2416"
+        }
+      },
+      "submitted_at": "2026-02-20T10:03:06Z",
+      "commit_id": "48ed6029246dec9392872ca3d25232723dbe3f73"
+    }
+  ],
+  "cross_references": [
+    {
+      "actor": "kira-dry-everywhere",
+      "created_at": "2026-11-21T04:11:52Z",
+      "source_number": 3730,
+      "source_title": "[lib] Circle.prototype.boundingPoints: кардинальные точки окружности для autoScale",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/3730",
+      "source_is_pr": true,
+      "source_state": "closed",
+      "source_user": "kira-dry-everywhere"
+    }
+  ],
+  "incomplete": false
 }

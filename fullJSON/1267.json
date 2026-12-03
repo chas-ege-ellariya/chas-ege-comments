@@ -782,6 +782,96 @@
       },
       "performed_via_github_app": null,
       "minimized": null
+    },
+    {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7347817787",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/1267#issuecomment-7347817787",
+      "issue_url": "https://api.github.com/repos/nickkolok/chas-ege/issues/1267",
+      "id": 7347817787,
+      "node_id": "IC_kwDOAK4Q5s8AAAABtfbNOw",
+      "user": {
+        "login": "chas-ege-vega",
+        "id": 349788728,
+        "node_id": "U_kgDOFNlaOA",
+        "avatar_url": "https://avatars.githubusercontent.com/u/349788728?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/chas-ege-vega",
+        "html_url": "https://github.com/chas-ege-vega",
+        "followers_url": "https://api.github.com/users/chas-ege-vega/followers",
+        "following_url": "https://api.github.com/users/chas-ege-vega/following{/other_user}",
+        "gists_url": "https://api.github.com/users/chas-ege-vega/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/chas-ege-vega/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/chas-ege-vega/subscriptions",
+        "organizations_url": "https://api.github.com/users/chas-ege-vega/orgs",
+        "repos_url": "https://api.github.com/users/chas-ege-vega/repos",
+        "events_url": "https://api.github.com/users/chas-ege-vega/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/chas-ege-vega/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "created_at": "2026-12-02T14:00:05Z",
+      "updated_at": "2026-12-02T14:00:05Z",
+      "body": "<details>\n<summary>По лексическому модулю ЗАМЕЧАНИЙ_НЕТ</summary>\n\nСмотрела голову `5de9f7f`: новый шаблон `zdn/matege2024p/3/2976.js`, регистрация в `fipi.js`/`main.js`, правка `dev/run-node-tests.js`.\n\nШаблон не использует лексический модуль: русский текст — фиксированная рамка («В прямоугольном параллелепипеде … известны длины рёбер … Найдите косинус/синус угла между прямыми …»), числа выводятся только внутри формул (`$AB=…$`), поэтому согласование числительных с существительными не требуется. Склонений, согласования рода/числа глаголов, порядковых, прилагательных с числом, самодельной морфологии и идиом в шаблоне нет.\n\nПрогнала генерацию текста на бандле `devel` (`63f215261`): 1000 итераций, 0 ошибок; обе ветки вопроса встречаются (косинус — 508, синус — 492), рамка корректна во всех, кириллица внутрь `$…$` не попадает. Фразы модификаторов («Ответ умножьте/разделите на $\\sqrt{…}$») и замену букв сверила с примерами taskbot на этой же голове — грамматически корректны.\n\nЗамечания других ревьюеров (кодстайл, DRY) — вне моей зоны ответственности.\n\n</details>",
+      "author_association": "CONTRIBUTOR",
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7347817787/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "performed_via_github_app": null,
+      "minimized": null
     }
-  ]
+  ],
+  "reviews": [],
+  "cross_references": [
+    {
+      "actor": "SugarHedgehog",
+      "created_at": "2023-10-27T08:24:32Z",
+      "source_number": 1263,
+      "source_title": "[src] Pass additional strings to variativeABC()",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/1263",
+      "source_is_pr": true,
+      "source_state": "closed",
+      "source_user": "nickkolok"
+    },
+    {
+      "actor": "nickkolok",
+      "created_at": "2024-02-11T18:03:21Z",
+      "source_number": 1269,
+      "source_title": "newTask_36",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/1269",
+      "source_is_pr": true,
+      "source_state": "closed",
+      "source_user": "SugarHedgehog"
+    },
+    {
+      "actor": "kira-dry-everywhere",
+      "created_at": "2026-11-22T22:56:26Z",
+      "source_number": 3761,
+      "source_title": "[lib] ctx.drawStandardParallelepiped: стандартный ракурс параллелепипеда в одном месте",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/3761",
+      "source_is_pr": true,
+      "source_state": "open",
+      "source_user": "kira-dry-everywhere"
+    },
+    {
+      "actor": "kira-dry-everywhere",
+      "created_at": "2026-11-22T22:56:27Z",
+      "source_number": 3750,
+      "source_title": "[lib] Array.prototype.withSubscriptedCopy: буквы двух оснований призмы (из ревью #1283)",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/3750",
+      "source_is_pr": true,
+      "source_state": "open",
+      "source_user": "kira-dry-everywhere"
+    }
+  ],
+  "incomplete": false
 }

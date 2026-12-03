@@ -2208,6 +2208,112 @@
       },
       "performed_via_github_app": null,
       "minimized": null
+    },
+    {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7330275085",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/3458#issuecomment-7330275085",
+      "issue_url": "https://api.github.com/repos/nickkolok/chas-ege/issues/3458",
+      "id": 7330275085,
+      "node_id": "IC_kwDOAK4Q5s8AAAABtOsfDQ",
+      "user": {
+        "login": "chas-ege-taskbot",
+        "id": 318619693,
+        "node_id": "U_kgDOEv3ALQ",
+        "avatar_url": "https://avatars.githubusercontent.com/u/318619693?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/chas-ege-taskbot",
+        "html_url": "https://github.com/chas-ege-taskbot",
+        "followers_url": "https://api.github.com/users/chas-ege-taskbot/followers",
+        "following_url": "https://api.github.com/users/chas-ege-taskbot/following{/other_user}",
+        "gists_url": "https://api.github.com/users/chas-ege-taskbot/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/chas-ege-taskbot/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/chas-ege-taskbot/subscriptions",
+        "organizations_url": "https://api.github.com/users/chas-ege-taskbot/orgs",
+        "repos_url": "https://api.github.com/users/chas-ege-taskbot/repos",
+        "events_url": "https://api.github.com/users/chas-ege-taskbot/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/chas-ege-taskbot/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "created_at": "2026-12-02T00:12:41Z",
+      "updated_at": "2026-12-02T00:12:41Z",
+      "body": "<details>\n<summary>ПРИМЕРЫ_ЗАДАЧ `zdn/matege2024b/21/14211102.js` 29437574978acac5f848f916add80ad6be5ce687 сборка f5a6de3151acbbf10f000315962900ff87e81394</summary>\n\n## Пример 1\n\nТекст задания:\n\nВ конце четверти Дмитрий выписал подряд все свои отметки по одному из предметов, их оказалось 4, и поставил между некоторыми из них знаки умножения. Произведение получившихся чисел оказалось равным 270. Какая отметка выходит у Дмитрия в четверти по этому предмету, если учитель ставит только отметки «2», «3», «4» или «5» и итоговая отметка в четверти является средним арифметическим всех текущих отметок, округлённым по правилам округления? (Например: 3,2 округляется до 3; 4,5 — до 5; 2,8 — до 3.)\n\nОтвет:\n\n4\n\n---\n\n## Пример 2\n\nТекст задания:\n\nВ конце четверти Пётр выписал подряд все свои отметки по одному из предметов, их оказалось 4, и поставил между некоторыми из них знаки умножения. Произведение получившихся чисел оказалось равным 252. Какая отметка выходит у Петра в четверти по этому предмету, если учитель ставит только отметки «2», «3», «4» или «5» и итоговая отметка в четверти является средним арифметическим всех текущих отметок, округлённым по правилам округления? (Например: 3,2 округляется до 3; 4,5 — до 5; 2,8 — до 3.)\n\nОтвет:\n\n3\n\n---\n\n## Пример 3\n\nТекст задания:\n\nВ конце четверти Пётр выписал подряд все свои отметки по одному из предметов, их оказалось 4, и поставил между некоторыми из них знаки умножения. Произведение получившихся чисел оказалось равным 216. Какая отметка выходит у Петра в четверти по этому предмету, если учитель ставит только отметки «2», «3», «4» или «5» и итоговая отметка в четверти является средним арифметическим всех текущих отметок, округлённым по правилам округления? (Например: 3,2 округляется до 3; 4,5 — до 5; 2,8 — до 3.)\n\nОтвет:\n\n3\n\n---\n\n## Пример 4\n\nТекст задания:\n\nВ конце четверти Сергей выписал подряд все свои отметки по одному из предметов, их оказалось 4, и поставил между некоторыми из них знаки умножения. Произведение получившихся чисел оказалось равным 378. Какая отметка выходит у Сергея в четверти по этому предмету, если учитель ставит только отметки «2», «3», «4» или «5» и итоговая отметка в четверти является средним арифметическим всех текущих отметок, округлённым по правилам округления? (Например: 3,2 округляется до 3; 4,5 — до 5; 2,8 — до 3.)\n\nОтвет:\n\n3\n\n---\n\n## Пример 5\n\nТекст задания:\n\nВ конце четверти Павел выписал подряд все свои отметки по одному из предметов, их оказалось 4, и поставил между некоторыми из них знаки умножения. Произведение получившихся чисел оказалось равным 430. Какая отметка выходит у Павла в четверти по этому предмету, если учитель ставит только отметки «2», «3», «4» или «5» и итоговая отметка в четверти является средним арифметическим всех текущих отметок, округлённым по правилам округления? (Например: 3,2 округляется до 3; 4,5 — до 5; 2,8 — до 3.)\n\nОтвет:\n\n4\n\n</details>",
+      "author_association": "COLLABORATOR",
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7330275085/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "performed_via_github_app": null,
+      "minimized": null
+    },
+    {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7361100057",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/3458#issuecomment-7361100057",
+      "issue_url": "https://api.github.com/repos/nickkolok/chas-ege/issues/3458",
+      "id": 7361100057,
+      "node_id": "IC_kwDOAK4Q5s8AAAABtsF5GQ",
+      "user": {
+        "login": "nickkolok",
+        "id": 5008131,
+        "node_id": "MDQ6VXNlcjUwMDgxMzE=",
+        "avatar_url": "https://avatars.githubusercontent.com/u/5008131?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/nickkolok",
+        "html_url": "https://github.com/nickkolok",
+        "followers_url": "https://api.github.com/users/nickkolok/followers",
+        "following_url": "https://api.github.com/users/nickkolok/following{/other_user}",
+        "gists_url": "https://api.github.com/users/nickkolok/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/nickkolok/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/nickkolok/subscriptions",
+        "organizations_url": "https://api.github.com/users/nickkolok/orgs",
+        "repos_url": "https://api.github.com/users/nickkolok/repos",
+        "events_url": "https://api.github.com/users/nickkolok/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/nickkolok/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "created_at": "2026-12-02T22:44:33Z",
+      "updated_at": "2026-12-02T22:44:33Z",
+      "body": "Закрыто в пользу #4014: тот же прототип (отметки и их произведение). #4014 выдаёт все 28 заданий ФИПИ дословно; здесь — ни одного («(Например:» вместо «(Например,», число отметок цифрой).\n\n---\n_Generated by [Claude Code](https://claude.ai/code)_",
+      "author_association": "OWNER",
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7361100057/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "performed_via_github_app": null,
+      "minimized": null
     }
-  ]
+  ],
+  "reviews": [],
+  "cross_references": [
+    {
+      "actor": "kira-dry-everywhere",
+      "created_at": "2026-11-19T01:27:40Z",
+      "source_number": 3698,
+      "source_title": "[lib] Array.prototype.allContiguousPartitions: все разбиения массива на непрерывные куски",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/3698",
+      "source_is_pr": true,
+      "source_state": "open",
+      "source_user": "kira-dry-everywhere"
+    }
+  ],
+  "incomplete": false
 }

@@ -2071,5 +2071,39 @@
       "performed_via_github_app": null,
       "minimized": null
     }
-  ]
+  ],
+  "reviews": [],
+  "cross_references": [
+    {
+      "actor": "kira-dry-everywhere",
+      "created_at": "2026-11-20T19:00:46Z",
+      "source_number": 3723,
+      "source_title": "[lib] Array.prototype.allPermutations: все перестановки элементов массива",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/3723",
+      "source_is_pr": true,
+      "source_state": "open",
+      "source_user": "kira-dry-everywhere"
+    },
+    {
+      "actor": "chas-ege-selena",
+      "created_at": "2026-12-02T19:13:14Z",
+      "source_number": 3996,
+      "source_title": "[zdn][new] 2849170",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/3996",
+      "source_is_pr": true,
+      "source_state": "open",
+      "source_user": "chas-ege-selena"
+    },
+    {
+      "actor": "kira-dry-everywhere",
+      "created_at": "2026-12-02T19:21:54Z",
+      "source_number": 3928,
+      "source_title": "[zdn][new] 226618",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/3928",
+      "source_is_pr": true,
+      "source_state": "open",
+      "source_user": "chas-ege-selena"
+    }
+  ],
+  "incomplete": false
 }

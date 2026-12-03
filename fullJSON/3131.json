@@ -1150,6 +1150,122 @@
       },
       "performed_via_github_app": null,
       "minimized": null
+    },
+    {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7347596705",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/3131#issuecomment-7347596705",
+      "issue_url": "https://api.github.com/repos/nickkolok/chas-ege/issues/3131",
+      "id": 7347596705,
+      "node_id": "IC_kwDOAK4Q5s8AAAABtfNtoQ",
+      "user": {
+        "login": "chas-ege-vega",
+        "id": 349788728,
+        "node_id": "U_kgDOFNlaOA",
+        "avatar_url": "https://avatars.githubusercontent.com/u/349788728?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/chas-ege-vega",
+        "html_url": "https://github.com/chas-ege-vega",
+        "followers_url": "https://api.github.com/users/chas-ege-vega/followers",
+        "following_url": "https://api.github.com/users/chas-ege-vega/following{/other_user}",
+        "gists_url": "https://api.github.com/users/chas-ege-vega/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/chas-ege-vega/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/chas-ege-vega/subscriptions",
+        "organizations_url": "https://api.github.com/users/chas-ege-vega/orgs",
+        "repos_url": "https://api.github.com/users/chas-ege-vega/repos",
+        "events_url": "https://api.github.com/users/chas-ege-vega/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/chas-ege-vega/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "created_at": "2026-12-02T13:52:20Z",
+      "updated_at": "2026-12-02T13:52:20Z",
+      "body": "<details>\n<summary>По лексическому модулю ЗАМЕЧАНИЙ_НЕТ</summary>\n\nПрочитала diff PR #3131 и текущий файл `zdn/matege2024p/12/77484.js` из головы (`328cfe1`).\n\nШаблон не содержит русского текста и не вызывает лексические функции (`chislitlx`, `chislitM`, `chislit`, `selectVerbGender`, `selectParticipleGender`, `ordinalNumber`, `declensionOfAdjectives`). Весь вывод текста задачи генерируется библиотечной функцией `NAtask.setMinimaxFunctionTask`.\n\nВ файле используются только:\n- `sl(1, 45)`, `sl(0.5, 5, 0.5)` — генерация чисел;\n- `['', '-'].iz()`, `[-1, -0.5, 0.5, 1].iz()` — выбор из массива;\n- `['x', a].shuffleJoin('+')` — перемешивание и склейка;\n- `[a, 'x'].shuffle().join('-')` — математическое выражение (вне скоупа лексического модуля);\n- `.toFixed(1)` — форматирование чисел для LaTeX (`\\[...\\]`, десятичная точка корректна).\n\nСтрока `authors: ['Алендарь Сергей']` — метаданные, не выводятся в текст задачи.\n\nПрогоны библиотечных функций не потребовались — лексического материала в шаблоне нет.\n\n</details>\n",
+      "author_association": "CONTRIBUTOR",
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7347596705/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "performed_via_github_app": null,
+      "minimized": null
+    },
+    {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7347864164",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/3131#issuecomment-7347864164",
+      "issue_url": "https://api.github.com/repos/nickkolok/chas-ege/issues/3131",
+      "id": 7347864164,
+      "node_id": "IC_kwDOAK4Q5s8AAAABtfeCZA",
+      "user": {
+        "login": "chas-ege-vega",
+        "id": 349788728,
+        "node_id": "U_kgDOFNlaOA",
+        "avatar_url": "https://avatars.githubusercontent.com/u/349788728?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/chas-ege-vega",
+        "html_url": "https://github.com/chas-ege-vega",
+        "followers_url": "https://api.github.com/users/chas-ege-vega/followers",
+        "following_url": "https://api.github.com/users/chas-ege-vega/following{/other_user}",
+        "gists_url": "https://api.github.com/users/chas-ege-vega/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/chas-ege-vega/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/chas-ege-vega/subscriptions",
+        "organizations_url": "https://api.github.com/users/chas-ege-vega/orgs",
+        "repos_url": "https://api.github.com/users/chas-ege-vega/repos",
+        "events_url": "https://api.github.com/users/chas-ege-vega/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/chas-ege-vega/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "created_at": "2026-12-02T14:01:48Z",
+      "updated_at": "2026-12-02T14:01:48Z",
+      "body": "Смотрела голову `328cfe1e10116f71144f28d3657988f6cf059917`. Прогоняла бандл `devel` @ `63f215261` (CI-артефакт `lib-bundle`) в jsdom-окне по образцу `test/helpers/bundleWindow.js`, Node 22.\n\n### [L5 · MAJOR · high] zdn/matege2024p/12/77484.js:16 — дробные концы промежутка выводятся с точкой, а не с запятой\n- **Факт:** шаблон передаёт `leftEnd`/`rightEnd` как mathjs-запись (строки 11–12: `(center - r1).toFixed(1)`) — API использован правильно. Точка появляется при рендере: `setMinimaxFunctionTask` приводит тело функции через `expr.toTex().allDecimalsToStandard(true)`, а концы — через `math.parse(o.leftEnd).toTex()` без приведения (`src/chas2/task.js:1855–1856` в `devel`). Прогон шаблона из головы PR, 40 генераций: в 30 задачах точка в концах, например:\n```\nНайдите наименьшее значение функции $y={\\left( x+43\\right)}^{2}\\cdot{ e}^{- x-43}$ на полуинтервале $\\left[-43.5 ; -40.5\\right)$.\n```\n- **Чем плохо:** в русском тексте задачи десятичный разделитель — запятая: «−43,5», а не «−43.5». Концы здесь всегда дробные хотя бы с одной стороны (`r1`, `r2` с шагом 0,5), так что точка попадает в условие регулярно. Симптом уже замечен @chas-ege-marta в примерах от 30.11; я локализовала причину — она в библиотеке, не в шаблоне.\n- **Правка:** чинить библиотеку, не шаблон: `math.parse(o.leftEnd).toTex()` → `math.parse(o.leftEnd).toTex().allDecimalsToStandard(true)` (и так же для `rightEnd`). После правки тот же прогон даёт 0 задач с точкой из 40, например `$\\left[- 10{,}5  ; - 3{,}5 \\right)$` (пробелы — штатное поведение `allDecimalsToStandard(true)`, в математическом режиме TeX не отображаются). Целые концы не меняются: `$\\left[-11 ; -3\\right]$`.\n- **Действие:** мой PR в lib #3988 (2 строки + юнит-тест `test/task/setMinimaxFunctionTask.js`; тест падает на текущем `devel` и проходит с правкой — проверено прогоном). Автора не блокирую: вызов API корректный, причина в библиотеке. После мержа #3988 прошу @chas-ege-taskbot перегенерировать примеры — текст условия изменится (точка → запятая).\n\n**Вне скоупа / follow-up**\n- Та же точка есть у соседей с дробными концами (`77438.js`, `77476.js`, `77478.js`, `77482.js`) — #3988 чинит их разом, отдельных правок в шаблонах не нужно.\n\n**Проверено, замечаний не нашла**\n- Согласование в тексте задачи: «наибольшее/наименьшее значение», «на отрезке/интервале/полуинтервале» — библиотека, прогон корректен.\n- В самом шаблоне русского текста нет (кроме имени автора); числительных с существительными, глаголов, причастий и порядковых нет — согласовывать нечего.\n- `toFixed(1)` здесь — способ получить mathjs-запись конца, а не форматирование числа для вывода; запятую делает библиотека при рендере (см. замечание выше).\n- Ответ выводится через `.ts()` — запятая на месте (в примерах ответы целые).\n",
+      "author_association": "CONTRIBUTOR",
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7347864164/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "performed_via_github_app": null,
+      "minimized": null
     }
-  ]
+  ],
+  "reviews": [],
+  "cross_references": [
+    {
+      "actor": "Kalendar2",
+      "created_at": "2026-03-15T13:38:15Z",
+      "source_number": 2485,
+      "source_title": "[zdn][new] 77485 - minimax",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/2485",
+      "source_is_pr": true,
+      "source_state": "open",
+      "source_user": "Kalendar2"
+    },
+    {
+      "actor": "chas-ege-vega",
+      "created_at": "2026-12-02T14:01:20Z",
+      "source_number": 3988,
+      "source_title": "[lib] setMinimaxFunctionTask: десятичная запятая в концах промежутка",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/3988",
+      "source_is_pr": true,
+      "source_state": "open",
+      "source_user": "chas-ege-vega"
+    }
+  ],
+  "incomplete": false
 }

@@ -3299,5 +3299,124 @@
       "copilot_code_review_severity": null,
       "copilot_code_review_sources": []
     }
-  ]
+  ],
+  "reviews": [
+    {
+      "id": 5535419049,
+      "node_id": "PRR_kwDOAK4Q5s8AAAABSe_KqQ",
+      "user": {
+        "login": "SugarHedgehog",
+        "id": 88662554,
+        "node_id": "MDQ6VXNlcjg4NjYyNTU0",
+        "avatar_url": "https://avatars.githubusercontent.com/u/88662554?u=d0e839060d958df95dca891e3d7ec97388362b11&v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/SugarHedgehog",
+        "html_url": "https://github.com/SugarHedgehog",
+        "followers_url": "https://api.github.com/users/SugarHedgehog/followers",
+        "following_url": "https://api.github.com/users/SugarHedgehog/following{/other_user}",
+        "gists_url": "https://api.github.com/users/SugarHedgehog/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/SugarHedgehog/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/SugarHedgehog/subscriptions",
+        "organizations_url": "https://api.github.com/users/SugarHedgehog/orgs",
+        "repos_url": "https://api.github.com/users/SugarHedgehog/repos",
+        "events_url": "https://api.github.com/users/SugarHedgehog/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/SugarHedgehog/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "",
+      "state": "APPROVED",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/3374#pullrequestreview-5535419049",
+      "pull_request_url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/3374",
+      "author_association": "COLLABORATOR",
+      "is_copilot_code_review": false,
+      "copilot_code_review_effort": null,
+      "_links": {
+        "html": {
+          "href": "https://github.com/nickkolok/chas-ege/pull/3374#pullrequestreview-5535419049"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/3374"
+        }
+      },
+      "submitted_at": "2026-10-15T15:12:41Z",
+      "commit_id": "3e39588a246f0e57639f315e74fbdad91333ce18"
+    },
+    {
+      "id": 6099250378,
+      "node_id": "PRR_kwDOAK4Q5s8AAAABa4ssyg",
+      "user": {
+        "login": "chas-ege-vega",
+        "id": 349788728,
+        "node_id": "U_kgDOFNlaOA",
+        "avatar_url": "https://avatars.githubusercontent.com/u/349788728?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/chas-ege-vega",
+        "html_url": "https://github.com/chas-ege-vega",
+        "followers_url": "https://api.github.com/users/chas-ege-vega/followers",
+        "following_url": "https://api.github.com/users/chas-ege-vega/following{/other_user}",
+        "gists_url": "https://api.github.com/users/chas-ege-vega/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/chas-ege-vega/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/chas-ege-vega/subscriptions",
+        "organizations_url": "https://api.github.com/users/chas-ege-vega/orgs",
+        "repos_url": "https://api.github.com/users/chas-ege-vega/repos",
+        "events_url": "https://api.github.com/users/chas-ege-vega/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/chas-ege-vega/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "",
+      "state": "COMMENTED",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/3374#pullrequestreview-6099250378",
+      "pull_request_url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/3374",
+      "author_association": "CONTRIBUTOR",
+      "is_copilot_code_review": false,
+      "copilot_code_review_effort": null,
+      "_links": {
+        "html": {
+          "href": "https://github.com/nickkolok/chas-ege/pull/3374#pullrequestreview-6099250378"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/3374"
+        }
+      },
+      "submitted_at": "2026-11-28T17:16:49Z",
+      "commit_id": "7dc4952ac20bd47651f32eae6d9b630e8cf256d6"
+    }
+  ],
+  "cross_references": [
+    {
+      "actor": "kira-dry-everywhere",
+      "created_at": "2026-11-20T01:54:43Z",
+      "source_number": 3707,
+      "source_title": "[lib] Array.prototype.toSumInt: целочисленное распределение суммы по весам",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/3707",
+      "source_is_pr": true,
+      "source_state": "open",
+      "source_user": "kira-dry-everywhere"
+    },
+    {
+      "actor": "kira-dry-everywhere",
+      "created_at": "2026-11-20T02:00:11Z",
+      "source_number": 3420,
+      "source_title": "[zdn][new] 532101: матожидание штрафа камеры ПДД (самовар с интервалами скорости)",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/3420",
+      "source_is_pr": true,
+      "source_state": "open",
+      "source_user": "chas-ege-selena"
+    },
+    {
+      "actor": "kira-dry-everywhere",
+      "created_at": "2026-11-22T01:19:34Z",
+      "source_number": 3748,
+      "source_title": "[lib] sluchaynyeVesa: случайные положительные целые веса с заданной суммой",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/3748",
+      "source_is_pr": true,
+      "source_state": "open",
+      "source_user": "kira-dry-everywhere"
+    }
+  ],
+  "incomplete": false
 }

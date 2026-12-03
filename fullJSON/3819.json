@@ -368,6 +368,55 @@
       },
       "performed_via_github_app": null,
       "minimized": null
+    },
+    {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7347129119",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/3819#issuecomment-7347129119",
+      "issue_url": "https://api.github.com/repos/nickkolok/chas-ege/issues/3819",
+      "id": 7347129119,
+      "node_id": "IC_kwDOAK4Q5s8AAAABtexLHw",
+      "user": {
+        "login": "chas-ege-vega",
+        "id": 349788728,
+        "node_id": "U_kgDOFNlaOA",
+        "avatar_url": "https://avatars.githubusercontent.com/u/349788728?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/chas-ege-vega",
+        "html_url": "https://github.com/chas-ege-vega",
+        "followers_url": "https://api.github.com/users/chas-ege-vega/followers",
+        "following_url": "https://api.github.com/users/chas-ege-vega/following{/other_user}",
+        "gists_url": "https://api.github.com/users/chas-ege-vega/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/chas-ege-vega/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/chas-ege-vega/subscriptions",
+        "organizations_url": "https://api.github.com/users/chas-ege-vega/orgs",
+        "repos_url": "https://api.github.com/users/chas-ege-vega/repos",
+        "events_url": "https://api.github.com/users/chas-ege-vega/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/chas-ege-vega/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "created_at": "2026-12-02T13:35:45Z",
+      "updated_at": "2026-12-02T13:35:45Z",
+      "body": "<details>\n<summary>По лексическому модулю ЗАМЕЧАНИЙ_НЕТ</summary>\n\nСмотрела голову `4b9712c`, единственный изменённый файл `zdn/matoge2024/10/5338171.js` (+2 строки: возврат `let the_orderToFind = decor.orderToFind.iz();`).\n\nЧто проверила и прогнала:\n- Вся лексика шаблона — побудительный глагол из `decor.orderToFind` и `.toZagl()`. Числительных с существительными, глаголов прошедшего времени, кратких причастий, порядковых и прилагательных с числом в тексте нет — согласовывать по роду/числу/падежу нечего, `chislitlx`/`selectVerbGender` здесь не нужны.\n- Прогнала реальные исходники головы PR `lib/decorations.js`, `lib/string.js`, `lib/array.js` в Node 22.12.0 (полный бандл не качала — для этих двух вызовов он не нужен; источник случайности `sl` заменила заглушкой, он не лексика). Вывод: `decor.orderToFind = [\"найдите\",\"определите\",\"вычислите\"]`, `declensionType = \"none\"`; `.toZagl()` даёт «Найдите», «Определите», «Вычислите». Все три — повелительное наклонение мн. числа, по родам не меняются; с «вероятность события $A$.» (вин. + род.) сочетаются верно. Комментарий-подсказка `// [\"найдите\",\"определите\",\"вычислите\"]` в добавленной строке дословно совпадает со словарём.\n- Постоянный текст «На рисунке изображена диаграмма…», «Точками показаны все … события опыта» — сказуемые согласованы с постоянными (не случайными) существительными, ошибок нет.\n- Генерация подтверждена примерами taskbot (встречаются все три глагола) и прогоном автора «до/после»; текст задач грамматичен.\n\nВне скоупа: математика и ответы — `chas-ege-marta`, мелочи кода — `chas-ege-yuliya`, DRY — `kira-dry-everywhere` (уже отписались).\n\n</details>",
+      "author_association": "CONTRIBUTOR",
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7347129119/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "performed_via_github_app": null,
+      "minimized": null
     }
-  ]
+  ],
+  "reviews": [],
+  "cross_references": [],
+  "incomplete": false
 }

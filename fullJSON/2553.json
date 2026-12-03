@@ -3423,5 +3423,314 @@
       "copilot_code_review_severity": null,
       "copilot_code_review_sources": []
     }
-  ]
+  ],
+  "reviews": [
+    {
+      "id": 3125768713,
+      "node_id": "PRR_kwDOAK4Q5s66T3IJ",
+      "user": {
+        "login": "SugarHedgehog",
+        "id": 88662554,
+        "node_id": "MDQ6VXNlcjg4NjYyNTU0",
+        "avatar_url": "https://avatars.githubusercontent.com/u/88662554?u=d0e839060d958df95dca891e3d7ec97388362b11&v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/SugarHedgehog",
+        "html_url": "https://github.com/SugarHedgehog",
+        "followers_url": "https://api.github.com/users/SugarHedgehog/followers",
+        "following_url": "https://api.github.com/users/SugarHedgehog/following{/other_user}",
+        "gists_url": "https://api.github.com/users/SugarHedgehog/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/SugarHedgehog/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/SugarHedgehog/subscriptions",
+        "organizations_url": "https://api.github.com/users/SugarHedgehog/orgs",
+        "repos_url": "https://api.github.com/users/SugarHedgehog/repos",
+        "events_url": "https://api.github.com/users/SugarHedgehog/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/SugarHedgehog/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "",
+      "state": "COMMENTED",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/2553#pullrequestreview-3125768713",
+      "pull_request_url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/2553",
+      "author_association": "COLLABORATOR",
+      "is_copilot_code_review": false,
+      "copilot_code_review_effort": null,
+      "_links": {
+        "html": {
+          "href": "https://github.com/nickkolok/chas-ege/pull/2553#pullrequestreview-3125768713"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/2553"
+        }
+      },
+      "submitted_at": "2025-08-16T09:54:54Z",
+      "commit_id": "20987ba74fa2cf8340ebb8e616503a58213a20ae"
+    },
+    {
+      "id": 3125768779,
+      "node_id": "PRR_kwDOAK4Q5s66T3JL",
+      "user": {
+        "login": "SugarHedgehog",
+        "id": 88662554,
+        "node_id": "MDQ6VXNlcjg4NjYyNTU0",
+        "avatar_url": "https://avatars.githubusercontent.com/u/88662554?u=d0e839060d958df95dca891e3d7ec97388362b11&v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/SugarHedgehog",
+        "html_url": "https://github.com/SugarHedgehog",
+        "followers_url": "https://api.github.com/users/SugarHedgehog/followers",
+        "following_url": "https://api.github.com/users/SugarHedgehog/following{/other_user}",
+        "gists_url": "https://api.github.com/users/SugarHedgehog/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/SugarHedgehog/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/SugarHedgehog/subscriptions",
+        "organizations_url": "https://api.github.com/users/SugarHedgehog/orgs",
+        "repos_url": "https://api.github.com/users/SugarHedgehog/repos",
+        "events_url": "https://api.github.com/users/SugarHedgehog/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/SugarHedgehog/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "",
+      "state": "COMMENTED",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/2553#pullrequestreview-3125768779",
+      "pull_request_url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/2553",
+      "author_association": "COLLABORATOR",
+      "is_copilot_code_review": false,
+      "copilot_code_review_effort": null,
+      "_links": {
+        "html": {
+          "href": "https://github.com/nickkolok/chas-ege/pull/2553#pullrequestreview-3125768779"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/2553"
+        }
+      },
+      "submitted_at": "2025-08-16T09:55:20Z",
+      "commit_id": "20987ba74fa2cf8340ebb8e616503a58213a20ae"
+    },
+    {
+      "id": 3125768917,
+      "node_id": "PRR_kwDOAK4Q5s66T3LV",
+      "user": {
+        "login": "SugarHedgehog",
+        "id": 88662554,
+        "node_id": "MDQ6VXNlcjg4NjYyNTU0",
+        "avatar_url": "https://avatars.githubusercontent.com/u/88662554?u=d0e839060d958df95dca891e3d7ec97388362b11&v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/SugarHedgehog",
+        "html_url": "https://github.com/SugarHedgehog",
+        "followers_url": "https://api.github.com/users/SugarHedgehog/followers",
+        "following_url": "https://api.github.com/users/SugarHedgehog/following{/other_user}",
+        "gists_url": "https://api.github.com/users/SugarHedgehog/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/SugarHedgehog/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/SugarHedgehog/subscriptions",
+        "organizations_url": "https://api.github.com/users/SugarHedgehog/orgs",
+        "repos_url": "https://api.github.com/users/SugarHedgehog/repos",
+        "events_url": "https://api.github.com/users/SugarHedgehog/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/SugarHedgehog/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "",
+      "state": "COMMENTED",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/2553#pullrequestreview-3125768917",
+      "pull_request_url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/2553",
+      "author_association": "COLLABORATOR",
+      "is_copilot_code_review": false,
+      "copilot_code_review_effort": null,
+      "_links": {
+        "html": {
+          "href": "https://github.com/nickkolok/chas-ege/pull/2553#pullrequestreview-3125768917"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/2553"
+        }
+      },
+      "submitted_at": "2025-08-16T09:56:11Z",
+      "commit_id": "20987ba74fa2cf8340ebb8e616503a58213a20ae"
+    },
+    {
+      "id": 3125769012,
+      "node_id": "PRR_kwDOAK4Q5s66T3M0",
+      "user": {
+        "login": "SugarHedgehog",
+        "id": 88662554,
+        "node_id": "MDQ6VXNlcjg4NjYyNTU0",
+        "avatar_url": "https://avatars.githubusercontent.com/u/88662554?u=d0e839060d958df95dca891e3d7ec97388362b11&v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/SugarHedgehog",
+        "html_url": "https://github.com/SugarHedgehog",
+        "followers_url": "https://api.github.com/users/SugarHedgehog/followers",
+        "following_url": "https://api.github.com/users/SugarHedgehog/following{/other_user}",
+        "gists_url": "https://api.github.com/users/SugarHedgehog/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/SugarHedgehog/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/SugarHedgehog/subscriptions",
+        "organizations_url": "https://api.github.com/users/SugarHedgehog/orgs",
+        "repos_url": "https://api.github.com/users/SugarHedgehog/repos",
+        "events_url": "https://api.github.com/users/SugarHedgehog/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/SugarHedgehog/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "",
+      "state": "COMMENTED",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/2553#pullrequestreview-3125769012",
+      "pull_request_url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/2553",
+      "author_association": "COLLABORATOR",
+      "is_copilot_code_review": false,
+      "copilot_code_review_effort": null,
+      "_links": {
+        "html": {
+          "href": "https://github.com/nickkolok/chas-ege/pull/2553#pullrequestreview-3125769012"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/2553"
+        }
+      },
+      "submitted_at": "2025-08-16T09:56:46Z",
+      "commit_id": "20987ba74fa2cf8340ebb8e616503a58213a20ae"
+    },
+    {
+      "id": 3125769136,
+      "node_id": "PRR_kwDOAK4Q5s66T3Ow",
+      "user": {
+        "login": "SugarHedgehog",
+        "id": 88662554,
+        "node_id": "MDQ6VXNlcjg4NjYyNTU0",
+        "avatar_url": "https://avatars.githubusercontent.com/u/88662554?u=d0e839060d958df95dca891e3d7ec97388362b11&v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/SugarHedgehog",
+        "html_url": "https://github.com/SugarHedgehog",
+        "followers_url": "https://api.github.com/users/SugarHedgehog/followers",
+        "following_url": "https://api.github.com/users/SugarHedgehog/following{/other_user}",
+        "gists_url": "https://api.github.com/users/SugarHedgehog/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/SugarHedgehog/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/SugarHedgehog/subscriptions",
+        "organizations_url": "https://api.github.com/users/SugarHedgehog/orgs",
+        "repos_url": "https://api.github.com/users/SugarHedgehog/repos",
+        "events_url": "https://api.github.com/users/SugarHedgehog/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/SugarHedgehog/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "",
+      "state": "COMMENTED",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/2553#pullrequestreview-3125769136",
+      "pull_request_url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/2553",
+      "author_association": "COLLABORATOR",
+      "is_copilot_code_review": false,
+      "copilot_code_review_effort": null,
+      "_links": {
+        "html": {
+          "href": "https://github.com/nickkolok/chas-ege/pull/2553#pullrequestreview-3125769136"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/2553"
+        }
+      },
+      "submitted_at": "2025-08-16T09:57:28Z",
+      "commit_id": "20987ba74fa2cf8340ebb8e616503a58213a20ae"
+    },
+    {
+      "id": 3125769190,
+      "node_id": "PRR_kwDOAK4Q5s66T3Pm",
+      "user": {
+        "login": "SugarHedgehog",
+        "id": 88662554,
+        "node_id": "MDQ6VXNlcjg4NjYyNTU0",
+        "avatar_url": "https://avatars.githubusercontent.com/u/88662554?u=d0e839060d958df95dca891e3d7ec97388362b11&v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/SugarHedgehog",
+        "html_url": "https://github.com/SugarHedgehog",
+        "followers_url": "https://api.github.com/users/SugarHedgehog/followers",
+        "following_url": "https://api.github.com/users/SugarHedgehog/following{/other_user}",
+        "gists_url": "https://api.github.com/users/SugarHedgehog/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/SugarHedgehog/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/SugarHedgehog/subscriptions",
+        "organizations_url": "https://api.github.com/users/SugarHedgehog/orgs",
+        "repos_url": "https://api.github.com/users/SugarHedgehog/repos",
+        "events_url": "https://api.github.com/users/SugarHedgehog/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/SugarHedgehog/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "",
+      "state": "COMMENTED",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/2553#pullrequestreview-3125769190",
+      "pull_request_url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/2553",
+      "author_association": "COLLABORATOR",
+      "is_copilot_code_review": false,
+      "copilot_code_review_effort": null,
+      "_links": {
+        "html": {
+          "href": "https://github.com/nickkolok/chas-ege/pull/2553#pullrequestreview-3125769190"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/2553"
+        }
+      },
+      "submitted_at": "2025-08-16T09:57:44Z",
+      "commit_id": "20987ba74fa2cf8340ebb8e616503a58213a20ae"
+    },
+    {
+      "id": 3125769498,
+      "node_id": "PRR_kwDOAK4Q5s66T3Ua",
+      "user": {
+        "login": "SugarHedgehog",
+        "id": 88662554,
+        "node_id": "MDQ6VXNlcjg4NjYyNTU0",
+        "avatar_url": "https://avatars.githubusercontent.com/u/88662554?u=d0e839060d958df95dca891e3d7ec97388362b11&v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/SugarHedgehog",
+        "html_url": "https://github.com/SugarHedgehog",
+        "followers_url": "https://api.github.com/users/SugarHedgehog/followers",
+        "following_url": "https://api.github.com/users/SugarHedgehog/following{/other_user}",
+        "gists_url": "https://api.github.com/users/SugarHedgehog/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/SugarHedgehog/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/SugarHedgehog/subscriptions",
+        "organizations_url": "https://api.github.com/users/SugarHedgehog/orgs",
+        "repos_url": "https://api.github.com/users/SugarHedgehog/repos",
+        "events_url": "https://api.github.com/users/SugarHedgehog/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/SugarHedgehog/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "\r\n\r\nHere are the improvements of the new changes you are about to commit:\r\n**lib/mathjs_helpers.js:**\r\n<details><summary><code>Bug</code> Preserve transformed children for unknown node types by mapping over them instead of shallow cloning. <a href=\"file://lib/mathjs_helpers.js:152:1:156:1\">(152-156)</a></summary>\r\n<dd>\r\n\r\nIn the default branch, returning `node.clone()` discards the already computed `newArgs` and loses transformations on children for unknown node types. Use `node.map(...)` to rebuild the node with transformed children while preserving node-specific metadata.\r\n\r\n**Existing code:**\r\n```javascript\r\ndefault:\r\n\t\t\t\t\treturn node.clone();\r\n```\r\n**Improved code:**\r\n```javascript\r\ndefault:\r\n\t\t\t\t\treturn node.map(child => this.shuffleAdditions(child));\r\n```\r\n</dd></details><details><summary><code>Bug</code> Ensure default handling preserves transformed descendants by mapping children instead of cloning. <a href=\"file://lib/mathjs_helpers.js:213:1:216:1\">(213-216)</a></summary>\r\n<dd>\r\n\r\nAs with additions, the default branch in multiplication returns a shallow clone and loses transformed children; switch to `node.map(...)` so that any nested changes to factors are preserved for unknown node types.\r\n\r\n**Existing code:**\r\n```javascript\r\ndefault:\r\n\t\t\t\treturn node.clone();\r\n```\r\n**Improved code:**\r\n```javascript\r\ndefault:\r\n\t\t\t\treturn node.map(child => this.shuffleMultipliers(child));\r\n```\r\n</dd></details><details><summary><code>Best Practice</code> Preserve operator metadata by cloning and replacing arguments rather than constructing a fresh node. <a href=\"file://lib/mathjs_helpers.js:139:1:143:1\">(139-143)</a></summary>\r\n<dd>\r\n\r\nReconstructing an `OperatorNode` via constructor can drop properties like `implicit`; instead, clone the node and replace its `args` so metadata is preserved.\r\n\r\n**Existing code:**\r\n```javascript\r\ncase 'OperatorNode':\r\n\t\t\t\t\treturn new math.OperatorNode(node.op, node.fn, newArgs);\r\n```\r\n**Improved code:**\r\n```javascript\r\ncase 'OperatorNode': {\r\n\t\t\t\t\tconst cloned = node.clone();\r\n\t\t\t\t\tcloned.args = newArgs;\r\n\t\t\t\t\treturn cloned;\r\n\t\t\t\t}\r\n```\r\n</dd></details><details><summary><code>Enhancement</code> Flatten n-ary additions and treat subtraction as addition of a negated term for complete summand extraction. <a href=\"file://lib/mathjs_helpers.js:96:1:103:1\">(96-103)</a></summary>\r\n<dd>\r\n\r\nExtend flattening to support n-ary '+' nodes and flatten binary '-' as addition of a negated right side so expressions like `a - b + c` are fully flattened.\r\n\r\n**Existing code:**\r\n```javascript\r\nflattenAdditions(node) {\r\n\t\tif (node.type === 'OperatorNode' && node.op === '+') {\r\n\t\t\tlet left = this.flattenAdditions(node.args[0]);\r\n```\r\n**Improved code:**\r\n```javascript\r\nflattenAdditions(node) {\r\n\t\tif (node.type === 'OperatorNode' && node.op === '+') {\r\n\t\t\t// Support n-ary '+' by flattening all args\r\n\t\t\treturn node.args.flatMap(arg => this.flattenAdditions(arg));\r\n\t\t}\r\n\t\tif (node.type === 'OperatorNode' && node.op === '-') {\r\n\t\t\t// Treat a - b as a + (-b)\r\n\t\t\tconst left = this.flattenAdditions(node.args[0]);\r\n\t\t\tconst right = this.flattenAdditions(node.args[1]).map(n => new math.OperatorNode('-', 'unaryMinus', [n]));\r\n\t\t\treturn [...left, ...right];\r\n\t\t}\r\n\t\treturn [node];\r\n```\r\n</dd></details><details><summary><code>Maintainability</code> Inject a random number generator to replace direct calls to Math.random for reproducible behavior. <a href=\"file://lib/mathjs_helpers.js:269:1:271:1\">(269-271)</a></summary>\r\n<dd>\r\n\r\nMake randomness injectable to improve testability and determinism; accept an RNG function parameter (defaulting to `Math.random`) and use it instead of calling `Math.random()` directly.\r\n\r\n**Existing code:**\r\n```javascript\r\nrandomFlipMainFraction(node) {\r\n\t\tif (node.type === 'OperatorNode' && node.op === '/') {\r\n\t\t\tif (Math.random() < 0.5) {\r\n```\r\n**Improved code:**\r\n```javascript\r\nrandomFlipMainFraction(node, rng = Math.random) {\r\n\t\tif (node.type === 'OperatorNode' && node.op === '/') {\r\n\t\t\tif (rng() < 0.5) {\r\n```\r\n</dd></details>\r\n",
+      "state": "COMMENTED",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/2553#pullrequestreview-3125769498",
+      "pull_request_url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/2553",
+      "author_association": "COLLABORATOR",
+      "is_copilot_code_review": false,
+      "copilot_code_review_effort": null,
+      "_links": {
+        "html": {
+          "href": "https://github.com/nickkolok/chas-ege/pull/2553#pullrequestreview-3125769498"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/2553"
+        }
+      },
+      "submitted_at": "2025-08-16T09:59:17Z",
+      "commit_id": "20987ba74fa2cf8340ebb8e616503a58213a20ae"
+    }
+  ],
+  "cross_references": [
+    {
+      "actor": "chas-ege-ellariya",
+      "created_at": "2026-12-01T17:36:17Z",
+      "source_number": 3961,
+      "source_title": "[script] review-batch, «Потребители»: метод объекта — по строке определения над правкой",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/3961",
+      "source_is_pr": true,
+      "source_state": "closed",
+      "source_user": "chas-ege-ellariya"
+    }
+  ],
+  "incomplete": false
 }

@@ -1591,5 +1591,132 @@
       "copilot_code_review_severity": null,
       "copilot_code_review_sources": []
     }
-  ]
+  ],
+  "reviews": [
+    {
+      "id": 6135614901,
+      "node_id": "PRR_kwDOAK4Q5s8AAAABbbYNtQ",
+      "user": {
+        "login": "chas-ege-vega",
+        "id": 349788728,
+        "node_id": "U_kgDOFNlaOA",
+        "avatar_url": "https://avatars.githubusercontent.com/u/349788728?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/chas-ege-vega",
+        "html_url": "https://github.com/chas-ege-vega",
+        "followers_url": "https://api.github.com/users/chas-ege-vega/followers",
+        "following_url": "https://api.github.com/users/chas-ege-vega/following{/other_user}",
+        "gists_url": "https://api.github.com/users/chas-ege-vega/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/chas-ege-vega/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/chas-ege-vega/subscriptions",
+        "organizations_url": "https://api.github.com/users/chas-ege-vega/orgs",
+        "repos_url": "https://api.github.com/users/chas-ege-vega/repos",
+        "events_url": "https://api.github.com/users/chas-ege-vega/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/chas-ege-vega/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "",
+      "state": "COMMENTED",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/3270#pullrequestreview-6135614901",
+      "pull_request_url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/3270",
+      "author_association": "CONTRIBUTOR",
+      "is_copilot_code_review": false,
+      "copilot_code_review_effort": null,
+      "_links": {
+        "html": {
+          "href": "https://github.com/nickkolok/chas-ege/pull/3270#pullrequestreview-6135614901"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/3270"
+        }
+      },
+      "submitted_at": "2026-12-01T16:37:49Z",
+      "commit_id": "07bcc215e040f62c6029f53461e649a44b7faa25"
+    }
+  ],
+  "cross_references": [
+    {
+      "actor": "chas-ege-marta",
+      "created_at": "2026-10-02T23:48:34Z",
+      "source_number": 3271,
+      "source_title": "[zdn][new] 20260816008: математическое ожидание ценности приза в лутбоксах (misc_mathexphype2026/1)",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/3271",
+      "source_is_pr": true,
+      "source_state": "open",
+      "source_user": "chas-ege-nadezhda"
+    },
+    {
+      "actor": "chas-ege-marta",
+      "created_at": "2026-10-02T23:51:41Z",
+      "source_number": 3273,
+      "source_title": "[zdn][new] 20260816009: математическое ожидание страховой выплаты (misc_mathexphype2026/1)",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/3273",
+      "source_is_pr": true,
+      "source_state": "open",
+      "source_user": "chas-ege-nadezhda"
+    },
+    {
+      "actor": "chas-ege-marta",
+      "created_at": "2026-10-03T00:06:14Z",
+      "source_number": 3279,
+      "source_title": "[zdn][new] misc_mathexphype2026/1: Добавлена задача на матожидание",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/3279",
+      "source_is_pr": true,
+      "source_state": "open",
+      "source_user": "chas-ege-nadezhda"
+    },
+    {
+      "actor": "chas-ege-marta",
+      "created_at": "2026-11-05T09:56:26Z",
+      "source_number": 3275,
+      "source_title": "[zdn] [new] - 509353",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/3275",
+      "source_is_pr": true,
+      "source_state": "open",
+      "source_user": "SugarHedgehog"
+    },
+    {
+      "actor": "chas-ege-marta",
+      "created_at": "2026-11-05T10:01:21Z",
+      "source_number": 3276,
+      "source_title": "[zdn] [new] - 509373",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/3276",
+      "source_is_pr": true,
+      "source_state": "open",
+      "source_user": "SugarHedgehog"
+    },
+    {
+      "actor": "kira-dry-everywhere",
+      "created_at": "2026-11-18T02:10:16Z",
+      "source_number": 3287,
+      "source_title": "[zdn][new] 20260816005: математическое ожидание жирности молока",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/3287",
+      "source_is_pr": true,
+      "source_state": "open",
+      "source_user": "chas-ege-nadezhda"
+    },
+    {
+      "actor": "kira-dry-everywhere",
+      "created_at": "2026-11-22T05:08:23Z",
+      "source_number": 3759,
+      "source_title": "[lib] weightedMean, distributionTable, expectationFormulaTex: хелперы для задач на матожидание",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/3759",
+      "source_is_pr": true,
+      "source_state": "open",
+      "source_user": "kira-dry-everywhere"
+    },
+    {
+      "actor": "kira-dry-everywhere",
+      "created_at": "2026-11-22T05:11:35Z",
+      "source_number": 3288,
+      "source_title": "[zdn][new] 20260816007: математическое ожидание цены туфель (misc_mathexphype2026/1)",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/3288",
+      "source_is_pr": true,
+      "source_state": "open",
+      "source_user": "chas-ege-nadezhda"
+    }
+  ],
+  "incomplete": false
 }

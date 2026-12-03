@@ -1703,5 +1703,29 @@
       "performed_via_github_app": null,
       "minimized": null
     }
-  ]
+  ],
+  "reviews": [],
+  "cross_references": [
+    {
+      "actor": "kira-dry-everywhere",
+      "created_at": "2026-11-18T01:11:10Z",
+      "source_number": 3690,
+      "source_title": "[lib] drawCircleThrough: описанная окружность через вершину после autoScale",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/3690",
+      "source_is_pr": true,
+      "source_state": "open",
+      "source_user": "kira-dry-everywhere"
+    },
+    {
+      "actor": "kira-dry-everywhere",
+      "created_at": "2026-11-18T01:14:46Z",
+      "source_number": 2431,
+      "source_title": "fix #2430",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/2431",
+      "source_is_pr": true,
+      "source_state": "open",
+      "source_user": "SugarHedgehog"
+    }
+  ],
+  "incomplete": false
 }

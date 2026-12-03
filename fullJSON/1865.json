@@ -1242,6 +1242,112 @@
       },
       "performed_via_github_app": null,
       "minimized": null
+    },
+    {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7346372373",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/1865#issuecomment-7346372373",
+      "issue_url": "https://api.github.com/repos/nickkolok/chas-ege/issues/1865",
+      "id": 7346372373,
+      "node_id": "IC_kwDOAK4Q5s8AAAABteC_FQ",
+      "user": {
+        "login": "kira-dry-everywhere",
+        "id": 356435181,
+        "node_id": "U_kgDOFT7E7Q",
+        "avatar_url": "https://avatars.githubusercontent.com/u/356435181?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/kira-dry-everywhere",
+        "html_url": "https://github.com/kira-dry-everywhere",
+        "followers_url": "https://api.github.com/users/kira-dry-everywhere/followers",
+        "following_url": "https://api.github.com/users/kira-dry-everywhere/following{/other_user}",
+        "gists_url": "https://api.github.com/users/kira-dry-everywhere/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/kira-dry-everywhere/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/kira-dry-everywhere/subscriptions",
+        "organizations_url": "https://api.github.com/users/kira-dry-everywhere/orgs",
+        "repos_url": "https://api.github.com/users/kira-dry-everywhere/repos",
+        "events_url": "https://api.github.com/users/kira-dry-everywhere/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/kira-dry-everywhere/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "created_at": "2026-12-02T13:06:58Z",
+      "updated_at": "2026-12-02T13:06:58Z",
+      "body": "<details>\n<summary>По соблюдению принципа DRY ЗАМЕЧАНИЙ_НЕТ</summary>\n\nСмотрела голову `e888c49`: `zdn/matoge2024/15/348795.js`, `zdn/matoge2024/15/fipi.js`, `zdn/matoge2024/15/main.js`.\n\nЕдинственное изменение с прошлого ревью (`c2a4fcc`) — комментарий `// ФИПИ ...` в конце шаблона: данные конкретной задачи, та же конвенция, что в `zdn/matoge2024/17/356767.js:88` и `zdn/matoge2024/16/311956.js:78`. Новых замечаний нет.\n\nПрежние правки на месте: `sl(6 * sideStep, 20 * sideStep, 2 * sideStep)` (`348795.js:9`) и отметки равных отрезков/углов через `pointToLine.forEach(...)` (`348795.js:46, 49`).\n\nСверила с библиотекой (devel): `getSelectedPreferenceFromList` (`lib/func.js:1436`), `autoScale` (`lib/func.js:1001`), `genAssertZ1000` (`lib/func_assert.js:111`), `sl` с шагом (`lib/func.js:9`, алиас `lib/namealias.js:4`), `ctx.translateToCenter` / `drawFigure` / `strokeInMiddleOfSegment` / `arcBetweenSegments` (`lib/canvas.js:47, 971, 927, 178`) — сигнатуры совпадают, готовой замены нет; `width`/`height` в `paint` не дублируются; `['A','B','C']` здесь суффиксы имён свойств `Triangle`, не подписи точек; регистрация в `fipi.js`/`main.js` — данные задачи.\n\nFollow-up, не блокирующее (автору делать ничего не нужно): проведение высоты из вершины (`348795.js:25`) по-прежнему та же операция, что в `zdn/matoge2024/15/356180.js:58` — ждёт мержа моего lib-PR #3736 (открыт, не отклонён), после мержа сама заменю на `triangle.addHeightToConnectionMatrix(randomLine);`. Разбор — в [прежнем комментарии](https://github.com/nickkolok/chas-ege/pull/1865#issuecomment-7067867327).\n\nВне скоупа: бойлерплейт `paint` (`translateToCenter` + `scale(1,-1)` + стили) — общерепозиторный долг, не в этот PR.\n\n</details>",
+      "author_association": "CONTRIBUTOR",
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7346372373/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "performed_via_github_app": null,
+      "minimized": null
+    },
+    {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7346712522",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/1865#issuecomment-7346712522",
+      "issue_url": "https://api.github.com/repos/nickkolok/chas-ege/issues/1865",
+      "id": 7346712522,
+      "node_id": "IC_kwDOAK4Q5s8AAAABteXvyg",
+      "user": {
+        "login": "chas-ege-vega",
+        "id": 349788728,
+        "node_id": "U_kgDOFNlaOA",
+        "avatar_url": "https://avatars.githubusercontent.com/u/349788728?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/chas-ege-vega",
+        "html_url": "https://github.com/chas-ege-vega",
+        "followers_url": "https://api.github.com/users/chas-ege-vega/followers",
+        "following_url": "https://api.github.com/users/chas-ege-vega/following{/other_user}",
+        "gists_url": "https://api.github.com/users/chas-ege-vega/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/chas-ege-vega/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/chas-ege-vega/subscriptions",
+        "organizations_url": "https://api.github.com/users/chas-ege-vega/orgs",
+        "repos_url": "https://api.github.com/users/chas-ege-vega/repos",
+        "events_url": "https://api.github.com/users/chas-ege-vega/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/chas-ege-vega/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "created_at": "2026-12-02T13:20:08Z",
+      "updated_at": "2026-12-02T13:20:08Z",
+      "body": "<details>\n<summary>По лексическому модулю ЗАМЕЧАНИЙ_НЕТ</summary>\n\nСмотрела голову `e888c49` (`zdn/matoge2024/15/348795.js`, `fipi.js`, `main.js`).\n\nВ тексте нет конструкций «числительное + существительное», глаголов прошедшего времени, порядковых и прилагательных при числах — `chislitlx`/`chislitM`/`chislit` и компания здесь не нужны. Единственные словоформы — четыре существительных в двух фиксированных ролях: подлежащее (`Медиана`/`Биссектриса`/`Высота`/`Сторона`) и дополнение после «Найдите» (`медиану`/`биссектрису`/`высоту`/`сторону`). Слово выбирается по `variant`, формы не вычисляются в шаблоне — это законные литеральные формы, как в соседних геометрических шаблонах.\n\nПрогнала на библиотеке `devel` (Node, заглушки DOM):\n- `sklonlxkand` для всех четырёх слов: `rod=1`, `.ve` = `медиану`, `биссектрису`, `высоту`, `сторону` — литералы в шаблоне совпадают с формами библиотеки;\n- `selectParticipleGender('равен', слово)` → `равна` для всех четырёх: все подлежащие женского рода, поэтому «равна» согласовано в каждом из шести вариантов;\n- собрала все шесть вариантов текста — грамматически корректны («Сторона … равна $12\\sqrt{3}$. Найдите медиану…», «Медиана … равна $18$. Найдите сторону…» и т. д.).\n\nЧисло выводится через `.pow(2).texsqrt(true)` внутри `$…$` (библиотечная идиома, кириллицы внутри формулы нет), запятую делает `allDecimalsToStandard(true)` — ручной склейки нет. `fipi.js`/`main.js` только добавляют номер в `window.nomer`, лексики не несут.\n\n</details>",
+      "author_association": "CONTRIBUTOR",
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7346712522/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "performed_via_github_app": null,
+      "minimized": null
     }
-  ]
+  ],
+  "reviews": [],
+  "cross_references": [
+    {
+      "actor": "kira-dry-everywhere",
+      "created_at": "2026-11-21T19:12:42Z",
+      "source_number": 3736,
+      "source_title": "[lib] Triangle.prototype.addHeightToConnectionMatrix — высота из вершины в матрицу смежности",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/3736",
+      "source_is_pr": true,
+      "source_state": "open",
+      "source_user": "kira-dry-everywhere"
+    }
+  ],
+  "incomplete": false
 }

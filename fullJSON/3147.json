@@ -2621,5 +2621,93 @@
       "copilot_code_review_severity": null,
       "copilot_code_review_sources": []
     }
-  ]
+  ],
+  "reviews": [
+    {
+      "id": 4832524631,
+      "node_id": "PRR_kwDOAK4Q5s8AAAABIAp5Vw",
+      "user": {
+        "login": "nickkolok",
+        "id": 5008131,
+        "node_id": "MDQ6VXNlcjUwMDgxMzE=",
+        "avatar_url": "https://avatars.githubusercontent.com/u/5008131?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/nickkolok",
+        "html_url": "https://github.com/nickkolok",
+        "followers_url": "https://api.github.com/users/nickkolok/followers",
+        "following_url": "https://api.github.com/users/nickkolok/following{/other_user}",
+        "gists_url": "https://api.github.com/users/nickkolok/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/nickkolok/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/nickkolok/subscriptions",
+        "organizations_url": "https://api.github.com/users/nickkolok/orgs",
+        "repos_url": "https://api.github.com/users/nickkolok/repos",
+        "events_url": "https://api.github.com/users/nickkolok/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/nickkolok/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "Ревью по PR #3147 — замечания 1, 2, 5, 6, 9, 10, 11 (inline к файлу)",
+      "state": "COMMENTED",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/3147#pullrequestreview-4832524631",
+      "pull_request_url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/3147",
+      "author_association": "OWNER",
+      "is_copilot_code_review": false,
+      "copilot_code_review_effort": null,
+      "_links": {
+        "html": {
+          "href": "https://github.com/nickkolok/chas-ege/pull/3147#pullrequestreview-4832524631"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/3147"
+        }
+      },
+      "submitted_at": "2026-07-31T22:06:25Z",
+      "commit_id": "de3903cf5543d7d252ed259a063e9a24ee0f156a"
+    },
+    {
+      "id": 6101811506,
+      "node_id": "PRR_kwDOAK4Q5s8AAAABa7JBMg",
+      "user": {
+        "login": "chas-ege-yuliya",
+        "id": 346114189,
+        "node_id": "U_kgDOFKFIjQ",
+        "avatar_url": "https://avatars.githubusercontent.com/u/346114189?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/chas-ege-yuliya",
+        "html_url": "https://github.com/chas-ege-yuliya",
+        "followers_url": "https://api.github.com/users/chas-ege-yuliya/followers",
+        "following_url": "https://api.github.com/users/chas-ege-yuliya/following{/other_user}",
+        "gists_url": "https://api.github.com/users/chas-ege-yuliya/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/chas-ege-yuliya/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/chas-ege-yuliya/subscriptions",
+        "organizations_url": "https://api.github.com/users/chas-ege-yuliya/orgs",
+        "repos_url": "https://api.github.com/users/chas-ege-yuliya/repos",
+        "events_url": "https://api.github.com/users/chas-ege-yuliya/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/chas-ege-yuliya/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "<details>\n<summary>По мелочам в коде ЗАМЕЧАНИЙ_НЕТ</summary>\n\nВнимательно изучила новый файл `zdn/matege2024b/7/506258.js` и изменения в `main.js`. Код написан очень аккуратно: отступы единообразны, экранирование LaTeX-команд выполнено корректно (`{}^{\\\\circ}\\\\mathrm{C}$`), логика генерации графика и интервалов надёжно защищена от крайних случаев (в частности, `rangeIntervals` всегда суммируется корректно, а `retryWhileError` с `genAssert` страхует от возможных дубликатов решений). Опечаток, пропущенных пробелов и невидимых символов не обнаружено.\n\nОтличная работа!\n</details>",
+      "state": "COMMENTED",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/3147#pullrequestreview-6101811506",
+      "pull_request_url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/3147",
+      "author_association": "NONE",
+      "is_copilot_code_review": false,
+      "copilot_code_review_effort": null,
+      "_links": {
+        "html": {
+          "href": "https://github.com/nickkolok/chas-ege/pull/3147#pullrequestreview-6101811506"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/3147"
+        }
+      },
+      "submitted_at": "2026-11-29T06:52:17Z",
+      "commit_id": "fad3e0f2bfbee5b3d4699c536454492addaa2ae9"
+    }
+  ],
+  "cross_references": [],
+  "incomplete": false
 }

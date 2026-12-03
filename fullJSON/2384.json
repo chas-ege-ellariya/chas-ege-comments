@@ -1867,5 +1867,82 @@
       "copilot_code_review_severity": null,
       "copilot_code_review_sources": []
     }
-  ]
+  ],
+  "reviews": [
+    {
+      "id": 4972499613,
+      "node_id": "PRR_kwDOAK4Q5s8AAAABKGJSnQ",
+      "user": {
+        "login": "nickkolok",
+        "id": 5008131,
+        "node_id": "MDQ6VXNlcjUwMDgxMzE=",
+        "avatar_url": "https://avatars.githubusercontent.com/u/5008131?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/nickkolok",
+        "html_url": "https://github.com/nickkolok",
+        "followers_url": "https://api.github.com/users/nickkolok/followers",
+        "following_url": "https://api.github.com/users/nickkolok/following{/other_user}",
+        "gists_url": "https://api.github.com/users/nickkolok/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/nickkolok/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/nickkolok/subscriptions",
+        "organizations_url": "https://api.github.com/users/nickkolok/orgs",
+        "repos_url": "https://api.github.com/users/nickkolok/repos",
+        "events_url": "https://api.github.com/users/nickkolok/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/nickkolok/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "",
+      "state": "COMMENTED",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/2384#pullrequestreview-4972499613",
+      "pull_request_url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/2384",
+      "author_association": "OWNER",
+      "is_copilot_code_review": false,
+      "copilot_code_review_effort": null,
+      "_links": {
+        "html": {
+          "href": "https://github.com/nickkolok/chas-ege/pull/2384#pullrequestreview-4972499613"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/2384"
+        }
+      },
+      "submitted_at": "2026-08-19T13:14:16Z",
+      "commit_id": "842af72b9e3f3eb192a3d739d1c8dfca16dd773a"
+    }
+  ],
+  "cross_references": [
+    {
+      "actor": "kira-dry-everywhere",
+      "created_at": "2026-11-25T06:59:22Z",
+      "source_number": 3804,
+      "source_title": "[lib] signVertices: awayFrom — подписи вершин наружу от центра фигуры",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/3804",
+      "source_is_pr": true,
+      "source_state": "closed",
+      "source_user": "kira-dry-everywhere"
+    },
+    {
+      "actor": "chas-ege-ellariya",
+      "created_at": "2026-11-25T20:45:01Z",
+      "source_number": 3813,
+      "source_title": "[script] consumers-diff: проверка «байт в байт» для любых шаблонов и сборок",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/3813",
+      "source_is_pr": true,
+      "source_state": "closed",
+      "source_user": "chas-ege-ellariya"
+    },
+    {
+      "actor": "kira-dry-everywhere",
+      "created_at": "2026-11-26T23:05:28Z",
+      "source_number": 2400,
+      "source_title": "fix #2399",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/2400",
+      "source_is_pr": true,
+      "source_state": "open",
+      "source_user": "SugarHedgehog"
+    }
+  ],
+  "incomplete": false
 }

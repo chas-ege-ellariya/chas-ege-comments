@@ -1179,8 +1179,8 @@
         "site_admin": false
       },
       "created_at": "2026-11-25T06:03:36Z",
-      "updated_at": "2026-12-01T23:02:43Z",
-      "body": "<details>\n<summary>ПРИМЕРЫ_ЗАДАЧ `zdn/matoge2024/17/356873.js` 46db2e30c11ff2fec678714d9f96919f295e66c9 сборка de4430cc455b1dca75f1502a1e9cf442eb463fca</summary>\n\n## Пример 1\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/d847bd32-157e-4203-b20d-49f47eea0537)\n\n\nОдин из углов прямоугольной трапеции равен $105^\\circ$. Найдите меньший угол этой трапеции. Ответ дайте в градусах.\n\nОтвет:\n\n75\n\n---\n\n## Пример 2\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/08b7a0d7-201e-4396-9509-ae90f0f660fc)\n\n\nОдин из углов прямоугольной трапеции равен $73^\\circ$. Найдите больший угол этой трапеции. Ответ дайте в градусах.\n\nОтвет:\n\n107\n\n---\n\n## Пример 3\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/7e470e7f-9060-4421-9f3f-b1593f42e517)\n\n\nОдин из углов прямоугольной трапеции равен $62^\\circ$. Найдите больший угол этой трапеции. Ответ дайте в градусах.\n\nОтвет:\n\n118\n\n---\n\n## Пример 4\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/bdaea504-5b34-4bca-ae76-94622c46e82c)\n\n\nОдин из углов прямоугольной трапеции равен $135^\\circ$. Найдите меньший угол этой трапеции. Ответ дайте в градусах.\n\nОтвет:\n\n45\n\n---\n\n## Пример 5\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/f73fad38-f619-44ec-b377-baae0943e1c1)\n\n\nОдин из углов прямоугольной трапеции равен $85^\\circ$. Найдите больший угол этой трапеции. Ответ дайте в градусах.\n\nОтвет:\n\n95\n\n</details>",
+      "updated_at": "2026-12-02T00:01:10Z",
+      "body": "<details>\n<summary>ПРИМЕРЫ_ЗАДАЧ `zdn/matoge2024/17/356873.js` 46db2e30c11ff2fec678714d9f96919f295e66c9 сборка f5a6de3151acbbf10f000315962900ff87e81394</summary>\n\n## Пример 1\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/bcff2bbe-ab4b-42d7-8f6c-7070debb5883)\n\n\nОдин из углов прямоугольной трапеции равен $67^\\circ$. Найдите больший угол этой трапеции. Ответ дайте в градусах.\n\nОтвет:\n\n113\n\n---\n\n## Пример 2\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/8f46b00d-0598-42d3-af43-0527d9bb84ce)\n\n\nОдин из углов прямоугольной трапеции равен $106^\\circ$. Найдите меньший угол этой трапеции. Ответ дайте в градусах.\n\nОтвет:\n\n74\n\n---\n\n## Пример 3\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/2c77e1b8-236d-469f-a74d-1b24c91d0f40)\n\n\nОдин из углов прямоугольной трапеции равен $41^\\circ$. Найдите больший угол этой трапеции. Ответ дайте в градусах.\n\nОтвет:\n\n139\n\n---\n\n## Пример 4\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/9e0ac4f6-669c-49f6-9b5a-2c00e867d9e8)\n\n\nОдин из углов прямоугольной трапеции равен $145^\\circ$. Найдите меньший угол этой трапеции. Ответ дайте в градусах.\n\nОтвет:\n\n35\n\n---\n\n## Пример 5\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/f38fcfb3-5bb0-45e1-9d03-bf1a4cd2e160)\n\n\nОдин из углов прямоугольной трапеции равен $102^\\circ$. Найдите меньший угол этой трапеции. Ответ дайте в градусах.\n\nОтвет:\n\n78\n\n</details>",
       "author_association": "COLLABORATOR",
       "reactions": {
         "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7154399475/reactions",
@@ -1197,5 +1197,19 @@
       "performed_via_github_app": null,
       "minimized": null
     }
-  ]
+  ],
+  "reviews": [],
+  "cross_references": [
+    {
+      "actor": "nickkolok",
+      "created_at": "2026-08-19T21:19:01Z",
+      "source_number": 3214,
+      "source_title": "Скрипт, позволяющий автоматически, по номеру PR, решать конфликты в main.js",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/3214",
+      "source_is_pr": true,
+      "source_state": "closed",
+      "source_user": "nickkolok"
+    }
+  ],
+  "incomplete": false
 }

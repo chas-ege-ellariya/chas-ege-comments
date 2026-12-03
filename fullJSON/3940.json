@@ -92,6 +92,55 @@
       },
       "performed_via_github_app": null,
       "minimized": null
+    },
+    {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7343924992",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/3940#issuecomment-7343924992",
+      "issue_url": "https://api.github.com/repos/nickkolok/chas-ege/issues/3940",
+      "id": 7343924992,
+      "node_id": "IC_kwDOAK4Q5s8AAAABtbtnAA",
+      "user": {
+        "login": "kira-dry-everywhere",
+        "id": 356435181,
+        "node_id": "U_kgDOFT7E7Q",
+        "avatar_url": "https://avatars.githubusercontent.com/u/356435181?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/kira-dry-everywhere",
+        "html_url": "https://github.com/kira-dry-everywhere",
+        "followers_url": "https://api.github.com/users/kira-dry-everywhere/followers",
+        "following_url": "https://api.github.com/users/kira-dry-everywhere/following{/other_user}",
+        "gists_url": "https://api.github.com/users/kira-dry-everywhere/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/kira-dry-everywhere/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/kira-dry-everywhere/subscriptions",
+        "organizations_url": "https://api.github.com/users/kira-dry-everywhere/orgs",
+        "repos_url": "https://api.github.com/users/kira-dry-everywhere/repos",
+        "events_url": "https://api.github.com/users/kira-dry-everywhere/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/kira-dry-everywhere/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "created_at": "2026-12-02T11:26:31Z",
+      "updated_at": "2026-12-02T11:26:31Z",
+      "body": "Смотрела `9299996`: `zdn/matege2024b/21/229490.js`, `zdn/matege2024b/21/main.js`, `zdn/matege2024b/21/fipi.js`.\n\n### [R2 · BLOCKER · high] zdn/matege2024b/21/229490.js:18 — проверка «все площади различны» написана заново, в библиотеке есть `hasDubl()`\n- **Факт:** `new Set([s1, s2, s3, s4]).size == 4` (`zdn/matege2024b/21/229490.js:18`) — та же операция, что `Array.prototype.hasDubl()` — «Есть ли в массиве дублирующиеся элементы» (`lib/array_general.js:158`; файл подключён в бандл — `lib/load-chas-lib.js:24`). Число `4` к тому же записано отдельно от массива, длину которого оно проверяет.\n- **Чем плохо:** проверка различия — библиотечная операция; ручная реализация через `Set` — второй экземпляр того же знания. Если проектная проверка различия станет строже (например, с точностью, как `hasAlmostDuplicateNumbers`, `lib/array_general.js:178`), ручная версия за ней не последует; литерал `4` разойдётся с массивом при добавлении пятого значения.\n- **Правка:**\n```js\n        genAssert(![s1, s2, s3, s4].hasDubl(), 'Площади должны различаться');\n```\n- **Действие:** ветка `silentpr/chas-ege-selena/newtask-229490` в моём форке, коммит [`c6c49d0`](https://github.com/kira-dry-everywhere/chas-ege/commit/c6c49d0094f8d602d626079041a9847785039673) от головы `9299996`, правка одной строки.\n- **Проверить:** на данных шаблона проверки эквивалентны — сверила перебором всех 6561 комбинации `x1, x2, y1, y2 ∈ [2, 10]`: `Set…size == 4` ⟺ `!hasDubl()` (логическая сверка, не прогоном шаблона). Отбраковка и расход случайных чисел те же, задачи должны остаться теми же. Различие в общем случае: `hasDubl` сравнивает через `==` после сортировки и не считает дублем два `NaN`, а `Set` — считает; здесь `NaN` невозможен (произведения целых от 2 до 10). После переноса правки хорошо бы прогнать шаблон у taskbot.\n\n**Проверено, замечаний не нашла:** каркас (IIFE, `retryWhileError`, `NAinfo.requireApiVersion`); четыре независимых `sl(2, 10, 1)` — стиль папки (соседи `506292.js`, `514910.js` пишут так же), диапазон — данные задачи; произведения сторон — элементарная арифметика; `text`/`answers`; регистрация в `main.js`/`fipi.js`. Другого шаблона этого прототипа в папке 21 нет (искала по формулировке); чертежа нет, геометрические хелперы не задействованы.\n",
+      "author_association": "CONTRIBUTOR",
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7343924992/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "performed_via_github_app": null,
+      "minimized": null
     }
-  ]
+  ],
+  "reviews": [],
+  "cross_references": [],
+  "incomplete": false
 }

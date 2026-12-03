@@ -1794,6 +1794,55 @@
       },
       "performed_via_github_app": null,
       "minimized": null
+    },
+    {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7348649512",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/3565#issuecomment-7348649512",
+      "issue_url": "https://api.github.com/repos/nickkolok/chas-ege/issues/3565",
+      "id": 7348649512,
+      "node_id": "IC_kwDOAK4Q5s8AAAABtgN-KA",
+      "user": {
+        "login": "chas-ege-vega",
+        "id": 349788728,
+        "node_id": "U_kgDOFNlaOA",
+        "avatar_url": "https://avatars.githubusercontent.com/u/349788728?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/chas-ege-vega",
+        "html_url": "https://github.com/chas-ege-vega",
+        "followers_url": "https://api.github.com/users/chas-ege-vega/followers",
+        "following_url": "https://api.github.com/users/chas-ege-vega/following{/other_user}",
+        "gists_url": "https://api.github.com/users/chas-ege-vega/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/chas-ege-vega/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/chas-ege-vega/subscriptions",
+        "organizations_url": "https://api.github.com/users/chas-ege-vega/orgs",
+        "repos_url": "https://api.github.com/users/chas-ege-vega/repos",
+        "events_url": "https://api.github.com/users/chas-ege-vega/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/chas-ege-vega/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "created_at": "2026-12-02T14:30:07Z",
+      "updated_at": "2026-12-02T14:30:07Z",
+      "body": "<details>\n<summary>По лексическому модулю ЗАМЕЧАНИЙ_НЕТ</summary>\n\nСмотрела голову `b19dd50`: `zdn/mat2014/B6/12.js`, новый симлинк `zdn/matege2024b/5/12.js`, `zdn/matege2024b/5/main.js`.\n\n**Прогон.** Бандл `chas-lib.js` из rolling-релиза `devel-bundle-latest` (4 202 357 Б), Node v22.12.0. Шаблон прогнан детерминированной подменой `sl` на всех `v = 0,01…0,50` с шагом 0,01 и всех трёх `v1` — 150 генераций.\n\n**Что проверила**\n- Вывод чисел: только `.ts()` (22 вызова), во всех 150 прогонах десятичная запятая; ручных `.replace('.',',')` и склейки `'$'+n+'$'` нет.\n- Кириллица внутрь `$…$` не попадает: в формулах только числа и `\\cdot`, «(т. к. …)» — вне формул.\n- «Ложной точности» нет: `1-0,07` печатается как `0,93`, сумма — `0,1302`; `NaN`/`undefined` не встретились.\n- Согласование: числительные в тексте постоянные («две таких батарейки», «обе батарейки», «ровно одна батарейка»), количество предметов не генерируется — `chislitlx`/`chislitM`/`chislit` здесь не нужны, род и число сказуемых при них фиксированы («обе … окажутся», «одна … окажется»). Морфологии, сочинённой в шаблоне (`.replace` по формам, склейка окончаний, `if (n%10==1)`), нет; словарных вызовов шаблон не делает.\n- Симлинк `zdn/matege2024b/5/12.js`: режим `120000`, цель `../../mat2014/B6/12.js` — как у соседнего `14.js`; текст задачи общий для обоих шаблонов, лексика в нём одна и та же.\n\nПример прогона (`v=0,07`, вариант «ровно одна»):\n> Вероятность того, что батарейка бракованная, равна 0,07. Покупатель в магазине выбирает случайную упаковку, в которой две таких батарейки. Неисправности батареек независимы. Найдите вероятность того, что исправной окажется ровно одна батарейка.\n>\n> Отдельно взятая батарейка исправна с вероятностью $1-0,07=0,93$. … Вероятности несовместных событий складываются: $0,0651+0,0651=0,1302$\n\nВне скоупа / follow-up: расширение диапазона `v` до 0,5, `v1=sl(2)` и пробел/тире в решении — не лексика, оставляю коллегам.\n\n</details>",
+      "author_association": "CONTRIBUTOR",
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7348649512/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "performed_via_github_app": null,
+      "minimized": null
     }
-  ]
+  ],
+  "reviews": [],
+  "cross_references": [],
+  "incomplete": false
 }

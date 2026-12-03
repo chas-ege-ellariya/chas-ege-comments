@@ -1087,8 +1087,8 @@
         "site_admin": false
       },
       "created_at": "2026-11-30T12:11:42Z",
-      "updated_at": "2026-12-01T22:48:23Z",
-      "body": "<details>\n<summary>ПРИМЕРЫ_ЗАДАЧ `zdn/matege2024b/12/1845.js` ed258120fc63413208850fad9bbc1f4c139ffef4 сборка de4430cc455b1dca75f1502a1e9cf442eb463fca</summary>\n\n## Пример 1\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/ffab8fe9-49a3-43ac-87db-eeb49a5d806c)\n\n\nНа стороне $HK$ прямоугольника $WLKH$, у которого $WL = 7$ и $WH = 3$, отмечена точка $J$ так, что треугольник $WHJ$ равнобедренный. Найдите $JL$.\n\nОтвет:\n\n5\n\n---\n\n## Пример 2\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/4db6b41f-6e21-4046-93b5-fa9e8cc8b572)\n\n\nНа стороне $GV$ прямоугольника $OJVG$, у которого $OJ = 7$ и $OG = 3$, отмечена точка $R$ так, что треугольник $OGR$ равнобедренный. Найдите $RJ$.\n\nОтвет:\n\n5\n\n---\n\n## Пример 3\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/6b448514-2004-469e-ac86-ccb7c452e0b1)\n\n\nНа стороне $YH$ прямоугольника $ULHY$, у которого $UL = 7$ и $UY = 3$, отмечена точка $D$ так, что треугольник $UYD$ равнобедренный. Найдите $DL$.\n\nОтвет:\n\n5\n\n---\n\n## Пример 4\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/d20f966f-2ab8-45c7-b21b-694b975a65f4)\n\n\nНа стороне $WR$ прямоугольника $QJRW$, у которого $QJ = 7$ и $QW = 3$, отмечена точка $I$ так, что треугольник $QWI$ равнобедренный. Найдите $IJ$.\n\nОтвет:\n\n5\n\n---\n\n## Пример 5\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/b3aa6f25-e0b4-46a5-b72b-ef04dd645d81)\n\n\nНа стороне $MD$ прямоугольника $WXDM$, у которого $WX = 7$ и $WM = 4$, отмечена точка $N$ так, что треугольник $WMN$ равнобедренный. Найдите $NX$.\n\nОтвет:\n\n5\n\n</details>",
+      "updated_at": "2026-12-02T00:19:00Z",
+      "body": "<details>\n<summary>ПРИМЕРЫ_ЗАДАЧ `zdn/matege2024b/12/1845.js` ed258120fc63413208850fad9bbc1f4c139ffef4 сборка f5a6de3151acbbf10f000315962900ff87e81394</summary>\n\n## Пример 1\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/1af0fc66-fe9b-4f26-89ce-16a170e419db)\n\n\nНа стороне $MC$ прямоугольника $XACM$, у которого $XA = 7$ и $XM = 4$, отмечена точка $V$ так, что треугольник $XMV$ равнобедренный. Найдите $VA$.\n\nОтвет:\n\n5\n\n---\n\n## Пример 2\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/9d67b1c4-7945-49be-9f7b-33b3be0e580a)\n\n\nНа стороне $CQ$ прямоугольника $MOQC$, у которого $MO = 7$ и $MC = 3$, отмечена точка $G$ так, что треугольник $MCG$ равнобедренный. Найдите $GO$.\n\nОтвет:\n\n5\n\n---\n\n## Пример 3\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/b1b18efb-c05b-494e-bdae-ecf8defde429)\n\n\nНа стороне $NB$ прямоугольника $QSBN$, у которого $QS = 7$ и $QN = 4$, отмечена точка $H$ так, что треугольник $QNH$ равнобедренный. Найдите $HS$.\n\nОтвет:\n\n5\n\n---\n\n## Пример 4\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/8d5e2e5c-14ba-4842-8887-706c555223ab)\n\n\nНа стороне $OK$ прямоугольника $IRKO$, у которого $IR = 7$ и $IO = 4$, отмечена точка $A$ так, что треугольник $IOA$ равнобедренный. Найдите $AR$.\n\nОтвет:\n\n5\n\n---\n\n## Пример 5\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/752d1553-6c85-4f5c-abb2-f3d5d31e6ecb)\n\n\nНа стороне $AT$ прямоугольника $UFTA$, у которого $UF = 7$ и $UA = 4$, отмечена точка $V$ так, что треугольник $UAV$ равнобедренный. Найдите $VF$.\n\nОтвет:\n\n5\n\n</details>",
       "author_association": "COLLABORATOR",
       "reactions": {
         "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7278090476/reactions",
@@ -1105,5 +1105,8 @@
       "performed_via_github_app": null,
       "minimized": null
     }
-  ]
+  ],
+  "reviews": [],
+  "cross_references": [],
+  "incomplete": false
 }

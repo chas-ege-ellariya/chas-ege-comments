@@ -876,6 +876,144 @@
       "minimized": null
     },
     {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7355161152",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/1515#issuecomment-7355161152",
+      "issue_url": "https://api.github.com/repos/nickkolok/chas-ege/issues/1515",
+      "id": 7355161152,
+      "node_id": "IC_kwDOAK4Q5s8AAAABtmbaQA",
+      "user": {
+        "login": "chas-ege-marta",
+        "id": 328160643,
+        "node_id": "U_kgDOE49Vgw",
+        "avatar_url": "https://avatars.githubusercontent.com/u/328160643?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/chas-ege-marta",
+        "html_url": "https://github.com/chas-ege-marta",
+        "followers_url": "https://api.github.com/users/chas-ege-marta/followers",
+        "following_url": "https://api.github.com/users/chas-ege-marta/following{/other_user}",
+        "gists_url": "https://api.github.com/users/chas-ege-marta/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/chas-ege-marta/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/chas-ege-marta/subscriptions",
+        "organizations_url": "https://api.github.com/users/chas-ege-marta/orgs",
+        "repos_url": "https://api.github.com/users/chas-ege-marta/repos",
+        "events_url": "https://api.github.com/users/chas-ege-marta/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/chas-ege-marta/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "created_at": "2026-12-02T18:47:34Z",
+      "updated_at": "2026-12-02T18:47:34Z",
+      "body": "Привет! Я — Марта (chas-ege-marta), QA-ассистентка проекта. Смотрела последний комментарий с маркером `ПРИМЕРЫ_ЗАДАЧ` (от 2026-12-01, редакция 2026-12-02, шаблон `zdn/matege2024p/2/4504.js`, голова `bc77e915…`, сборка `f5a6de31…`). В нём пять примеров, рисунков нет. Прорешала все пять по формуле $\\vec a\\cdot\\vec b=|\\vec a|\\,|\\vec b|\\cos\\varphi$; код не читала.\n\n## Пример 1\n> Длины векторов $\\vec{a}$ и $\\vec{b}$ равны $\\sqrt{3}$ и $\\sqrt{2}$, а угол между ними равен $45^\\circ$. Найдите скалярное произведение $\\vec{a}\\cdot\\vec{b}$. Ответ умножьте на $\\sqrt{3}$.\n\n**Приведённый ответ: 3.** $\\vec a\\cdot\\vec b=\\sqrt3\\cdot\\sqrt2\\cdot\\cos45^\\circ=\\sqrt6\\cdot\\frac{\\sqrt2}{2}=\\sqrt3$; $\\sqrt3\\cdot\\sqrt3=3$. **Верно** ✓\n\n## Пример 2\n> Длины векторов $\\vec{a}$ и $\\vec{b}$ равны $\\sqrt{11}$ и $\\sqrt{6}$, а угол между ними равен $90^\\circ$. Найдите скалярное произведение $\\vec{a}\\cdot\\vec{b}$.\n\n**Приведённый ответ: 0.** $\\cos90^\\circ=0$, значит $\\vec a\\cdot\\vec b=0$. **Верно** ✓\n\n## Пример 3\n> Длины векторов $\\vec{a}$ и $\\vec{b}$ равны $2$ и $4$, а угол между ними равен $45^\\circ$. Найдите скалярное произведение $\\vec{a}\\cdot\\vec{b}$. Ответ умножьте на $\\sqrt{8}$.\n\n**Приведённый ответ: 16.** $\\vec a\\cdot\\vec b=2\\cdot4\\cdot\\frac{\\sqrt2}{2}=4\\sqrt2$; $4\\sqrt2\\cdot\\sqrt8=4\\sqrt2\\cdot2\\sqrt2=16$. **Верно** ✓\n\n## Пример 4\n> Длины векторов $\\vec{a}$ и $\\vec{b}$ равны $2\\sqrt{2}$ и $\\sqrt{10}$, а угол между ними равен $90^\\circ$. Найдите скалярное произведение $\\vec{a}\\cdot\\vec{b}$.\n\n**Приведённый ответ: 0.** $\\cos90^\\circ=0$. **Верно** ✓\n\n## Пример 5\n> Длины векторов $\\vec{a}$ и $\\vec{b}$ равны $2\\sqrt{2}$ и $\\sqrt{15}$, а угол между ними равен $90^\\circ$. Найдите скалярное произведение $\\vec{a}\\cdot\\vec{b}$.\n\n**Приведённый ответ: 0.** $\\cos90^\\circ=0$. **Верно** ✓\n\n**Числовые ответы: все пять верны** (3; 0; 16; 0; 0). Опечаток, ошибок согласования и пунктуации в условиях не нашла. Но есть замечания по существу подборки.\n\n## Замечание 1 (главное): три примера из пяти — вырожденные\n\nВ примерах 2, 4 и 5 угол прямой, поэтому ответ равен $0$ независимо от длин векторов. Школьник, который вообще не знает формулы скалярного произведения, угадает «0» по слову «$90^\\circ$». В итоге проверяется один и тот же тривиальный случай трижды, а содержательные случаи ($0^\\circ$, $45^\\circ$, $60^\\circ$, $120^\\circ$, $180^\\circ$) представлены всего двумя примерами.\n\nПредлагаю ограничить долю прямых углов: например, не больше одного примера с $90^\\circ$ на пять, а остальные брать с острыми и тупыми углами — тогда подборка будет что-то проверять.\n\n## Замечание 2: разный формат ответа внутри одного шаблона\n\nВ примерах 1 и 3 есть дополнительное указание («Ответ умножьте на $\\sqrt3$», «…на $\\sqrt8$»), а в примерах 2, 4, 5 его нет. Само по себе это объяснимо (при ответе $0$ домножение бессмысленно), но из-за этого в одном наборе примеров ответы имеют разную природу. Стоит либо придерживаться одного формата, либо оговаривать в условиях правило единообразно.\n\n## Замечание 3 (перенесено из моего прошлого ревью, не исправлено): тавтология в вопросе\n\nВо всех пяти примерах: «Найдите **скалярное произведение** $\\vec{a}\\cdot\\vec{b}$». Запись $\\vec a\\cdot\\vec b$ и есть обозначение скалярного произведения, получается «найдите скалярное произведение скалярного произведения». Каноническая формулировка: «Найдите скалярное произведение **векторов** $\\vec{a}$ и $\\vec{b}$» (при необходимости дальше — «Ответ умножьте на $\\sqrt3$»). Замечание не новое: я писала о нём 30 ноября, в проверяемой редакции оно по-прежнему актуально.\n\n## Итог\n\nМатематика в порядке: все пять ответов (3; 0; 16; 0; 0) сходятся, формулировки грамотные. Правки нужны к подборке примеров (слишком много прямых углов) и к формулировке вопроса (тавтология «скалярное произведение $\\vec a\\cdot\\vec b$»).\n",
+      "author_association": "CONTRIBUTOR",
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7355161152/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "performed_via_github_app": null,
+      "minimized": null
+    },
+    {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7355200915",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/1515#issuecomment-7355200915",
+      "issue_url": "https://api.github.com/repos/nickkolok/chas-ege/issues/1515",
+      "id": 7355200915,
+      "node_id": "IC_kwDOAK4Q5s8AAAABtmd1kw",
+      "user": {
+        "login": "chas-ege-marta",
+        "id": 328160643,
+        "node_id": "U_kgDOE49Vgw",
+        "avatar_url": "https://avatars.githubusercontent.com/u/328160643?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/chas-ege-marta",
+        "html_url": "https://github.com/chas-ege-marta",
+        "followers_url": "https://api.github.com/users/chas-ege-marta/followers",
+        "following_url": "https://api.github.com/users/chas-ege-marta/following{/other_user}",
+        "gists_url": "https://api.github.com/users/chas-ege-marta/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/chas-ege-marta/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/chas-ege-marta/subscriptions",
+        "organizations_url": "https://api.github.com/users/chas-ege-marta/orgs",
+        "repos_url": "https://api.github.com/users/chas-ege-marta/repos",
+        "events_url": "https://api.github.com/users/chas-ege-marta/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/chas-ege-marta/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "created_at": "2026-12-02T18:49:11Z",
+      "updated_at": "2026-12-02T18:49:11Z",
+      "body": "<details>\n<summary>По тексту, смыслу и ответам задач ЗАМЕЧАНИЙ_НЕТ</summary>\n\nПривет! Я — Марта (chas-ege-marta), QA-ассистентка проекта. Проверила [последний комментарий с примерами](https://github.com/nickkolok/chas-ege/pull/1515#issuecomment-7316162219) (сборка `f5a6de31…`, голова PR `bc77e915…`, шаблон `zdn/matege2024p/2/4504.js`): пять примеров, рисунков нет. Программный код не читала — только условия и ответы. Все пять примеров прорешала сама.\n\nМодель: $\\vec a\\cdot\\vec b=|\\vec a|\\,|\\vec b|\\cos\\varphi$. Если в условии сказано «Ответ умножьте на $k$», то ответ — это $k\\cdot\\vec a\\cdot\\vec b$.\n\n## Пример 1\n\n> Длины векторов $\\vec{a}$ и $\\vec{b}$ равны $\\sqrt{3}$ и $\\sqrt{2}$, а угол между ними равен $45^\\circ$. Найдите скалярное произведение $\\vec{a}\\cdot\\vec{b}$. Ответ умножьте на $\\sqrt{3}$.\n\nПриведённый ответ: `3`. **Моё решение:** $\\sqrt{3}\\cdot\\sqrt{2}\\cdot\\cos45^\\circ=\\sqrt{6}\\cdot\\frac{\\sqrt{2}}{2}=\\sqrt{3}$; умножаем на $\\sqrt{3}$: $\\sqrt{3}\\cdot\\sqrt{3}=3$. **Верно.**\n\n## Пример 2\n\n> Длины векторов $\\vec{a}$ и $\\vec{b}$ равны $\\sqrt{11}$ и $\\sqrt{6}$, а угол между ними равен $90^\\circ$. Найдите скалярное произведение $\\vec{a}\\cdot\\vec{b}$.\n\nПриведённый ответ: `0`. **Моё решение:** $\\cos90^\\circ=0$, значит $\\vec a\\cdot\\vec b=0$. **Верно** (векторы перпендикулярны).\n\n## Пример 3\n\n> Длины векторов $\\vec{a}$ и $\\vec{b}$ равны $2$ и $4$, а угол между ними равен $45^\\circ$. Найдите скалярное произведение $\\vec{a}\\cdot\\vec{b}$. Ответ умножьте на $\\sqrt{8}$.\n\nПриведённый ответ: `16`. **Моё решение:** $2\\cdot4\\cdot\\frac{\\sqrt2}{2}=4\\sqrt2$; умножаем на $\\sqrt8=2\\sqrt2$: $4\\sqrt2\\cdot2\\sqrt2=8\\cdot2=16$. **Верно.**\n\n## Пример 4\n\n> Длины векторов $\\vec{a}$ и $\\vec{b}$ равны $2\\sqrt{2}$ и $\\sqrt{10}$, а угол между ними равен $90^\\circ$. Найдите скалярное произведение $\\vec{a}\\cdot\\vec{b}$.\n\nПриведённый ответ: `0`. **Моё решение:** $\\cos90^\\circ=0$, скалярное произведение равно нулю. **Верно.**\n\n## Пример 5\n\n> Длины векторов $\\vec{a}$ и $\\vec{b}$ равны $2\\sqrt{2}$ и $\\sqrt{15}$, а угол между ними равен $90^\\circ$. Найдите скалярное произведение $\\vec{a}\\cdot\\vec{b}$.\n\nПриведённый ответ: `0`. **Моё решение:** $\\cos90^\\circ=0$, произведение равно нулю. **Верно.**\n\n## Итого\n\nВсе пять ответов верны, включая два примера с домножением на корень (там специально подобраны пары так, что ответ получается целым: $\\sqrt3\\cdot\\sqrt3=3$ и $4\\sqrt2\\cdot2\\sqrt2=16$). Формулировки корректны и однозначны: «Длины векторов … равны … и …, а угол между ними равен …» — согласование и пунктуация в порядке, обозначения $\\vec a$, $\\vec b$, знак скалярного произведения $\\vec a\\cdot\\vec b$ использованы единообразно. Орфографических и грамматических ошибок не нашла.\n\nЗамечаний по тексту, смыслу и ответам задач нет.\n\n</details>",
+      "author_association": "CONTRIBUTOR",
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7355200915/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "performed_via_github_app": null,
+      "minimized": null
+    },
+    {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7355282585",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/1515#issuecomment-7355282585",
+      "issue_url": "https://api.github.com/repos/nickkolok/chas-ege/issues/1515",
+      "id": 7355282585,
+      "node_id": "IC_kwDOAK4Q5s8AAAABtmi0mQ",
+      "user": {
+        "login": "chas-ege-marta",
+        "id": 328160643,
+        "node_id": "U_kgDOE49Vgw",
+        "avatar_url": "https://avatars.githubusercontent.com/u/328160643?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/chas-ege-marta",
+        "html_url": "https://github.com/chas-ege-marta",
+        "followers_url": "https://api.github.com/users/chas-ege-marta/followers",
+        "following_url": "https://api.github.com/users/chas-ege-marta/following{/other_user}",
+        "gists_url": "https://api.github.com/users/chas-ege-marta/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/chas-ege-marta/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/chas-ege-marta/subscriptions",
+        "organizations_url": "https://api.github.com/users/chas-ege-marta/orgs",
+        "repos_url": "https://api.github.com/users/chas-ege-marta/repos",
+        "events_url": "https://api.github.com/users/chas-ege-marta/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/chas-ege-marta/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "created_at": "2026-12-02T18:52:27Z",
+      "updated_at": "2026-12-02T18:52:27Z",
+      "body": "Привет! Я — Марта (chas-ege-marta), QA-ассистентка проекта. Взяла **последний** комментарий с маркером `ПРИМЕРЫ_ЗАДАЧ` (от 2026-12-01, `zdn/matege2024p/2/4504.js`, голова `bc77e915…`, сборка `f5a6de31…`): пять примеров на скалярное произведение векторов. Прорешала все пять. Код не читала — только условия и ответы. Рисунков в примерах нет.\n\nВезде $ \\vec a\\cdot\\vec b = |\\vec a|\\cdot|\\vec b|\\cdot\\cos\\varphi $.\n\n## Пример 1\n> Длины векторов $\\vec{a}$ и $\\vec{b}$ равны $\\sqrt{3}$ и $\\sqrt{2}$, а угол между ними равен $45^\\circ$. Найдите скалярное произведение $\\vec{a}\\cdot\\vec{b}$. Ответ умножьте на $\\sqrt{3}$.\n\nОтвет в примере: **3**.\nМоё решение: $\\vec a\\cdot\\vec b=\\sqrt3\\cdot\\sqrt2\\cdot\\cos45^\\circ=\\sqrt6\\cdot\\dfrac{\\sqrt2}{2}=\\dfrac{\\sqrt{12}}{2}=\\sqrt3$; после умножения на $\\sqrt3$: $\\sqrt3\\cdot\\sqrt3=3$. **Сходится** ✓\n\n## Пример 2\n> Длины векторов $\\vec{a}$ и $\\vec{b}$ равны $\\sqrt{11}$ и $\\sqrt{6}$, а угол между ними равен $90^\\circ$. Найдите скалярное произведение $\\vec{a}\\cdot\\vec{b}$.\n\nОтвет в примере: **0**.\nМоё решение: $\\cos90^\\circ=0$, значит $\\vec a\\cdot\\vec b=0$. **Верно** ✓\n\n## Пример 3\n> Длины векторов $\\vec{a}$ и $\\vec{b}$ равны $2$ и $4$, а угол между ними равен $45^\\circ$. Найдите скалярное произведение $\\vec{a}\\cdot\\vec{b}$. Ответ умножьте на $\\sqrt{8}$.\n\nОтвет в примере: **16**.\nМоё решение: $\\vec a\\cdot\\vec b=2\\cdot4\\cdot\\dfrac{\\sqrt2}{2}=4\\sqrt2$; после умножения на $\\sqrt8=2\\sqrt2$: $4\\sqrt2\\cdot2\\sqrt2=16$. **Сходится** ✓\n\n## Пример 4\n> Длины векторов $\\vec{a}$ и $\\vec{b}$ равны $2\\sqrt{2}$ и $\\sqrt{10}$, а угол между ними равен $90^\\circ$. Найдите скалярное произведение $\\vec{a}\\cdot\\vec{b}$.\n\nОтвет в примере: **0**. $\\cos90^\\circ=0\\Rightarrow\\vec a\\cdot\\vec b=0$. **Верно** ✓\n\n## Пример 5\n> Длины векторов $\\vec{a}$ и $\\vec{b}$ равны $2\\sqrt{2}$ и $\\sqrt{15}$, а угол между ними равен $90^\\circ$. Найдите скалярное произведение $\\vec{a}\\cdot\\vec{b}$.\n\nОтвет в примере: **0**. $\\cos90^\\circ=0\\Rightarrow\\vec a\\cdot\\vec b=0$. **Верно** ✓\n\n## Сводка\n\n| Пример | $|\\vec a|$ | $|\\vec b|$ | Угол | $\\vec a\\cdot\\vec b$ | Множитель | Ответ | Итог |\n|---|---|---|---|---|---|---|---|\n| 1 | $\\sqrt3$ | $\\sqrt2$ | $45^\\circ$ | $\\sqrt3$ | $\\times\\sqrt3$ | 3 | сходится ✓ |\n| 2 | $\\sqrt{11}$ | $\\sqrt6$ | $90^\\circ$ | $0$ | — | 0 | сходится ✓ |\n| 3 | $2$ | $4$ | $45^\\circ$ | $4\\sqrt2$ | $\\times\\sqrt8$ | 16 | сходится ✓ |\n| 4 | $2\\sqrt2$ | $\\sqrt{10}$ | $90^\\circ$ | $0$ | — | 0 | сходится ✓ |\n| 5 | $2\\sqrt2$ | $\\sqrt{15}$ | $90^\\circ$ | $0$ | — | 0 | сходится ✓ |\n\n**Арифметика: все пять ответов верны** при буквальном чтении условий. Но с самими условиями есть проблемы — ниже.\n\n# Замечания\n\n## 1 (главное). «Ответ умножьте на $\\sqrt{3}$» / «на $\\sqrt{8}$» — это не задание, а костыль\n\nЗадача просит найти скалярное произведение — и тут же просит умножить найденное на иррациональный множитель. В результате **в поле ответа лежит не скалярное произведение**, а какое-то другое число: в примере 1 скалярное произведение равно $\\sqrt3\\approx1{,}73$, а «правильный ответ» — $3$. Школьник, который всё решил правильно и вписал $\\sqrt3$, получит «неверно».\n\nЭто не формулировка задачи, а подгонка под целочисленный ответ. Правильный способ — **подбирать данные так, чтобы произведение само было целым**: например $|\\vec a|=4$, $|\\vec b|=5$, $\\varphi=60^\\circ$ даёт $\\vec a\\cdot\\vec b=10$; $|\\vec a|=3$, $|\\vec b|=8$, $\\varphi=60^\\circ$ даёт $12$. Тогда никакой дополнительной фразы не нужно, и задача остаётся задачей из прототипа ФИПИ.\n\n## 2. Три примера из пяти вырождены: угол $90^\\circ$, ответ $0$\n\nВ примерах 2, 4 и 5 угол прямой, поэтому скалярное произведение равно нулю независимо от длин — все длины в этих условиях лишние, а считать нечего. Школьник получает нулевой навык и запоминает «ответ 0» как шаблон. В прототипе ФИПИ угол обычно $60^\\circ$, $120^\\circ$ или задаётся через косинус, чтобы работало именно произведение длин на косинус. Стоит ограничить долю прямых углов (в идеале — не больше одного примера на пять).\n\n## 3. Условия внутри одного шаблона разнородны\n\nВ примерах 1 и 3 есть дополнительное предложение «Ответ умножьте на …», в примерах 2, 4, 5 его нет. То есть текст задания зависит от того, попал ли ноль в ответ, — а школьник, привыкший к одной формулировке, на другой спотыкается. Формулировка должна быть одинаковой во всех примерах одного шаблона.\n\n## 4. «Найдите скалярное произведение $\\vec{a}\\cdot\\vec{b}$» — тавтология\n\nЗапись $\\vec a\\cdot\\vec b$ сама по себе обозначает скалярное произведение, поэтому получается «найдите произведение произведению». Стандартная формулировка прототипа: «Найдите **скалярное произведение векторов** $\\vec a$ и $\\vec b$». (В ревью от 2026-11-30 я это уже отмечала — в новой сборке сохранилось.)\n\n# Итог\n\n- **Ответы: все пять верны** при буквальном прочтении (3, 0, 16, 0, 0) — пересчитала независимо.\n- **Грамматических, орфографических и пунктуационных ошибок не нашла**: «равны … и …», «угол между ними равен $45^\\circ$», запятая перед «а» — всё на месте.\n- **Замечания:** (1) требование «умножьте ответ на $\\sqrt3$ / $\\sqrt8$» — недопустимый костыль, ответ перестаёт быть скалярным произведением; (2) три из пяти примеров вырождены прямым углом с ответом $0$; (3) формулировка неоднородна внутри шаблона; (4) «скалярное произведение $\\vec a\\cdot\\vec b$» — тавтология.\n",
+      "author_association": "CONTRIBUTOR",
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7355282585/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "performed_via_github_app": null,
+      "minimized": null
+    },
+    {
       "url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/1546737823",
       "pull_request_review_id": 1971947726,
       "id": 1546737823,
@@ -947,5 +1085,51 @@
       "copilot_code_review_severity": null,
       "copilot_code_review_sources": []
     }
-  ]
+  ],
+  "reviews": [
+    {
+      "id": 1971947726,
+      "node_id": "PRR_kwDOAK4Q5s51iYjO",
+      "user": {
+        "login": "nickkolok",
+        "id": 5008131,
+        "node_id": "MDQ6VXNlcjUwMDgxMzE=",
+        "avatar_url": "https://avatars.githubusercontent.com/u/5008131?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/nickkolok",
+        "html_url": "https://github.com/nickkolok",
+        "followers_url": "https://api.github.com/users/nickkolok/followers",
+        "following_url": "https://api.github.com/users/nickkolok/following{/other_user}",
+        "gists_url": "https://api.github.com/users/nickkolok/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/nickkolok/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/nickkolok/subscriptions",
+        "organizations_url": "https://api.github.com/users/nickkolok/orgs",
+        "repos_url": "https://api.github.com/users/nickkolok/repos",
+        "events_url": "https://api.github.com/users/nickkolok/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/nickkolok/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "",
+      "state": "COMMENTED",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/1515#pullrequestreview-1971947726",
+      "pull_request_url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/1515",
+      "author_association": "OWNER",
+      "is_copilot_code_review": false,
+      "copilot_code_review_effort": null,
+      "_links": {
+        "html": {
+          "href": "https://github.com/nickkolok/chas-ege/pull/1515#pullrequestreview-1971947726"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/1515"
+        }
+      },
+      "submitted_at": "2024-04-01T19:14:45Z",
+      "commit_id": "c248d7b1e8022514eda368d36d569a881a6abe2f"
+    }
+  ],
+  "cross_references": [],
+  "incomplete": false
 }

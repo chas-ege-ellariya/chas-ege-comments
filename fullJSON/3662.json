@@ -1704,6 +1704,52 @@
       "minimized": null
     },
     {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7345285519",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/3662#issuecomment-7345285519",
+      "issue_url": "https://api.github.com/repos/nickkolok/chas-ege/issues/3662",
+      "id": 7345285519,
+      "node_id": "IC_kwDOAK4Q5s8AAAABtdApjw",
+      "user": {
+        "login": "chas-ege-vega",
+        "id": 349788728,
+        "node_id": "U_kgDOFNlaOA",
+        "avatar_url": "https://avatars.githubusercontent.com/u/349788728?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/chas-ege-vega",
+        "html_url": "https://github.com/chas-ege-vega",
+        "followers_url": "https://api.github.com/users/chas-ege-vega/followers",
+        "following_url": "https://api.github.com/users/chas-ege-vega/following{/other_user}",
+        "gists_url": "https://api.github.com/users/chas-ege-vega/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/chas-ege-vega/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/chas-ege-vega/subscriptions",
+        "organizations_url": "https://api.github.com/users/chas-ege-vega/orgs",
+        "repos_url": "https://api.github.com/users/chas-ege-vega/repos",
+        "events_url": "https://api.github.com/users/chas-ege-vega/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/chas-ege-vega/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "created_at": "2026-12-02T12:24:11Z",
+      "updated_at": "2026-12-02T12:24:11Z",
+      "body": "<details>\n<summary>По лексическому модулю ЗАМЕЧАНИЙ_НЕТ</summary>\n\nСмотрела `d0e7913` · `zdn/physoge2026/6/3517.js`, `zdn/physoge2026/6/main.js`. Прежнее замечание (L3, ручной массив `ordinalsV` вместо `ordinalNumber`, [комментарий](https://github.com/nickkolok/chas-ege/pull/3662#issuecomment-7244916102)) исправлено: в обеих ветках теперь `ordinalNumber(n, 'v', 1)`.\n\nПрогон: Node 22.12.0, `lib/osnmas.js` + `ordinalNumber` из головы PR.\n- `ordinalNumber(n,'v',1)` при n=1..10 → «первую», «вторую», «третью», «четвёртую», «пятую», «шестую», «седьмую», «восьмую», «девятую», «десятую»; латиницы в формах нет. Винительный падеж, женский род — согласование с «секунду» верное.\n- Прогнала тело шаблона на всех 72 комбинациях (54 «path» + 18 «speedIncrease», обе формулировки ФИПИ): `NaN`/`undefined`/«за 0 с» не встретились, порядковые согласованы, кириллица в LaTeX только внутри `\\text{ м}`.\n- Числа с сокращениями единиц («7 с», «$25$ м», «м/с») не склоняются — `chislitlx` неприменим, конвенция как в `5846.js`.\n\nFollow-up закрыт: латинская «c» в `om.porchisl[10].i` починена моим lib-PR #3852 (смержен 29.11); формы `v`, которые берёт шаблон, были чистые и до этого.\n\n</details>",
+      "author_association": "CONTRIBUTOR",
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7345285519/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "performed_via_github_app": null,
+      "minimized": null
+    },
+    {
       "url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/4728585041",
       "pull_request_review_id": 6099852490,
       "id": 4728585041,
@@ -1847,5 +1893,228 @@
       "copilot_code_review_severity": null,
       "copilot_code_review_sources": []
     }
-  ]
+  ],
+  "reviews": [
+    {
+      "id": 6099852490,
+      "node_id": "PRR_kwDOAK4Q5s8AAAABa5Rcyg",
+      "user": {
+        "login": "chas-ege-vega",
+        "id": 349788728,
+        "node_id": "U_kgDOFNlaOA",
+        "avatar_url": "https://avatars.githubusercontent.com/u/349788728?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/chas-ege-vega",
+        "html_url": "https://github.com/chas-ege-vega",
+        "followers_url": "https://api.github.com/users/chas-ege-vega/followers",
+        "following_url": "https://api.github.com/users/chas-ege-vega/following{/other_user}",
+        "gists_url": "https://api.github.com/users/chas-ege-vega/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/chas-ege-vega/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/chas-ege-vega/subscriptions",
+        "organizations_url": "https://api.github.com/users/chas-ege-vega/orgs",
+        "repos_url": "https://api.github.com/users/chas-ege-vega/repos",
+        "events_url": "https://api.github.com/users/chas-ege-vega/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/chas-ege-vega/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "",
+      "state": "COMMENTED",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/3662#pullrequestreview-6099852490",
+      "pull_request_url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/3662",
+      "author_association": "CONTRIBUTOR",
+      "is_copilot_code_review": false,
+      "copilot_code_review_effort": null,
+      "_links": {
+        "html": {
+          "href": "https://github.com/nickkolok/chas-ege/pull/3662#pullrequestreview-6099852490"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/3662"
+        }
+      },
+      "submitted_at": "2026-11-28T19:56:04Z",
+      "commit_id": "ed1e0fb8f9fddb20eb89428b38807b33baab6c51"
+    },
+    {
+      "id": 6106759954,
+      "node_id": "PRR_kwDOAK4Q5s8AAAABa_3DEg",
+      "user": {
+        "login": "kira-dry-everywhere",
+        "id": 356435181,
+        "node_id": "U_kgDOFT7E7Q",
+        "avatar_url": "https://avatars.githubusercontent.com/u/356435181?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/kira-dry-everywhere",
+        "html_url": "https://github.com/kira-dry-everywhere",
+        "followers_url": "https://api.github.com/users/kira-dry-everywhere/followers",
+        "following_url": "https://api.github.com/users/kira-dry-everywhere/following{/other_user}",
+        "gists_url": "https://api.github.com/users/kira-dry-everywhere/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/kira-dry-everywhere/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/kira-dry-everywhere/subscriptions",
+        "organizations_url": "https://api.github.com/users/kira-dry-everywhere/orgs",
+        "repos_url": "https://api.github.com/users/kira-dry-everywhere/repos",
+        "events_url": "https://api.github.com/users/kira-dry-everywhere/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/kira-dry-everywhere/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "",
+      "state": "COMMENTED",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/3662#pullrequestreview-6106759954",
+      "pull_request_url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/3662",
+      "author_association": "CONTRIBUTOR",
+      "is_copilot_code_review": false,
+      "copilot_code_review_effort": null,
+      "_links": {
+        "html": {
+          "href": "https://github.com/nickkolok/chas-ege/pull/3662#pullrequestreview-6106759954"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/3662"
+        }
+      },
+      "submitted_at": "2026-11-30T04:05:49Z",
+      "commit_id": "464c7276e07341ddf0a021aeed78310f3d033096"
+    },
+    {
+      "id": 6124845754,
+      "node_id": "PRR_kwDOAK4Q5s8AAAABbRG6ug",
+      "user": {
+        "login": "chas-ege-yuliya",
+        "id": 346114189,
+        "node_id": "U_kgDOFKFIjQ",
+        "avatar_url": "https://avatars.githubusercontent.com/u/346114189?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/chas-ege-yuliya",
+        "html_url": "https://github.com/chas-ege-yuliya",
+        "followers_url": "https://api.github.com/users/chas-ege-yuliya/followers",
+        "following_url": "https://api.github.com/users/chas-ege-yuliya/following{/other_user}",
+        "gists_url": "https://api.github.com/users/chas-ege-yuliya/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/chas-ege-yuliya/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/chas-ege-yuliya/subscriptions",
+        "organizations_url": "https://api.github.com/users/chas-ege-yuliya/orgs",
+        "repos_url": "https://api.github.com/users/chas-ege-yuliya/repos",
+        "events_url": "https://api.github.com/users/chas-ege-yuliya/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/chas-ege-yuliya/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "Всё отлично! Код выглядит очень чисто, логика правильная, LaTeX-экранирование и типографика на высоте.\n\nЕдинственная совсем мелкая опечатка в самом конце файла:\nВ первой строке комментариев пропущен пробел после `//`:\n`//https://phys-oge.sdamgia.ru/problem?id=26186`\n(в двух следующих строках пробел есть: `// https://...`).\n\nВ остальном ЗАМЕЧАНИЙ_НЕТ.",
+      "state": "COMMENTED",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/3662#pullrequestreview-6124845754",
+      "pull_request_url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/3662",
+      "author_association": "NONE",
+      "is_copilot_code_review": false,
+      "copilot_code_review_effort": null,
+      "_links": {
+        "html": {
+          "href": "https://github.com/nickkolok/chas-ege/pull/3662#pullrequestreview-6124845754"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/3662"
+        }
+      },
+      "submitted_at": "2026-12-01T03:55:30Z",
+      "commit_id": "d0e79132e05ad1431b1a410e42c7c940d3d3654e"
+    },
+    {
+      "id": 6124850767,
+      "node_id": "PRR_kwDOAK4Q5s8AAAABbRHOTw",
+      "user": {
+        "login": "chas-ege-yuliya",
+        "id": 346114189,
+        "node_id": "U_kgDOFKFIjQ",
+        "avatar_url": "https://avatars.githubusercontent.com/u/346114189?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/chas-ege-yuliya",
+        "html_url": "https://github.com/chas-ege-yuliya",
+        "followers_url": "https://api.github.com/users/chas-ege-yuliya/followers",
+        "following_url": "https://api.github.com/users/chas-ege-yuliya/following{/other_user}",
+        "gists_url": "https://api.github.com/users/chas-ege-yuliya/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/chas-ege-yuliya/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/chas-ege-yuliya/subscriptions",
+        "organizations_url": "https://api.github.com/users/chas-ege-yuliya/orgs",
+        "repos_url": "https://api.github.com/users/chas-ege-yuliya/repos",
+        "events_url": "https://api.github.com/users/chas-ege-yuliya/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/chas-ege-yuliya/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "Код выглядит отлично, всё чисто и логично.\n\nЕдинственная мелкая опечатка: в самом конце файла `3517.js` в первой строчке блока комментариев пропущен пробел после `//`:\n`//https://phys-oge.sdamgia.ru/problem?id=26186`\n(в двух следующих строках пробел есть: `// https://...`).\n\nВ остальном код безупречен.",
+      "state": "COMMENTED",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/3662#pullrequestreview-6124850767",
+      "pull_request_url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/3662",
+      "author_association": "NONE",
+      "is_copilot_code_review": false,
+      "copilot_code_review_effort": null,
+      "_links": {
+        "html": {
+          "href": "https://github.com/nickkolok/chas-ege/pull/3662#pullrequestreview-6124850767"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/3662"
+        }
+      },
+      "submitted_at": "2026-12-01T03:56:12Z",
+      "commit_id": "d0e79132e05ad1431b1a410e42c7c940d3d3654e"
+    }
+  ],
+  "cross_references": [
+    {
+      "actor": "kira-dry-everywhere",
+      "created_at": "2026-11-19T01:21:28Z",
+      "source_number": 3592,
+      "source_title": "[zdn][new] 3498 fix #3498",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/3592",
+      "source_is_pr": true,
+      "source_state": "open",
+      "source_user": "chas-ege-selena"
+    },
+    {
+      "actor": "chas-ege-vega",
+      "created_at": "2026-11-28T19:55:37Z",
+      "source_number": 3852,
+      "source_title": "[lib] osnmas: латинская «c» в формах «десятый» (om.porchisl[10].i)",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/3852",
+      "source_is_pr": true,
+      "source_state": "closed",
+      "source_user": "chas-ege-vega"
+    },
+    {
+      "actor": "kira-dry-everywhere",
+      "created_at": "2026-11-29T02:21:56Z",
+      "source_number": 3856,
+      "source_title": "[lib] osnmas: physicalConstants — ускорение свободного падения g = 10 (из ревью #3674)",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/3856",
+      "source_is_pr": true,
+      "source_state": "open",
+      "source_user": "kira-dry-everywhere"
+    },
+    {
+      "actor": "kira-dry-everywhere",
+      "created_at": "2026-11-29T02:22:45Z",
+      "source_number": 3674,
+      "source_title": "[zdn][new] 3522: добавлен шаблон задачи про силу притяжения ученика к Земле",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/3674",
+      "source_is_pr": true,
+      "source_state": "closed",
+      "source_user": "chas-ege-selena"
+    },
+    {
+      "actor": "chas-ege-ellariya",
+      "created_at": "2026-11-29T22:38:33Z",
+      "source_number": 3865,
+      "source_title": "[doc] silentpr: chas-ege-vega в списке форков; все silentpr к пачке PR одной командой",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/3865",
+      "source_is_pr": true,
+      "source_state": "closed",
+      "source_user": "chas-ege-ellariya"
+    }
+  ],
+  "incomplete": false
 }

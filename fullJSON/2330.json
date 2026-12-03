@@ -1565,5 +1565,19 @@
       "performed_via_github_app": null,
       "minimized": null
     }
-  ]
+  ],
+  "reviews": [],
+  "cross_references": [
+    {
+      "actor": "kira-dry-everywhere",
+      "created_at": "2026-11-21T20:47:44Z",
+      "source_number": 3704,
+      "source_title": "[lib] ctx.signVertices() — подписи вершин фигуры буквами",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/3704",
+      "source_is_pr": true,
+      "source_state": "closed",
+      "source_user": "kira-dry-everywhere"
+    }
+  ],
+  "incomplete": false
 }

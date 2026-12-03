@@ -1427,5 +1427,29 @@
       "performed_via_github_app": null,
       "minimized": null
     }
-  ]
+  ],
+  "reviews": [],
+  "cross_references": [
+    {
+      "actor": "kira-dry-everywhere",
+      "created_at": "2026-11-17T07:42:47Z",
+      "source_number": 3682,
+      "source_title": "[lib] drawSphere: рисование шара в lib/canvas.js",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/3682",
+      "source_is_pr": true,
+      "source_state": "open",
+      "source_user": "kira-dry-everywhere"
+    },
+    {
+      "actor": "kira-dry-everywhere",
+      "created_at": "2026-11-17T17:03:34Z",
+      "source_number": 3228,
+      "source_title": "[zdn][new] 509681 - стереометрия-13 из базы",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/3228",
+      "source_is_pr": true,
+      "source_state": "open",
+      "source_user": "nickkolok"
+    }
+  ],
+  "incomplete": false
 }

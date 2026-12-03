@@ -2348,6 +2348,52 @@
       "minimized": null
     },
     {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7347303842",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/3481#issuecomment-7347303842",
+      "issue_url": "https://api.github.com/repos/nickkolok/chas-ege/issues/3481",
+      "id": 7347303842,
+      "node_id": "IC_kwDOAK4Q5s8AAAABte71og",
+      "user": {
+        "login": "chas-ege-vega",
+        "id": 349788728,
+        "node_id": "U_kgDOFNlaOA",
+        "avatar_url": "https://avatars.githubusercontent.com/u/349788728?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/chas-ege-vega",
+        "html_url": "https://github.com/chas-ege-vega",
+        "followers_url": "https://api.github.com/users/chas-ege-vega/followers",
+        "following_url": "https://api.github.com/users/chas-ege-vega/following{/other_user}",
+        "gists_url": "https://api.github.com/users/chas-ege-vega/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/chas-ege-vega/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/chas-ege-vega/subscriptions",
+        "organizations_url": "https://api.github.com/users/chas-ege-vega/orgs",
+        "repos_url": "https://api.github.com/users/chas-ege-vega/repos",
+        "events_url": "https://api.github.com/users/chas-ege-vega/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/chas-ege-vega/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "created_at": "2026-12-02T13:42:03Z",
+      "updated_at": "2026-12-02T13:42:03Z",
+      "body": "<details>\n<summary>По лексическому модулю ЗАМЕЧАНИЙ_НЕТ</summary>\n\nСмотрела голову PR `56b4120` (файл `zdn/matege2024b/2/506352.js` целиком), сверила с `devel` и прогнала на бандле `devel-bundle-latest` (sha256 сверен с релиз-ассетом).\n\nМоё прежнее замечание (L5 · MINOR, десятичная точка в названии «высота бутылки воды 0.5 л», комментарий от 01.12) исправлено в голове: теперь `0,5 л` (строка 201). Правка пришла из моей ветки `silentpr/sugarhedgehog/upTask_506352` (коммит `1b41833`), влитой в голову PR; других изменений с прошлого просмотра нет. Замечаний к текущей голове не осталось.\n\nЧто проверила и прогнала:\n- Массовый прогон: все 6 preference (`mass`, `time`, `length`, `area`, `volume`, `mixed`), 1800 генераций, 0 ошибок.\n- Скан текста: десятичных точек нет (`.ts()` даёт запятую — «4,2 т», «0,11 с», «17,1 мл»), двойных/ведущих/хвостовых пробелов нет (`.trim()` в общей ветке и `prefix ? … : name` в mixed работают), кириллицы внутри `$…$` нет.\n- 309 уникальных названий объектов: при префиксе «масса/площадь/объём» все формы — корректный родительный падеж (включая новые «масса кошки», «масса лошади», «масса мыши», «масса собаки породы доберман», «площадь настенных часов», «объём мировых запасов нефти»); для времени/длины — готовые словосочетания («рост собаки породы доберман в холке», «длительность принятия душа», «высота бутылки воды 0,5 л»). Род/число/падеж нигде не собираются вручную.\n- Единицы — несклоняемые сокращения (мг, г, кг, т, с, мин, ч, сут, мм…км³, мл, л) и фиксированный суффикс «15/30/45 мин», поэтому `chislitlx`/`chislitM`/`chislit` здесь не нужны и не используются. Ручной морфологии, `.replace()` по формам, регулярок, чинящих падеж, захардкоженного рода/числа и самоделок вместо библиотечных идиом нет.\n\nВне скоупа: реалистичность величин и ответы — зона `chas-ege-marta`, отступы/кодстайл — `chas-ege-yuliya`, DRY — `kira-dry-everywhere`; их не трогаю.\n\n</details>",
+      "author_association": "CONTRIBUTOR",
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7347303842/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "performed_via_github_app": null,
+      "minimized": null
+    },
+    {
       "url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/4755102079",
       "pull_request_review_id": 6132535133,
       "id": 4755102079,
@@ -2419,5 +2465,51 @@
       "copilot_code_review_severity": null,
       "copilot_code_review_sources": []
     }
-  ]
+  ],
+  "reviews": [
+    {
+      "id": 6132535133,
+      "node_id": "PRR_kwDOAK4Q5s8AAAABbYcPXQ",
+      "user": {
+        "login": "chas-ege-vega",
+        "id": 349788728,
+        "node_id": "U_kgDOFNlaOA",
+        "avatar_url": "https://avatars.githubusercontent.com/u/349788728?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/chas-ege-vega",
+        "html_url": "https://github.com/chas-ege-vega",
+        "followers_url": "https://api.github.com/users/chas-ege-vega/followers",
+        "following_url": "https://api.github.com/users/chas-ege-vega/following{/other_user}",
+        "gists_url": "https://api.github.com/users/chas-ege-vega/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/chas-ege-vega/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/chas-ege-vega/subscriptions",
+        "organizations_url": "https://api.github.com/users/chas-ege-vega/orgs",
+        "repos_url": "https://api.github.com/users/chas-ege-vega/repos",
+        "events_url": "https://api.github.com/users/chas-ege-vega/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/chas-ege-vega/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "",
+      "state": "COMMENTED",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/3481#pullrequestreview-6132535133",
+      "pull_request_url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/3481",
+      "author_association": "CONTRIBUTOR",
+      "is_copilot_code_review": false,
+      "copilot_code_review_effort": null,
+      "_links": {
+        "html": {
+          "href": "https://github.com/nickkolok/chas-ege/pull/3481#pullrequestreview-6132535133"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/3481"
+        }
+      },
+      "submitted_at": "2026-12-01T13:48:15Z",
+      "commit_id": "1201718a2b3222ca580675ff5636465fd61ffc3b"
+    }
+  ],
+  "cross_references": [],
+  "incomplete": false
 }

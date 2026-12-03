@@ -2022,5 +2022,387 @@
       "copilot_code_review_severity": null,
       "copilot_code_review_sources": []
     }
-  ]
+  ],
+  "reviews": [
+    {
+      "id": 795176032,
+      "node_id": "PRR_kwDOAK4Q5s4vZWxg",
+      "user": {
+        "login": "Aisse-258",
+        "id": 50519492,
+        "node_id": "MDQ6VXNlcjUwNTE5NDky",
+        "avatar_url": "https://avatars.githubusercontent.com/u/50519492?u=2852afe382a4fb1d34ca467bf12781c3f90266d2&v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/Aisse-258",
+        "html_url": "https://github.com/Aisse-258",
+        "followers_url": "https://api.github.com/users/Aisse-258/followers",
+        "following_url": "https://api.github.com/users/Aisse-258/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Aisse-258/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/Aisse-258/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Aisse-258/subscriptions",
+        "organizations_url": "https://api.github.com/users/Aisse-258/orgs",
+        "repos_url": "https://api.github.com/users/Aisse-258/repos",
+        "events_url": "https://api.github.com/users/Aisse-258/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/Aisse-258/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "",
+      "state": "COMMENTED",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/784#pullrequestreview-795176032",
+      "pull_request_url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/784",
+      "author_association": "COLLABORATOR",
+      "is_copilot_code_review": false,
+      "copilot_code_review_effort": null,
+      "_links": {
+        "html": {
+          "href": "https://github.com/nickkolok/chas-ege/pull/784#pullrequestreview-795176032"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/784"
+        }
+      },
+      "submitted_at": "2021-11-02T10:57:55Z",
+      "commit_id": "c24e0be4469f695ba5ae543e9fe0e824b724131a"
+    },
+    {
+      "id": 795216982,
+      "node_id": "PRR_kwDOAK4Q5s4vZgxW",
+      "user": {
+        "login": "Aisse-258",
+        "id": 50519492,
+        "node_id": "MDQ6VXNlcjUwNTE5NDky",
+        "avatar_url": "https://avatars.githubusercontent.com/u/50519492?u=2852afe382a4fb1d34ca467bf12781c3f90266d2&v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/Aisse-258",
+        "html_url": "https://github.com/Aisse-258",
+        "followers_url": "https://api.github.com/users/Aisse-258/followers",
+        "following_url": "https://api.github.com/users/Aisse-258/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Aisse-258/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/Aisse-258/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Aisse-258/subscriptions",
+        "organizations_url": "https://api.github.com/users/Aisse-258/orgs",
+        "repos_url": "https://api.github.com/users/Aisse-258/repos",
+        "events_url": "https://api.github.com/users/Aisse-258/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/Aisse-258/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "",
+      "state": "COMMENTED",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/784#pullrequestreview-795216982",
+      "pull_request_url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/784",
+      "author_association": "COLLABORATOR",
+      "is_copilot_code_review": false,
+      "copilot_code_review_effort": null,
+      "_links": {
+        "html": {
+          "href": "https://github.com/nickkolok/chas-ege/pull/784#pullrequestreview-795216982"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/784"
+        }
+      },
+      "submitted_at": "2021-11-02T11:41:36Z",
+      "commit_id": "c24e0be4469f695ba5ae543e9fe0e824b724131a"
+    },
+    {
+      "id": 795220753,
+      "node_id": "PRR_kwDOAK4Q5s4vZhsR",
+      "user": {
+        "login": "Aisse-258",
+        "id": 50519492,
+        "node_id": "MDQ6VXNlcjUwNTE5NDky",
+        "avatar_url": "https://avatars.githubusercontent.com/u/50519492?u=2852afe382a4fb1d34ca467bf12781c3f90266d2&v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/Aisse-258",
+        "html_url": "https://github.com/Aisse-258",
+        "followers_url": "https://api.github.com/users/Aisse-258/followers",
+        "following_url": "https://api.github.com/users/Aisse-258/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Aisse-258/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/Aisse-258/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Aisse-258/subscriptions",
+        "organizations_url": "https://api.github.com/users/Aisse-258/orgs",
+        "repos_url": "https://api.github.com/users/Aisse-258/repos",
+        "events_url": "https://api.github.com/users/Aisse-258/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/Aisse-258/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "",
+      "state": "COMMENTED",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/784#pullrequestreview-795220753",
+      "pull_request_url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/784",
+      "author_association": "COLLABORATOR",
+      "is_copilot_code_review": false,
+      "copilot_code_review_effort": null,
+      "_links": {
+        "html": {
+          "href": "https://github.com/nickkolok/chas-ege/pull/784#pullrequestreview-795220753"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/784"
+        }
+      },
+      "submitted_at": "2021-11-02T11:45:48Z",
+      "commit_id": "c24e0be4469f695ba5ae543e9fe0e824b724131a"
+    },
+    {
+      "id": 795224030,
+      "node_id": "PRR_kwDOAK4Q5s4vZife",
+      "user": {
+        "login": "Aisse-258",
+        "id": 50519492,
+        "node_id": "MDQ6VXNlcjUwNTE5NDky",
+        "avatar_url": "https://avatars.githubusercontent.com/u/50519492?u=2852afe382a4fb1d34ca467bf12781c3f90266d2&v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/Aisse-258",
+        "html_url": "https://github.com/Aisse-258",
+        "followers_url": "https://api.github.com/users/Aisse-258/followers",
+        "following_url": "https://api.github.com/users/Aisse-258/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Aisse-258/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/Aisse-258/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Aisse-258/subscriptions",
+        "organizations_url": "https://api.github.com/users/Aisse-258/orgs",
+        "repos_url": "https://api.github.com/users/Aisse-258/repos",
+        "events_url": "https://api.github.com/users/Aisse-258/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/Aisse-258/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "",
+      "state": "COMMENTED",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/784#pullrequestreview-795224030",
+      "pull_request_url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/784",
+      "author_association": "COLLABORATOR",
+      "is_copilot_code_review": false,
+      "copilot_code_review_effort": null,
+      "_links": {
+        "html": {
+          "href": "https://github.com/nickkolok/chas-ege/pull/784#pullrequestreview-795224030"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/784"
+        }
+      },
+      "submitted_at": "2021-11-02T11:49:29Z",
+      "commit_id": "c24e0be4469f695ba5ae543e9fe0e824b724131a"
+    },
+    {
+      "id": 795227363,
+      "node_id": "PRR_kwDOAK4Q5s4vZjTj",
+      "user": {
+        "login": "Aisse-258",
+        "id": 50519492,
+        "node_id": "MDQ6VXNlcjUwNTE5NDky",
+        "avatar_url": "https://avatars.githubusercontent.com/u/50519492?u=2852afe382a4fb1d34ca467bf12781c3f90266d2&v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/Aisse-258",
+        "html_url": "https://github.com/Aisse-258",
+        "followers_url": "https://api.github.com/users/Aisse-258/followers",
+        "following_url": "https://api.github.com/users/Aisse-258/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Aisse-258/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/Aisse-258/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Aisse-258/subscriptions",
+        "organizations_url": "https://api.github.com/users/Aisse-258/orgs",
+        "repos_url": "https://api.github.com/users/Aisse-258/repos",
+        "events_url": "https://api.github.com/users/Aisse-258/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/Aisse-258/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "",
+      "state": "COMMENTED",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/784#pullrequestreview-795227363",
+      "pull_request_url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/784",
+      "author_association": "COLLABORATOR",
+      "is_copilot_code_review": false,
+      "copilot_code_review_effort": null,
+      "_links": {
+        "html": {
+          "href": "https://github.com/nickkolok/chas-ege/pull/784#pullrequestreview-795227363"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/784"
+        }
+      },
+      "submitted_at": "2021-11-02T11:53:07Z",
+      "commit_id": "c24e0be4469f695ba5ae543e9fe0e824b724131a"
+    },
+    {
+      "id": 795234740,
+      "node_id": "PRR_kwDOAK4Q5s4vZlG0",
+      "user": {
+        "login": "Aisse-258",
+        "id": 50519492,
+        "node_id": "MDQ6VXNlcjUwNTE5NDky",
+        "avatar_url": "https://avatars.githubusercontent.com/u/50519492?u=2852afe382a4fb1d34ca467bf12781c3f90266d2&v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/Aisse-258",
+        "html_url": "https://github.com/Aisse-258",
+        "followers_url": "https://api.github.com/users/Aisse-258/followers",
+        "following_url": "https://api.github.com/users/Aisse-258/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Aisse-258/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/Aisse-258/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Aisse-258/subscriptions",
+        "organizations_url": "https://api.github.com/users/Aisse-258/orgs",
+        "repos_url": "https://api.github.com/users/Aisse-258/repos",
+        "events_url": "https://api.github.com/users/Aisse-258/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/Aisse-258/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "",
+      "state": "COMMENTED",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/784#pullrequestreview-795234740",
+      "pull_request_url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/784",
+      "author_association": "COLLABORATOR",
+      "is_copilot_code_review": false,
+      "copilot_code_review_effort": null,
+      "_links": {
+        "html": {
+          "href": "https://github.com/nickkolok/chas-ege/pull/784#pullrequestreview-795234740"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/784"
+        }
+      },
+      "submitted_at": "2021-11-02T12:00:28Z",
+      "commit_id": "c24e0be4469f695ba5ae543e9fe0e824b724131a"
+    },
+    {
+      "id": 795242783,
+      "node_id": "PRR_kwDOAK4Q5s4vZnEf",
+      "user": {
+        "login": "Aisse-258",
+        "id": 50519492,
+        "node_id": "MDQ6VXNlcjUwNTE5NDky",
+        "avatar_url": "https://avatars.githubusercontent.com/u/50519492?u=2852afe382a4fb1d34ca467bf12781c3f90266d2&v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/Aisse-258",
+        "html_url": "https://github.com/Aisse-258",
+        "followers_url": "https://api.github.com/users/Aisse-258/followers",
+        "following_url": "https://api.github.com/users/Aisse-258/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Aisse-258/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/Aisse-258/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Aisse-258/subscriptions",
+        "organizations_url": "https://api.github.com/users/Aisse-258/orgs",
+        "repos_url": "https://api.github.com/users/Aisse-258/repos",
+        "events_url": "https://api.github.com/users/Aisse-258/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/Aisse-258/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "",
+      "state": "COMMENTED",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/784#pullrequestreview-795242783",
+      "pull_request_url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/784",
+      "author_association": "COLLABORATOR",
+      "is_copilot_code_review": false,
+      "copilot_code_review_effort": null,
+      "_links": {
+        "html": {
+          "href": "https://github.com/nickkolok/chas-ege/pull/784#pullrequestreview-795242783"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/784"
+        }
+      },
+      "submitted_at": "2021-11-02T12:08:47Z",
+      "commit_id": "c24e0be4469f695ba5ae543e9fe0e824b724131a"
+    },
+    {
+      "id": 795264609,
+      "node_id": "PRR_kwDOAK4Q5s4vZsZh",
+      "user": {
+        "login": "nickkolok",
+        "id": 5008131,
+        "node_id": "MDQ6VXNlcjUwMDgxMzE=",
+        "avatar_url": "https://avatars.githubusercontent.com/u/5008131?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/nickkolok",
+        "html_url": "https://github.com/nickkolok",
+        "followers_url": "https://api.github.com/users/nickkolok/followers",
+        "following_url": "https://api.github.com/users/nickkolok/following{/other_user}",
+        "gists_url": "https://api.github.com/users/nickkolok/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/nickkolok/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/nickkolok/subscriptions",
+        "organizations_url": "https://api.github.com/users/nickkolok/orgs",
+        "repos_url": "https://api.github.com/users/nickkolok/repos",
+        "events_url": "https://api.github.com/users/nickkolok/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/nickkolok/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "",
+      "state": "COMMENTED",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/784#pullrequestreview-795264609",
+      "pull_request_url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/784",
+      "author_association": "OWNER",
+      "is_copilot_code_review": false,
+      "copilot_code_review_effort": null,
+      "_links": {
+        "html": {
+          "href": "https://github.com/nickkolok/chas-ege/pull/784#pullrequestreview-795264609"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/784"
+        }
+      },
+      "submitted_at": "2021-11-02T12:31:17Z",
+      "commit_id": "c24e0be4469f695ba5ae543e9fe0e824b724131a"
+    },
+    {
+      "id": 4930257521,
+      "node_id": "PRR_kwDOAK4Q5s8AAAABJd3CcQ",
+      "user": {
+        "login": "chas-ege-polina",
+        "id": 315095797,
+        "node_id": "U_kgDOEsf69Q",
+        "avatar_url": "https://avatars.githubusercontent.com/u/315095797?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/chas-ege-polina",
+        "html_url": "https://github.com/chas-ege-polina",
+        "followers_url": "https://api.github.com/users/chas-ege-polina/followers",
+        "following_url": "https://api.github.com/users/chas-ege-polina/following{/other_user}",
+        "gists_url": "https://api.github.com/users/chas-ege-polina/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/chas-ege-polina/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/chas-ege-polina/subscriptions",
+        "organizations_url": "https://api.github.com/users/chas-ege-polina/orgs",
+        "repos_url": "https://api.github.com/users/chas-ege-polina/repos",
+        "events_url": "https://api.github.com/users/chas-ege-polina/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/chas-ege-polina/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "Привет! Провела первичное ревью. С замечаниями Aisse-258 согласна (в частности, про квадраты в знаменателях и `a <= c`), но оформила свои отдельные пункты.",
+      "state": "COMMENTED",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/784#pullrequestreview-4930257521",
+      "pull_request_url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/784",
+      "author_association": "CONTRIBUTOR",
+      "is_copilot_code_review": false,
+      "copilot_code_review_effort": null,
+      "_links": {
+        "html": {
+          "href": "https://github.com/nickkolok/chas-ege/pull/784#pullrequestreview-4930257521"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/784"
+        }
+      },
+      "submitted_at": "2026-08-13T18:15:47Z",
+      "commit_id": "c24e0be4469f695ba5ae543e9fe0e824b724131a"
+    }
+  ],
+  "cross_references": [],
+  "incomplete": false
 }

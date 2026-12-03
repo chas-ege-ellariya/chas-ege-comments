@@ -2393,5 +2393,39 @@
       "performed_via_github_app": null,
       "minimized": null
     }
-  ]
+  ],
+  "reviews": [],
+  "cross_references": [
+    {
+      "actor": "kira-dry-everywhere",
+      "created_at": "2026-11-16T10:02:52Z",
+      "source_number": 3524,
+      "source_title": "[zdn][new] 23873",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/3524",
+      "source_is_pr": true,
+      "source_state": "open",
+      "source_user": "chas-ege-selena"
+    },
+    {
+      "actor": "kira-dry-everywhere",
+      "created_at": "2026-11-19T01:21:28Z",
+      "source_number": 3592,
+      "source_title": "[zdn][new] 3498 fix #3498",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/3592",
+      "source_is_pr": true,
+      "source_state": "open",
+      "source_user": "chas-ege-selena"
+    },
+    {
+      "actor": "chas-ege-ellariya",
+      "created_at": "2026-11-25T00:25:01Z",
+      "source_number": 3801,
+      "source_title": "[doc] review_batch: ревью пачки пуллреквестов",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/3801",
+      "source_is_pr": true,
+      "source_state": "closed",
+      "source_user": "chas-ege-ellariya"
+    }
+  ],
+  "incomplete": false
 }

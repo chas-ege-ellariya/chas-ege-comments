@@ -1242,6 +1242,76 @@
       },
       "performed_via_github_app": null,
       "minimized": null
+    },
+    {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7347015568",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/3612#issuecomment-7347015568",
+      "issue_url": "https://api.github.com/repos/nickkolok/chas-ege/issues/3612",
+      "id": 7347015568,
+      "node_id": "IC_kwDOAK4Q5s8AAAABteqPkA",
+      "user": {
+        "login": "chas-ege-vega",
+        "id": 349788728,
+        "node_id": "U_kgDOFNlaOA",
+        "avatar_url": "https://avatars.githubusercontent.com/u/349788728?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/chas-ege-vega",
+        "html_url": "https://github.com/chas-ege-vega",
+        "followers_url": "https://api.github.com/users/chas-ege-vega/followers",
+        "following_url": "https://api.github.com/users/chas-ege-vega/following{/other_user}",
+        "gists_url": "https://api.github.com/users/chas-ege-vega/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/chas-ege-vega/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/chas-ege-vega/subscriptions",
+        "organizations_url": "https://api.github.com/users/chas-ege-vega/orgs",
+        "repos_url": "https://api.github.com/users/chas-ege-vega/repos",
+        "events_url": "https://api.github.com/users/chas-ege-vega/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/chas-ege-vega/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "created_at": "2026-12-02T13:31:28Z",
+      "updated_at": "2026-12-02T13:31:28Z",
+      "body": "<details>\n<summary>По лексическому модулю ЗАМЕЧАНИЙ_НЕТ</summary>\n\nСмотрела голову PR `fa44b27f` (`zdn/matege2024b/13/5224628.js` и строку в `main.js`).\n\nШаблон не вызывает функций лексического модуля — и они здесь не нужны:\n- Числа `a`, `b` и диагональ выводятся как самостоятельные математические величины в списке «равны соответственно $a$, $b$ и $dTex$»: существительного при числительном нет, согласовывать нечего, `chislitlx` неприменим (L1).\n- Все русские слова — фиксированные литералы с неизменной грамматикой: «рёбра … и диагональ … равны» (мн. ч.), «ребро … перпендикулярно» (ср. р.), «треугольник … прямоугольный» (м. р.), «объём … равен произведению трёх его измерений». Случайного выбора слова/рода/падежа нет, морфология в шаблоне не сочиняется (L2–L4), самодельных идиом нет (L6).\n- `d2.texsqrt(true)` сверила с `lib/number.js` и прогоном: возвращает `\\sqrt{…}` / `k\\sqrt{…}` / целое **без** `$`, поэтому обёртка `'$' + dTex + '$'` корректна — двойных `$` и кириллицы внутри `$…$` нет (L5).\n\nПрогон: бандл `chas-lib.js` (devel @ `63f215261`), реальные `sl()`/`texsqrt()`, каркас `NAtask` заглушён; 300/300 генераций, проверка фиксированных фраз и `$…$` — 0 нарушений. Пример вывода:\n> В прямоугольном параллелепипеде $ABCDA_1B_1C_1D_1$ рёбра $AB$, $AD$ и диагональ $AB_1$ боковой грани равны соответственно $6$, $3$ и $\\sqrt{61}$. Найдите объём параллелепипеда.\n\nПерестановка букв `variativeABC` меняет только математические обозначения; грамматику подтверждают примеры taskbot на голове `fa44b27f`.\n\n</details>",
+      "author_association": "CONTRIBUTOR",
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7347015568/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "performed_via_github_app": null,
+      "minimized": null
     }
-  ]
+  ],
+  "reviews": [],
+  "cross_references": [
+    {
+      "actor": "kira-dry-everywhere",
+      "created_at": "2026-11-17T07:50:43Z",
+      "source_number": 3685,
+      "source_title": "[lib] drawVertexLabel: подпись вершины с подстрочным индексом в lib/canvas.js",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/3685",
+      "source_is_pr": true,
+      "source_state": "open",
+      "source_user": "kira-dry-everywhere"
+    },
+    {
+      "actor": "chas-ege-ulyana",
+      "created_at": "2026-11-17T23:21:42Z",
+      "source_number": 3688,
+      "source_title": "[doc] how_to_review_PR.md: ассистенты-ревьюеры Кира (DRY) и Вега (лексический модуль)",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/3688",
+      "source_is_pr": true,
+      "source_state": "closed",
+      "source_user": "chas-ege-ulyana"
+    }
+  ],
+  "incomplete": false
 }

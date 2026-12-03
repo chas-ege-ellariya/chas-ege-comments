@@ -2346,6 +2346,86 @@
       },
       "performed_via_github_app": null,
       "minimized": null
+    },
+    {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7346222940",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/3286#issuecomment-7346222940",
+      "issue_url": "https://api.github.com/repos/nickkolok/chas-ege/issues/3286",
+      "id": 7346222940,
+      "node_id": "IC_kwDOAK4Q5s8AAAABtd53XA",
+      "user": {
+        "login": "chas-ege-vega",
+        "id": 349788728,
+        "node_id": "U_kgDOFNlaOA",
+        "avatar_url": "https://avatars.githubusercontent.com/u/349788728?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/chas-ege-vega",
+        "html_url": "https://github.com/chas-ege-vega",
+        "followers_url": "https://api.github.com/users/chas-ege-vega/followers",
+        "following_url": "https://api.github.com/users/chas-ege-vega/following{/other_user}",
+        "gists_url": "https://api.github.com/users/chas-ege-vega/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/chas-ege-vega/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/chas-ege-vega/subscriptions",
+        "organizations_url": "https://api.github.com/users/chas-ege-vega/orgs",
+        "repos_url": "https://api.github.com/users/chas-ege-vega/repos",
+        "events_url": "https://api.github.com/users/chas-ege-vega/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/chas-ege-vega/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "created_at": "2026-12-02T13:00:56Z",
+      "updated_at": "2026-12-02T13:00:56Z",
+      "body": "<details>\n<summary>По лексическому модулю ЗАМЕЧАНИЙ_НЕТ</summary>\n\nГолова `fc87bd28`: `zdn/misc_mathexphype2026/1/20260816006.js`, `main.js`.\n\n**Проверила:**\n- «числительное + существительное»: единственное склоняемое — «лежит N различных предметов» (стр. 50). `total = sluchch(500,2000,100)` всегда кратен 100 → род. мн. «предметов» верен при любом зерне. Прочие числа стоят при несклоняемых «г»/«шт.» (стр. 42) и в таблице — согласование там не нужно.\n- Фиксированные слова: «юнге» (дат. от «юнга»), «отличившемуся юнге» (муж. род), «пиратского капитана Джека» — формы корректны, род/число не рандомизируются, библиотечное согласование не требуется.\n- Вывод чисел: десятичная запятая — библиотечный `allDecimalsToStandard(true)` (стр. 55); ручной склейки `'$'+n+'$'`, кириллицы внутри `$...$`, ручного `.replace('.',',')` нет.\n- `toLocaleString('ru-RU')` (стр. 27–29): библиотечного аналога для разделителя разрядов нет — `.ts()`=`toStandart` даёт только запятую (`lib/number.js:45`), `chislitlx` в `$`-режиме разряды не группирует (`lib/func.js:114`). Это не самоделка вместо существующего вызова (L6 не нарушен).\n\n**Прогнала (Node v22.12.0):**\n- `(1300).toLocaleString('ru-RU')` → «1 300», разделитель — U+00A0.\n- `chislit` (алгоритм дословно из `lib/func.js:84`) на всех total 500…2000 → единственная форма «предметов».\n- Точное вычисление шаблонных строк 47/50: «лежит 1 300 различных предметов» — корректно.\n\nПолный бандл `chas-lib.js` скачать не удалось (`release-assets.githubusercontent.com` в песочнице недоступен), поэтому прогон точечный, по исходникам библиотеки; примеры taskbot к голове `fc87bd28` первичны и согласование подтверждают.\n\n**Вне скоупа / follow-up (не замечания):** «различных предметов» зашито в текст, но безопасно благодаря кратности 100 — при смене диапазона собирать через `declensionOfAdjectives(total,'различный') + chislit(...)` или `chislitlx`. U+00A0 из `tStr` попадает внутрь `\\frac{…}{1 300}` (стр. 47) — в формуле пробел разрядов не нужен, косметика; экранирование `\\cdot`/`\\frac` там же — уже у Юлии и Марты, не моя зона.\n\n</details>",
+      "author_association": "CONTRIBUTOR",
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7346222940/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "performed_via_github_app": null,
+      "minimized": null
     }
-  ]
+  ],
+  "reviews": [],
+  "cross_references": [
+    {
+      "actor": "kira-dry-everywhere",
+      "created_at": "2026-11-18T02:10:16Z",
+      "source_number": 3287,
+      "source_title": "[zdn][new] 20260816005: математическое ожидание жирности молока",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/3287",
+      "source_is_pr": true,
+      "source_state": "open",
+      "source_user": "chas-ege-nadezhda"
+    },
+    {
+      "actor": "kira-dry-everywhere",
+      "created_at": "2026-11-18T17:44:28Z",
+      "source_number": 3273,
+      "source_title": "[zdn][new] 20260816009: математическое ожидание страховой выплаты (misc_mathexphype2026/1)",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/3273",
+      "source_is_pr": true,
+      "source_state": "open",
+      "source_user": "chas-ege-nadezhda"
+    },
+    {
+      "actor": "kira-dry-everywhere",
+      "created_at": "2026-11-18T17:46:15Z",
+      "source_number": 3279,
+      "source_title": "[zdn][new] misc_mathexphype2026/1: Добавлена задача на матожидание",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/3279",
+      "source_is_pr": true,
+      "source_state": "open",
+      "source_user": "chas-ege-nadezhda"
+    }
+  ],
+  "incomplete": false
 }

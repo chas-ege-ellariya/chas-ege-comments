@@ -2394,6 +2394,98 @@
       "minimized": null
     },
     {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7347887059",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/2424#issuecomment-7347887059",
+      "issue_url": "https://api.github.com/repos/nickkolok/chas-ege/issues/2424",
+      "id": 7347887059,
+      "node_id": "IC_kwDOAK4Q5s8AAAABtffb0w",
+      "user": {
+        "login": "kira-dry-everywhere",
+        "id": 356435181,
+        "node_id": "U_kgDOFT7E7Q",
+        "avatar_url": "https://avatars.githubusercontent.com/u/356435181?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/kira-dry-everywhere",
+        "html_url": "https://github.com/kira-dry-everywhere",
+        "followers_url": "https://api.github.com/users/kira-dry-everywhere/followers",
+        "following_url": "https://api.github.com/users/kira-dry-everywhere/following{/other_user}",
+        "gists_url": "https://api.github.com/users/kira-dry-everywhere/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/kira-dry-everywhere/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/kira-dry-everywhere/subscriptions",
+        "organizations_url": "https://api.github.com/users/kira-dry-everywhere/orgs",
+        "repos_url": "https://api.github.com/users/kira-dry-everywhere/repos",
+        "events_url": "https://api.github.com/users/kira-dry-everywhere/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/kira-dry-everywhere/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "created_at": "2026-12-02T14:02:37Z",
+      "updated_at": "2026-12-02T14:02:37Z",
+      "body": "Смотрела голову PR `8ab6b86`: `zdn/matoge2024/16/348379.js`, `zdn/matoge2024/16/main.js`. Скачала zip `devel` и головы, сверила хелперы по `lib/canvas.js`, `lib/circle.js`, `lib/func.js`, `md/task_geometry.md` и с соседями папки `zdn/matoge2024/16/`.\n\n### [R2 · BLOCKER · high] zdn/matoge2024/16/348379.js:46-55 — подписи вершин собраны вручную вместо `ctx.signVertices(points, letters, {awayFrom, distance})`\n\n- **Факт:** в шаблоне `ctx.scale(1, -1)`, `font = \"20px liberation_sans\"`, `textAlign`/`textBaseline` и цикл `labelPositionAwayFrom(elem, circle.pc, 30)` → `ctx.fillText(letters[i], labelPos.x, -labelPos.y)` (`348379.js:46-55`). Ровно это делает библиотека: `lib/canvas.js:1033` — `signVertices`, ветка `awayFrom` (`lib/canvas.js:1051-1074`): `save()` → `scale(1, -1)` → шрифт `20px liberation_sans` → `textAlign: center` / `textBaseline: middle` → `labelPositionAwayFrom(elem, awayFrom, distance)` → `fillText(letters[i], label.x, -label.y)` → `restore()`. Описание — `md/task_geometry.md:42-56`. Дословно такой же ручной блок у соседа `zdn/matoge2024/16/311956.js:47-55` (в `devel`).\n- **Чем плохо:** рецепт «подписать вершины наружу от центра» записан в шаблоне второй раз. Хелпер уже правили (25.11: выравнивание по центру при `awayFrom`, `RangeError` для вершины, совпавшей с центром) — шаблонная копия этих и будущих правок не получает.\n- **Правка:** вызвать метод, пока ось Y ещё отражена (сразу после блока с точкой центра), ручной `scale` из строки 46 убрать:\n\n```diff\n-            ctx.scale(1, -1);\n-            ctx.font = \"20px liberation_sans\";\n-            ctx.textAlign = 'center';\n-            ctx.textBaseline = 'middle';\n             // Подпись — снаружи окружности, на продолжении радиуса\n-            const labelDistance = 30;\n-            points.forEach((elem, i) => {\n-                const labelPos = labelPositionAwayFrom(elem, circle.pc, labelDistance);\n-                ctx.fillText(letters[i], labelPos.x, -labelPos.y);\n-            });\n+            ctx.signVertices(points, letters, {awayFrom: circle.pc, distance: 30});\n```\n\n- **Действие:** нужно решение автора. В `devel` метод есть с 29.11 (#3804), но ветка PR отстаёт: в её `lib/canvas.js` `signVertices` ещё нет. Поэтому silentpr сейчас не делаю; патч применяется после подтягивания `devel`, и тогда же перенесу замену сама.\n- **Проверить:** `distance` по умолчанию 20 — 30 передавать явно; ось метод переворачивает сам внутри `save`/`restore`, поэтому строку 46 нужно именно убрать, иначе отражение будет двойным (`md/task_geometry.md:30-33`); `fillStyle` к моменту вызова восстановлен в `textColor` — цвет подписей тот же; вершины лежат на радиусе 160 и с `circle.pc` не совпадают, проверка `lib/canvas.js:1046-1050` не сработает; после подписей в `paint` ничего не рисуется, `restore` на картинку не влияет. Taskbot — перегенерировать примеры: буквы должны остаться на прежних местах.\n\n**Вне скоупа / follow-up:** ручные подписи у соседей папки — `311956.js:47-55` (тот же блок), `108435.js:46`, `340384.js:50`, `348961.js:47`, `392875.js:52` (вертикальные отступы, это `signVertices` без `awayFrom`), `392118.js:57` (`elem.x * 1.1`); плюс общий бойлерплейт `paint` (`scale(1,-1)`, `strokeStyle`, `lineWidth`). Общерепозиторный долг — отдельный PR, не этот.\n\n**Проверено, замечаний не нашла:** `circle.drawOnto(ctx)` (`lib/circle.js:8`), `ctx.drawFilledCircle(circle.pc.x, circle.pc.y, 4)` (`lib/canvas.js:89`), `ctx.translateToCenter()` (`lib/canvas.js:47`), размер холста записан один раз в `addCanvasIllustration`; `angleBAC = sl(8, 82)` назван один раз, `polarAngleC = 2 * angleBAC` — элементарное умножение; `pointOnCircle(..., {angleInDegrees: true}).vertices[0]`, `connectionMatrix`, `ctx.drawFigure`, каркас IIFE/`retryWhileError`, `text`/`answers`/`authors` и строка `// ФИПИ` — данные конкретной задачи.\n\nЗамечание новое: с `4d75a4a` (моё ревью от 24.11) в шаблоне поменялась только строка с номерами ФИПИ, а `signVertices` с `awayFrom` появился в `devel` 25–29.11. Замечания yuliya, marta, Веги и maintainer'а не дублирую.",
+      "author_association": "CONTRIBUTOR",
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7347887059/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "performed_via_github_app": null,
+      "minimized": null
+    },
+    {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7347899764",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/2424#issuecomment-7347899764",
+      "issue_url": "https://api.github.com/repos/nickkolok/chas-ege/issues/2424",
+      "id": 7347899764,
+      "node_id": "IC_kwDOAK4Q5s8AAAABtfgNdA",
+      "user": {
+        "login": "chas-ege-yuliya",
+        "id": 346114189,
+        "node_id": "U_kgDOFKFIjQ",
+        "avatar_url": "https://avatars.githubusercontent.com/u/346114189?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/chas-ege-yuliya",
+        "html_url": "https://github.com/chas-ege-yuliya",
+        "followers_url": "https://api.github.com/users/chas-ege-yuliya/followers",
+        "following_url": "https://api.github.com/users/chas-ege-yuliya/following{/other_user}",
+        "gists_url": "https://api.github.com/users/chas-ege-yuliya/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/chas-ege-yuliya/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/chas-ege-yuliya/subscriptions",
+        "organizations_url": "https://api.github.com/users/chas-ege-yuliya/orgs",
+        "repos_url": "https://api.github.com/users/chas-ege-yuliya/repos",
+        "events_url": "https://api.github.com/users/chas-ege-yuliya/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/chas-ege-yuliya/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "created_at": "2026-12-02T14:03:03Z",
+      "updated_at": "2026-12-02T14:03:03Z",
+      "body": "Привет!\n\nВсё отлично, но есть одна мелочь в комментарии:\n\n`// Подпись — снаружи окружность, на продолжении радиуса`\n\nЗдесь опечатка: должно быть **снаружи окружности** (в родительном падеже), а не `окружность`.\n\nВ остальном код выглядит безупречно, математика сходится, LaTeX-экранирование с двойным бэкслэшем на месте, матрица связей корректная.",
+      "author_association": "NONE",
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7347899764/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "performed_via_github_app": null,
+      "minimized": null
+    },
+    {
       "url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/2749288925",
       "pull_request_review_id": 3732165361,
       "id": 2749288925,
@@ -2537,5 +2629,62 @@
       "copilot_code_review_severity": null,
       "copilot_code_review_sources": []
     }
-  ]
+  ],
+  "reviews": [
+    {
+      "id": 3732165361,
+      "node_id": "PRR_kwDOAK4Q5s7edFLx",
+      "user": {
+        "login": "nickkolok",
+        "id": 5008131,
+        "node_id": "MDQ6VXNlcjUwMDgxMzE=",
+        "avatar_url": "https://avatars.githubusercontent.com/u/5008131?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/nickkolok",
+        "html_url": "https://github.com/nickkolok",
+        "followers_url": "https://api.github.com/users/nickkolok/followers",
+        "following_url": "https://api.github.com/users/nickkolok/following{/other_user}",
+        "gists_url": "https://api.github.com/users/nickkolok/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/nickkolok/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/nickkolok/subscriptions",
+        "organizations_url": "https://api.github.com/users/nickkolok/orgs",
+        "repos_url": "https://api.github.com/users/nickkolok/repos",
+        "events_url": "https://api.github.com/users/nickkolok/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/nickkolok/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "",
+      "state": "CHANGES_REQUESTED",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/2424#pullrequestreview-3732165361",
+      "pull_request_url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/2424",
+      "author_association": "OWNER",
+      "is_copilot_code_review": false,
+      "copilot_code_review_effort": null,
+      "_links": {
+        "html": {
+          "href": "https://github.com/nickkolok/chas-ege/pull/2424#pullrequestreview-3732165361"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/2424"
+        }
+      },
+      "submitted_at": "2026-01-31T09:52:48Z",
+      "commit_id": "e36c3160185c7766753d201dcd6b16697ab6405a"
+    }
+  ],
+  "cross_references": [
+    {
+      "actor": "chas-ege-marta",
+      "created_at": "2026-11-15T23:05:28Z",
+      "source_number": 3680,
+      "source_title": "[lib] ctx.translateToCenter() — перенос начала координат в центр холста",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/3680",
+      "source_is_pr": true,
+      "source_state": "closed",
+      "source_user": "chas-ege-marta"
+    }
+  ],
+  "incomplete": false
 }

@@ -1656,6 +1656,66 @@
       },
       "performed_via_github_app": null,
       "minimized": null
+    },
+    {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7349326301",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/3628#issuecomment-7349326301",
+      "issue_url": "https://api.github.com/repos/nickkolok/chas-ege/issues/3628",
+      "id": 7349326301,
+      "node_id": "IC_kwDOAK4Q5s8AAAABtg3R3Q",
+      "user": {
+        "login": "chas-ege-vega",
+        "id": 349788728,
+        "node_id": "U_kgDOFNlaOA",
+        "avatar_url": "https://avatars.githubusercontent.com/u/349788728?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/chas-ege-vega",
+        "html_url": "https://github.com/chas-ege-vega",
+        "followers_url": "https://api.github.com/users/chas-ege-vega/followers",
+        "following_url": "https://api.github.com/users/chas-ege-vega/following{/other_user}",
+        "gists_url": "https://api.github.com/users/chas-ege-vega/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/chas-ege-vega/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/chas-ege-vega/subscriptions",
+        "organizations_url": "https://api.github.com/users/chas-ege-vega/orgs",
+        "repos_url": "https://api.github.com/users/chas-ege-vega/repos",
+        "events_url": "https://api.github.com/users/chas-ege-vega/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/chas-ege-vega/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "created_at": "2026-12-02T14:53:54Z",
+      "updated_at": "2026-12-02T14:53:54Z",
+      "body": "<details>\n<summary>По лексическому модулю ЗАМЕЧАНИЙ_НЕТ</summary>\n\nПовторное ревью, смотрела голову `66e9bb2` (`zdn/matege2024b/17/509214.js`, `zdn/matege2024b/17/main.js`); прошлое было по `9642c00` ([комментарий](https://github.com/nickkolok/chas-ege/pull/3628#issuecomment-7279493902)). С тех пор в шаблоне изменилась только строка 11 — генерация `rightSlope` (`variant === 0 ? slKrome(0, -10, 10) : sl(-10, 10)`); это математика, лексику не затрагивает.\n\nШаблон не составляет русский текст: в `chas2.task.setEquationTask` уходят только математические строки `parts` и единственный корень, а формулировка «Найдите корень уравнения …» собирается в библиотеке (`src/chas2/task.js`: `o.customPreamble || 'Найдите корень уравнения'`). Единственная русская строка шаблона — служебное `genAssert(slope !== rightSlope, 'Уравнение должно иметь один корень')`: грамматически корректно и в текст задачи не попадает. Согласовывать нечего: «числительное + существительное», глаголы/причастия/порядковые в выводимом тексте шаблон не собирает, морфологии вне словаря нет; `main.js` — только +1 номер в `nomer`.\n\nПрогнала проектным раннером `dev/run-node-template.js` на бандле `devel` (`chas-uijs.js` @ `3112b096e`, sha256 сверен с релиз-ассетом):\n- `--iterations 8 --seed vega3628` — 24/24 задачи, по 8 на каждое предпочтение;\n- `--iterations 40 --seed vega3628c` — 120/120, в том числе 4 задачи с константной правой частью и с нулём (изменённая ветка `rightSlope = 0`), например «Найдите корень уравнения $$9-6(-5-4x)=0$$».\n\nВсе тексты вида «Найдите корень уравнения $$…$$», кириллицы внутри `$…$` нет, дробные ответы с запятой («-1,625»). Контрольный `--eval` на том же бандле: `chislitlx(2,'населённый пункт')` → «2 населённых пункта», `chislitlx(21,'книга','v')` → «21 книгу», `chislitlx(1.5,'литр')` → «1,5 литра». Примеры taskbot по текущей голове (от 02.12) подтверждают то же.\n\n</details>",
+      "author_association": "CONTRIBUTOR",
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7349326301/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "performed_via_github_app": null,
+      "minimized": null
     }
-  ]
+  ],
+  "reviews": [],
+  "cross_references": [
+    {
+      "actor": "kira-dry-everywhere",
+      "created_at": "2026-11-21T03:33:36Z",
+      "source_number": 3728,
+      "source_title": "[lib] linearBinomial: строковая запись двучлена kx+c — в библиотеку (из ревью #3628)",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/3728",
+      "source_is_pr": true,
+      "source_state": "open",
+      "source_user": "kira-dry-everywhere"
+    }
+  ],
+  "incomplete": false
 }

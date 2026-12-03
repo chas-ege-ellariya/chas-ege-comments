@@ -2439,5 +2439,39 @@
       "performed_via_github_app": null,
       "minimized": null
     }
-  ]
+  ],
+  "reviews": [],
+  "cross_references": [
+    {
+      "actor": "kira-dry-everywhere",
+      "created_at": "2026-11-21T19:28:20Z",
+      "source_number": 3738,
+      "source_title": "[lib] Array.prototype.neighborPairs: пары соседних по стороне элементов матрицы",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/3738",
+      "source_is_pr": true,
+      "source_state": "open",
+      "source_user": "kira-dry-everywhere"
+    },
+    {
+      "actor": "chas-ege-selena",
+      "created_at": "2026-12-02T19:13:16Z",
+      "source_number": 3998,
+      "source_title": "[zdn][new] 804603",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/3998",
+      "source_is_pr": true,
+      "source_state": "closed",
+      "source_user": "chas-ege-selena"
+    },
+    {
+      "actor": "nickkolok",
+      "created_at": "2026-12-02T20:49:59Z",
+      "source_number": 3941,
+      "source_title": "[zdn][new] 230004",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/3941",
+      "source_is_pr": true,
+      "source_state": "closed",
+      "source_user": "chas-ege-selena"
+    }
+  ],
+  "incomplete": false
 }

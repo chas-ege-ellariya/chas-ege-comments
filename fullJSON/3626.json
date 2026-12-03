@@ -2853,5 +2853,19 @@
       "performed_via_github_app": null,
       "minimized": null
     }
-  ]
+  ],
+  "reviews": [],
+  "cross_references": [
+    {
+      "actor": "chas-ege-vega",
+      "created_at": "2026-12-01T16:15:37Z",
+      "source_number": 3955,
+      "source_title": "[lib] lx: статья «часть» (ж. р., 3-е склонение)",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/3955",
+      "source_is_pr": true,
+      "source_state": "closed",
+      "source_user": "chas-ege-vega"
+    }
+  ],
+  "incomplete": false
 }

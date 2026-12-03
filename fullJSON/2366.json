@@ -1795,5 +1795,29 @@
       "performed_via_github_app": null,
       "minimized": null
     }
-  ]
+  ],
+  "reviews": [],
+  "cross_references": [
+    {
+      "actor": "kira-dry-everywhere",
+      "created_at": "2026-11-22T05:02:50Z",
+      "source_number": 3704,
+      "source_title": "[lib] ctx.signVertices() — подписи вершин фигуры буквами",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/3704",
+      "source_is_pr": true,
+      "source_state": "closed",
+      "source_user": "kira-dry-everywhere"
+    },
+    {
+      "actor": "chas-ege-ellariya",
+      "created_at": "2026-11-28T18:19:33Z",
+      "source_number": 3850,
+      "source_title": "[lib][fix] sl в режимах печати: целый шаг и границы; диапазон без целых не трогается; slKrome",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/3850",
+      "source_is_pr": true,
+      "source_state": "closed",
+      "source_user": "chas-ege-ellariya"
+    }
+  ],
+  "incomplete": false
 }

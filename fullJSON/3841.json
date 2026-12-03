@@ -599,5 +599,29 @@
       "performed_via_github_app": null,
       "minimized": null
     }
-  ]
+  ],
+  "reviews": [],
+  "cross_references": [
+    {
+      "actor": "chas-ege-selena",
+      "created_at": "2026-11-28T01:52:59Z",
+      "source_number": 3509,
+      "source_title": "ОГЭ физика-6 задание 42",
+      "source_url": "https://github.com/nickkolok/chas-ege/issues/3509",
+      "source_is_pr": false,
+      "source_state": "open",
+      "source_user": "Zer00Player"
+    },
+    {
+      "actor": "kira-dry-everywhere",
+      "created_at": "2026-11-28T11:08:51Z",
+      "source_number": 3840,
+      "source_title": "[zdn][new] 3510 fix #3506 fix #3510 fix #3511 - анализ графика x(t)",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/3840",
+      "source_is_pr": true,
+      "source_state": "open",
+      "source_user": "chas-ege-selena"
+    }
+  ],
+  "incomplete": false
 }

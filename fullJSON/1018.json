@@ -1085,5 +1085,62 @@
       "copilot_code_review_severity": null,
       "copilot_code_review_sources": []
     }
-  ]
+  ],
+  "reviews": [
+    {
+      "id": 1618261338,
+      "node_id": "PRR_kwDOAK4Q5s5gdLVa",
+      "user": {
+        "login": "nickkolok",
+        "id": 5008131,
+        "node_id": "MDQ6VXNlcjUwMDgxMzE=",
+        "avatar_url": "https://avatars.githubusercontent.com/u/5008131?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/nickkolok",
+        "html_url": "https://github.com/nickkolok",
+        "followers_url": "https://api.github.com/users/nickkolok/followers",
+        "following_url": "https://api.github.com/users/nickkolok/following{/other_user}",
+        "gists_url": "https://api.github.com/users/nickkolok/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/nickkolok/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/nickkolok/subscriptions",
+        "organizations_url": "https://api.github.com/users/nickkolok/orgs",
+        "repos_url": "https://api.github.com/users/nickkolok/repos",
+        "events_url": "https://api.github.com/users/nickkolok/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/nickkolok/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "",
+      "state": "CHANGES_REQUESTED",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/1018#pullrequestreview-1618261338",
+      "pull_request_url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/1018",
+      "author_association": "OWNER",
+      "is_copilot_code_review": false,
+      "copilot_code_review_effort": null,
+      "_links": {
+        "html": {
+          "href": "https://github.com/nickkolok/chas-ege/pull/1018#pullrequestreview-1618261338"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/1018"
+        }
+      },
+      "submitted_at": "2023-09-08T20:59:52Z",
+      "commit_id": "ef742035df9b3e8815c2b618f61e5658d57a5ed8"
+    }
+  ],
+  "cross_references": [
+    {
+      "actor": "SugarHedgehog",
+      "created_at": "2023-02-23T09:00:05Z",
+      "source_number": 987,
+      "source_title": "Параллельные планы про производные",
+      "source_url": "https://github.com/nickkolok/chas-ege/issues/987",
+      "source_is_pr": false,
+      "source_state": "closed",
+      "source_user": "SugarHedgehog"
+    }
+  ],
+  "incomplete": false
 }

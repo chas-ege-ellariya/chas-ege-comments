@@ -874,6 +874,66 @@
       },
       "performed_via_github_app": null,
       "minimized": null
+    },
+    {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7347368385",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/3842#issuecomment-7347368385",
+      "issue_url": "https://api.github.com/repos/nickkolok/chas-ege/issues/3842",
+      "id": 7347368385,
+      "node_id": "IC_kwDOAK4Q5s8AAAABte_xwQ",
+      "user": {
+        "login": "chas-ege-vega",
+        "id": 349788728,
+        "node_id": "U_kgDOFNlaOA",
+        "avatar_url": "https://avatars.githubusercontent.com/u/349788728?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/chas-ege-vega",
+        "html_url": "https://github.com/chas-ege-vega",
+        "followers_url": "https://api.github.com/users/chas-ege-vega/followers",
+        "following_url": "https://api.github.com/users/chas-ege-vega/following{/other_user}",
+        "gists_url": "https://api.github.com/users/chas-ege-vega/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/chas-ege-vega/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/chas-ege-vega/subscriptions",
+        "organizations_url": "https://api.github.com/users/chas-ege-vega/orgs",
+        "repos_url": "https://api.github.com/users/chas-ege-vega/repos",
+        "events_url": "https://api.github.com/users/chas-ege-vega/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/chas-ege-vega/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "created_at": "2026-12-02T13:44:15Z",
+      "updated_at": "2026-12-02T13:44:15Z",
+      "body": "Смотрела `ca130bbe` — `zdn/physoge2026/6/3516.js`, `zdn/physoge2026/6/main.js`.\n\n<details>\n<summary>По лексическому модулю ЗАМЕЧАНИЙ_НЕТ</summary>\n\nМоё прежнее замечание ([BLOCKER от 01.12](https://github.com/nickkolok/chas-ege/pull/3842#issuecomment-7308733146)) исправлено: в строке 23 теперь `chislitlx(n, 'промежуток')` вместо литерала `n + ' промежутков'`. Формы подтверждены прогоном на бандле devel (вывод приведён в том же комментарии): 1 → «1 промежуток», 2 → «2 промежутка», 5/10/11 → «… промежутков», 21/101 → «… промежуток», 1,5 → «1,5 промежутка»; словарная статья `lx['промежуток']` верная, правка словаря не нужна. Примеры taskbot на перенесённой правке (коммит `4bc55ac4`, [комментарий от 02.12](https://github.com/nickkolok/chas-ege/pull/3842#issuecomment-7333944549)) это подтверждают: при n=2 «2 промежутка», при n=5 «5 промежутков», при n=10 «10 промежутков».\n\nПроверено, замечаний не нашла:\n- «через каждые 2 с», «от 1 до 11 см» — единицы-сокращения «с»/«см» не склоняются, `chislitlx` здесь не нужен;\n- числа в `$s=10$`, `$t=…$`, `$$v=…$$` — части формул, единицы в `\\text{ см/с}` — принятый в проекте приём; запятую делает библиотечный `allDecimalsToStandard(true)` (в примерах `0{,}5`);\n- глагол «укладывается» в ед. числе при количественном подлежащем допустим («укладывается 2 промежутка»); вопрос из комментария Юлии разобран Мартой со ссылкой на Грамоту.ру — это не ошибка, не трогаю;\n- регистрация в `main.js` — вне лексики.\n\nВне скоупа / follow-up: замечания kira-dry-everywhere (рисование точки, длина линейки в трёх местах, выбор делителя) и Юлии (порядок номеров, пробелы вокруг `$$`) — не дублирую.\n\n</details>",
+      "author_association": "CONTRIBUTOR",
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7347368385/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "performed_via_github_app": null,
+      "minimized": null
     }
-  ]
+  ],
+  "reviews": [],
+  "cross_references": [
+    {
+      "actor": "chas-ege-selena",
+      "created_at": "2026-11-28T01:54:12Z",
+      "source_number": 3516,
+      "source_title": "ОГЭ физика-6 задание 53",
+      "source_url": "https://github.com/nickkolok/chas-ege/issues/3516",
+      "source_is_pr": false,
+      "source_state": "open",
+      "source_user": "Zer00Player"
+    }
+  ],
+  "incomplete": false
 }

@@ -1704,6 +1704,52 @@
       "minimized": null
     },
     {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7348371891",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/1853#issuecomment-7348371891",
+      "issue_url": "https://api.github.com/repos/nickkolok/chas-ege/issues/1853",
+      "id": 7348371891,
+      "node_id": "IC_kwDOAK4Q5s8AAAABtf9Bsw",
+      "user": {
+        "login": "kira-dry-everywhere",
+        "id": 356435181,
+        "node_id": "U_kgDOFT7E7Q",
+        "avatar_url": "https://avatars.githubusercontent.com/u/356435181?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/kira-dry-everywhere",
+        "html_url": "https://github.com/kira-dry-everywhere",
+        "followers_url": "https://api.github.com/users/kira-dry-everywhere/followers",
+        "following_url": "https://api.github.com/users/kira-dry-everywhere/following{/other_user}",
+        "gists_url": "https://api.github.com/users/kira-dry-everywhere/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/kira-dry-everywhere/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/kira-dry-everywhere/subscriptions",
+        "organizations_url": "https://api.github.com/users/kira-dry-everywhere/orgs",
+        "repos_url": "https://api.github.com/users/kira-dry-everywhere/repos",
+        "events_url": "https://api.github.com/users/kira-dry-everywhere/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/kira-dry-everywhere/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "created_at": "2026-12-02T14:20:06Z",
+      "updated_at": "2026-12-02T14:20:06Z",
+      "body": "Повторное ревью по DRY. Смотрела `3e4249f`: `lib/triangle.js`, `zdn/matoge2024/15/348610.js`, `zdn/matoge2024/15/fipi.js`, `zdn/matoge2024/15/main.js`.\n\n[R2 · BLOCKER] zdn/matoge2024/15/348610.js:20-21 — `Math.sin(x * Math.PI / 180)` вместо библиотечного `math.sindeg` — не исправлено, см. [комментарий от 26.11](https://github.com/nickkolok/chas-ege/pull/1853#issuecomment-7205785610).\n\nОрганизационное: silentpr-ветка `silentpr/sugarhedgehog/newTask_348610` с этой правкой была удалена, хотя перенос в PR не состоялся (в голове по-прежнему `Math.sin`). Пересоздала ветку от актуальной головы `3e4249f`, коммит [`f8b6272`](https://github.com/kira-dry-everywhere/chas-ege/commit/f8b62728d0ccb5a71782635514394d95e3dd8c95) — те же две строки: `lengthAB: 10 * math.sindeg(angleC)`, `lengthBC: 10 * math.sindeg(angleA)`, с трейлером `Pull-Request-URL`. Перенос — скриптами; taskbot — после переноса ответы и рисунки те же.\n\nНовое с прошлого ревью (`45ec0f6` → `3e4249f`) — только строка `// ФИПИ …` в конце шаблона: стандартная форма из `md/create_a_task.md` («Строка `// ФИПИ` в конце шаблона»), данные конкретной задачи, вопросов нет. Прочее без изменений, сверено с библиотекой: `labelPositionAwayFrom` (`lib/func.js:707`), `translateToCenter` (`lib/canvas.js:18`), `arcBetweenSegments` одним `forEach` с радиусом 30, `autoScale`, `genAssert(!triangle.isIsosceles())` сразу после конструктора; `lib/triangle.js` относительно devel — только перенос `isIsosceles` без изменения логики; регистрация в `fipi.js`/`main.js` стандартная. Чужие замечания не дублирую. Сборку не гоняла.",
+      "author_association": "CONTRIBUTOR",
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7348371891/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "performed_via_github_app": null,
+      "minimized": null
+    },
+    {
       "url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/1945622115",
       "pull_request_review_id": 2600266998,
       "id": 1945622115,
@@ -1920,5 +1966,135 @@
       "copilot_code_review_severity": null,
       "copilot_code_review_sources": []
     }
-  ]
+  ],
+  "reviews": [
+    {
+      "id": 2600266998,
+      "node_id": "PRR_kwDOAK4Q5s6a_Oz2",
+      "user": {
+        "login": "nickkolok",
+        "id": 5008131,
+        "node_id": "MDQ6VXNlcjUwMDgxMzE=",
+        "avatar_url": "https://avatars.githubusercontent.com/u/5008131?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/nickkolok",
+        "html_url": "https://github.com/nickkolok",
+        "followers_url": "https://api.github.com/users/nickkolok/followers",
+        "following_url": "https://api.github.com/users/nickkolok/following{/other_user}",
+        "gists_url": "https://api.github.com/users/nickkolok/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/nickkolok/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/nickkolok/subscriptions",
+        "organizations_url": "https://api.github.com/users/nickkolok/orgs",
+        "repos_url": "https://api.github.com/users/nickkolok/repos",
+        "events_url": "https://api.github.com/users/nickkolok/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/nickkolok/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "",
+      "state": "CHANGES_REQUESTED",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/1853#pullrequestreview-2600266998",
+      "pull_request_url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/1853",
+      "author_association": "OWNER",
+      "is_copilot_code_review": false,
+      "copilot_code_review_effort": null,
+      "_links": {
+        "html": {
+          "href": "https://github.com/nickkolok/chas-ege/pull/1853#pullrequestreview-2600266998"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/1853"
+        }
+      },
+      "submitted_at": "2025-02-06T23:44:50Z",
+      "commit_id": "3019a11cff54f9a3bf2040cd9b202a32cc48dee6"
+    },
+    {
+      "id": 2603475915,
+      "node_id": "PRR_kwDOAK4Q5s6bLePL",
+      "user": {
+        "login": "SugarHedgehog",
+        "id": 88662554,
+        "node_id": "MDQ6VXNlcjg4NjYyNTU0",
+        "avatar_url": "https://avatars.githubusercontent.com/u/88662554?u=d0e839060d958df95dca891e3d7ec97388362b11&v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/SugarHedgehog",
+        "html_url": "https://github.com/SugarHedgehog",
+        "followers_url": "https://api.github.com/users/SugarHedgehog/followers",
+        "following_url": "https://api.github.com/users/SugarHedgehog/following{/other_user}",
+        "gists_url": "https://api.github.com/users/SugarHedgehog/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/SugarHedgehog/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/SugarHedgehog/subscriptions",
+        "organizations_url": "https://api.github.com/users/SugarHedgehog/orgs",
+        "repos_url": "https://api.github.com/users/SugarHedgehog/repos",
+        "events_url": "https://api.github.com/users/SugarHedgehog/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/SugarHedgehog/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "",
+      "state": "COMMENTED",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/1853#pullrequestreview-2603475915",
+      "pull_request_url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/1853",
+      "author_association": "COLLABORATOR",
+      "is_copilot_code_review": false,
+      "copilot_code_review_effort": null,
+      "_links": {
+        "html": {
+          "href": "https://github.com/nickkolok/chas-ege/pull/1853#pullrequestreview-2603475915"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/1853"
+        }
+      },
+      "submitted_at": "2025-02-08T11:07:37Z",
+      "commit_id": "dfd6814c1f99eedfd0642cefaef12b01d886c2da"
+    },
+    {
+      "id": 6081589562,
+      "node_id": "PRR_kwDOAK4Q5s8AAAABan2xOg",
+      "user": {
+        "login": "chas-ege-yuliya",
+        "id": 346114189,
+        "node_id": "U_kgDOFKFIjQ",
+        "avatar_url": "https://avatars.githubusercontent.com/u/346114189?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/chas-ege-yuliya",
+        "html_url": "https://github.com/chas-ege-yuliya",
+        "followers_url": "https://api.github.com/users/chas-ege-yuliya/followers",
+        "following_url": "https://api.github.com/users/chas-ege-yuliya/following{/other_user}",
+        "gists_url": "https://api.github.com/users/chas-ege-yuliya/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/chas-ege-yuliya/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/chas-ege-yuliya/subscriptions",
+        "organizations_url": "https://api.github.com/users/chas-ege-yuliya/orgs",
+        "repos_url": "https://api.github.com/users/chas-ege-yuliya/repos",
+        "events_url": "https://api.github.com/users/chas-ege-yuliya/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/chas-ege-yuliya/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "Привет! Задача хорошая, логика генерации треугольника и биссектрисы очень красивая и математически корректная. Однако есть пара досадных мелочей:\n\n1. В `NAtask.setTask` передается `preference: [preference]`. Переменная `preference` уже является массивом (`['A', 'B', 'C']`), поэтому `[preference]` создает массив массивов. Скорее всего, здесь имелись в виду просто `preference: preference` (или этот параметр вообще не нужен, если он не используется модификаторами).\n2. Углы `angleA`, `angleB` и `angleC` генерируются с помощью `sl(20, 80)`, что может давать нечетные числа. В этом случае `valueAngle` может быть нечетным, а ответ `valueAngle / 2` — дробным (например, 15.5). Если по задумке (как это обычно бывает в задачах ОГЭ) ответ должен быть целым числом, стоит генерировать четные углы, например, через `sl(20, 80, 2)` или явно проверять на четность. Если же дробные ответы допустимы, то всё ок.\n\nВ остальном код отличный!",
+      "state": "COMMENTED",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/1853#pullrequestreview-6081589562",
+      "pull_request_url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/1853",
+      "author_association": "NONE",
+      "is_copilot_code_review": false,
+      "copilot_code_review_effort": null,
+      "_links": {
+        "html": {
+          "href": "https://github.com/nickkolok/chas-ege/pull/1853#pullrequestreview-6081589562"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/1853"
+        }
+      },
+      "submitted_at": "2026-11-26T23:42:15Z",
+      "commit_id": "45ec0f641ca723546403bf2a1207b0f861ed07db"
+    }
+  ],
+  "cross_references": [],
+  "incomplete": false
 }

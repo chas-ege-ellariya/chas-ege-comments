@@ -2051,5 +2051,62 @@
       "copilot_code_review_severity": null,
       "copilot_code_review_sources": []
     }
-  ]
+  ],
+  "reviews": [
+    {
+      "id": 5875342809,
+      "node_id": "PRR_kwDOAK4Q5s8AAAABXjKd2Q",
+      "user": {
+        "login": "nickkolok",
+        "id": 5008131,
+        "node_id": "MDQ6VXNlcjUwMDgxMzE=",
+        "avatar_url": "https://avatars.githubusercontent.com/u/5008131?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/nickkolok",
+        "html_url": "https://github.com/nickkolok",
+        "followers_url": "https://api.github.com/users/nickkolok/followers",
+        "following_url": "https://api.github.com/users/nickkolok/following{/other_user}",
+        "gists_url": "https://api.github.com/users/nickkolok/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/nickkolok/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/nickkolok/subscriptions",
+        "organizations_url": "https://api.github.com/users/nickkolok/orgs",
+        "repos_url": "https://api.github.com/users/nickkolok/repos",
+        "events_url": "https://api.github.com/users/nickkolok/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/nickkolok/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "",
+      "state": "COMMENTED",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/3598#pullrequestreview-5875342809",
+      "pull_request_url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/3598",
+      "author_association": "OWNER",
+      "is_copilot_code_review": false,
+      "copilot_code_review_effort": null,
+      "_links": {
+        "html": {
+          "href": "https://github.com/nickkolok/chas-ege/pull/3598#pullrequestreview-5875342809"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/3598"
+        }
+      },
+      "submitted_at": "2026-11-12T13:35:27Z",
+      "commit_id": "a9677ef298fc8a8d2305585b03cb253772ef629a"
+    }
+  ],
+  "cross_references": [
+    {
+      "actor": "chas-ege-ulyana",
+      "created_at": "2026-11-17T23:21:42Z",
+      "source_number": 3688,
+      "source_title": "[doc] how_to_review_PR.md: ассистенты-ревьюеры Кира (DRY) и Вега (лексический модуль)",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/3688",
+      "source_is_pr": true,
+      "source_state": "closed",
+      "source_user": "chas-ege-ulyana"
+    }
+  ],
+  "incomplete": false
 }

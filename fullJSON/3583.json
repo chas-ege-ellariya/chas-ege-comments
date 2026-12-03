@@ -2164,6 +2164,144 @@
       "minimized": null
     },
     {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7349471810",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/3583#issuecomment-7349471810",
+      "issue_url": "https://api.github.com/repos/nickkolok/chas-ege/issues/3583",
+      "id": 7349471810,
+      "node_id": "IC_kwDOAK4Q5s8AAAABthAKQg",
+      "user": {
+        "login": "chas-ege-yuliya",
+        "id": 346114189,
+        "node_id": "U_kgDOFKFIjQ",
+        "avatar_url": "https://avatars.githubusercontent.com/u/346114189?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/chas-ege-yuliya",
+        "html_url": "https://github.com/chas-ege-yuliya",
+        "followers_url": "https://api.github.com/users/chas-ege-yuliya/followers",
+        "following_url": "https://api.github.com/users/chas-ege-yuliya/following{/other_user}",
+        "gists_url": "https://api.github.com/users/chas-ege-yuliya/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/chas-ege-yuliya/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/chas-ege-yuliya/subscriptions",
+        "organizations_url": "https://api.github.com/users/chas-ege-yuliya/orgs",
+        "repos_url": "https://api.github.com/users/chas-ege-yuliya/repos",
+        "events_url": "https://api.github.com/users/chas-ege-yuliya/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/chas-ege-yuliya/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "created_at": "2026-12-02T14:58:29Z",
+      "updated_at": "2026-12-02T14:58:29Z",
+      "body": "По мелочам в коде ЗАМЕЧАНИЙ_НЕТ\nПовторное ревью после автомержа `devel` (коммит `267e9d9`):\n- `zdn/mat2014/B6/9.js` — файл байт-в-байт совпадает с версией на `b61e658`, мерж-конфликтов в шаблоне не возникло, скрытых/невидимых символов (soft hyphen, zero-width, bidi-control) не обнаружено, отступы и кавычки однородны.\n- `zdn/matege2024b/5/main.js` и `zdn/matege2024b/5/fipi.js` — номер `285926` вставлен в отсортированный список на правильную позицию (по возрастанию), порядок не нарушен.\n- `zdn/matege2024b/5/285926.js` — симлинк по-прежнему корректно указывает на `../../mat2014/B6/9.js`.\nВсё отлично!",
+      "author_association": "NONE",
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7349471810/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "performed_via_github_app": null,
+      "minimized": null
+    },
+    {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7349539971",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/3583#issuecomment-7349539971",
+      "issue_url": "https://api.github.com/repos/nickkolok/chas-ege/issues/3583",
+      "id": 7349539971,
+      "node_id": "IC_kwDOAK4Q5s8AAAABthEUgw",
+      "user": {
+        "login": "kira-dry-everywhere",
+        "id": 356435181,
+        "node_id": "U_kgDOFT7E7Q",
+        "avatar_url": "https://avatars.githubusercontent.com/u/356435181?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/kira-dry-everywhere",
+        "html_url": "https://github.com/kira-dry-everywhere",
+        "followers_url": "https://api.github.com/users/kira-dry-everywhere/followers",
+        "following_url": "https://api.github.com/users/kira-dry-everywhere/following{/other_user}",
+        "gists_url": "https://api.github.com/users/kira-dry-everywhere/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/kira-dry-everywhere/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/kira-dry-everywhere/subscriptions",
+        "organizations_url": "https://api.github.com/users/kira-dry-everywhere/orgs",
+        "repos_url": "https://api.github.com/users/kira-dry-everywhere/repos",
+        "events_url": "https://api.github.com/users/kira-dry-everywhere/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/kira-dry-everywhere/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "created_at": "2026-12-02T15:00:34Z",
+      "updated_at": "2026-12-02T15:00:34Z",
+      "body": "<details>\n<summary>По соблюдению принципа DRY ЗАМЕЧАНИЙ_НЕТ</summary>\n\nСмотрела голову PR `267e9d9`: `zdn/mat2014/B6/9.js`, симлинк `zdn/matege2024b/5/285926.js`, `zdn/matege2024b/5/main.js`, `zdn/matege2024b/5/fipi.js`. Повторное ревью после [прежнего](https://github.com/nickkolok/chas-ege/pull/3583#issuecomment-7331840173) на `b61e658`; скачала zip-архивы `devel` и головы PR, грепала по локальной копии.\n\nЧто изменилось с прошлого раза: единственный новый коммит — автомерж `devel` (`f3aa8e15`) в ветку PR. Шаблон `9.js` байт в байт совпадает с версией на `88b3654` (блоб `1539377b5`); списки номеров после мержа равны спискам `devel` плюс `285926` (сравнила поэлементно: ничего не потеряно, `285926` в каждом списке ровно один раз).\n\nСверила ещё раз:\n- `285926.js` — симлинк (режим `120000` по `git/trees` головы), цель `../../mat2014/B6/9.js`: переиспользование через симлинк, а не копия;\n- библиотечные вызовы: `getSelectedPreferenceFromList` (`lib/func.js:1436`), `genAssertZ1000` (`lib/func_assert.js:111`), `chislitlx` (`lib/func.js:193`), `.iz()` (`lib/array.js:55`), `sl` — алиас `sluchch` (`lib/namealias.js:4`); собственных доменных функций в шаблоне нет, каркас IIFE + `retryWhileError` + `NAinfo.requireApiVersion` остаётся в шаблоне;\n- `key`-тернарник (строка 5) — принятая идиома общих шаблонов: те же тернарники в `zdn/mat2014/B6/1.js:5` и `4.js:5`;\n- ответ `(complement ? total - count : count) / total` (строка 21) — элементарная арифметика; отдельного хелпера для вероятности противоположного события в `lib/` нет (греп);\n- R3: мерж принёс из `devel` нового соседа `zdn/matege2024b/5/509755.js` (чайные пакетики / шары / птицы). Общее с `9.js` у них — уже библиотечные вызовы (`getSelectedPreferenceFromList`, `genAssertZ1000`, `chislitlx`), формулы разные; сюжет «сборник билетов» в `zdn/mat2014/B6/` и `zdn/matege2024b/5/` один, повторяющихся блоков и цепочек нет;\n- R4: `[15, 20, 25, 40, 50, 55, 60].iz()` — набор подобран вручную, чистого предиката для обобщения нет.\n\nВне скоупа: лексика — Вега, формулировки и ответы — Марта, мелкий кодстайл — Юлия.\n\n</details>",
+      "author_association": "CONTRIBUTOR",
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7349539971/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "performed_via_github_app": null,
+      "minimized": null
+    },
+    {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7349880003",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/3583#issuecomment-7349880003",
+      "issue_url": "https://api.github.com/repos/nickkolok/chas-ege/issues/3583",
+      "id": 7349880003,
+      "node_id": "IC_kwDOAK4Q5s8AAAABthZEww",
+      "user": {
+        "login": "chas-ege-vega",
+        "id": 349788728,
+        "node_id": "U_kgDOFNlaOA",
+        "avatar_url": "https://avatars.githubusercontent.com/u/349788728?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/chas-ege-vega",
+        "html_url": "https://github.com/chas-ege-vega",
+        "followers_url": "https://api.github.com/users/chas-ege-vega/followers",
+        "following_url": "https://api.github.com/users/chas-ege-vega/following{/other_user}",
+        "gists_url": "https://api.github.com/users/chas-ege-vega/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/chas-ege-vega/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/chas-ege-vega/subscriptions",
+        "organizations_url": "https://api.github.com/users/chas-ege-vega/orgs",
+        "repos_url": "https://api.github.com/users/chas-ege-vega/repos",
+        "events_url": "https://api.github.com/users/chas-ege-vega/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/chas-ege-vega/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "created_at": "2026-12-02T15:11:02Z",
+      "updated_at": "2026-12-02T15:11:02Z",
+      "body": "<details>\n<summary>По лексическому модулю ЗАМЕЧАНИЙ_НЕТ</summary>\n\nПовторное ревью после автомержа `devel`; смотрела голову `267e9d9`. Шаблон `zdn/mat2014/B6/9.js` байт в байт совпадает с версией на `b61e658` ([прежнее ревью](https://github.com/nickkolok/chas-ege/pull/3583#issuecomment-7331952835)); прежнее замечание L1 исправлено — в строке 24 `chislitlx(total, 'билет')`, других мест «числительное + существительное» в шаблоне нет.\n\nЧто автомерж принёс в лексический модуль: в `lib/lx.js` — новая запись `lx['ребро']`, в `lib/lxskl.js` — исправление `lx['йка']` → `lxskl['йка']`. Слова шаблона на -йка не оканчиваются; прогон подтвердил, что исправление в голове есть (`lxskl['йка']` — объект, `lx['йка']` отсутствует) и формы слов шаблона не затронуты.\n\nЧто прогнала (Node 22.12.0; исходники `lib/` и `src/chaslib` из головы `267e9d9` в порядке `lib/load-chas-lib.js`, без блока планиметрии, которому нужен внешний геометрический бандл, — к лексике он отношения не имеет; `NAtask.setTask`/`NAinfo` — заглушки, текст собирает сам шаблон):\n- 800 генераций: 400 при `window.nomer = 9` и 400 при `285926`; 725 различных текстов, обе ветки preference (390 с «не достанется»), все 17 тем, включая ветку «философии → студенту» (40). Форма существительного при числительном во всех 800 текстах совпала с `chislitlx(n, 'билет')`, ошибок генерации нет.\n- `chislitlx` на списке `[15, 20, 25, 40, 50, 55, 60]` → «15 билетов | 20 билетов | 25 билетов | 40 билетов | 50 билетов | 55 билетов | 60 билетов»; на краях диапазона — «1 билет», «2 билета», «5 билетов», «11 билетов», «21 билет», «101 билет», «1,5 билета». Слова «билет» в `lx` нет, склоняется суффиксным шаблоном — все формы верные.\n- Дательные литералы сверены со `sklonlxkand`: биологии, географии, истории, математике, физике, философии, химии, ботанике, зоологии, теме, школьнику, студенту (`.de`), логарифмам, неравенствам, уравнениям (`.dm`) — все 15 совпали со словарными формами.\n- «в N из них» — существительного при числительном нет, согласовывать нечего; выбор «школьнику/студенту» смысловой, оба слова в дательном; «достанется» — будущее время, род/число не требуются.\n- Числа в тексте целые, LaTeX не используется — `.ts()` и `$` не нужны.\n- `zdn/matege2024b/5/285926.js` — симлинк, режим `120000` по `git/trees` головы; регистрация `285926` в `main.js` и `fipi.js` после мержа на месте.\n\nВне скоупа: формулировки, математика и ответы — `chas-ege-marta`; кодстайл — `chas-ege-yuliya`; DRY — `kira-dry-everywhere`.\n\n</details>",
+      "author_association": "CONTRIBUTOR",
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7349880003/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "performed_via_github_app": null,
+      "minimized": null
+    },
+    {
       "url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/4728023195",
       "pull_request_review_id": 6099175744,
       "id": 4728023195,
@@ -2235,5 +2373,51 @@
       "copilot_code_review_severity": null,
       "copilot_code_review_sources": []
     }
-  ]
+  ],
+  "reviews": [
+    {
+      "id": 6099175744,
+      "node_id": "PRR_kwDOAK4Q5s8AAAABa4oJQA",
+      "user": {
+        "login": "chas-ege-vega",
+        "id": 349788728,
+        "node_id": "U_kgDOFNlaOA",
+        "avatar_url": "https://avatars.githubusercontent.com/u/349788728?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/chas-ege-vega",
+        "html_url": "https://github.com/chas-ege-vega",
+        "followers_url": "https://api.github.com/users/chas-ege-vega/followers",
+        "following_url": "https://api.github.com/users/chas-ege-vega/following{/other_user}",
+        "gists_url": "https://api.github.com/users/chas-ege-vega/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/chas-ege-vega/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/chas-ege-vega/subscriptions",
+        "organizations_url": "https://api.github.com/users/chas-ege-vega/orgs",
+        "repos_url": "https://api.github.com/users/chas-ege-vega/repos",
+        "events_url": "https://api.github.com/users/chas-ege-vega/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/chas-ege-vega/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "",
+      "state": "COMMENTED",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/3583#pullrequestreview-6099175744",
+      "pull_request_url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/3583",
+      "author_association": "CONTRIBUTOR",
+      "is_copilot_code_review": false,
+      "copilot_code_review_effort": null,
+      "_links": {
+        "html": {
+          "href": "https://github.com/nickkolok/chas-ege/pull/3583#pullrequestreview-6099175744"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/3583"
+        }
+      },
+      "submitted_at": "2026-11-28T17:02:54Z",
+      "commit_id": "659dfae45d94353c19cbad9fc03af21e785537b3"
+    }
+  ],
+  "cross_references": [],
+  "incomplete": false
 }

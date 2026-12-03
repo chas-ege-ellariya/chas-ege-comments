@@ -1610,6 +1610,162 @@
       },
       "performed_via_github_app": null,
       "minimized": null
+    },
+    {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7349963374",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/1280#issuecomment-7349963374",
+      "issue_url": "https://api.github.com/repos/nickkolok/chas-ege/issues/1280",
+      "id": 7349963374,
+      "node_id": "IC_kwDOAK4Q5s8AAAABtheKbg",
+      "user": {
+        "login": "chas-ege-taskbot",
+        "id": 318619693,
+        "node_id": "U_kgDOEv3ALQ",
+        "avatar_url": "https://avatars.githubusercontent.com/u/318619693?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/chas-ege-taskbot",
+        "html_url": "https://github.com/chas-ege-taskbot",
+        "followers_url": "https://api.github.com/users/chas-ege-taskbot/followers",
+        "following_url": "https://api.github.com/users/chas-ege-taskbot/following{/other_user}",
+        "gists_url": "https://api.github.com/users/chas-ege-taskbot/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/chas-ege-taskbot/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/chas-ege-taskbot/subscriptions",
+        "organizations_url": "https://api.github.com/users/chas-ege-taskbot/orgs",
+        "repos_url": "https://api.github.com/users/chas-ege-taskbot/repos",
+        "events_url": "https://api.github.com/users/chas-ege-taskbot/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/chas-ege-taskbot/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "created_at": "2026-12-02T15:13:39Z",
+      "updated_at": "2026-12-02T15:13:39Z",
+      "body": "<details>\n<summary>ПРИМЕРЫ_ЗАДАЧ `zdn/matege2024p/3/27068.js` 678b57dca2bdb560906458d6ceb41f78a7967146 сборка f5a6de3151acbbf10f000315962900ff87e81394</summary>\n\n## Пример 1 [lateralArea, findCutPrism, fipi]\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/4c5067bf-e2ef-4857-92ff-1a6e9a5da621)\n\n\nПлощадь боковой поверхности треугольной призмы равна $86$. Через среднюю линию основания призмы проведена плоскость, параллельная боковому ребру. Найдите площадь боковой поверхности отсечённой треугольной призмы.\n\nОтвет:\n\n43\n\n---\n\n## Пример 2 [lateralArea, findCutPrism, fipi]\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/b0e45e36-fb5a-4b0f-b150-f4085207cc8e)\n\n\nПлощадь боковой поверхности треугольной призмы равна $30$. Через среднюю линию основания призмы проведена плоскость, параллельная боковому ребру. Найдите площадь боковой поверхности отсечённой треугольной призмы.\n\nОтвет:\n\n15\n\n---\n\n## Пример 3 [lateralArea, findCutPrism, fipi]\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/74cd135c-680a-436c-8152-59d5c33f48e8)\n\n\nПлощадь боковой поверхности треугольной призмы равна $70$. Через среднюю линию основания призмы проведена плоскость, параллельная боковому ребру. Найдите площадь боковой поверхности отсечённой треугольной призмы.\n\nОтвет:\n\n35\n\n---\n\n## Пример 4 [lateralArea, findCutPrism, fipi]\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/426aebec-0cac-4011-8bfe-8566b481a924)\n\n\nПлощадь боковой поверхности треугольной призмы равна $30$. Через среднюю линию основания призмы проведена плоскость, параллельная боковому ребру. Найдите площадь боковой поверхности отсечённой треугольной призмы.\n\nОтвет:\n\n15\n\n---\n\n## Пример 5 [lateralArea, findCutPrism, fipi]\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/9219066d-61ee-43e4-8a5b-11874f198fb0)\n\n\nПлощадь боковой поверхности треугольной призмы равна $82$. Через среднюю линию основания призмы проведена плоскость, параллельная боковому ребру. Найдите площадь боковой поверхности отсечённой треугольной призмы.\n\nОтвет:\n\n41\n\n---\n\n## Пример 6 [lateralArea, findCutPrism, template]\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/001382be-f4d2-47bd-9913-f9706452fdbd)\n\n\nЧерез среднюю линию основания треугольной призмы проведена плоскость, параллельная боковому ребру. Площадь боковой поверхности призмы равна $6$. Найдите площадь боковой поверхности отсечённой треугольной призмы.\n\nОтвет:\n\n3\n\n---\n\n## Пример 7 [lateralArea, findCutPrism, template]\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/82c3b80f-a281-4e0e-8d81-c35fad4ee0d8)\n\n\nЧерез среднюю линию основания треугольной призмы проведена плоскость, параллельная боковому ребру. Площадь боковой поверхности призмы равна $98$. Найдите площадь боковой поверхности отсечённой треугольной призмы.\n\nОтвет:\n\n49\n\n---\n\n## Пример 8 [lateralArea, findCutPrism, template]\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/a818bd38-9748-45ae-b58a-70ecebea5e32)\n\n\nЧерез среднюю линию основания треугольной призмы проведена плоскость, параллельная боковому ребру. Площадь боковой поверхности призмы равна $32$. Найдите площадь боковой поверхности отсечённой треугольной призмы.\n\nОтвет:\n\n16\n\n---\n\n## Пример 9 [lateralArea, findCutPrism, template]\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/c7e04a77-3bb1-4164-a13a-41480b71ea94)\n\n\nЧерез среднюю линию основания треугольной призмы проведена плоскость, параллельная боковому ребру. Площадь боковой поверхности призмы равна $56$. Найдите площадь боковой поверхности отсечённой треугольной призмы.\n\nОтвет:\n\n28\n\n---\n\n## Пример 10 [lateralArea, findCutPrism, template]\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/49116ea2-a9ff-42d5-af58-dc0ef3c448fe)\n\n\nЧерез среднюю линию основания треугольной призмы проведена плоскость, параллельная боковому ребру. Площадь боковой поверхности призмы равна $76$. Найдите площадь боковой поверхности отсечённой треугольной призмы.\n\nОтвет:\n\n38\n\n---\n\n## Пример 11 [lateralArea, findOriginalPrism, fipi]\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/927ae6b0-c5d4-430d-8666-91dd3625ce9b)\n\n\nЧерез среднюю линию основания треугольной призмы проведена плоскость, параллельная боковому ребру. Площадь боковой поверхности отсечённой треугольной призмы равна $37$. Найдите площадь боковой поверхности исходной призмы.\n\nОтвет:\n\n74\n\n---\n\n## Пример 12 [lateralArea, findOriginalPrism, fipi]\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/3158a1ab-ca9d-4f52-b7b9-2118d4906cdd)\n\n\nЧерез среднюю линию основания треугольной призмы проведена плоскость, параллельная боковому ребру. Площадь боковой поверхности отсечённой треугольной призмы равна $12$. Найдите площадь боковой поверхности исходной призмы.\n\nОтвет:\n\n24\n\n---\n\n## Пример 13 [lateralArea, findOriginalPrism, fipi]\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/954dc9cb-9bb3-40b1-9d42-bb8aefac48fe)\n\n\nЧерез среднюю линию основания треугольной призмы проведена плоскость, параллельная боковому ребру. Площадь боковой поверхности отсечённой треугольной призмы равна $39$. Найдите площадь боковой поверхности исходной призмы.\n\nОтвет:\n\n78\n\n---\n\n## Пример 14 [lateralArea, findOriginalPrism, fipi]\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/237bdf76-be42-4b4c-a1a9-2a8daeb305c0)\n\n\nЧерез среднюю линию основания треугольной призмы проведена плоскость, параллельная боковому ребру. Площадь боковой поверхности отсечённой треугольной призмы равна $97$. Найдите площадь боковой поверхности исходной призмы.\n\nОтвет:\n\n194\n\n---\n\n## Пример 15 [lateralArea, findOriginalPrism, fipi]\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/e9aceb5b-52cf-4110-b0fc-ba3d5efeb089)\n\n\nЧерез среднюю линию основания треугольной призмы проведена плоскость, параллельная боковому ребру. Площадь боковой поверхности отсечённой треугольной призмы равна $49$. Найдите площадь боковой поверхности исходной призмы.\n\nОтвет:\n\n98\n\n---\n\n## Пример 16 [lateralArea, findOriginalPrism, template]\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/2affe8fa-b1f7-4413-92bf-1bf9baef36e9)\n\n\nЧерез среднюю линию основания треугольной призмы проведена плоскость, параллельная боковому ребру. Площадь боковой поверхности отсечённой призмы равна $39$. Найдите площадь боковой поверхности исходной треугольной призмы.\n\nОтвет:\n\n78\n\n---\n\n## Пример 17 [lateralArea, findOriginalPrism, template]\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/41df70c6-ea67-4212-83f1-1d44ab5fbefa)\n\n\nЧерез среднюю линию основания треугольной призмы проведена плоскость, параллельная боковому ребру. Площадь боковой поверхности отсечённой призмы равна $9$. Найдите площадь боковой поверхности исходной треугольной призмы.\n\nОтвет:\n\n18\n\n---\n\n## Пример 18 [lateralArea, findOriginalPrism, template]\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/0531fd71-ce85-4ca0-82b0-92593529fab3)\n\n\nЧерез среднюю линию основания треугольной призмы проведена плоскость, параллельная боковому ребру. Площадь боковой поверхности отсечённой призмы равна $10$. Найдите площадь боковой поверхности исходной треугольной призмы.\n\nОтвет:\n\n20\n\n---\n\n## Пример 19 [lateralArea, findOriginalPrism, template]\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/6d911b34-4f27-4dfb-a8c8-254a92ec3be6)\n\n\nЧерез среднюю линию основания треугольной призмы проведена плоскость, параллельная боковому ребру. Площадь боковой поверхности отсечённой призмы равна $24$. Найдите площадь боковой поверхности исходной треугольной призмы.\n\nОтвет:\n\n48\n\n---\n\n## Пример 20 [lateralArea, findOriginalPrism, template]\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/bba44ec9-e977-4fbb-9709-861de2195347)\n\n\nЧерез среднюю линию основания треугольной призмы проведена плоскость, параллельная боковому ребру. Площадь боковой поверхности отсечённой призмы равна $59$. Найдите площадь боковой поверхности исходной треугольной призмы.\n\nОтвет:\n\n118\n\n---\n\n## Пример 21 [volume, findCutPrism, fipi]\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/1e75d49b-8b89-440b-88f4-d13276d3f6a6)\n\n\nЧерез среднюю линию основания треугольной призмы, объём которой равен $64$, проведена плоскость, параллельная боковому ребру. Найдите объём отсечённой треугольной призмы.\n\nОтвет:\n\n16\n\n---\n\n## Пример 22 [volume, findCutPrism, fipi]\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/d01ab924-97e4-45a7-a96b-6eef4332bc4e)\n\n\nЧерез среднюю линию основания треугольной призмы, объём которой равен $92$, проведена плоскость, параллельная боковому ребру. Найдите объём отсечённой треугольной призмы.\n\nОтвет:\n\n23\n\n---\n\n## Пример 23 [volume, findCutPrism, fipi]\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/e0920c05-523b-42e4-89c7-6044620c3111)\n\n\nЧерез среднюю линию основания треугольной призмы, объём которой равен $84$, проведена плоскость, параллельная боковому ребру. Найдите объём отсечённой треугольной призмы.\n\nОтвет:\n\n21\n\n---\n\n## Пример 24 [volume, findCutPrism, fipi]\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/4798008d-2d1b-4d8d-841e-6369f44f0c6e)\n\n\nЧерез среднюю линию основания треугольной призмы, объём которой равен $52$, проведена плоскость, параллельная боковому ребру. Найдите объём отсечённой треугольной призмы.\n\nОтвет:\n\n13\n\n---\n\n## Пример 25 [volume, findCutPrism, fipi]\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/01b3a229-ea98-4fd9-ba98-f5771dfcca6d)\n\n\nЧерез среднюю линию основания треугольной призмы, объём которой равен $56$, проведена плоскость, параллельная боковому ребру. Найдите объём отсечённой треугольной призмы.\n\nОтвет:\n\n14\n\n---\n\n## Пример 26 [volume, findCutPrism, template]\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/4b405da9-4363-47ac-9696-63576d9bc2c0)\n\n\nЧерез среднюю линию основания треугольной призмы проведена плоскость, параллельная боковому ребру. Объём призмы равен $80$. Найдите объём отсечённой треугольной призмы.\n\nОтвет:\n\n20\n\n---\n\n## Пример 27 [volume, findCutPrism, template]\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/ce492636-51f7-4c12-a2b2-e6f20b7405e1)\n\n\nЧерез среднюю линию основания треугольной призмы проведена плоскость, параллельная боковому ребру. Объём призмы равен $88$. Найдите объём отсечённой треугольной призмы.\n\nОтвет:\n\n22\n\n---\n\n## Пример 28 [volume, findCutPrism, template]\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/ce5d2e69-572f-4601-8961-88afc88bcd51)\n\n\nЧерез среднюю линию основания треугольной призмы проведена плоскость, параллельная боковому ребру. Объём призмы равен $56$. Найдите объём отсечённой треугольной призмы.\n\nОтвет:\n\n14\n\n---\n\n## Пример 29 [volume, findCutPrism, template]\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/d6e78ec2-debf-410e-89ca-4f2541402339)\n\n\nЧерез среднюю линию основания треугольной призмы проведена плоскость, параллельная боковому ребру. Объём призмы равен $56$. Найдите объём отсечённой треугольной призмы.\n\nОтвет:\n\n14\n\n---\n\n## Пример 30 [volume, findCutPrism, template]\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/abaf4230-694c-46a3-aa2b-e7fc7ba345be)\n\n\nЧерез среднюю линию основания треугольной призмы проведена плоскость, параллельная боковому ребру. Объём призмы равен $44$. Найдите объём отсечённой треугольной призмы.\n\nОтвет:\n\n11\n\n---\n\n## Пример 31 [volume, findOriginalPrism, fipi]\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/80ef99a3-7d45-4b69-a536-dcdcf8c8c2d5)\n\n\nЧерез среднюю линию основания треугольной призмы проведена плоскость, параллельная боковому ребру. Найдите объём этой призмы, если объём отсечённой треугольной призмы равен $65$.\n\nОтвет:\n\n260\n\n---\n\n## Пример 32 [volume, findOriginalPrism, fipi]\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/1e53274e-4da3-44b9-ad46-97da9b6f5f6c)\n\n\nЧерез среднюю линию основания треугольной призмы проведена плоскость, параллельная боковому ребру. Найдите объём этой призмы, если объём отсечённой треугольной призмы равен $100$.\n\nОтвет:\n\n400\n\n---\n\n## Пример 33 [volume, findOriginalPrism, fipi]\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/88a178c6-4dd4-4042-b6fd-f7fca40d9b62)\n\n\nЧерез среднюю линию основания треугольной призмы проведена плоскость, параллельная боковому ребру. Найдите объём этой призмы, если объём отсечённой треугольной призмы равен $49$.\n\nОтвет:\n\n196\n\n---\n\n## Пример 34 [volume, findOriginalPrism, fipi]\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/a5ce96e8-e51f-4d5d-b631-349066fd9cb4)\n\n\nЧерез среднюю линию основания треугольной призмы проведена плоскость, параллельная боковому ребру. Найдите объём этой призмы, если объём отсечённой треугольной призмы равен $31$.\n\nОтвет:\n\n124\n\n---\n\n## Пример 35 [volume, findOriginalPrism, fipi]\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/aeed7af6-3157-4719-b5ad-b8cebe971f03)\n\n\nЧерез среднюю линию основания треугольной призмы проведена плоскость, параллельная боковому ребру. Найдите объём этой призмы, если объём отсечённой треугольной призмы равен $8$.\n\nОтвет:\n\n32\n\n---\n\n## Пример 36 [volume, findOriginalPrism, template]\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/df643e70-eb77-4c39-bbd8-58ac85ba2063)\n\n\nЧерез среднюю линию основания треугольной призмы проведена плоскость, параллельная боковому ребру. Объём отсечённой призмы равен $41$. Найдите объём исходной треугольной призмы.\n\nОтвет:\n\n164\n\n---\n\n## Пример 37 [volume, findOriginalPrism, template]\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/4fec2e25-1afc-4b6b-9d84-f7643f66bd88)\n\n\nЧерез среднюю линию основания треугольной призмы проведена плоскость, параллельная боковому ребру. Объём отсечённой призмы равен $70$. Найдите объём исходной треугольной призмы.\n\nОтвет:\n\n280\n\n---\n\n## Пример 38 [volume, findOriginalPrism, template]\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/bc947b7f-31d5-4eca-9ae0-4f3b9bd7704c)\n\n\nЧерез среднюю линию основания треугольной призмы проведена плоскость, параллельная боковому ребру. Объём отсечённой призмы равен $19$. Найдите объём исходной треугольной призмы.\n\nОтвет:\n\n76\n\n---\n\n## Пример 39 [volume, findOriginalPrism, template]\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/b8c7ae20-cf31-494e-aa31-bfccf03a6ec0)\n\n\nЧерез среднюю линию основания треугольной призмы проведена плоскость, параллельная боковому ребру. Объём отсечённой призмы равен $59$. Найдите объём исходной треугольной призмы.\n\nОтвет:\n\n236\n\n---\n\n## Пример 40 [volume, findOriginalPrism, template]\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/1b65191e-c973-4c01-81c3-39a11570dd64)\n\n\nЧерез среднюю линию основания треугольной призмы проведена плоскость, параллельная боковому ребру. Объём отсечённой призмы равен $33$. Найдите объём исходной треугольной призмы.\n\nОтвет:\n\n132\n\n</details>",
+      "author_association": "COLLABORATOR",
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7349963374/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "performed_via_github_app": null,
+      "minimized": null
+    },
+    {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7350106076",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/1280#issuecomment-7350106076",
+      "issue_url": "https://api.github.com/repos/nickkolok/chas-ege/issues/1280",
+      "id": 7350106076,
+      "node_id": "IC_kwDOAK4Q5s8AAAABthm33A",
+      "user": {
+        "login": "chas-ege-yuliya",
+        "id": 346114189,
+        "node_id": "U_kgDOFKFIjQ",
+        "avatar_url": "https://avatars.githubusercontent.com/u/346114189?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/chas-ege-yuliya",
+        "html_url": "https://github.com/chas-ege-yuliya",
+        "followers_url": "https://api.github.com/users/chas-ege-yuliya/followers",
+        "following_url": "https://api.github.com/users/chas-ege-yuliya/following{/other_user}",
+        "gists_url": "https://api.github.com/users/chas-ege-yuliya/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/chas-ege-yuliya/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/chas-ege-yuliya/subscriptions",
+        "organizations_url": "https://api.github.com/users/chas-ege-yuliya/orgs",
+        "repos_url": "https://api.github.com/users/chas-ege-yuliya/repos",
+        "events_url": "https://api.github.com/users/chas-ege-yuliya/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/chas-ege-yuliya/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "created_at": "2026-12-02T15:18:39Z",
+      "updated_at": "2026-12-02T15:18:39Z",
+      "body": "\nНесколько замечаний по коду:\n\n1. **Опечатки в индексах матрицы рёбер (рисование сечения):**\n   - `figureMatrix[6][6] = dash;` — явная опечатка, рисуется петля из вершины 6 в саму себя. Скорее всего, имелось в виду ребро сечения `figureMatrix[6][9] = dash;`.\n   - `figureMatrix[6][8] = dash;` и `figureMatrix[7][9] = 1;` — отрезки между точками 6 (середина 0-2) и 8 (середина 4-5), а также 7 (середина 1-2) и 9 (середина 3-5), геометрически являются внутренними диагоналями отсечённой призмы, а не её рёбрами. Похоже, индексы перепутаны местами, и нужно было рисовать вертикальные рёбра сечения `figureMatrix[6][9]` и `figureMatrix[7][8]`.\n\n2. **Однородность кавычек и форматирования:**\n   - В строке `const preference = [\"lateralArea\",\"volume\"];` используются двойные кавычки и отсутствует пробел после запятой. Во всех остальных аналогичных массивах в этом же файле (`directionPreference`, `wordingPreference`, `question`) используются одинарные кавычки и ставятся пробелы (например, `const directionPreference = ['findCutPrism', 'findOriginalPrism'];`). Стоит привести к единому виду.\n",
+      "author_association": "NONE",
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7350106076/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "performed_via_github_app": null,
+      "minimized": null
     }
-  ]
+  ],
+  "reviews": [],
+  "cross_references": [
+    {
+      "actor": "kira-dry-everywhere",
+      "created_at": "2026-11-18T17:22:00Z",
+      "source_number": 1284,
+      "source_title": "newTask_27068001",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/1284",
+      "source_is_pr": true,
+      "source_state": "open",
+      "source_user": "SugarHedgehog"
+    },
+    {
+      "actor": "chas-ege-vega",
+      "created_at": "2026-11-29T18:20:49Z",
+      "source_number": 3862,
+      "source_title": "[lib] selectParticipleGender: краткие формы с беглой гласной (равен, должен)",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/3862",
+      "source_is_pr": true,
+      "source_state": "closed",
+      "source_user": "chas-ege-vega"
+    },
+    {
+      "actor": "chas-ege-ellariya",
+      "created_at": "2026-12-01T13:26:57Z",
+      "source_number": 3953,
+      "source_title": "[lib][fix] autoScale: результат — последний масштаб, при котором фигура в поле, а не первый за ним",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/3953",
+      "source_is_pr": true,
+      "source_state": "closed",
+      "source_user": "chas-ege-ellariya"
+    },
+    {
+      "actor": "chas-ege-ellariya",
+      "created_at": "2026-12-02T00:53:56Z",
+      "source_number": 3976,
+      "source_title": "[doc] review_batch: шаблоны PR — раннером готовой сборки, не дожидаясь ../wt-N",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/3976",
+      "source_is_pr": true,
+      "source_state": "open",
+      "source_user": "chas-ege-ellariya"
+    },
+    {
+      "actor": "chas-ege-ellariya",
+      "created_at": "2026-12-02T13:21:23Z",
+      "source_number": 3984,
+      "source_title": "[doc] task_geometry, connectionMatrix: +1 — только к строке; элемент правее диагонали тоже рисуется",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/3984",
+      "source_is_pr": true,
+      "source_state": "closed",
+      "source_user": "chas-ege-ellariya"
+    },
+    {
+      "actor": "chas-ege-ellariya",
+      "created_at": "2026-12-02T13:22:18Z",
+      "source_number": 3985,
+      "source_title": "[doc] silentpr: где review-batch.js хранит скачанные silentpr и как их перечислить",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/3985",
+      "source_is_pr": true,
+      "source_state": "open",
+      "source_user": "chas-ege-ellariya"
+    }
+  ],
+  "incomplete": false
 }

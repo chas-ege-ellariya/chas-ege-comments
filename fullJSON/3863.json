@@ -369,5 +369,19 @@
       "performed_via_github_app": null,
       "minimized": null
     }
-  ]
+  ],
+  "reviews": [],
+  "cross_references": [
+    {
+      "actor": "kira-dry-everywhere",
+      "created_at": "2026-11-29T23:24:26Z",
+      "source_number": 3658,
+      "source_title": "[zdn][new] 29620 - fix #3518, fix #3519, свободное падение на планетах",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/3658",
+      "source_is_pr": true,
+      "source_state": "closed",
+      "source_user": "chas-ege-selena"
+    }
+  ],
+  "incomplete": false
 }

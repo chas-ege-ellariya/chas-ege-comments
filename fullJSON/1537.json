@@ -1196,6 +1196,112 @@
       },
       "performed_via_github_app": null,
       "minimized": null
+    },
+    {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7350603657",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/1537#issuecomment-7350603657",
+      "issue_url": "https://api.github.com/repos/nickkolok/chas-ege/issues/1537",
+      "id": 7350603657,
+      "node_id": "IC_kwDOAK4Q5s8AAAABtiFPiQ",
+      "user": {
+        "login": "chas-ege-yuliya",
+        "id": 346114189,
+        "node_id": "U_kgDOFKFIjQ",
+        "avatar_url": "https://avatars.githubusercontent.com/u/346114189?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/chas-ege-yuliya",
+        "html_url": "https://github.com/chas-ege-yuliya",
+        "followers_url": "https://api.github.com/users/chas-ege-yuliya/followers",
+        "following_url": "https://api.github.com/users/chas-ege-yuliya/following{/other_user}",
+        "gists_url": "https://api.github.com/users/chas-ege-yuliya/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/chas-ege-yuliya/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/chas-ege-yuliya/subscriptions",
+        "organizations_url": "https://api.github.com/users/chas-ege-yuliya/orgs",
+        "repos_url": "https://api.github.com/users/chas-ege-yuliya/repos",
+        "events_url": "https://api.github.com/users/chas-ege-yuliya/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/chas-ege-yuliya/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "created_at": "2026-12-02T15:36:08Z",
+      "updated_at": "2026-12-02T15:36:08Z",
+      "body": "Привет! Небольшое ревью.\n\n1. **Лишние пробелы в условии:**\nВ массиве для `shuffleJoin(', ')` во втором и третьем элементах есть пробелы в начале строки: `' $BC=...'`. Если такой элемент окажется первым при перемешивании, перед ним будет лишний пробел. А если он окажется после запятой, то из-за пробела в самом элементе и разделителя `', '` получится двойной пробел (например, `...известно, что  $BB_1=30$,  $BC=20$...`).\n**Как исправить:** Убрать пробелы внутри элементов массива, оставив их только в разделителе:\n`['$AB=' + par.width + '$', '$BC=' + par.depth + '$', '$BB_1=' + par.height + '$']`\n\n2. **Форматирование списка вершин в LaTeX:**\nМассив `vert` получается двумерным (например, `[ ['A', 'B', 'C'], 'D_1' ]`). При вызове `vert.shuffleJoin('$, $')` стандартный JS-метод `join` \"схлопнет\" вложенный массив через запятую без пробелов, и получится текст вида `$A,B,C$, $D_1$`. В математической верстке принят список с пробелами: `$A$, $B$, $C$, $D_1$`.\n**Как исправить:** Сразу делать `vert` плоским массивом, используя spread-оператор:\n`vert = [...copyLetter.slice(0, 3), copyLetter.slice(4, 7).iz()];`\nи\n`vert = [...[copyLetter[0], copyLetter[1], copyLetter[4], copyLetter[5]].iz(3), copyLetter.filter((_, i) => ![0, 1, 4, 5].includes(i)).iz()];`\n",
+      "author_association": "NONE",
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7350603657/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "performed_via_github_app": null,
+      "minimized": null
+    },
+    {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7350644834",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/1537#issuecomment-7350644834",
+      "issue_url": "https://api.github.com/repos/nickkolok/chas-ege/issues/1537",
+      "id": 7350644834,
+      "node_id": "IC_kwDOAK4Q5s8AAAABtiHwYg",
+      "user": {
+        "login": "kira-dry-everywhere",
+        "id": 356435181,
+        "node_id": "U_kgDOFT7E7Q",
+        "avatar_url": "https://avatars.githubusercontent.com/u/356435181?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/kira-dry-everywhere",
+        "html_url": "https://github.com/kira-dry-everywhere",
+        "followers_url": "https://api.github.com/users/kira-dry-everywhere/followers",
+        "following_url": "https://api.github.com/users/kira-dry-everywhere/following{/other_user}",
+        "gists_url": "https://api.github.com/users/kira-dry-everywhere/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/kira-dry-everywhere/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/kira-dry-everywhere/subscriptions",
+        "organizations_url": "https://api.github.com/users/kira-dry-everywhere/orgs",
+        "repos_url": "https://api.github.com/users/kira-dry-everywhere/repos",
+        "events_url": "https://api.github.com/users/kira-dry-everywhere/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/kira-dry-everywhere/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "created_at": "2026-12-02T15:37:33Z",
+      "updated_at": "2026-12-02T15:37:33Z",
+      "body": "Смотрела голову `874e689` (авто-мерж devel; сам шаблон байт в байт совпадает с `715b448`); файлы: `zdn/matege2024p/3/27074.js`, `zdn/matege2024p/3/fipi.js`, `zdn/matege2024p/3/main.js`.\n\n### [R2b · BLOCKER · high] zdn/matege2024p/3/27074.js:49 — грани параллелепипеда записаны в шаблоне, хотя есть `par.faces`\n- **Факт:** литерал `faces` в шаблоне (`27074.js:49`) элемент в элемент совпадает с геттером `Parallelepiped.faces` (`lib/figure.js:538–547`). Документация это прямо оговаривает: «перечислять их вручную не нужно» (`md/task_geometry.md:235`).\n- **Чем плохо:** порядок граней — знание класса, привязанное к `verticesOfFigure`/`connectionMatrix`. При правке класса грани в шаблоне молча разъедутся с рёбрами, и пунктир уйдёт на видимые рёбра.\n- **Правка:**\n```js\nlet faces = par.faces;\n```\n- **Действие:** мой lib-PR #3794 смержен 25.11, геттер есть и в голове PR после мержа devel, поэтому замечание стало блокирующим, а правка уже возможна: ветка `silentpr/sugarhedgehog/newTask_27074`, коммит [`db5edea`](https://github.com/kira-dry-everywhere/chas-ege/commit/db5edead6a6ef548171e160d226fc76f5dd28a8e) (`[zdn][ref]`).\n- **Проверить:** массивы сверила разбором кода — совпадают полностью; геттер каждый раз возвращает новый массив, `facesVisibility`/`dashHiddenEdges` его не меняют, чертёж должен остаться прежним. Прогнать у taskbot.\n\n### [R2b · MINOR · high] zdn/matege2024p/3/27074.js:50 — `slice(0, 8)` дублирует число вершин класса\n- **Факт:** `Parallelepiped.verticesOfFigure` даёт ровно 8 вершин (`lib/figure.js:466–476`: 4 из `findRectangleVertices` + 4 верхних), поэтому `slice(0, 8)` ничего не делает, а число 8 записано в шаблоне второй раз.\n- **Чем плохо:** если класс однажды вернёт больше точек, этот slice тихо обрежет набор, и видимость граней посчитается по неполным данным.\n- **Правка:**\n```js\nlet visibility = facesVisibility(par.verticesOfFigure, point2DPar, faces);\n```\n- **Действие:** та же silentpr-ветка, отдельный коммит [`260412c`](https://github.com/kira-dry-everywhere/chas-ege/commit/260412c9076d101280966fbae6f69f383caf5eed).\n- **Проверить:** `facesVisibility` (`lib/figure.js:112–132`) вершины только читает, мутации нет — передача внутреннего массива безопасна. Сравнить рисунки у taskbot.\n\n**Вне скоупа / follow-up:** подписи вершин циклом с ручными смещениями `15`/`-10` и `font = '25px liberation_sans'` (`27074.js:58–60`). `ctx.signVertices` (`lib/canvas.js:1033`) делает `scale(1, -1)` и берёт `-elem.y`, то есть ждёт отражённую ось Y, а проекционный чертёж рисуется в экранных координатах — напрямую не подходит; расширение хелпера под экранный контекст отдельным follow-up, не в этот PR.\n\n**Прежнее ревью:** замечания к прошлым головам исправлены (матрица смежности через `dashHiddenEdges`, повторная проекция убрана); замечание про грани было неблокирующим, пока #3794 не смержен.\n\n**Проверено, замечаний не нашла:** каркас (`IIFE`/`retryWhileError`/`requireApiVersion`), `camera`, выбор `vert`, `dash = [5, 4]` как параметр пунктира, тексты/ответы как данные задачи, `par.volume / 6`; `ctx.translateToCenter()` (размеры холста не дублируются), `par.width/depth/height/volume` из объекта, `sl`/`.iz()`/`permuteCyclic`/`randomReverse`/`shuffleJoin`/`variativeABC`, `facesVisibility`/`dashHiddenEdges` — библиотечные; `fipi.js`/`main.js` — только номер в списке. Остальное — в зонах других ревьюеров.",
+      "author_association": "CONTRIBUTOR",
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7350644834/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "performed_via_github_app": null,
+      "minimized": null
     }
-  ]
+  ],
+  "reviews": [],
+  "cross_references": [
+    {
+      "actor": "kira-dry-everywhere",
+      "created_at": "2026-11-24T21:39:47Z",
+      "source_number": 3794,
+      "source_title": "[lib] Parallelepiped.faces: грани параллелепипеда для facesVisibility/dashHiddenEdges",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/3794",
+      "source_is_pr": true,
+      "source_state": "closed",
+      "source_user": "kira-dry-everywhere"
+    }
+  ],
+  "incomplete": false
 }

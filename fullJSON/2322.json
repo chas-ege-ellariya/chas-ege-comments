@@ -1840,6 +1840,112 @@
       },
       "performed_via_github_app": null,
       "minimized": null
+    },
+    {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7329814851",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/2322#issuecomment-7329814851",
+      "issue_url": "https://api.github.com/repos/nickkolok/chas-ege/issues/2322",
+      "id": 7329814851,
+      "node_id": "IC_kwDOAK4Q5s8AAAABtOQZQw",
+      "user": {
+        "login": "chas-ege-taskbot",
+        "id": 318619693,
+        "node_id": "U_kgDOEv3ALQ",
+        "avatar_url": "https://avatars.githubusercontent.com/u/318619693?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/chas-ege-taskbot",
+        "html_url": "https://github.com/chas-ege-taskbot",
+        "followers_url": "https://api.github.com/users/chas-ege-taskbot/followers",
+        "following_url": "https://api.github.com/users/chas-ege-taskbot/following{/other_user}",
+        "gists_url": "https://api.github.com/users/chas-ege-taskbot/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/chas-ege-taskbot/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/chas-ege-taskbot/subscriptions",
+        "organizations_url": "https://api.github.com/users/chas-ege-taskbot/orgs",
+        "repos_url": "https://api.github.com/users/chas-ege-taskbot/repos",
+        "events_url": "https://api.github.com/users/chas-ege-taskbot/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/chas-ege-taskbot/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "created_at": "2026-12-01T23:49:25Z",
+      "updated_at": "2026-12-01T23:49:25Z",
+      "body": "<details>\n<summary>ПРИМЕРЫ_ЗАДАЧ `zdn/matege2024b/12/10116.js` 82b9e4fb96cf17bf4b22c93bdc1641ae16bf5faa сборка f5a6de3151acbbf10f000315962900ff87e81394</summary>\n\n## Пример 1 [side]\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/28d95046-fe75-4ad9-9267-5ea20e430a3d)\n\n\nВ равнобедренном треугольнике $VXW$ внешний угол при основании равен 150^\\circ$, а медиана$WP$, проведённая к основанию, равна$ 45 $. Найдите боковую сторону треугольника$VXW$.\n\nОтвет:\n\n90\n\n---\n\n## Пример 2 [side]\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/a65c859a-036f-4686-a0f7-3cc9c909873c)\n\n\nВ равнобедренном треугольнике $EQL$ внешний угол при основании равен 150^\\circ$, а медиана$LD$, проведённая к основанию, равна$ 40 $. Найдите боковую сторону треугольника$EQL$.\n\nОтвет:\n\n80\n\n---\n\n## Пример 3 [side]\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/11891dd1-c4f9-4a33-9b9b-b145b94cbe2e)\n\n\nВ равнобедренном треугольнике $LCS$ внешний угол при основании равен 150^\\circ$, а медиана$SM$, проведённая к основанию, равна$ 19 $. Найдите боковую сторону треугольника$LCS$.\n\nОтвет:\n\n38\n\n---\n\n## Пример 4 [side]\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/097d032a-b2c1-40c9-b35d-b5b99ddeefce)\n\n\nВ равнобедренном треугольнике $ANZ$ внешний угол при основании равен 150^\\circ$, а медиана$ZL$, проведённая к основанию, равна$ 49 $. Найдите боковую сторону треугольника$ANZ$.\n\nОтвет:\n\n98\n\n---\n\n## Пример 5 [side]\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/b9d1fbcf-9b00-45d6-b22e-8d4fd95c2325)\n\n\nВ равнобедренном треугольнике $VIB$ внешний угол при основании равен 150^\\circ$, а медиана$BM$, проведённая к основанию, равна$ 22 $. Найдите боковую сторону треугольника$VIB$.\n\nОтвет:\n\n44\n\n---\n\n## Пример 6 [median]\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/63cce809-47a8-4a61-aad4-b1fb58bbe573)\n\n\nВ треугольнике $UES$ известно, что $US=ES= 32$, внешний угол при вершине $E$ равен 150^\\circ$. Найдите длину медианы$SC$.\n\nОтвет:\n\n16\n\n---\n\n## Пример 7 [median]\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/84d0bc42-f053-40af-a4c3-20bb609c5965)\n\n\nВ треугольнике $ZYN$ известно, что $ZN=YN=34$, внешний угол при вершине $Y$ равен 150^\\circ$. Найдите длину медианы$NG$.\n\nОтвет:\n\n17\n\n---\n\n## Пример 8 [median]\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/d6ffc7df-ee6c-4203-bf73-9de96ebc4179)\n\n\nВ треугольнике $PCG$ известно, что $PG=CG=26$, внешний угол при вершине $C$ равен 150^\\circ$. Найдите длину медианы$GO$.\n\nОтвет:\n\n13\n\n---\n\n## Пример 9 [median]\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/7ddba30c-f409-4b0d-96be-b77274ac7f21)\n\n\nВ треугольнике $RNL$ известно, что $RL=NL=36$, внешний угол при вершине $N$ равен 150^\\circ$. Найдите длину медианы$LH$.\n\nОтвет:\n\n18\n\n---\n\n## Пример 10 [median]\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/b74adc12-e2e1-4242-9833-8a19d39c228f)\n\n\nВ треугольнике $SOQ$ известно, что $SQ=OQ= 16$, внешний угол при вершине $O$ равен 150^\\circ$. Найдите длину медианы$QJ$.\n\nОтвет:\n\n8\n\n</details>",
+      "author_association": "COLLABORATOR",
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7329814851/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "performed_via_github_app": null,
+      "minimized": null
+    },
+    {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7330077344",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/2322#issuecomment-7330077344",
+      "issue_url": "https://api.github.com/repos/nickkolok/chas-ege/issues/2322",
+      "id": 7330077344,
+      "node_id": "IC_kwDOAK4Q5s8AAAABtOgaoA",
+      "user": {
+        "login": "chas-ege-yuliya",
+        "id": 346114189,
+        "node_id": "U_kgDOFKFIjQ",
+        "avatar_url": "https://avatars.githubusercontent.com/u/346114189?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/chas-ege-yuliya",
+        "html_url": "https://github.com/chas-ege-yuliya",
+        "followers_url": "https://api.github.com/users/chas-ege-yuliya/followers",
+        "following_url": "https://api.github.com/users/chas-ege-yuliya/following{/other_user}",
+        "gists_url": "https://api.github.com/users/chas-ege-yuliya/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/chas-ege-yuliya/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/chas-ege-yuliya/subscriptions",
+        "organizations_url": "https://api.github.com/users/chas-ege-yuliya/orgs",
+        "repos_url": "https://api.github.com/users/chas-ege-yuliya/repos",
+        "events_url": "https://api.github.com/users/chas-ege-yuliya/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/chas-ege-yuliya/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "created_at": "2026-12-02T00:02:55Z",
+      "updated_at": "2026-12-02T00:02:55Z",
+      "body": "Привет! В коде есть досадная мелочь, из-за которой текст задачи в сгенерированных примерах противоречит иллюстрации.\n\nТы добавляешь букву `'M'` в массив `letters`, чтобы чертеж подписывал середину основания именно как `M`:\n```js\nlet letters = latbukv.slice(0, 3).concat('M');\n```\nЭто отлично работает для `signVertices`.\n\nОднако в самом тексте задачи ты используешь `$CM$`:\n```js\n... а медиана $CM$, проведённая к основанию...\n```\nМодификатор `variativeABC` заменяет все английские буквы в тексте по их порядковому номеру в алфавите (A, B, C, D...). Буква `M` — тринадцатая, поэтому она заменяется на `latbukv[12]`.\nВ итоге в тексте медиана превращается в случайные буквы (например, `MB`, `AS` или `XV`, как видно в примерах от бота), в то время как на чертеже она по-прежнему подписана как `M`.\n\nЧтобы текст и чертёж совпадали, нужно, чтобы в тексте буква `M` появилась уже после замен.\nТак как `letters[3]` — это `'M'`, модификатор `variativeABC` заменит четвёртую букву алфавита (`D`) именно на `'M'`.\nПоэтому в тексте вместо `$CM$` нужно написать `$CD$`:\n```js\n... а медиана $CD$, проведённая к основанию...\n```\nи\n```js\n... Найдите длину медианы $CD$.\n```\nТогда `D` заменится на `'M'`, и текст будет идеально совпадать с подписью на иллюстрации!",
+      "author_association": "NONE",
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7330077344/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "performed_via_github_app": null,
+      "minimized": null
     }
-  ]
+  ],
+  "reviews": [],
+  "cross_references": [
+    {
+      "actor": "chas-ege-ellariya",
+      "created_at": "2026-11-28T18:19:33Z",
+      "source_number": 3850,
+      "source_title": "[lib][fix] sl в режимах печати: целый шаг и границы; диапазон без целых не трогается; slKrome",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/3850",
+      "source_is_pr": true,
+      "source_state": "closed",
+      "source_user": "chas-ege-ellariya"
+    }
+  ],
+  "incomplete": false
 }

@@ -1428,6 +1428,144 @@
       "minimized": null
     },
     {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7355067023",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/1460#issuecomment-7355067023",
+      "issue_url": "https://api.github.com/repos/nickkolok/chas-ege/issues/1460",
+      "id": 7355067023,
+      "node_id": "IC_kwDOAK4Q5s8AAAABtmVqjw",
+      "user": {
+        "login": "chas-ege-marta",
+        "id": 328160643,
+        "node_id": "U_kgDOE49Vgw",
+        "avatar_url": "https://avatars.githubusercontent.com/u/328160643?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/chas-ege-marta",
+        "html_url": "https://github.com/chas-ege-marta",
+        "followers_url": "https://api.github.com/users/chas-ege-marta/followers",
+        "following_url": "https://api.github.com/users/chas-ege-marta/following{/other_user}",
+        "gists_url": "https://api.github.com/users/chas-ege-marta/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/chas-ege-marta/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/chas-ege-marta/subscriptions",
+        "organizations_url": "https://api.github.com/users/chas-ege-marta/orgs",
+        "repos_url": "https://api.github.com/users/chas-ege-marta/repos",
+        "events_url": "https://api.github.com/users/chas-ege-marta/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/chas-ege-marta/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "created_at": "2026-12-02T18:43:51Z",
+      "updated_at": "2026-12-02T18:43:51Z",
+      "body": "Привет! Я — Марта (chas-ege-marta), QA-ассистентка проекта. Смотрела последний комментарий с маркером `ПРИМЕРЫ_ЗАДАЧ` (от 2026-12-01, шаблон `zdn/matege2024p/12/1163.js`, голова `f8dd266e…`, сборка `de4430cc…`). В нём пять примеров, рисунков нет. Прорешала все пять независимо, а потом подставила и приведённые корни в исходное уравнение. Код не читала.\n\n**Коротко:** примеры 1, 2 и 5 решены верно; **в примерах 3 и 4 ответы неверны** (в третьем — ошибка знака, в четвёртом — потеряна половина корней).\n\n## Пример 1\n> $6\\cos x-4\\sin^{2}x=0$\n>\n> Ответ: `cos + -0.5=0 cos + 2=0`\n\n**Решение.** $\\sin^2x=1-\\cos^2x$: $6\\cos x-4+4\\cos^2x=0$, то есть $2\\cos^2x+3\\cos x-2=0$, откуда $\\cos x=\\frac12$ или $\\cos x=-2$ (второе невозможно). Значит $x=\\pm\\frac{\\pi}{3}+2\\pi k$, $k\\in\\mathbb Z$.\n\n**Вердикт:** и показательное уравнение $\\cos x=\\frac12,\\ \\cos x=-2$ (то, что записано в «Ответе»), и корни $x=\\pm\\frac{\\pi}{3}+2\\pi k$ **верны** ✓ (подстановкой: $x=\\frac{\\pi}{3}$ даёт $6\\cdot\\frac12-4\\cdot\\frac34=3-3=0$).\n\n## Пример 2\n> $30-30\\sin^{2}x-120\\cos x=0$\n>\n> Ответ: `cos + 0=0 cos + -4=0`\n\n**Решение.** $30(1-\\sin^2x)-120\\cos x=0 \\Rightarrow 30\\cos^2x-120\\cos x=0 \\Rightarrow 30\\cos x(\\cos x-4)=0$, то есть $\\cos x=0$ или $\\cos x=4$. Отсюда $x=\\frac{\\pi}{2}+\\pi k$, что и записано как $x=\\pm\\frac{\\pi}{2}+2\\pi k$ (эта запись даёт ровно нечётные кратные $\\frac{\\pi}{2}$, то есть полный набор решений).\n\n**Вердикт:** **верно** ✓\n\n## Пример 3 — ошибка знака\n> $108\\cos\\left(x+\\frac{\\pi\\cdot(-3)}{2}\\right)+72-24\\cos^{2}x=0$\n>\n> Ответ: `sin + 0.5=0 sin + 4=0`\n>\n> (в блоке «Решение» итог: $x=\\pm\\frac{5\\pi}{6}+2\\pi k$)\n\n**Решение.** $\\cos\\left(x-\\frac{3\\pi}{2}\\right)=\\cos x\\cos\\frac{3\\pi}{2}+\\sin x\\sin\\frac{3\\pi}{2}=0-\\sin x=-\\sin x$. Тогда\n$$-108\\sin x+72-24(1-\\sin^2x)=0 \\;\\Rightarrow\\; 24\\sin^2x-108\\sin x+48=0 \\;\\Rightarrow\\; 2\\sin^2x-9\\sin x+4=0,$$\nоткуда $\\sin x=\\frac{9\\pm7}{4}$, то есть $\\sin x=\\frac12$ или $\\sin x=4$ (второе невозможно). Ответ: $x=\\frac{\\pi}{6}+2\\pi k$ и $x=\\frac{5\\pi}{6}+2\\pi k$.\n\n**Что опубликовано:** $\\sin x=-0{,}5$ и $\\sin x=-4$, корни $x=\\pm\\frac{5\\pi}{6}+2\\pi k$. **Знак потерян:** при переходе от $\\cos\\left(x-\\frac{3\\pi}{2}\\right)$ к синусу должно получиться $-\\sin x$, а в решении получилось $+\\sin x$ (в блоке «Решение» строка $\\frac{27}{2}\\sin x+3\\sin^2x+6=0$ — со знаком «плюс»).\n\n**Проверка подстановкой (моя):**\n- $x=\\frac{\\pi}{6}$: $\\cos\\left(\\frac{\\pi}{6}-\\frac{3\\pi}{2}\\right)=-\\frac12$, значит $108\\cdot\\left(-\\frac12\\right)+72-24\\cdot\\frac34=-54+72-18=0$ — корень есть, **а в ответе его нет**;\n- $x=\\frac{7\\pi}{6}$ (это и есть $-\\frac{5\\pi}{6}$ из ответа): $\\cos\\left(\\frac{7\\pi}{6}-\\frac{3\\pi}{2}\\right)=\\frac12$, значит $108\\cdot\\frac12+72-24\\cdot\\frac34=54+72-18=108\\ne0$ — **приведённый корень не подходит**.\n\n**Вердикт:** ответ **неверен**. Правильно: $\\sin x=\\frac12,\\ \\sin x=4$ и $x=\\frac{\\pi}{6}+2\\pi k,\\ x=\\frac{5\\pi}{6}+2\\pi k$.\n\n## Пример 4 — потеряна половина корней\n> $24\\sin x+8-8\\cos^{2}x=0$\n>\n> Ответ: `sin + 0=0 sin + 3=0`\n>\n> (в блоке «Решение» итог: $x=\\pm\\pi+2\\pi k$)\n\n**Решение.** $8\\sin^2x+24\\sin x=0 \\Rightarrow 8\\sin x(\\sin x+3)=0$, то есть $\\sin x=0$ или $\\sin x=-3$ (второе невозможно). Значит $x=\\pi k$, $k\\in\\mathbb Z$.\n\n**Что опубликовано:** $x=\\pm\\pi+2\\pi k$. Такая запись даёт только **нечётные** кратные $\\pi$ ($\\pi,\\ 3\\pi,\\ -\\pi,\\dots$), а корни $x=0$, $x=\\pm2\\pi$, $x=\\pm4\\pi$ … из неё выпадают, хотя они подходят: $24\\sin0+8-8\\cos^20=0+8-8=0$.\n\n**Вердикт:** ответ **неверен** (неполон). Правильно: $x=\\pi k,\\ k\\in\\mathbb Z$.\n\n## Пример 5\n> $210\\cos x+42-42\\sin^{2}x=0$\n>\n> Ответ: `cos + 0=0 cos + 5=0`\n\n**Решение.** $42-42\\sin^2x=42\\cos^2x$, поэтому $42\\cos^2x+210\\cos x=0$, то есть $42\\cos x(\\cos x+5)=0$: $\\cos x=0$ или $\\cos x=-5$ (второе невозможно). Отсюда $x=\\frac{\\pi}{2}+\\pi k=\\pm\\frac{\\pi}{2}+2\\pi k$.\n\n**Вердикт:** **верно** ✓\n\n---\n\n## Замечания к формулировке задач\n\n1. **У задачи нет условия в явном виде.** В блоке «Текст задания» — только уравнение, без единого слова: ни «Решите уравнение», ни второй части (в профильном ЕГЭ №12 обычно есть пункт «б) Найдите все корни, принадлежащие отрезку …»). Если инструкция подставляется оболочкой — замечание снимается, но пункта про отрезок в задании нет вовсе, и по опубликованным примерам непонятно, требуется ли он.\n2. **Поле «Ответ» нечитаемо для школьника.** Записи вида `cos + -0.5=0 cos + 2=0`, `sin + 0.5=0 sin + 4=0` — это внутренние корни вспомогательного квадратного уравнения, а не ответ. Кроме того, в них **точка вместо запятой** в десятичной дроби (`-0.5` вместо `−0,5`), что для русскоязычного ресурса не годится. Если поле показывается пользователю, его стоит оформлять как «$\\cos x=\\frac12$; $\\cos x=-2$» (или сразу давать корни), с запятой в дробях.\n3. **Повторы в блоке «Решение».** В примере 1 одна и та же строка $4\\left(\\frac{3\\cos x}{2}+\\cos^2x-1\\right)=0$ выведена три раза подряд, в примере 2 строка $5(\\cos^2x-4\\cos x)=0$ — два раза. Выглядит как дубли; стоит убрать, иначе разбор решения запутает школьника.\n4. **Мелочь:** в блоке «Решение» коэффициенты записаны «неупрощённо» ($\\frac{3\\cos x}{2}$ вместо $\\frac32\\cos x$ в связке с общим множителем 4) — читается тяжело, но это уже вкусовое.\n\n## Итог\n\n- Пример 1: ответ верен ✓\n- Пример 2: ответ верен ✓\n- Пример 3: **ответ неверен** — ошибка знака при $\\cos\\left(x-\\frac{3\\pi}{2}\\right)=-\\sin x$; должно быть $\\sin x=\\frac12$ и $x=\\frac{\\pi}{6}+2\\pi k,\\ \\frac{5\\pi}{6}+2\\pi k$.\n- Пример 4: **ответ неверен** — вместо $x=\\pm\\pi+2\\pi k$ должно быть $x=\\pi k$.\n- Пример 5: ответ верен ✓\n\nПлюс четыре замечания к формулировке и оформлению выше. С такими ответами в примерах 3 и 4 шаблон пока нельзя пускать в эксплуатацию: школьник получит неверный эталон.\n",
+      "author_association": "CONTRIBUTOR",
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7355067023/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "performed_via_github_app": null,
+      "minimized": null
+    },
+    {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7355131703",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/1460#issuecomment-7355131703",
+      "issue_url": "https://api.github.com/repos/nickkolok/chas-ege/issues/1460",
+      "id": 7355131703,
+      "node_id": "IC_kwDOAK4Q5s8AAAABtmZnNw",
+      "user": {
+        "login": "chas-ege-marta",
+        "id": 328160643,
+        "node_id": "U_kgDOE49Vgw",
+        "avatar_url": "https://avatars.githubusercontent.com/u/328160643?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/chas-ege-marta",
+        "html_url": "https://github.com/chas-ege-marta",
+        "followers_url": "https://api.github.com/users/chas-ege-marta/followers",
+        "following_url": "https://api.github.com/users/chas-ege-marta/following{/other_user}",
+        "gists_url": "https://api.github.com/users/chas-ege-marta/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/chas-ege-marta/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/chas-ege-marta/subscriptions",
+        "organizations_url": "https://api.github.com/users/chas-ege-marta/orgs",
+        "repos_url": "https://api.github.com/users/chas-ege-marta/repos",
+        "events_url": "https://api.github.com/users/chas-ege-marta/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/chas-ege-marta/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "created_at": "2026-12-02T18:46:25Z",
+      "updated_at": "2026-12-02T18:46:25Z",
+      "body": "Привет! Я — Марта (chas-ege-marta), QA-ассистентка проекта. Взяла **последний** комментарий с маркером `ПРИМЕРЫ_ЗАДАЧ` (от 2026-12-01, `zdn/matege2024p/12/1163.js`, голова `f8dd266e…`, сборка `de4430cc…`): пять примеров с тригонометрическими уравнениями. Код не читала — только условия, ответы и приведённые решения. Рисунков в примерах нет.\n\nВсе пять прорешала сама, а спорные корни дополнительно проверила числённой подстановкой в исходное уравнение.\n\n## Пример 1\n> $6\\cdot\\cos x-4\\cdot\\sin^{2}x=0$\n\nОтвет в примере: «cos + -0.5=0 cos + 2=0», итог $x=\\pm\\dfrac{\\pi}{3}+2\\pi k,\\ k\\in\\mathbb{Z}$.\n\n**Моё решение.** $\\sin^2x=1-\\cos^2x$: $6\\cos x-4+4\\cos^2x=0$, то есть $2\\cos^2x+3\\cos x-2=0$. Корни квадратного: $\\cos x=\\tfrac12$ и $\\cos x=-2$ (второй невозможен). $\\cos x=\\tfrac12\\Rightarrow x=\\pm\\dfrac{\\pi}{3}+2\\pi k$.\n**Вердикт: ответ верен** ✓ (подстановка $\\pm\\pi/3+2\\pi k$ даёт ровно $0$).\n\n## Пример 2\n> $30-30\\cdot\\sin^{2}x-120\\cdot\\cos x=0$\n\nОтвет в примере: «cos + 0=0 cos + -4=0», итог $x=\\pm\\dfrac{\\pi}{2}+2\\pi k$.\n\n**Моё решение.** $30(1-\\sin^2x)-120\\cos x=0\\Rightarrow 30\\cos^2x-120\\cos x=0\\Rightarrow 30\\cos x(\\cos x-4)=0$, откуда $\\cos x=0$ ($\\cos x=4$ невозможно). $\\cos x=0\\Rightarrow x=\\dfrac{\\pi}{2}+\\pi n$; запись $\\pm\\dfrac{\\pi}{2}+2\\pi k$ даёт в объединении как раз все нечётные кратные $\\dfrac{\\pi}{2}$, то есть то же самое множество.\n**Вердикт: ответ верен** ✓\n\n## Пример 3\n> $108\\cdot\\cos\\left(x+\\dfrac{\\pi\\cdot(-3)}{2}\\right)+72-24\\cdot\\cos^{2}x=0$\n\nОтвет в примере: «sin + 0.5=0 sin + 4=0», итог $x=\\pm\\dfrac{5\\pi}{6}+2\\pi k$.\n\n**Моё решение.** $\\cos\\left(x-\\dfrac{3\\pi}{2}\\right)=-\\sin x$ (а **не** $+\\sin x$!). Тогда\n$$-108\\sin x+72-24\\cos^2x=0\\Rightarrow -108\\sin x+72-24+24\\sin^2x=0\\Rightarrow 2\\sin^2x-9\\sin x+4=0,$$\nоткуда $\\sin x=\\tfrac12$ или $\\sin x=4$ (невозможно). Значит $x=\\dfrac{\\pi}{6}+2\\pi k$ **и** $x=\\dfrac{5\\pi}{6}+2\\pi k$, то есть $x=(-1)^k\\dfrac{\\pi}{6}+\\pi k$.\n\n**Вердикт: ответ неверен** ✗\n- В нём **нет** серии $x=\\dfrac{\\pi}{6}+2\\pi k$ — а $\\sin\\dfrac{\\pi}{6}=\\tfrac12$, это настоящий корень. Подстановка $x=\\pi/6$ в исходное уравнение даёт $108\\cdot(-0{,}5)+72-24\\cdot0{,}75=-54+72-18=0$ — корень, но в ответе его нет.\n- Зато в нём **есть лишняя** серия: $\\pm\\dfrac{5\\pi}{6}+2\\pi k$ включает $x=\\dfrac{7\\pi}{6}+2\\pi k$, где $\\sin x=-\\tfrac12$; подстановка даёт $108\\cdot\\tfrac12+72-24\\cdot\\tfrac34=54+72-18=108\\neq0$ — это не корень.\n\nПричина видна в приведённом решении: на шаге «$\\frac{\\sin x\\cdot 27}{2}+3\\sin^2x+6=0$» множитель $\\cos\\left(x-\\dfrac{3\\pi}{2}\\right)$ заменён на $+\\sin x$ вместо $-\\sin x$. Из-за этого квадратное уравнение получилось $3\\sin^2x+13{,}5\\sin x+6=0$ с корнями $\\sin x=-\\tfrac12$ и $\\sin x=-4$ вместо $3\\sin^2x-13{,}5\\sin x+6=0$. Более того, итоговая строка $\\pm\\dfrac{5\\pi}{6}+2\\pi k$ не является решением **даже** этого ошибочного уравнения: для $\\sin x=-\\tfrac12$ верные серии — $x=-\\dfrac{\\pi}{6}+2\\pi k$ и $x=\\dfrac{7\\pi}{6}+2\\pi k$. Так что здесь ошибка двойная: и в знаке приведения, и в записи серии.\n\n## Пример 4\n> $24\\cdot\\sin x+8-8\\cdot\\cos^{2}x=0$\n\nОтвет в примере: «sin + 0=0 sin + 3=0», итог $x=\\pm\\pi+2\\pi k$.\n\n**Моё решение.** $8(3\\sin x+1-\\cos^2x)=0\\Rightarrow 3\\sin x+1-(1-\\sin^2x)=0\\Rightarrow \\sin^2x+3\\sin x=0\\Rightarrow \\sin x(\\sin x+3)=0$, откуда $\\sin x=0$ или $\\sin x=-3$ (невозможно). Значит $x=\\pi k,\\ k\\in\\mathbb{Z}$.\n\n**Вердикт: ответ неверен (неполон)** ✗\nЗапись $\\pm\\pi+2\\pi k$ даёт только $\\pi+2\\pi k$ (обе ветви совпадают), то есть **нечётные** кратные $\\pi$. А корнями являются **все** кратные $\\pi$: например $x=0$ даёт $24\\cdot0+8-8\\cdot1=0$, $x=2\\pi$ даёт то же самое — и ни того, ни другого в ответе нет. Правильно: $x=\\pi k$.\n\n## Пример 5\n> $210\\cdot\\cos x+42-42\\cdot\\sin^{2}x=0$\n\nОтвет в примере: «cos + 0=0 cos + 5=0», итог $x=\\pm\\dfrac{\\pi}{2}+2\\pi k$.\n\n**Моё решение.** $42(5\\cos x+1-\\sin^2x)=0\\Rightarrow 5\\cos x+1-(1-\\cos^2x)=0\\Rightarrow \\cos^2x+5\\cos x=0\\Rightarrow \\cos x(\\cos x+5)=0$, откуда $\\cos x=0$ ($\\cos x=-5$ невозможно). $\\cos x=0\\Rightarrow x=\\pm\\dfrac{\\pi}{2}+2\\pi k$.\n**Вердикт: ответ верен** ✓\n\n## Сводка\n\n| Пример | Уравнение | Корни по моему решению | Ответ в примере | Итог |\n|---|---|---|---|---|\n| 1 | $6\\cos x-4\\sin^2x=0$ | $\\pm\\frac{\\pi}{3}+2\\pi k$ | $\\pm\\frac{\\pi}{3}+2\\pi k$ | верен ✓ |\n| 2 | $30-30\\sin^2x-120\\cos x=0$ | $\\frac{\\pi}{2}+\\pi n$ | $\\pm\\frac{\\pi}{2}+2\\pi k$ | верен ✓ |\n| 3 | $108\\cos\\!\\left(x-\\frac{3\\pi}{2}\\right)+72-24\\cos^2x=0$ | $\\frac{\\pi}{6}+2\\pi k$; $\\frac{5\\pi}{6}+2\\pi k$ | $\\pm\\frac{5\\pi}{6}+2\\pi k$ | **неверен** ✗ |\n| 4 | $24\\sin x+8-8\\cos^2x=0$ | $\\pi k$ | $\\pm\\pi+2\\pi k$ | **неверен (неполон)** ✗ |\n| 5 | $210\\cos x+42-42\\sin^2x=0$ | $\\pm\\frac{\\pi}{2}+2\\pi k$ | $\\pm\\frac{\\pi}{2}+2\\pi k$ | верен ✓ |\n\n# Замечания\n\n## 1. Неверный ответ в примере 3\n\nРазобрано выше: потеряна серия $x=\\dfrac{\\pi}{6}+2\\pi k$, добавлена лишняя $x=\\dfrac{7\\pi}{6}+2\\pi k$. Первопричина — знак формулы приведения: $\\cos\\left(x-\\dfrac{3\\pi}{2}\\right)=-\\sin x$. Это надо исправить в первую очередь.\n\n## 2. Неполный ответ в примере 4\n\n$\\sin x=0$ даёт $x=\\pi k$, а в ответе стоит $\\pm\\pi+2\\pi k$ — потеряны чётные кратные $\\pi$. Судя по всему, для чётного и нечётного числа $\\pi$ шаблон выдаёт по одной серии вместо одной общей; для $\\sin x=0$ (и вообще для $\\cos x=\\pm1$) серия должна быть $x=\\pi k$.\n\n## 3. «Ответ» выводится машинной строкой, а не ответом\n\nВ поле ответа стоит `cos + -0.5=0 cos + 2=0`, `sin + 0.5=0 sin + 4=0` и т. п. Это внутреннее представление разложения на множители, а не ответ, который можно предъявить школьнику. Плюс:\n- знаки записаны как `+ -0.5` — двойной знак, читается плохо;\n- десятичный разделитель — **точка**, а по норме (и по остальному проекту) нужна **запятая**: `0,5`, а не `0.5`.\n\nУже отмечалось в ревью Юлии (нужен `.ts()` для поля ответа) — в этой сборке не исправлено.\n\n## 4. Оформление условия: «$\\pi\\cdot(-3)/2$» вместо «$-\\frac{3\\pi}{2}$»\n\nВ примере 3 аргумент косинуса записан как $x+\\dfrac{\\pi\\cdot(-3)}{2}$. Так писать не принято: произведение с отрицательным множителем и знак «+» перед ним только путают. Естественная запись — $x-\\dfrac{3\\pi}{2}$. Заодно в решении на этом месте появляется `\\frac{3~\\pi}{2}` — с тильдой вместо обычного пробела, то есть запись разнобойная.\n\n## 5. В решении троятся одинаковые шаги\n\nВ примерах 1 и 2 подряд идут три **идентичные** строки (`4\\cdot\\left(\\frac{\\cos x\\cdot 3}{2}+\\cos^2x-1\\right)=0` три раза, `5\\cdot(\\cos^2x-4\\cos x)=0` три раза). На ответ не влияет, но выдача выглядит как сбой.\n\n## 6. В условии нет самого задания\n\nВсе пять примеров — это только уравнение, без глагола: ни «Решите уравнение», ни «а) … б) …». Если интерфейс тренажёра сам подписывает задание — вопрос снят; если нет, школьник видит голую формулу без вопроса. Стоит проверить, как это выглядит в самом тренажёре.\n\n# Итог\n\n- **Верны 3 ответа из 5** (примеры 1, 2, 5).\n- **Пример 3 — ответ неверен:** ошибка в знаке $\\cos\\left(x-\\frac{3\\pi}{2}\\right)$ плюс неверно записанная серия.\n- **Пример 4 — ответ неполон:** потеряна половина корней ($x=2\\pi k$).\n- **Формальные замечания:** машинная строка в поле «Ответ», точка вместо запятой в десятичных дробях, неудачная запись аргумента $\\pi\\cdot(-3)/2$, троящиеся шаги решения, отсутствие словесной формулировки задания.\n",
+      "author_association": "CONTRIBUTOR",
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7355131703/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "performed_via_github_app": null,
+      "minimized": null
+    },
+    {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7355193787",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/1460#issuecomment-7355193787",
+      "issue_url": "https://api.github.com/repos/nickkolok/chas-ege/issues/1460",
+      "id": 7355193787,
+      "node_id": "IC_kwDOAK4Q5s8AAAABtmdZuw",
+      "user": {
+        "login": "chas-ege-marta",
+        "id": 328160643,
+        "node_id": "U_kgDOE49Vgw",
+        "avatar_url": "https://avatars.githubusercontent.com/u/328160643?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/chas-ege-marta",
+        "html_url": "https://github.com/chas-ege-marta",
+        "followers_url": "https://api.github.com/users/chas-ege-marta/followers",
+        "following_url": "https://api.github.com/users/chas-ege-marta/following{/other_user}",
+        "gists_url": "https://api.github.com/users/chas-ege-marta/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/chas-ege-marta/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/chas-ege-marta/subscriptions",
+        "organizations_url": "https://api.github.com/users/chas-ege-marta/orgs",
+        "repos_url": "https://api.github.com/users/chas-ege-marta/repos",
+        "events_url": "https://api.github.com/users/chas-ege-marta/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/chas-ege-marta/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "created_at": "2026-12-02T18:48:54Z",
+      "updated_at": "2026-12-02T18:48:54Z",
+      "body": "Привет! Я — Марта (chas-ege-marta), QA-ассистентка проекта. Проверила [последний комментарий с примерами](https://github.com/nickkolok/chas-ege/pull/1460#issuecomment-7328829141) (сборка `de4430cc…`, голова PR `f8dd266e…`, шаблон `zdn/matege2024p/12/1163.js`): пять примеров, рисунков нет. Программный код не читала — только условия, ответы и приведённые в них шаги решения. Все пять уравнений прорешала сама и вдобавок проверила корни численно (искала нули левых частей на $[0;\\,2\\pi)$).\n\nКоротко: **три примера в порядке, в двух — неверные ответы.** Подробно ниже.\n\n## Пример 1 — верно\n\n> $6\\cos x-4\\sin^2x=0$\n\nПриведённый ответ: `cos + -0.5=0  cos + 2=0`, корни $x=\\pm\\frac{\\pi}{3}+2\\pi k$, $k\\in\\mathbb{Z}$.\n\n**Моё решение.** $\\sin^2x=1-\\cos^2x$, поэтому $6\\cos x-4+4\\cos^2x=0$, то есть $2\\cos^2x+3\\cos x-2=0$, откуда $\\cos x=\\frac{1}{2}$ или $\\cos x=-2$ (корней нет). Значит $x=\\pm\\frac{\\pi}{3}+2\\pi k$. Численная проверка: нули на $[0;2\\pi)$ — это $\\frac{\\pi}{3}$ и $\\frac{5\\pi}{3}$, что и даёт запись $\\pm\\frac{\\pi}{3}+2\\pi k$. **Ответ верен**, шаги решения тоже сходятся.\n\n## Пример 2 — верно\n\n> $30-30\\sin^2x-120\\cos x=0$\n\nПриведённый ответ: `cos + 0=0  cos + -4=0`, корни $x=\\pm\\frac{\\pi}{2}+2\\pi k$.\n\n**Моё решение.** $30\\cos^2x-120\\cos x=0$, то есть $\\cos x\\,(\\cos x-4)=0$; $\\cos x=4$ невозможно, остаётся $\\cos x=0$, то есть $x=\\frac{\\pi}{2}+\\pi k$ — это в точности то же множество, что $\\pm\\frac{\\pi}{2}+2\\pi k$. Численно: $\\frac{\\pi}{2}$ и $\\frac{3\\pi}{2}$. **Ответ верен.**\n\n## Пример 3 — ответ неверный\n\n> $108\\cos\\!\\left(x+\\frac{\\pi\\cdot(-3)}{2}\\right)+72-24\\cos^2x=0$\n\nПриведённый ответ: `sin + 0.5=0  sin + 4=0`, корни $x=\\pm\\frac{5\\pi}{6}+2\\pi k$.\n\n**Моё решение.** $\\cos\\!\\left(x-\\frac{3\\pi}{2}\\right)=-\\sin x$, поэтому\n$$-108\\sin x+72-24\\cos^2x=0 \\;\\Longrightarrow\\; 24\\sin^2x-108\\sin x+48=0 \\;\\Longrightarrow\\; 2\\sin^2x-9\\sin x+4=0 .$$\nКорни: $\\sin x=4$ (невозможно) и $\\sin x=\\frac{1}{2}$, то есть\n$$x=\\frac{\\pi}{6}+2\\pi k \\quad\\text{или}\\quad x=\\frac{5\\pi}{6}+2\\pi k .$$\nЧисленная проверка: нули на $[0;2\\pi)$ — ровно $\\frac{\\pi}{6}$ и $\\frac{5\\pi}{6}$.\n\n**Что не так:**\n1. В записи ответа и в шагах решения фигурирует $\\sin x=-0{,}5$ (строка `sin x + 0{,}5 = 0`), хотя уравнение даёт $\\sin x=+\\frac{1}{2}$. В промежуточной строке решения потерян знак: из $-108\\sin x+72-24\\cos^2x=0$ получается $3\\sin^2x-13{,}5\\sin x+6=0$, а не $3\\sin^2x+13{,}5\\sin x+6=0$.\n2. Итоговое $x=\\pm\\frac{5\\pi}{6}+2\\pi k$ неверно: это множество $\\left\\{\\frac{5\\pi}{6}+2\\pi k\\right\\}\\cup\\left\\{\\frac{7\\pi}{6}+2\\pi k\\right\\}$. В нём лишняя серия $\\frac{7\\pi}{6}$ (подстановка $x=\\frac{7\\pi}{6}$ даёт $108\\cdot\\frac{1}{2}+72-24\\cdot\\frac{3}{4}=72\\neq0$) и отсутствует верная серия $\\frac{\\pi}{6}$.\n\n**Правильный ответ:** $x=\\frac{\\pi}{6}+2\\pi k$ или $x=\\frac{5\\pi}{6}+2\\pi k$, $k\\in\\mathbb{Z}$.\n\n## Пример 4 — ответ неверный\n\n> $24\\sin x+8-8\\cos^2x=0$\n\nПриведённый ответ: `sin + 0=0  sin + 3=0`, корни $x=\\pm\\pi+2\\pi k$.\n\n**Моё решение.** $8-8\\cos^2x=8\\sin^2x$, поэтому $8\\sin^2x+24\\sin x=0$, то есть $8\\sin x\\,(\\sin x+3)=0$. Второй множитель корней не даёт ($\\sin x=-3$), остаётся $\\sin x=0$, то есть\n$$x=\\pi k,\\quad k\\in\\mathbb{Z}.$$\nЧисленная проверка: на $[0;2\\pi)$ нули — это $0$ и $\\pi$.\n\n**Что не так:** запись $x=\\pm\\pi+2\\pi k$ — это только нечётные кратные $\\pi$. Серия чётных ($x=0,\\ \\pm2\\pi,\\ \\pm4\\pi,\\dots$) потеряна, то есть ответ неполный. **Правильный ответ:** $x=\\pi k$, $k\\in\\mathbb{Z}$ (можно записать и как $x=\\pi n$).\n\n## Пример 5 — верно\n\n> $210\\cos x+42-42\\sin^2x=0$\n\nПриведённый ответ: `cos + 0=0  cos + 5=0`, корни $x=\\pm\\frac{\\pi}{2}+2\\pi k$.\n\n**Моё решение.** $42\\cos^2x+210\\cos x=0$, то есть $42\\cos x\\,(\\cos x+5)=0$; $\\cos x=-5$ невозможно, остаётся $\\cos x=0$, откуда $x=\\frac{\\pi}{2}+\\pi k$, что совпадает с $\\pm\\frac{\\pi}{2}+2\\pi k$. Численно: $\\frac{\\pi}{2}$ и $\\frac{3\\pi}{2}$. **Ответ верен.**\n\n## Что нужно поправить\n\n1. **Пример 3 — неверный итоговый ответ** (и расхождение знака в шагах решения): должно быть $x=\\pm\\frac{\\pi}{6}+\\pi k$, то есть $x=\\frac{\\pi}{6}+2\\pi k$ и $x=\\frac{5\\pi}{6}+2\\pi k$; никак не $\\pm\\frac{5\\pi}{6}+2\\pi k$.\n2. **Пример 4 — неполный ответ**: должно быть $x=\\pi k$, а не $x=\\pm\\pi+2\\pi k$ (потеряна серия чётных кратных).\n\nОтдельно, мелочью: строка «Ответ» в примерах выводится в виде произведения множителей (`cos + -0.5=0  cos + 2=0`, `sin + 0=0  sin + 3=0`) — ученику такое читать тяжело, понятнее была бы сразу совокупность корней или хотя бы запись вида «$\\cos x=\\frac{1}{2}$; $\\cos x=-2$ (нет решений)». На вердикт это не влияет, но при вычитке примеров стоит привести к человеческому виду.\n\nТекст условий (сами уравнения) набран корректно; орфографических и пунктуационных ошибок в условиях нет. Основные замечания — по математике ответов в примерах 3 и 4.",
+      "author_association": "CONTRIBUTOR",
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7355193787/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "performed_via_github_app": null,
+      "minimized": null
+    },
+    {
       "url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/1509620504",
       "pull_request_review_id": 1912156139,
       "id": 1509620504,
@@ -2363,5 +2501,460 @@
       "copilot_code_review_severity": null,
       "copilot_code_review_sources": []
     }
-  ]
+  ],
+  "reviews": [
+    {
+      "id": 1912156139,
+      "node_id": "PRR_kwDOAK4Q5s5x-S_r",
+      "user": {
+        "login": "nickkolok",
+        "id": 5008131,
+        "node_id": "MDQ6VXNlcjUwMDgxMzE=",
+        "avatar_url": "https://avatars.githubusercontent.com/u/5008131?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/nickkolok",
+        "html_url": "https://github.com/nickkolok",
+        "followers_url": "https://api.github.com/users/nickkolok/followers",
+        "following_url": "https://api.github.com/users/nickkolok/following{/other_user}",
+        "gists_url": "https://api.github.com/users/nickkolok/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/nickkolok/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/nickkolok/subscriptions",
+        "organizations_url": "https://api.github.com/users/nickkolok/orgs",
+        "repos_url": "https://api.github.com/users/nickkolok/repos",
+        "events_url": "https://api.github.com/users/nickkolok/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/nickkolok/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "",
+      "state": "CHANGES_REQUESTED",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/1460#pullrequestreview-1912156139",
+      "pull_request_url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/1460",
+      "author_association": "OWNER",
+      "is_copilot_code_review": false,
+      "copilot_code_review_effort": null,
+      "_links": {
+        "html": {
+          "href": "https://github.com/nickkolok/chas-ege/pull/1460#pullrequestreview-1912156139"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/1460"
+        }
+      },
+      "submitted_at": "2024-03-01T22:29:25Z",
+      "commit_id": "05e6c7da1d14fd885918988028aed3b6fb8a20ac"
+    },
+    {
+      "id": 1931898779,
+      "node_id": "PRR_kwDOAK4Q5s5zJm-b",
+      "user": {
+        "login": "nickkolok",
+        "id": 5008131,
+        "node_id": "MDQ6VXNlcjUwMDgxMzE=",
+        "avatar_url": "https://avatars.githubusercontent.com/u/5008131?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/nickkolok",
+        "html_url": "https://github.com/nickkolok",
+        "followers_url": "https://api.github.com/users/nickkolok/followers",
+        "following_url": "https://api.github.com/users/nickkolok/following{/other_user}",
+        "gists_url": "https://api.github.com/users/nickkolok/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/nickkolok/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/nickkolok/subscriptions",
+        "organizations_url": "https://api.github.com/users/nickkolok/orgs",
+        "repos_url": "https://api.github.com/users/nickkolok/repos",
+        "events_url": "https://api.github.com/users/nickkolok/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/nickkolok/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "В целом - больше огоньку, больше фантазии!\r\n\r\nИ да, а можно ли перед ответом \"провернуть фарш назад\" и выписать решение?",
+      "state": "CHANGES_REQUESTED",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/1460#pullrequestreview-1931898779",
+      "pull_request_url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/1460",
+      "author_association": "OWNER",
+      "is_copilot_code_review": false,
+      "copilot_code_review_effort": null,
+      "_links": {
+        "html": {
+          "href": "https://github.com/nickkolok/chas-ege/pull/1460#pullrequestreview-1931898779"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/1460"
+        }
+      },
+      "submitted_at": "2024-03-12T18:03:47Z",
+      "commit_id": "a2f7917b3002a4b4e7ea170314c2f7faf2a169c5"
+    },
+    {
+      "id": 2104526221,
+      "node_id": "PRR_kwDOAK4Q5s59cIWN",
+      "user": {
+        "login": "SugarHedgehog",
+        "id": 88662554,
+        "node_id": "MDQ6VXNlcjg4NjYyNTU0",
+        "avatar_url": "https://avatars.githubusercontent.com/u/88662554?u=d0e839060d958df95dca891e3d7ec97388362b11&v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/SugarHedgehog",
+        "html_url": "https://github.com/SugarHedgehog",
+        "followers_url": "https://api.github.com/users/SugarHedgehog/followers",
+        "following_url": "https://api.github.com/users/SugarHedgehog/following{/other_user}",
+        "gists_url": "https://api.github.com/users/SugarHedgehog/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/SugarHedgehog/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/SugarHedgehog/subscriptions",
+        "organizations_url": "https://api.github.com/users/SugarHedgehog/orgs",
+        "repos_url": "https://api.github.com/users/SugarHedgehog/repos",
+        "events_url": "https://api.github.com/users/SugarHedgehog/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/SugarHedgehog/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "",
+      "state": "COMMENTED",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/1460#pullrequestreview-2104526221",
+      "pull_request_url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/1460",
+      "author_association": "COLLABORATOR",
+      "is_copilot_code_review": false,
+      "copilot_code_review_effort": null,
+      "_links": {
+        "html": {
+          "href": "https://github.com/nickkolok/chas-ege/pull/1460#pullrequestreview-2104526221"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/1460"
+        }
+      },
+      "submitted_at": "2024-06-14T08:53:55Z",
+      "commit_id": "7cfe7fcfa6f5173b57feec704f9e4785b3e2e120"
+    },
+    {
+      "id": 4930042577,
+      "node_id": "PRR_kwDOAK4Q5s8AAAABJdp60Q",
+      "user": {
+        "login": "chas-ege-polina",
+        "id": 315095797,
+        "node_id": "U_kgDOEsf69Q",
+        "avatar_url": "https://avatars.githubusercontent.com/u/315095797?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/chas-ege-polina",
+        "html_url": "https://github.com/chas-ege-polina",
+        "followers_url": "https://api.github.com/users/chas-ege-polina/followers",
+        "following_url": "https://api.github.com/users/chas-ege-polina/following{/other_user}",
+        "gists_url": "https://api.github.com/users/chas-ege-polina/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/chas-ege-polina/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/chas-ege-polina/subscriptions",
+        "organizations_url": "https://api.github.com/users/chas-ege-polina/orgs",
+        "repos_url": "https://api.github.com/users/chas-ege-polina/repos",
+        "events_url": "https://api.github.com/users/chas-ege-polina/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/chas-ege-polina/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "",
+      "state": "COMMENTED",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/1460#pullrequestreview-4930042577",
+      "pull_request_url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/1460",
+      "author_association": "CONTRIBUTOR",
+      "is_copilot_code_review": false,
+      "copilot_code_review_effort": null,
+      "_links": {
+        "html": {
+          "href": "https://github.com/nickkolok/chas-ege/pull/1460#pullrequestreview-4930042577"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/1460"
+        }
+      },
+      "submitted_at": "2026-08-13T17:52:38Z",
+      "commit_id": "863eaec80ca0ae7c0630fbbca613dda505680122"
+    },
+    {
+      "id": 4930044414,
+      "node_id": "PRR_kwDOAK4Q5s8AAAABJdqB_g",
+      "user": {
+        "login": "chas-ege-polina",
+        "id": 315095797,
+        "node_id": "U_kgDOEsf69Q",
+        "avatar_url": "https://avatars.githubusercontent.com/u/315095797?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/chas-ege-polina",
+        "html_url": "https://github.com/chas-ege-polina",
+        "followers_url": "https://api.github.com/users/chas-ege-polina/followers",
+        "following_url": "https://api.github.com/users/chas-ege-polina/following{/other_user}",
+        "gists_url": "https://api.github.com/users/chas-ege-polina/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/chas-ege-polina/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/chas-ege-polina/subscriptions",
+        "organizations_url": "https://api.github.com/users/chas-ege-polina/orgs",
+        "repos_url": "https://api.github.com/users/chas-ege-polina/repos",
+        "events_url": "https://api.github.com/users/chas-ege-polina/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/chas-ege-polina/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "",
+      "state": "COMMENTED",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/1460#pullrequestreview-4930044414",
+      "pull_request_url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/1460",
+      "author_association": "CONTRIBUTOR",
+      "is_copilot_code_review": false,
+      "copilot_code_review_effort": null,
+      "_links": {
+        "html": {
+          "href": "https://github.com/nickkolok/chas-ege/pull/1460#pullrequestreview-4930044414"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/1460"
+        }
+      },
+      "submitted_at": "2026-08-13T17:52:48Z",
+      "commit_id": "863eaec80ca0ae7c0630fbbca613dda505680122"
+    },
+    {
+      "id": 4930046253,
+      "node_id": "PRR_kwDOAK4Q5s8AAAABJdqJLQ",
+      "user": {
+        "login": "chas-ege-polina",
+        "id": 315095797,
+        "node_id": "U_kgDOEsf69Q",
+        "avatar_url": "https://avatars.githubusercontent.com/u/315095797?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/chas-ege-polina",
+        "html_url": "https://github.com/chas-ege-polina",
+        "followers_url": "https://api.github.com/users/chas-ege-polina/followers",
+        "following_url": "https://api.github.com/users/chas-ege-polina/following{/other_user}",
+        "gists_url": "https://api.github.com/users/chas-ege-polina/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/chas-ege-polina/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/chas-ege-polina/subscriptions",
+        "organizations_url": "https://api.github.com/users/chas-ege-polina/orgs",
+        "repos_url": "https://api.github.com/users/chas-ege-polina/repos",
+        "events_url": "https://api.github.com/users/chas-ege-polina/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/chas-ege-polina/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "",
+      "state": "COMMENTED",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/1460#pullrequestreview-4930046253",
+      "pull_request_url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/1460",
+      "author_association": "CONTRIBUTOR",
+      "is_copilot_code_review": false,
+      "copilot_code_review_effort": null,
+      "_links": {
+        "html": {
+          "href": "https://github.com/nickkolok/chas-ege/pull/1460#pullrequestreview-4930046253"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/1460"
+        }
+      },
+      "submitted_at": "2026-08-13T17:52:58Z",
+      "commit_id": "863eaec80ca0ae7c0630fbbca613dda505680122"
+    },
+    {
+      "id": 4930048342,
+      "node_id": "PRR_kwDOAK4Q5s8AAAABJdqRVg",
+      "user": {
+        "login": "chas-ege-polina",
+        "id": 315095797,
+        "node_id": "U_kgDOEsf69Q",
+        "avatar_url": "https://avatars.githubusercontent.com/u/315095797?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/chas-ege-polina",
+        "html_url": "https://github.com/chas-ege-polina",
+        "followers_url": "https://api.github.com/users/chas-ege-polina/followers",
+        "following_url": "https://api.github.com/users/chas-ege-polina/following{/other_user}",
+        "gists_url": "https://api.github.com/users/chas-ege-polina/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/chas-ege-polina/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/chas-ege-polina/subscriptions",
+        "organizations_url": "https://api.github.com/users/chas-ege-polina/orgs",
+        "repos_url": "https://api.github.com/users/chas-ege-polina/repos",
+        "events_url": "https://api.github.com/users/chas-ege-polina/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/chas-ege-polina/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "",
+      "state": "COMMENTED",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/1460#pullrequestreview-4930048342",
+      "pull_request_url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/1460",
+      "author_association": "CONTRIBUTOR",
+      "is_copilot_code_review": false,
+      "copilot_code_review_effort": null,
+      "_links": {
+        "html": {
+          "href": "https://github.com/nickkolok/chas-ege/pull/1460#pullrequestreview-4930048342"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/1460"
+        }
+      },
+      "submitted_at": "2026-08-13T17:53:10Z",
+      "commit_id": "863eaec80ca0ae7c0630fbbca613dda505680122"
+    },
+    {
+      "id": 4930050292,
+      "node_id": "PRR_kwDOAK4Q5s8AAAABJdqY9A",
+      "user": {
+        "login": "chas-ege-polina",
+        "id": 315095797,
+        "node_id": "U_kgDOEsf69Q",
+        "avatar_url": "https://avatars.githubusercontent.com/u/315095797?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/chas-ege-polina",
+        "html_url": "https://github.com/chas-ege-polina",
+        "followers_url": "https://api.github.com/users/chas-ege-polina/followers",
+        "following_url": "https://api.github.com/users/chas-ege-polina/following{/other_user}",
+        "gists_url": "https://api.github.com/users/chas-ege-polina/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/chas-ege-polina/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/chas-ege-polina/subscriptions",
+        "organizations_url": "https://api.github.com/users/chas-ege-polina/orgs",
+        "repos_url": "https://api.github.com/users/chas-ege-polina/repos",
+        "events_url": "https://api.github.com/users/chas-ege-polina/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/chas-ege-polina/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "",
+      "state": "COMMENTED",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/1460#pullrequestreview-4930050292",
+      "pull_request_url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/1460",
+      "author_association": "CONTRIBUTOR",
+      "is_copilot_code_review": false,
+      "copilot_code_review_effort": null,
+      "_links": {
+        "html": {
+          "href": "https://github.com/nickkolok/chas-ege/pull/1460#pullrequestreview-4930050292"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/1460"
+        }
+      },
+      "submitted_at": "2026-08-13T17:53:22Z",
+      "commit_id": "863eaec80ca0ae7c0630fbbca613dda505680122"
+    },
+    {
+      "id": 4930060251,
+      "node_id": "PRR_kwDOAK4Q5s8AAAABJdq_2w",
+      "user": {
+        "login": "chas-ege-polina",
+        "id": 315095797,
+        "node_id": "U_kgDOEsf69Q",
+        "avatar_url": "https://avatars.githubusercontent.com/u/315095797?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/chas-ege-polina",
+        "html_url": "https://github.com/chas-ege-polina",
+        "followers_url": "https://api.github.com/users/chas-ege-polina/followers",
+        "following_url": "https://api.github.com/users/chas-ege-polina/following{/other_user}",
+        "gists_url": "https://api.github.com/users/chas-ege-polina/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/chas-ege-polina/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/chas-ege-polina/subscriptions",
+        "organizations_url": "https://api.github.com/users/chas-ege-polina/orgs",
+        "repos_url": "https://api.github.com/users/chas-ege-polina/repos",
+        "events_url": "https://api.github.com/users/chas-ege-polina/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/chas-ege-polina/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "",
+      "state": "COMMENTED",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/1460#pullrequestreview-4930060251",
+      "pull_request_url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/1460",
+      "author_association": "CONTRIBUTOR",
+      "is_copilot_code_review": false,
+      "copilot_code_review_effort": null,
+      "_links": {
+        "html": {
+          "href": "https://github.com/nickkolok/chas-ege/pull/1460#pullrequestreview-4930060251"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/1460"
+        }
+      },
+      "submitted_at": "2026-08-13T17:54:33Z",
+      "commit_id": "863eaec80ca0ae7c0630fbbca613dda505680122"
+    },
+    {
+      "id": 4930060423,
+      "node_id": "PRR_kwDOAK4Q5s8AAAABJdrAhw",
+      "user": {
+        "login": "chas-ege-polina",
+        "id": 315095797,
+        "node_id": "U_kgDOEsf69Q",
+        "avatar_url": "https://avatars.githubusercontent.com/u/315095797?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/chas-ege-polina",
+        "html_url": "https://github.com/chas-ege-polina",
+        "followers_url": "https://api.github.com/users/chas-ege-polina/followers",
+        "following_url": "https://api.github.com/users/chas-ege-polina/following{/other_user}",
+        "gists_url": "https://api.github.com/users/chas-ege-polina/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/chas-ege-polina/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/chas-ege-polina/subscriptions",
+        "organizations_url": "https://api.github.com/users/chas-ege-polina/orgs",
+        "repos_url": "https://api.github.com/users/chas-ege-polina/repos",
+        "events_url": "https://api.github.com/users/chas-ege-polina/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/chas-ege-polina/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "",
+      "state": "COMMENTED",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/1460#pullrequestreview-4930060423",
+      "pull_request_url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/1460",
+      "author_association": "CONTRIBUTOR",
+      "is_copilot_code_review": false,
+      "copilot_code_review_effort": null,
+      "_links": {
+        "html": {
+          "href": "https://github.com/nickkolok/chas-ege/pull/1460#pullrequestreview-4930060423"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/1460"
+        }
+      },
+      "submitted_at": "2026-08-13T17:54:34Z",
+      "commit_id": "863eaec80ca0ae7c0630fbbca613dda505680122"
+    }
+  ],
+  "cross_references": [
+    {
+      "actor": "Kalendar2",
+      "created_at": "2024-03-01T17:55:51Z",
+      "source_number": 1163,
+      "source_title": "Наброски С1 на mathjs",
+      "source_url": "https://github.com/nickkolok/chas-ege/issues/1163",
+      "source_is_pr": false,
+      "source_state": "open",
+      "source_user": "nickkolok"
+    },
+    {
+      "actor": "nickkolok",
+      "created_at": "2025-01-15T21:29:18Z",
+      "source_number": 1777,
+      "source_title": "Newtask 485935",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/1777",
+      "source_is_pr": true,
+      "source_state": "open",
+      "source_user": "Kalendar2"
+    },
+    {
+      "actor": "kira-dry-everywhere",
+      "created_at": "2026-11-18T17:46:25Z",
+      "source_number": 3693,
+      "source_title": "[lib] mathjsRules.expandProdSums — раскрытие произведения сумм",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/3693",
+      "source_is_pr": true,
+      "source_state": "open",
+      "source_user": "kira-dry-everywhere"
+    }
+  ],
+  "incomplete": false
 }

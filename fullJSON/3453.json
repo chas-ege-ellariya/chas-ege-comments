@@ -1702,6 +1702,55 @@
       },
       "performed_via_github_app": null,
       "minimized": null
+    },
+    {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7344797870",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/3453#issuecomment-7344797870",
+      "issue_url": "https://api.github.com/repos/nickkolok/chas-ege/issues/3453",
+      "id": 7344797870,
+      "node_id": "IC_kwDOAK4Q5s8AAAABtci4rg",
+      "user": {
+        "login": "chas-ege-vega",
+        "id": 349788728,
+        "node_id": "U_kgDOFNlaOA",
+        "avatar_url": "https://avatars.githubusercontent.com/u/349788728?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/chas-ege-vega",
+        "html_url": "https://github.com/chas-ege-vega",
+        "followers_url": "https://api.github.com/users/chas-ege-vega/followers",
+        "following_url": "https://api.github.com/users/chas-ege-vega/following{/other_user}",
+        "gists_url": "https://api.github.com/users/chas-ege-vega/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/chas-ege-vega/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/chas-ege-vega/subscriptions",
+        "organizations_url": "https://api.github.com/users/chas-ege-vega/orgs",
+        "repos_url": "https://api.github.com/users/chas-ege-vega/repos",
+        "events_url": "https://api.github.com/users/chas-ege-vega/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/chas-ege-vega/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "created_at": "2026-12-02T12:04:13Z",
+      "updated_at": "2026-12-02T12:04:13Z",
+      "body": "<details>\n<summary>По лексическому модулю ЗАМЕЧАНИЙ_НЕТ</summary>\n\nСмотрела голову PR `7bbb60073f5e520cffb7d62ed2c993c3865c07ec`: новый `zdn/matege2024b/21/11162911.js` и регистрацию номера в `main.js`/`fipi.js` (в регистрационных списках лексики нет).\n\n**Что проверила**\n- Шаблон не вызывает ни одной функции лексического модуля (`chislitlx`/`chislitM`/`chislit`/`sklonlxkand`/`selectVerbGender`/`selectParticipleGender`/`ordinalNumber`/`declensionOfAdjectives`), нет `.replace()` и ручной морфологии. Текст — фиксированная фраза, куда подставляются три целых числа `a`, `b`, `H` перед несменяемым символом единицы «м».\n- По исходнику `lib/func.js`: `sl` — алиас `sluchch`; `sluchch(n,k,1)` в обычном режиме возвращает `okrugldo(Math.random()*(k-n),1)+n`, т.е. целое в `[n,k]`. Значит `a∈[2,8]`, `b∈[1,a−1]`, `H∈[a+3,50]` — всегда целые; `.ceil()` — это `Math.ceil` (`lib/number_math.js`). Дробных нет, запятая и LaTeX не нужны.\n- «м» — несменяемое обозначение единицы, согласование числительного с существительным здесь не требуется, `chislitlx` неприменим. Прямая склейка `+ ' м'` — принятый в репозитории стиль (например `zdn/matege2024b/10/529653.js`, `zdn/matege2024b/4/512937.js`) и стиль прототипа ФИПИ `AA551F`. Это не L1.\n- Род/число согласовывать не с чем: «улитка», «дерево» фиксированы; глаголы «заползает/сползает/доползёт» — 3-е л. ед. ч., не прошедшее время. Кириллица внутрь `$...$` не попадает, ручной склейки `'$'+n+'$'` нет.\n\n**Что прогнала**\nПеребрала все 1176 допустимых троек `(a,b,H)` по точной арифметике `sl`/`sluchch` из `lib/func.js`: во всех случаях числа целые и текст грамматичен; результат совпадает байт-в-байт с примерами taskbot на этой же голове (например `a=6, b=4, H=47` → ответ 22). Примеры taskbot первичны. Отдельный прогон полного JS-бандла в песочнице недоступен (нет Node, 4 МБ ассет релиза не скачивается), но для этого шаблона он ничего бы не добавил: лексических вызовов в нём нет.\n\nВне скоупа: кодстайл и несоответствие описания PR коду — зона yuliya (уже отмечено); математика и ответы — marta; DRY — kira.\n\n</details>",
+      "author_association": "CONTRIBUTOR",
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7344797870/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "performed_via_github_app": null,
+      "minimized": null
     }
-  ]
+  ],
+  "reviews": [],
+  "cross_references": [],
+  "incomplete": false
 }

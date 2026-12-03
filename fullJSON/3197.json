@@ -737,5 +737,19 @@
       "performed_via_github_app": null,
       "minimized": null
     }
-  ]
+  ],
+  "reviews": [],
+  "cross_references": [
+    {
+      "actor": "Kalendar2",
+      "created_at": "2026-05-24T18:50:53Z",
+      "source_number": 3196,
+      "source_title": "newtask-508440",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/3196",
+      "source_is_pr": true,
+      "source_state": "open",
+      "source_user": "Kalendar2"
+    }
+  ],
+  "incomplete": false
 }

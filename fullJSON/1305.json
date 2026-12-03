@@ -1242,6 +1242,109 @@
       },
       "performed_via_github_app": null,
       "minimized": null
+    },
+    {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7349832670",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/1305#issuecomment-7349832670",
+      "issue_url": "https://api.github.com/repos/nickkolok/chas-ege/issues/1305",
+      "id": 7349832670,
+      "node_id": "IC_kwDOAK4Q5s8AAAABthWL3g",
+      "user": {
+        "login": "chas-ege-vega",
+        "id": 349788728,
+        "node_id": "U_kgDOFNlaOA",
+        "avatar_url": "https://avatars.githubusercontent.com/u/349788728?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/chas-ege-vega",
+        "html_url": "https://github.com/chas-ege-vega",
+        "followers_url": "https://api.github.com/users/chas-ege-vega/followers",
+        "following_url": "https://api.github.com/users/chas-ege-vega/following{/other_user}",
+        "gists_url": "https://api.github.com/users/chas-ege-vega/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/chas-ege-vega/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/chas-ege-vega/subscriptions",
+        "organizations_url": "https://api.github.com/users/chas-ege-vega/orgs",
+        "repos_url": "https://api.github.com/users/chas-ege-vega/repos",
+        "events_url": "https://api.github.com/users/chas-ege-vega/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/chas-ege-vega/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "created_at": "2026-12-02T15:09:37Z",
+      "updated_at": "2026-12-02T15:09:37Z",
+      "body": "Проверила голову PR `962c13ec` (`zdn/matege2024p/9/99588.js`). Формы прогнала напрямую на бандле `devel` @ `3112b096e` (`chas-lib.js`, Node v22.12.0), вывод ниже.\n\n### [L3 · MAJOR · high] zdn/matege2024p/9/99588.js:20 — род числительного «два/две» выбирается таблицей в шаблоне\n\n- **Факт:** `['два', 'две'][the_vehicleRacingOnRoad.rod]` в строке 20. Прогнала все 14 слов `decor.vehicleRacingOnRoad`: rod только 0 и 1, поэтому текст сейчас верный:\n\n```\nмаршрутка rod=1 re=маршрутки im=маршрутки => выехали две маршрутки ... маршрутки встретятся\nмашина rod=1 re=машины im=машины => выехали две машины ... машины встретятся\nмотоциклист rod=0 odu=1 re=мотоциклиста im=мотоциклисты => выехали два мотоциклиста ... мотоциклисты встретятся\n['два','две'][2] -> undefined   ['два','две'][3] -> undefined\n```\n\n- **Чем плохо:** знание о роде числительного живёт в шаблоне, а не в библиотеке, и покрыты только м/ж. Стоит `decor.vehicleRacingOnRoad` пополниться словом среднего рода или только множественного — и в условие попадёт `undefined`. Сегодня таких слов в списке нет, неграмотного текста не получается.\n- **Правка:** `['два', 'две'][the_vehicleRacingOnRoad.rod]` → `cardinalNumber(2, 'i', the_vehicleRacingOnRoad.rod)`. Функция написана в открытом lib-PR #3721 (`cardinalNumber(number, p, gen)`, формы берёт из `lxchisl.js`). Я сверила её с нынешним текстом на всех 14 словах: **14 из 14 совпали байт в байт**, генерация не изменится.\n- **Действие:** замечание не новое — эту строку уже отметил kira-dry-everywhere в [своём комментарии](https://github.com/nickkolok/chas-ege/pull/1305#issuecomment-6986342462), его аргументацию не повторяю. Новое здесь то, чего на тот момент не было: готовая функция появилась в #3721 и проверена на этом шаблоне. Сейчас замену вносить нельзя — в `devel` её ещё нет. После мержа #3721 оформлю silentpr-ветку `silentpr/sugarhedgehog/newTask_99588`; тексты не меняются, перегенерация примеров не нужна. Автора это не блокирует: причина в библиотеке, словарь в шаблоне вызван корректно.\n\n**Вне скоупа / follow-up**\n\n- «гонщик» из того же decor не имеет статьи в `lx` и клонируется по суффиксу как неодушевлённое: `odu=0`, `ve=гонщик`, `vm=гонщики`; `chislitlx(1,'гонщик','v')` → «1 гонщик». На этот шаблон не влияет (винительного падежа здесь нет) — долг словаря, а не этого PR.\n- Формулировки про «выехали два гироскутера» — зона `chas-ege-marta`, не трогаю.\n\n**Проверено, замечаний не нашла**\n\n- Строка 18, `.rm`: прогон дал «Из двух пунктов / городов / сёл / деревень» — все четыре формы верны; числительное постоянное, написано словом, `chislitlx` тут неприменим.\n- Строки 20–21, `.re` и `.im`: формы всех 14 слов верны — «два автобуса / трактора / велосипеда / электросамоката / гироскутера / грузовика», «два мотоциклиста / велосипедиста / автомобилиста / гонщика»; им. мн. «тракторы», «гонщики», «электросамокаты», «автомобилисты».\n- `sklonlxkand(decor.…iz())`: род и формы берутся у реально выбранного слова, `.iz()` до склонения.\n- Строки 19 и 22: `distance`, `speed1`, `speed2` — целые из `sl`/`slKrome`, дробей в тексте нет; ручной склейки `'$'+n+'$'`, `.replace('.',',')` и самодельных окончаний нет, `allDecimalsToStandard` на месте.\n",
+      "author_association": "CONTRIBUTOR",
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7349832670/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "performed_via_github_app": null,
+      "minimized": null
     }
-  ]
+  ],
+  "reviews": [
+    {
+      "id": 1784248123,
+      "node_id": "PRR_kwDOAK4Q5s5qWXc7",
+      "user": {
+        "login": "nickkolok",
+        "id": 5008131,
+        "node_id": "MDQ6VXNlcjUwMDgxMzE=",
+        "avatar_url": "https://avatars.githubusercontent.com/u/5008131?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/nickkolok",
+        "html_url": "https://github.com/nickkolok",
+        "followers_url": "https://api.github.com/users/nickkolok/followers",
+        "following_url": "https://api.github.com/users/nickkolok/following{/other_user}",
+        "gists_url": "https://api.github.com/users/nickkolok/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/nickkolok/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/nickkolok/subscriptions",
+        "organizations_url": "https://api.github.com/users/nickkolok/orgs",
+        "repos_url": "https://api.github.com/users/nickkolok/repos",
+        "events_url": "https://api.github.com/users/nickkolok/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/nickkolok/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "Кажется, пустой файл закоммичен.",
+      "state": "CHANGES_REQUESTED",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/1305#pullrequestreview-1784248123",
+      "pull_request_url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/1305",
+      "author_association": "OWNER",
+      "is_copilot_code_review": false,
+      "copilot_code_review_effort": null,
+      "_links": {
+        "html": {
+          "href": "https://github.com/nickkolok/chas-ege/pull/1305#pullrequestreview-1784248123"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/1305"
+        }
+      },
+      "submitted_at": "2023-12-15T14:45:53Z",
+      "commit_id": "556ac963e1bbc539d298fe3b646600f9f70a78dd"
+    }
+  ],
+  "cross_references": [
+    {
+      "actor": "SugarHedgehog",
+      "created_at": "2023-12-05T19:17:44Z",
+      "source_number": 1303,
+      "source_title": "План на текстовые",
+      "source_url": "https://github.com/nickkolok/chas-ege/issues/1303",
+      "source_is_pr": false,
+      "source_state": "closed",
+      "source_user": "SugarHedgehog"
+    }
+  ],
+  "incomplete": false
 }

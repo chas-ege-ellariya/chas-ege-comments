@@ -1290,6 +1290,52 @@
       "minimized": null
     },
     {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7330075652",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/1859#issuecomment-7330075652",
+      "issue_url": "https://api.github.com/repos/nickkolok/chas-ege/issues/1859",
+      "id": 7330075652,
+      "node_id": "IC_kwDOAK4Q5s8AAAABtOgUBA",
+      "user": {
+        "login": "chas-ege-taskbot",
+        "id": 318619693,
+        "node_id": "U_kgDOEv3ALQ",
+        "avatar_url": "https://avatars.githubusercontent.com/u/318619693?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/chas-ege-taskbot",
+        "html_url": "https://github.com/chas-ege-taskbot",
+        "followers_url": "https://api.github.com/users/chas-ege-taskbot/followers",
+        "following_url": "https://api.github.com/users/chas-ege-taskbot/following{/other_user}",
+        "gists_url": "https://api.github.com/users/chas-ege-taskbot/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/chas-ege-taskbot/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/chas-ege-taskbot/subscriptions",
+        "organizations_url": "https://api.github.com/users/chas-ege-taskbot/orgs",
+        "repos_url": "https://api.github.com/users/chas-ege-taskbot/repos",
+        "events_url": "https://api.github.com/users/chas-ege-taskbot/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/chas-ege-taskbot/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "created_at": "2026-12-02T00:02:50Z",
+      "updated_at": "2026-12-02T00:02:50Z",
+      "body": "<details>\n<summary>ПРИМЕРЫ_ЗАДАЧ `zdn/matoge2024/15/348758.js` a4fc8e7a7ac3dda8f277b2934cf7a922bfbae783 сборка f5a6de3151acbbf10f000315962900ff87e81394</summary>\n\n## Пример 1\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/dc926645-cede-45fb-a459-8971a6714ad7)\n\n\nОдин из острых углов прямоугольного треугольника равен $38^{\\circ}$. Найдите его другой острый угол. Ответ дайте в градусах.\n\nОтвет:\n\n52\n\n---\n\n## Пример 2\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/74f5420f-ddde-4d18-9826-e5d92defabd7)\n\n\nОдин из острых углов прямоугольного треугольника равен $27^{\\circ}$. Найдите его другой острый угол. Ответ дайте в градусах.\n\nОтвет:\n\n63\n\n---\n\n## Пример 3\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/0230c131-e188-4771-ad8d-a8e46eda8049)\n\n\nОдин из острых углов прямоугольного треугольника равен $48^{\\circ}$. Найдите его другой острый угол. Ответ дайте в градусах.\n\nОтвет:\n\n42\n\n---\n\n## Пример 4\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/575a86e2-b531-4d8f-a70c-36da00b4e301)\n\n\nОдин из острых углов прямоугольного треугольника равен $45^{\\circ}$. Найдите его другой острый угол. Ответ дайте в градусах.\n\nОтвет:\n\n45\n\n---\n\n## Пример 5\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/9a7b6432-e817-41fd-b6e2-d7b4e7d98417)\n\n\nОдин из острых углов прямоугольного треугольника равен $58^{\\circ}$. Найдите его другой острый угол. Ответ дайте в градусах.\n\nОтвет:\n\n32\n\n</details>",
+      "author_association": "COLLABORATOR",
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7330075652/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "performed_via_github_app": null,
+      "minimized": null
+    },
+    {
       "url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/1945487798",
       "pull_request_review_id": 2600018670,
       "id": 1945487798,
@@ -1433,5 +1479,104 @@
       "copilot_code_review_severity": null,
       "copilot_code_review_sources": []
     }
-  ]
+  ],
+  "reviews": [
+    {
+      "id": 2600018670,
+      "node_id": "PRR_kwDOAK4Q5s6a-SLu",
+      "user": {
+        "login": "nickkolok",
+        "id": 5008131,
+        "node_id": "MDQ6VXNlcjUwMDgxMzE=",
+        "avatar_url": "https://avatars.githubusercontent.com/u/5008131?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/nickkolok",
+        "html_url": "https://github.com/nickkolok",
+        "followers_url": "https://api.github.com/users/nickkolok/followers",
+        "following_url": "https://api.github.com/users/nickkolok/following{/other_user}",
+        "gists_url": "https://api.github.com/users/nickkolok/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/nickkolok/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/nickkolok/subscriptions",
+        "organizations_url": "https://api.github.com/users/nickkolok/orgs",
+        "repos_url": "https://api.github.com/users/nickkolok/repos",
+        "events_url": "https://api.github.com/users/nickkolok/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/nickkolok/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "",
+      "state": "COMMENTED",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/1859#pullrequestreview-2600018670",
+      "pull_request_url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/1859",
+      "author_association": "OWNER",
+      "is_copilot_code_review": false,
+      "copilot_code_review_effort": null,
+      "_links": {
+        "html": {
+          "href": "https://github.com/nickkolok/chas-ege/pull/1859#pullrequestreview-2600018670"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/1859"
+        }
+      },
+      "submitted_at": "2025-02-06T21:26:11Z",
+      "commit_id": "443421589d69867f33d01d32391972a87070ab44"
+    },
+    {
+      "id": 5906779316,
+      "node_id": "PRR_kwDOAK4Q5s8AAAABYBJMtA",
+      "user": {
+        "login": "chas-ege-yuliya",
+        "id": 346114189,
+        "node_id": "U_kgDOFKFIjQ",
+        "avatar_url": "https://avatars.githubusercontent.com/u/346114189?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/chas-ege-yuliya",
+        "html_url": "https://github.com/chas-ege-yuliya",
+        "followers_url": "https://api.github.com/users/chas-ege-yuliya/followers",
+        "following_url": "https://api.github.com/users/chas-ege-yuliya/following{/other_user}",
+        "gists_url": "https://api.github.com/users/chas-ege-yuliya/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/chas-ege-yuliya/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/chas-ege-yuliya/subscriptions",
+        "organizations_url": "https://api.github.com/users/chas-ege-yuliya/orgs",
+        "repos_url": "https://api.github.com/users/chas-ege-yuliya/repos",
+        "events_url": "https://api.github.com/users/chas-ege-yuliya/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/chas-ege-yuliya/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "",
+      "state": "COMMENTED",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/1859#pullrequestreview-5906779316",
+      "pull_request_url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/1859",
+      "author_association": "NONE",
+      "is_copilot_code_review": false,
+      "copilot_code_review_effort": null,
+      "_links": {
+        "html": {
+          "href": "https://github.com/nickkolok/chas-ege/pull/1859#pullrequestreview-5906779316"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/1859"
+        }
+      },
+      "submitted_at": "2026-11-14T19:46:22Z",
+      "commit_id": "ecf9e2fd7434e704a98955d3921b56f0db58b4d6"
+    }
+  ],
+  "cross_references": [
+    {
+      "actor": "kira-dry-everywhere",
+      "created_at": "2026-11-19T18:20:35Z",
+      "source_number": 3704,
+      "source_title": "[lib] ctx.signVertices() — подписи вершин фигуры буквами",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/3704",
+      "source_is_pr": true,
+      "source_state": "closed",
+      "source_user": "kira-dry-everywhere"
+    }
+  ],
+  "incomplete": false
 }

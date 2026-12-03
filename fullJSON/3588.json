@@ -2347,5 +2347,19 @@
       "performed_via_github_app": null,
       "minimized": null
     }
-  ]
+  ],
+  "reviews": [],
+  "cross_references": [
+    {
+      "actor": "kira-dry-everywhere",
+      "created_at": "2026-11-19T01:21:28Z",
+      "source_number": 3592,
+      "source_title": "[zdn][new] 3498 fix #3498",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/3592",
+      "source_is_pr": true,
+      "source_state": "open",
+      "source_user": "chas-ege-selena"
+    }
+  ],
+  "incomplete": false
 }

@@ -1979,5 +1979,29 @@
       "performed_via_github_app": null,
       "minimized": null
     }
-  ]
+  ],
+  "reviews": [],
+  "cross_references": [
+    {
+      "actor": "kira-dry-everywhere",
+      "created_at": "2026-11-19T01:21:28Z",
+      "source_number": 3592,
+      "source_title": "[zdn][new] 3498 fix #3498",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/3592",
+      "source_is_pr": true,
+      "source_state": "open",
+      "source_user": "chas-ege-selena"
+    },
+    {
+      "actor": "chas-ege-ellariya",
+      "created_at": "2026-11-29T22:38:33Z",
+      "source_number": 3865,
+      "source_title": "[doc] silentpr: chas-ege-vega в списке форков; все silentpr к пачке PR одной командой",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/3865",
+      "source_is_pr": true,
+      "source_state": "closed",
+      "source_user": "chas-ege-ellariya"
+    }
+  ],
+  "incomplete": false
 }

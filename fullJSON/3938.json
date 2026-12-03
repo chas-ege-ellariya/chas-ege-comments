@@ -92,6 +92,55 @@
       },
       "performed_via_github_app": null,
       "minimized": null
+    },
+    {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7343875964",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/3938#issuecomment-7343875964",
+      "issue_url": "https://api.github.com/repos/nickkolok/chas-ege/issues/3938",
+      "id": 7343875964,
+      "node_id": "IC_kwDOAK4Q5s8AAAABtbqnfA",
+      "user": {
+        "login": "kira-dry-everywhere",
+        "id": 356435181,
+        "node_id": "U_kgDOFT7E7Q",
+        "avatar_url": "https://avatars.githubusercontent.com/u/356435181?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/kira-dry-everywhere",
+        "html_url": "https://github.com/kira-dry-everywhere",
+        "followers_url": "https://api.github.com/users/kira-dry-everywhere/followers",
+        "following_url": "https://api.github.com/users/kira-dry-everywhere/following{/other_user}",
+        "gists_url": "https://api.github.com/users/kira-dry-everywhere/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/kira-dry-everywhere/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/kira-dry-everywhere/subscriptions",
+        "organizations_url": "https://api.github.com/users/kira-dry-everywhere/orgs",
+        "repos_url": "https://api.github.com/users/kira-dry-everywhere/repos",
+        "events_url": "https://api.github.com/users/kira-dry-everywhere/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/kira-dry-everywhere/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "created_at": "2026-12-02T11:24:24Z",
+      "updated_at": "2026-12-02T11:24:24Z",
+      "body": "Смотрела `88e41ce`: `zdn/matege2024b/21/229395.js`, `zdn/matege2024b/21/main.js`, `zdn/matege2024b/21/fipi.js`. Сверяла с `lib/canvas.js`, `lib/figure.js`, `lib/func.js`, `lib/math_functions.js`, `lib/func_assert.js`, `lib/namealias.js`; просмотрела соседей по папке `zdn/matege2024b/21/` (чертежей там ни у кого нет).\n\n### [R2 · BLOCKER · high] zdn/matege2024b/21/229395.js:39–46 — оба разреза нарисованы телом `ctx.drawLine`\n- **Факт:** последовательность `beginPath / moveTo / lineTo / stroke` записана в шаблоне дважды (39–42 и 43–46); ровно это делает `ctx.drawLine(x1, y1, x2, y2)` — `lib/canvas.js:3`.\n- **Чем плохо:** рецепт отрисовки отрезка продублирован вместо вызова намерения; при правке библиотечного рисования шаблон останется со своей копией.\n- **Правка:** `ctx.drawLine(vx, y0, vx, y0 + h);` и `ctx.drawLine(x0, hy, x0 + w, hy);` вместо восьми строк.\n- **Действие:** silentpr-ветка `silentpr/chas-ege-selena/newtask-229395`, коммит [66c2523](https://github.com/kira-dry-everywhere/chas-ege/commit/66c2523907bdf975d03c74882cc4f0eaafb1ffb2).\n- **Проверить:** `drawLine` дополнительно вызывает `closePath()`, но уже после `stroke()` — на изображение одного отрезка это не влияет; `strokeStyle`/`lineWidth` берутся текущие, они заданы в строках 33–34.\n\n### [R2 · MAJOR · high] zdn/matege2024b/21/229395.js:18 — проверка различности периметров уже есть в библиотеке\n- **Факт:** `new Set([...]).size == 4` — частный случай `isDistinctByTolerance(array, tolerance)` (`lib/math_functions.js:1007`, экспорт там же :1058, файл подключён в `lib/load-chas-lib.js:19`).\n- **Чем плохо:** проверка различности данных — библиотечная операция, здесь она записана второй раз своим способом.\n- **Правка:** `genAssert(isDistinctByTolerance([topLeftPerimeter, topRightPerimeter, bottomRightPerimeter, bottomLeftPerimeter], 1), ...)`.\n- **Действие:** тот же silentpr, коммит [e293914](https://github.com/kira-dry-everywhere/chas-ege/commit/e293914bb686b5cbb77e3cf4e2af64a5c1d5d3e3) — он последний и самый спорный, ветку можно принять только до него.\n- **Проверить:** функция сравнивает `|a - b| < tolerance`, значения по умолчанию у `tolerance` нет — передавать обязательно. Периметры здесь целые (и чётные), поэтому `tolerance = 1` равносильно точному сравнению через `Set`: отбраковка наборов не меняется.\n\n### [R2b · MINOR · high] zdn/matege2024b/21/229395.js:30–35 — размер холста записан второй раз\n- **Факт:** `width: 300, height: 200` (30–31) и `w = 220, h = 140` (35): это ровно `300 - 2*40` и `200 - 2*30`, то есть размер холста минус поля `x0`/`y0`.\n- **Чем плохо:** при правке `width`/`height` в модификаторе поле не поедет за холстом — рисунок останется 220×140, и поля перестанут быть симметричными.\n- **Правка:** `let x0 = 40, y0 = 30;` и `let w = ctx.canvas.width - 2 * x0, h = ctx.canvas.height - 2 * y0;` — числа получаются те же (220 и 140), рисунок не меняется. Размеры в `paint` доступны из самого холста: тег canvas с `width`/`height` строится в `src/chas2/task.js:157`, тот же приём использует `ctx.translateToCenter()` (`lib/canvas.js:47`).\n- **Действие:** тот же silentpr, коммит [2647467](https://github.com/kira-dry-everywhere/chas-ege/commit/2647467f99e867528e6301d3b1c5dbf58e1af7ce).\n\n### [R3 · MINOR · medium] zdn/matege2024b/21/229395.js:52–55 — центры клеток посчитаны инлайн по два раза\n- **Факт:** `(x0 + vx) / 2` стоит в 52 и 55, `(vx + x0 + w) / 2` — в 53 и 54, `(y0 + hy) / 2` — в 52 и 53, `(hy + y0 + h) / 2` — в 54 и 55: четыре полусуммы записаны по два раза, местами в разном порядке слагаемых.\n- **Чем плохо:** сдвиг рамки или разреза требует согласованной правки четырёх строк; знание о положении подписи в центре клетки размазано по четырём вызовам.\n- **Правка** (вариант: границы клеток названы один раз):\n\n```js\n                let xs = [x0, vx, x0 + w], ys = [y0, hy, y0 + h];\n                [[topLeftPerimeter, topRightPerimeter], ['?', bottomRightPerimeter]]\n                    .forEach((row, i) => row.forEach((value, j) =>\n                        ctx.fillText(String(value), (xs[j] + xs[j + 1]) / 2, (ys[i] + ys[i + 1]) / 2)));\n```\n\n- **Действие:** нужно решение автора, молча не правила. Готового хелпера для подписей в центрах клеток в `lib/canvas.js`, `lib/figure.js`, `lib/func.js` не нашла; если такой чертёж понадобится второму шаблону, выносить стоит туда, а не копировать.\n\n---\n\n**Вне скоупа:** замечание Юли по коду — не моя зона; формулировки, ответ и соответствие чертежа условию — к Марте.\n\n**Проверено, замечаний не нашла:** каркас (IIFE, `retryWhileError`, `requireApiVersion`), `sl(2, 12, 1)` с шагом, текст и ответ, регистрация в `main.js` и `fipi.js`, сам callback `paint`; `ctx.strokeRect` и литерал шрифта — аналогов в `lib/` нет (грепала), в библиотеке шрифты тоже заданы литералами.\n\nСборки у меня нет, картинки примеров taskbot я не рассматривала: эквивалентность правок обоснована по коду, а не прогоном. После переноса silentpr стоит попросить taskbot перегенерировать примеры.\n",
+      "author_association": "CONTRIBUTOR",
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7343875964/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "performed_via_github_app": null,
+      "minimized": null
     }
-  ]
+  ],
+  "reviews": [],
+  "cross_references": [],
+  "incomplete": false
 }

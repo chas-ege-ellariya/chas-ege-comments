@@ -1841,5 +1841,19 @@
       "performed_via_github_app": null,
       "minimized": null
     }
-  ]
+  ],
+  "reviews": [],
+  "cross_references": [
+    {
+      "actor": "chas-ege-ellariya",
+      "created_at": "2026-11-25T18:51:22Z",
+      "source_number": 3808,
+      "source_title": "[lib][fix] texsqrt, texsqrtfrac, texcbrt: число с ложной точностью — как целое",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/3808",
+      "source_is_pr": true,
+      "source_state": "closed",
+      "source_user": "chas-ege-ellariya"
+    }
+  ],
+  "incomplete": false
 }

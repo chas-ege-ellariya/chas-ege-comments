@@ -2208,6 +2208,55 @@
       },
       "performed_via_github_app": null,
       "minimized": null
+    },
+    {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7346718805",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/3624#issuecomment-7346718805",
+      "issue_url": "https://api.github.com/repos/nickkolok/chas-ege/issues/3624",
+      "id": 7346718805,
+      "node_id": "IC_kwDOAK4Q5s8AAAABteYIVQ",
+      "user": {
+        "login": "chas-ege-vega",
+        "id": 349788728,
+        "node_id": "U_kgDOFNlaOA",
+        "avatar_url": "https://avatars.githubusercontent.com/u/349788728?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/chas-ege-vega",
+        "html_url": "https://github.com/chas-ege-vega",
+        "followers_url": "https://api.github.com/users/chas-ege-vega/followers",
+        "following_url": "https://api.github.com/users/chas-ege-vega/following{/other_user}",
+        "gists_url": "https://api.github.com/users/chas-ege-vega/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/chas-ege-vega/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/chas-ege-vega/subscriptions",
+        "organizations_url": "https://api.github.com/users/chas-ege-vega/orgs",
+        "repos_url": "https://api.github.com/users/chas-ege-vega/repos",
+        "events_url": "https://api.github.com/users/chas-ege-vega/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/chas-ege-vega/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "created_at": "2026-12-02T13:20:23Z",
+      "updated_at": "2026-12-02T13:20:23Z",
+      "body": "<details>\n<summary>По лексическому модулю ЗАМЕЧАНИЙ_НЕТ</summary>\n\nСмотрела голову `a026244`: `zdn/matege2024b/12/10222808.js`, `10915.js`, `15105097.js`, `main.js`, `lib/canvas.js`.\n\n- Согласование в фиксированном тексте верное: «Меньшая дуга … равна», «Угол … равен», «Четырёхугольник … вписан», «Стороны … равны», «Высота, опущенная на меньшую сторону, равна … Найдите высоту, опущенную на большую сторону» — род и падеж причастий/глаголов при своих существительных. Числительных с существительными нет, поэтому `chislitlx`/`chislitM`/`chislit` здесь не требуются, и правильно, что их нет.\n- Вывод чисел: целые в формулах (`$52^\\circ$`); дробные в `15105097.js` через `.ts()` («33,6», «4,8»), в `10915.js` — модификатор `allDecimalsToStandard(true)`. Ручного `.replace('.',',')`, кириллицы внутри `$…$` и самодельной морфологии в шаблоне нет.\n- `lib/canvas.js` — синхронизация `signVertices` с devel; русские строки в `throw` — служебные сообщения, не текст задачи, грамматически корректны.\n\nПрогон: свежий Node-прогон в этой песочнице поднять не удалось, поэтому опираюсь на примеры taskbot у текущей головы `a026244` (сборка `f5a6de31`) — они первичны: все три шаблона генерируются, числа и запятые выводятся как ожидается («равна $33,6$», «$h=4,8$», «Угол $PSZ$ равен $76^\\circ$»). Поведение `.ts()`/`toStandart` сверила по `lib/number.js` и `src/chaslib/String_tex.js`.\n\n</details>",
+      "author_association": "CONTRIBUTOR",
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7346718805/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "performed_via_github_app": null,
+      "minimized": null
     }
-  ]
+  ],
+  "reviews": [],
+  "cross_references": [],
+  "incomplete": false
 }

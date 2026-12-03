@@ -2347,5 +2347,29 @@
       "performed_via_github_app": null,
       "minimized": null
     }
-  ]
+  ],
+  "reviews": [],
+  "cross_references": [
+    {
+      "actor": "kira-dry-everywhere",
+      "created_at": "2026-11-20T18:50:48Z",
+      "source_number": 3721,
+      "source_title": "[lib] cardinalNumber: количественное числительное словами в заданном падеже",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/3721",
+      "source_is_pr": true,
+      "source_state": "open",
+      "source_user": "kira-dry-everywhere"
+    },
+    {
+      "actor": "kira-dry-everywhere",
+      "created_at": "2026-11-20T18:52:15Z",
+      "source_number": 3722,
+      "source_title": "[lib] iz(0) и sluchiz(a, 0): пустая выборка вместо одного элемента",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/3722",
+      "source_is_pr": true,
+      "source_state": "open",
+      "source_user": "kira-dry-everywhere"
+    }
+  ],
+  "incomplete": false
 }

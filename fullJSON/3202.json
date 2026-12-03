@@ -1150,6 +1150,170 @@
       },
       "performed_via_github_app": null,
       "minimized": null
+    },
+    {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7347120166",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/3202#issuecomment-7347120166",
+      "issue_url": "https://api.github.com/repos/nickkolok/chas-ege/issues/3202",
+      "id": 7347120166,
+      "node_id": "IC_kwDOAK4Q5s8AAAABtewoJg",
+      "user": {
+        "login": "chas-ege-vega",
+        "id": 349788728,
+        "node_id": "U_kgDOFNlaOA",
+        "avatar_url": "https://avatars.githubusercontent.com/u/349788728?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/chas-ege-vega",
+        "html_url": "https://github.com/chas-ege-vega",
+        "followers_url": "https://api.github.com/users/chas-ege-vega/followers",
+        "following_url": "https://api.github.com/users/chas-ege-vega/following{/other_user}",
+        "gists_url": "https://api.github.com/users/chas-ege-vega/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/chas-ege-vega/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/chas-ege-vega/subscriptions",
+        "organizations_url": "https://api.github.com/users/chas-ege-vega/orgs",
+        "repos_url": "https://api.github.com/users/chas-ege-vega/repos",
+        "events_url": "https://api.github.com/users/chas-ege-vega/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/chas-ege-vega/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "created_at": "2026-12-02T13:35:25Z",
+      "updated_at": "2026-12-02T13:35:25Z",
+      "body": "Ревью по лексическому модулю · смотрела голову `86736a1` · `zdn/matege2025p/18/507589.js`.\n\n### [L5 · MINOR · high] zdn/matege2025p/18/507589.js:146 — дробные границы в решении выводятся с точкой, а не с запятой\n- **Факт:** `left = (c1 - b1) / k1`, `right = (-c1 - b1) / k1` (строки 10–11); при `k1 = 2` и нечётном `c1 - b1` они полуцелые. В текст решения вставляются как есть: строка 146 (`left`, `right`) и 148/150/153/159/161/164 (`k2 * left`, `k2 * right`). Примеры taskbot это подтверждают: сборка `f5a6de3` (02.12) — `\\frac{a}{3} \\le -1.5 \\text{ или } \\frac{a}{3} \\ge -0.5`, `a \\le -4.5`, `a \\ge -1.5`; сборка `2dc614d` (01.12) — `\\frac{a}{5} \\le 0.5`, `a \\le 2.5`, `a \\ge 12.5`.\n- **Чем плохо:** в русском тексте десятичный разделитель — запятая. Проект приводит числа к запятой через `.ts()` («по стандарту», `lib/number.js:45`), а внутри формул — к `{,}`. Здесь же получается «0.5», «-4.5», «12.5» вместо «0,5», «-4,5», «12,5».\n- **Правка:** после `NAtask.setTask({…})` добавить `NAtask.modifiers.allDecimalsToStandard(true);` — он применяет `.ts(true)` ко всем дробным в `text` и `analys` (`lib/string.js:171`; пример из JSDoc: `\"$x=2.5$\"` → `\"$x= 2{,}5$\"`). Либо точечно: `left.ts(true)`, `right.ts(true)`, `(k2 * left).ts(true)`, `(k2 * right).ts(true)`.\n- **Действие:** нужно решение автора (однострочный suggestion ниже). Правка меняет текст решения — после неё попросить taskbot перегенерить примеры.\n\n**Проверено, замечаний не нашла:** согласования числительных с существительными в шаблоне нет — текст статичный, «отрезок длины 1» с константой; род/число глаголов и причастий не выбираются; кириллица в формулах корректно обёрнута в `\\text{ или }` и `\\text{, откуда }`; ручной морфологии слов (склейки окончаний, `.replace()` по формам) в шаблоне нет.\n\nМетод: вывод о точках — по примерам taskbot (они первичны) и исходникам `lib/number.js`, `lib/string.js`, `src/chas2/task.js`; отдельный прогон бандла в моей песочнице поднять не удалось (эфемерная ФС, без Node).",
+      "author_association": "CONTRIBUTOR",
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7347120166/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "performed_via_github_app": null,
+      "minimized": null
+    },
+    {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/4770357561",
+      "pull_request_review_id": 6151815487,
+      "id": 4770357561,
+      "node_id": "PRRC_kwDOAK4Q5s8AAAABHFXhOQ",
+      "diff_hunk": "@@ -0,0 +1,174 @@\n+retryWhileUndefined(function() {\n+\tNAinfo.requireApiVersion(0, 2);\n+\n+\t//Генерация коэффициентов\n+\tlet k1 = sl(1, 2);\n+\tlet b1 = sl(-4, 3);\n+\tlet c1 = sl(-3, -1);\n+\tlet k2 = k1 + sl(1, 3);\n+\tlet b2 = -4 * k2;\n+\tlet left = (c1 - b1) / k1;\n+\tlet right = (-c1 - b1) / k1;\n+\tlet slC1 = sl1();\n+\n+\t// Проверка области рисования графика\n+\tlet vertex1 = -b1 / k1;\n+\tlet yVertex1 = Math.abs(k1 * vertex1 + b1) + c1;\n+\tif (Math.abs(vertex1) > 5.5 || Math.abs(yVertex1) > 5.5) return;\n+\tlet vertex2 = -b2 / k2;\n+\tif (Math.abs(vertex2) > 5.5) return;\n+\n+\t// Вспомогательные функции для вывода\n+\tconst checkSign = (member) =>\n+\t\tmember > 0 ? `+ ${member}` : member < 0 ? `- ${-member}` : ``;\n+\tconst checkOne = (member) =>\n+\t\tmember === 1 ? '' : (member === -1 ? '-' : member);\n+\n+\t// Формулы для отображения\n+\tlet fFormula = `|${checkOne(k1)}x ${b1 >= 0 ? '+' : '-'} ${Math.abs(b1)}|`;\n+\tlet gFormula = `|${checkOne(k2)}x - a|`;\n+\tif (b1 === 0) fFormula = `|${k1}x|`;\n+\tlet leftExpr = gFormula + (slC1 ? '' : `${c1 >= 0 ? '-' : '+'} ${Math.abs(c1)}`);\n+\tlet rightExpr = fFormula + (slC1 ? `${c1 >= 0 ? '+' : '-'} ${Math.abs(c1)}` : '');\n+\n+\t//Функция рисования графика\n+\tfunction drawGraphToDataURL() {\n+\t\tlet canvas = document.createElement('canvas');\n+\t\tcanvas.width = 400;\n+\t\tcanvas.height = 400;\n+\t\tlet ctx = canvas.getContext('2d');\n+\n+\t\tctx.drawCoordPlane(300, 300, {\n+\t\t\thor: 1,\n+\t\t\tver: 1\n+\t\t}, {\n+\t\t\tx1: '1',\n+\t\t\ty1: '1',\n+\t\t\tsh1: 13\n+\t\t}, 20);\n+\t\tctx.scale(20, -20);\n+\t\tctx.lineWidth = 0.1;\n+\n+\t\tctx.strokeStyle = \"darkblue\";\n+\t\tgraph9AdrawFunction(ctx, function(x) {\n+\t\t\treturn Math.abs(k1 * x + b1) + c1;\n+\t\t}, {\n+\t\t\tminX: -6.8,\n+\t\t\tmaxX: 7.8,\n+\t\t\tminY: -6.8,\n+\t\t\tmaxY: 6.8,\n+\t\t\tstep: 0.05\n+\t\t});\n+\n+\t\tctx.strokeStyle = \"red\";\n+\t\tgraph9AdrawFunction(ctx, function(x) {\n+\t\t\treturn Math.abs(k2 * x + b2);\n+\t\t}, {\n+\t\t\tminX: -6.8,\n+\t\t\tmaxX: 7.8,\n+\t\t\tminY: -6.8,\n+\t\t\tmaxY: 6.8,\n+\t\t\tstep: 0.05\n+\t\t});\n+\n+\t\tctx.save();\n+\t\tctx.setTransform(1, 0, 0, 1, 0, 0);\n+\t\tctx.font = \"bold 16px Arial\";\n+\t\tctx.fillStyle = \"darkblue\";\n+\t\tctx.fillText(\"f(x) = \" + (fFormula + `${c1 >= 0 ? '+' : '-'} ${Math.abs(c1)}`).replace(/\\|/g, '|'), 8, 255);\n+\t\tctx.fillStyle = \"red\";\n+\t\tctx.fillText(\"g(x) = \" + gFormula.replace(/\\|/g, '|'), 8, 275);\n+\t\tctx.fillStyle = \"red\";\n+\t\tctx.fillText('a', 215, 156);\n+\t\tctx.fillText('_', 215, 157);\n+\t\tctx.fillText(k2, 215, 174);\n+\t\tctx.restore();\n+\n+\t\treturn canvas.toDataURL();\n+\t}\n+\n+\tlet imgSrc = drawGraphToDataURL();\n+\n+\t//Отображение знаков при раскрытии модуля\n+\tlet subExprAtLeft = k1 * left + b1; // равно c1 (отрицательное)\n+\tlet signLeft = (subExprAtLeft >= 0) ? '+' : '-';\n+\tlet coeffAfterAbs = (signLeft === '+') ? k1 : -k1;\n+\tlet constAfterAbs = (signLeft === '+') ? b1 : -b1;\n+\tlet rightPartConst = constAfterAbs + c1; // свободный член (целое)\n+\tlet rightPartCoeff = coeffAfterAbs; // коэффициент при x (целое)\n+\n+\t//Вычисление a в виде дроби\n+\tlet R = rightPartConst;\n+\tlet rc = rightPartCoeff;\n+\tlet P = k2 - rc;\n+\tlet Q = k2 + rc;\n+\tlet Z = k2 - k1;\n+\tlet N = k2 + k1;\n+\n+\tlet numerator1 = P * Q - 2 * k2 * R;\n+\tlet denominator1 = 2 * rc;\n+\tlet numerator2 = Z * N - 2 * k2 * (b1 + c1);\n+\tlet denominator2 = 2 * k1;\n+\n+\t//НОД\n+\tlet common = numerator1.nod(denominator1);\n+\tnumerator1 /= common;\n+\tdenominator1 /= common;\n+\tcommon = numerator2.nod(denominator2);\n+\tnumerator2 /= common;\n+\tdenominator2 /= common;\n+\t// Приводим знак к знаменателю > 0\n+\tif (denominator1 < 0) {\n+\t\tnumerator1 = -numerator1;\n+\t\tdenominator1 = -denominator1;\n+\t}\n+\tif (denominator2 < 0) {\n+\t\tnumerator2 = -numerator2;\n+\t\tdenominator2 = -denominator2;\n+\t}\n+\tlet checkOneDenom = (num, denom) => denom === 1 ? num : '\\\\frac{' + num + '}{' + denom + '}';\n+\tlet secondAWithoutCases = (N === 1) ? 'a' + checkSign(b1 + c1) : '\\\\frac{a' + checkSign(-(b1 + c1)) + '}{' + N + '}';\n+\tlet firstAWithoutCases = (Q === 1) ? 'a' + checkSign(R) : '\\\\frac{a' + checkSign(-R) + '}{' + Q + '}';\n+\tlet aFraction = (denominator1 === 1) ? numerator1.toString() : `\\\\frac{${numerator1}}{${denominator1}}`;\n+\tlet bFraction = (denominator2 === 1) ? numerator2.toString() : `\\\\frac{${numerator2}}{${denominator2}}`;\n+\tlet firstAnswer = (denominator1 === 1) ? numerator1 : numerator1 + '/' + denominator1;\n+\tlet secondAnswer = (denominator2 === 1) ? numerator2 : numerator2 + '/' + denominator2;\n+\tlet answer = firstAnswer + ',' + secondAnswer;\n+\n+\tNAtask.setTask({\n+\t\ttext: 'Найдите все значения $a$, при каждом из которых решения неравенства $' + leftExpr + '\\\\le' + rightExpr +\n+\t\t\t'$ образуют отрезок длины 1.',\n+\t\tanswers: answer, // ответ в виде дроби или целого\n+\t\tanalys: '<b>Решение:</b>' + \n+\t\t\t'Построим схематично графики функций $f(x)=' + fFormula + `${c1 >= 0 ? '+' : '-'} ${Math.abs(c1)}` + '$ и $g(x)=' + gFormula + '$.' +\n+\t\t\t'<br><br><div style=\"text-align: center;\"><img src=\"' + imgSrc + '\"></div>' +\n+\t\t\t'На рисунке видно, что неравенство имеет решения только при ' +\n+\t\t\t'$$\\\\frac{a}{' + k2 + '} \\\\le ' + left + ' \\\\text{ или } \\\\frac{a}{' + k2 + '} \\\\ge ' + right + '.$$' +\n+\n+\t\t\t'$$ 1. ' + '\\\\begin{cases} a \\\\le ' + k2 * left + ', \\\\\\\\ | ' + k2 + 'x - a| \\\\le ' + checkOne(rc) + 'x' + checkSign(R) + ' \\\\end{cases}' +\n+\t\t\t'\\\\Leftrightarrow' +\n+\t\t\t'\\\\begin{cases} a \\\\le ' + k2 * left + ', \\\\\\\\ ' + k2 + 'x - a \\\\le ' + checkOne(rc) + 'x' + checkSign(R) +\n+\t\t\t', \\\\\\\\ ' + k2 + 'x - a \\\\ge ' + checkOne(-rc) + 'x' + checkSign(-R) + ' \\\\end{cases}' +\n+\t\t\t'\\\\Leftrightarrow' +\n+\t\t\t'\\\\begin{cases} a \\\\le ' + k2 * left + ', \\\\\\\\ x \\\\le ' + checkOneDenom('a' + checkSign(R), P) +\n+\t\t\t', \\\\\\\\ x \\\\ge ' + checkOneDenom('a' + checkSign(-R), Q) + '. \\\\end{cases}' + '$$' +\n+\t\t\t'Решения образуют отрезок длины 1, если ' +\n+\t\t\t'$$ ' + checkOneDenom('a' + checkSign(R), P) + ' - ' + firstAWithoutCases + ' = 1 \\\\text{, откуда } a = ' + \n+\t\t\taFraction + '.$$' +\n+\n+\t\t\t'$$ 2. ' + '\\\\begin{cases} a \\\\ge ' + k2 * right + ', \\\\\\\\ | ' + k2 + 'x - a| \\\\le ' + checkOne(k1) + 'x' + checkSign(b1 + c1) + ' \\\\end{cases}' +\n+\t\t\t'\\\\Leftrightarrow' +\n+\t\t\t'\\\\begin{cases} a \\\\ge ' + k2 * right + ', \\\\\\\\ ' + k2 + 'x - a \\\\le ' + checkOne(k1) + 'x' + checkSign(b1 + c1) +\n+\t\t\t', \\\\\\\\ ' + k2 + 'x - a \\\\ge ' + checkOne(-k1) + 'x' + checkSign(-(b1 + c1)) + ' \\\\end{cases}' +\n+\t\t\t'\\\\Leftrightarrow' +\n+\t\t\t'\\\\begin{cases} a \\\\ge ' + k2 * right + ', \\\\\\\\ x \\\\le ' + checkOneDenom('a' + checkSign(b1 + c1), Z) +\n+\t\t\t', \\\\\\\\ x \\\\ge ' + checkOneDenom('a' + checkSign(-(b1 + c1)), N) + '. \\\\end{cases}' + '$$' +\n+\t\t\t'Решения образуют отрезок длины 1, если ' +\n+\t\t\t'$$ ' + checkOneDenom('a' + checkSign(b1 + c1), Z) + ' - ' + secondAWithoutCases + ' = 1 \\\\text{, откуда } a = ' +\n+\t\t\tbFraction + '.$$',\n+\t\tauthors: ['Алендарь Сергей']\n+\t});\n+\n+\treturn true;",
+      "path": "zdn/matege2025p/18/507589.js",
+      "commit_id": "86736a11ca18bb87b5de6d8c7ae92ab9afe930fa",
+      "original_commit_id": "86736a11ca18bb87b5de6d8c7ae92ab9afe930fa",
+      "user": {
+        "login": "chas-ege-vega",
+        "id": 349788728,
+        "node_id": "U_kgDOFNlaOA",
+        "avatar_url": "https://avatars.githubusercontent.com/u/349788728?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/chas-ege-vega",
+        "html_url": "https://github.com/chas-ege-vega",
+        "followers_url": "https://api.github.com/users/chas-ege-vega/followers",
+        "following_url": "https://api.github.com/users/chas-ege-vega/following{/other_user}",
+        "gists_url": "https://api.github.com/users/chas-ege-vega/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/chas-ege-vega/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/chas-ege-vega/subscriptions",
+        "organizations_url": "https://api.github.com/users/chas-ege-vega/orgs",
+        "repos_url": "https://api.github.com/users/chas-ege-vega/repos",
+        "events_url": "https://api.github.com/users/chas-ege-vega/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/chas-ege-vega/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "L5: дробные left/right/k2*left/k2*right выводятся с точкой (0.5, -4.5).\nМодификатор приводит их к запятой ({,} в формулах). Меняет текст решения — после правки перегенерить примеры у taskbot.\n\n```suggestion\n\tNAtask.modifiers.allDecimalsToStandard(true);\n\n\treturn true;\n```",
+      "created_at": "2026-12-02T13:35:49Z",
+      "updated_at": "2026-12-02T13:35:49Z",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/3202#discussion_r4770357561",
+      "pull_request_url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/3202",
+      "_links": {
+        "self": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/4770357561"
+        },
+        "html": {
+          "href": "https://github.com/nickkolok/chas-ege/pull/3202#discussion_r4770357561"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/3202"
+        }
+      },
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/4770357561/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "start_line": null,
+      "original_start_line": null,
+      "start_side": null,
+      "line": 172,
+      "original_line": 172,
+      "side": "RIGHT",
+      "author_association": "CONTRIBUTOR",
+      "original_position": 172,
+      "position": 172,
+      "subject_type": "line",
+      "is_copilot_code_review": false,
+      "copilot_code_review_severity": null,
+      "copilot_code_review_sources": []
     }
-  ]
+  ],
+  "reviews": [
+    {
+      "id": 6151815487,
+      "node_id": "PRR_kwDOAK4Q5s8AAAABbq1BPw",
+      "user": {
+        "login": "chas-ege-vega",
+        "id": 349788728,
+        "node_id": "U_kgDOFNlaOA",
+        "avatar_url": "https://avatars.githubusercontent.com/u/349788728?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/chas-ege-vega",
+        "html_url": "https://github.com/chas-ege-vega",
+        "followers_url": "https://api.github.com/users/chas-ege-vega/followers",
+        "following_url": "https://api.github.com/users/chas-ege-vega/following{/other_user}",
+        "gists_url": "https://api.github.com/users/chas-ege-vega/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/chas-ege-vega/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/chas-ege-vega/subscriptions",
+        "organizations_url": "https://api.github.com/users/chas-ege-vega/orgs",
+        "repos_url": "https://api.github.com/users/chas-ege-vega/repos",
+        "events_url": "https://api.github.com/users/chas-ege-vega/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/chas-ege-vega/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "",
+      "state": "COMMENTED",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/3202#pullrequestreview-6151815487",
+      "pull_request_url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/3202",
+      "author_association": "CONTRIBUTOR",
+      "is_copilot_code_review": false,
+      "copilot_code_review_effort": null,
+      "_links": {
+        "html": {
+          "href": "https://github.com/nickkolok/chas-ege/pull/3202#pullrequestreview-6151815487"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/3202"
+        }
+      },
+      "submitted_at": "2026-12-02T13:35:49Z",
+      "commit_id": "86736a11ca18bb87b5de6d8c7ae92ab9afe930fa"
+    }
+  ],
+  "cross_references": [],
+  "incomplete": false
 }

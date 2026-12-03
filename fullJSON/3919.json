@@ -138,6 +138,66 @@
       },
       "performed_via_github_app": null,
       "minimized": null
+    },
+    {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7342218080",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/3919#issuecomment-7342218080",
+      "issue_url": "https://api.github.com/repos/nickkolok/chas-ege/issues/3919",
+      "id": 7342218080,
+      "node_id": "IC_kwDOAK4Q5s8AAAABtaFbYA",
+      "user": {
+        "login": "kira-dry-everywhere",
+        "id": 356435181,
+        "node_id": "U_kgDOFT7E7Q",
+        "avatar_url": "https://avatars.githubusercontent.com/u/356435181?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/kira-dry-everywhere",
+        "html_url": "https://github.com/kira-dry-everywhere",
+        "followers_url": "https://api.github.com/users/kira-dry-everywhere/followers",
+        "following_url": "https://api.github.com/users/kira-dry-everywhere/following{/other_user}",
+        "gists_url": "https://api.github.com/users/kira-dry-everywhere/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/kira-dry-everywhere/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/kira-dry-everywhere/subscriptions",
+        "organizations_url": "https://api.github.com/users/kira-dry-everywhere/orgs",
+        "repos_url": "https://api.github.com/users/kira-dry-everywhere/repos",
+        "events_url": "https://api.github.com/users/kira-dry-everywhere/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/kira-dry-everywhere/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "created_at": "2026-12-02T10:16:14Z",
+      "updated_at": "2026-12-02T10:16:14Z",
+      "body": "Смотрела голову PR `bc8f6b5`: `zdn/matege2024b/21/226101.js`, `zdn/matege2024b/21/main.js`, `zdn/matege2024b/21/fipi.js`.\n\n### [R2 · BLOCKER · high] zdn/matege2024b/21/226101.js:18 — имена склеены вручную вместо `joinWithConjunction()`\n- **Факт:** `players[0] + ', ' + players[1] + ' и ' + players[2]`. Ровно это делает библиотечный `Array.prototype.joinWithConjunction()` (`lib/array.js:8` → `joinLast(\" и \")`, `lib/array_general.js:68`): для трёх элементов даёт `A, B и C`. В соседнем открытом PR автора #3449 (`11497144.js`) уже стоит `names.joinWithConjunction()`.\n- **Чем плохо:** правило склейки «запятые + союз и перед последним» записано второй раз; при правке разделителя/союза разойдётся с библиотекой.\n- **Правка:** `players[0] + ', ' + players[1] + ' и ' + players[2]` → `players.joinWithConjunction()`.\n- **Действие:** silentpr-ветка `silentpr/chas-ege-selena/newtask-226101` в форке `kira-dry-everywhere`, коммит `80ee416` — замена сделана.\n- **Проверить:** для трёх имён результат идентичен (случайность не тратится, текст и ответы не меняются); прогнать у taskbot для контроля.\n\n### [R3 · MAJOR · high] zdn/matege2024b/21/226101.js:14 — рецепт «случайный пол + имена» повторяется в шаблонах папки\n- **Факт:** `sl1() ? om.maleNames.iz(3) : om.femaleNames.iz(3)`. Тот же приём: `77350.js:10`, `77351.js:9` (`sl1() ? om.maleNames.iz() : om.femaleNames.iz()`), `506423.js:7–8` (через `rand`). Хелпера на несколько имён в `lib/` нет.\n- **Чем плохо:** «равновероятно мужской/женский пол + n разных имён» — доменная операция генерации, отделимая от задачи; при смене источника имён или баланса пола придётся править каждый шаблон.\n- **Правка:** вынести в библиотеку. У меня открыт PR #3971 (`om.randomPerson()` для одного, из ревью #3452); расширила его `om.randomPeople(n)` → `{names: [Word], male}`. После мержа: `let players = om.randomPeople(3).names.map(function (name) { return name.ie; });`.\n- **Действие:** мой PR в lib #3971. Пока не смержен — замечание неблокирующее.\n- **Проверить:** порядок случайности в `om.randomPeople` — `sl1()`, затем `.iz(n)` — как в строке 14, распределение сохраняется; после мержа и замены прогнать у taskbot (при одном зерне — байт в байт).\n\n**Вне скоупа / follow-up:** открытый #3449 автора добавляет в эту же папку «теннис» (`11497144`, ФИПИ AF6EB8) — похоже, тот же прототип, что и 226101; стоит проверить и решить, не объединить ли в один шаблон (один прототип — один шаблон, `md/create_a_task.md`). Миграция `77350/77351/506423` на хелпер — после мержа #3971, в этом PR не трогаю.\n\n**Проверено, замечаний не нашла:** каркас (IIFE, `retryWhileError`, `requireApiVersion`); `sl(3,60,1)`/`sl(1,20,1)` — трёхаргументный `sl`; `chislitlx(firstGames,'партия','v')`, `selectVerbGender('сыграл', …)` — штатная лексика; `sl1()`, `.iz(3)` — библиотечные; `thirdGames = 2*secondGames - firstGames - secondGames` — элементарная арифметика конкретных данных (не DRY); вставки номеров в `main.js`/`fipi.js` — данные задачи.",
+      "author_association": "CONTRIBUTOR",
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7342218080/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "performed_via_github_app": null,
+      "minimized": null
     }
-  ]
+  ],
+  "reviews": [],
+  "cross_references": [
+    {
+      "actor": "kira-dry-everywhere",
+      "created_at": "2026-12-02T10:15:03Z",
+      "source_number": 3971,
+      "source_title": "[lib] osnmas: om.randomPerson — случайный взрослый персонаж (имя + пол) в одном месте (из ревью #3452)",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/3971",
+      "source_is_pr": true,
+      "source_state": "open",
+      "source_user": "kira-dry-everywhere"
+    }
+  ],
+  "incomplete": false
 }

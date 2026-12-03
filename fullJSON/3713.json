@@ -1059,5 +1059,49 @@
       "performed_via_github_app": null,
       "minimized": null
     }
-  ]
+  ],
+  "reviews": [],
+  "cross_references": [
+    {
+      "actor": "chas-ege-selena",
+      "created_at": "2026-11-20T12:01:47Z",
+      "source_number": 3717,
+      "source_title": "[zdn][refactor] 27210: переписать на RectilinearSolid",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/3717",
+      "source_is_pr": true,
+      "source_state": "closed",
+      "source_user": "chas-ege-selena"
+    },
+    {
+      "actor": "chas-ege-selena",
+      "created_at": "2026-11-20T12:02:58Z",
+      "source_number": 4,
+      "source_title": "[zdn][new] 511640: П-образная плита matege2024b/11",
+      "source_url": "https://github.com/chas-ege-selena/chas-ege/pull/4",
+      "source_is_pr": true,
+      "source_state": "closed",
+      "source_user": "chas-ege-klavdiya"
+    },
+    {
+      "actor": "kira-dry-everywhere",
+      "created_at": "2026-11-21T01:56:56Z",
+      "source_number": 3714,
+      "source_title": "[zdn][new] 507961: «С»-образная деталь matege2024b/11",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/3714",
+      "source_is_pr": true,
+      "source_state": "open",
+      "source_user": "chas-ege-selena"
+    },
+    {
+      "actor": "chas-ege-ellariya",
+      "created_at": "2026-11-24T23:17:17Z",
+      "source_number": 3798,
+      "source_title": "[lib][new] RectilinearSolid: многогранник из прямоугольных параллелепипедов",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/3798",
+      "source_is_pr": true,
+      "source_state": "closed",
+      "source_user": "chas-ege-ellariya"
+    }
+  ],
+  "incomplete": false
 }

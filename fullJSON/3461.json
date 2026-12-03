@@ -2071,5 +2071,49 @@
       "performed_via_github_app": null,
       "minimized": null
     }
-  ]
+  ],
+  "reviews": [],
+  "cross_references": [
+    {
+      "actor": "kira-dry-everywhere",
+      "created_at": "2026-11-19T01:27:40Z",
+      "source_number": 3698,
+      "source_title": "[lib] Array.prototype.allContiguousPartitions: все разбиения массива на непрерывные куски",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/3698",
+      "source_is_pr": true,
+      "source_state": "open",
+      "source_user": "kira-dry-everywhere"
+    },
+    {
+      "actor": "kira-dry-everywhere",
+      "created_at": "2026-11-19T01:30:50Z",
+      "source_number": 3458,
+      "source_title": "[zdn][new] 14211102: шаблон задачи 21 (marks_multiply)",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/3458",
+      "source_is_pr": true,
+      "source_state": "open",
+      "source_user": "chas-ege-selena"
+    },
+    {
+      "actor": "kira-dry-everywhere",
+      "created_at": "2026-11-20T19:03:03Z",
+      "source_number": 3456,
+      "source_title": "[zdn][new] 14787143: шаблон задачи 21 (book_sheets)",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/3456",
+      "source_is_pr": true,
+      "source_state": "open",
+      "source_user": "chas-ege-selena"
+    },
+    {
+      "actor": "chas-ege-selena",
+      "created_at": "2026-12-02T19:13:15Z",
+      "source_number": 3997,
+      "source_title": "[zdn][new] 1512290",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/3997",
+      "source_is_pr": true,
+      "source_state": "open",
+      "source_user": "chas-ege-selena"
+    }
+  ],
+  "incomplete": false
 }

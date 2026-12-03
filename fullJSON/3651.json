@@ -1795,5 +1795,49 @@
       "performed_via_github_app": null,
       "minimized": null
     }
-  ]
+  ],
+  "reviews": [],
+  "cross_references": [
+    {
+      "actor": "kira-dry-everywhere",
+      "created_at": "2026-11-22T01:53:22Z",
+      "source_number": 3755,
+      "source_title": "[lib] ctx.drawPointGraph: график по точкам поверх сетки — в библиотеку (из ревью #2880)",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/3755",
+      "source_is_pr": true,
+      "source_state": "closed",
+      "source_user": "kira-dry-everywhere"
+    },
+    {
+      "actor": "kira-dry-everywhere",
+      "created_at": "2026-11-22T01:59:22Z",
+      "source_number": 2918,
+      "source_title": "[zdn] [new] - 509639",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/2918",
+      "source_is_pr": true,
+      "source_state": "open",
+      "source_user": "SugarHedgehog"
+    },
+    {
+      "actor": "kira-dry-everywhere",
+      "created_at": "2026-11-22T02:01:50Z",
+      "source_number": 2884,
+      "source_title": "[zdn] [new] - 510154",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/2884",
+      "source_is_pr": true,
+      "source_state": "open",
+      "source_user": "SugarHedgehog"
+    },
+    {
+      "actor": "chas-ege-ellariya",
+      "created_at": "2026-12-01T17:36:17Z",
+      "source_number": 3961,
+      "source_title": "[script] review-batch, «Потребители»: метод объекта — по строке определения над правкой",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/3961",
+      "source_is_pr": true,
+      "source_state": "closed",
+      "source_user": "chas-ege-ellariya"
+    }
+  ],
+  "incomplete": false
 }

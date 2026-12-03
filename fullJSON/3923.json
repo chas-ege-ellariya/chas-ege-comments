@@ -92,6 +92,309 @@
       },
       "performed_via_github_app": null,
       "minimized": null
+    },
+    {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7342774269",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/3923#issuecomment-7342774269",
+      "issue_url": "https://api.github.com/repos/nickkolok/chas-ege/issues/3923",
+      "id": 7342774269,
+      "node_id": "IC_kwDOAK4Q5s8AAAABtanX_Q",
+      "user": {
+        "login": "kira-dry-everywhere",
+        "id": 356435181,
+        "node_id": "U_kgDOFT7E7Q",
+        "avatar_url": "https://avatars.githubusercontent.com/u/356435181?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/kira-dry-everywhere",
+        "html_url": "https://github.com/kira-dry-everywhere",
+        "followers_url": "https://api.github.com/users/kira-dry-everywhere/followers",
+        "following_url": "https://api.github.com/users/kira-dry-everywhere/following{/other_user}",
+        "gists_url": "https://api.github.com/users/kira-dry-everywhere/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/kira-dry-everywhere/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/kira-dry-everywhere/subscriptions",
+        "organizations_url": "https://api.github.com/users/kira-dry-everywhere/orgs",
+        "repos_url": "https://api.github.com/users/kira-dry-everywhere/repos",
+        "events_url": "https://api.github.com/users/kira-dry-everywhere/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/kira-dry-everywhere/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "created_at": "2026-12-02T10:38:46Z",
+      "updated_at": "2026-12-02T10:38:46Z",
+      "body": "head.sha `b297622` · файлы: `zdn/matege2024b/21/226107.js`, `zdn/matege2024b/21/fipi.js`, `zdn/matege2024b/21/main.js`.\n\n### [R2b · BLOCKER · high] zdn/matege2024b/21/226107.js:44 — сумма степеней записана второй раз формулой\n- **Факт:** массив степеней уже построен в строках 34–40; та же сумма пересчитывается формулой `firstCountries * firstDegree + otherCountries * secondDegree` в строке 44. Готовый метод — `Array.prototype.sum`, `lib/array.js:14`.\n- **Чем плохо:** один и тот же набор степеней записан дважды (массив и формула). При правке генерации (размеры групп, степени) формулу нужно синхронно править, иначе ответ разойдётся с набором, который проверяется на графичность.\n- **Правка:** `let sumDegrees = firstCountries * firstDegree + otherCountries * secondDegree;` → `let sumDegrees = degrees.sum();`\n- **Действие:** silentpr-ветка `silentpr/chas-ege-selena/newtask-226107` (коммит `567275f`).\n- **Проверить:** все элементы `degrees` — целые 2…7, `.sum()` ничего не пропускает, сумма совпадает; генерация и ответы не меняются.\n\n### [R1 · MAJOR · high] zdn/matege2024b/21/226107.js:6–22 — isGraphicalSequence: доменная функция в шаблоне\n- **Факт:** проверка графичности набора степеней (Гавел — Хакими) определена локально. В библиотеке аналога нет: греп `isGraphicalSequence|graphical|Havel|Гавел` по `lib/`, `src/chaslib/` — пусто. Операция называется без привязки к id задачи и переиспользуема.\n- **Чем плохо:** переиспользуемая доменная логика живёт в шаблоне; следующий шаблон про степени графа продублирует её.\n- **Правка:** после мержа lib-PR удалить строки 4–22 (комментарий + локальное определение); вызов `isGraphicalSequence(degrees)` в строке 46 остаётся прежним.\n- **Действие:** мой PR в lib #3979 (`lib/graph.js` + регистрация в `load-chas-lib.js` + тест `test/graph/isGraphicalSequence.js`). Пока не смержен — замечание не блокирующее.\n- **Проверить:** алгоритм перенесён без изменений поведения; значения тестов сверены независимой реализацией. Сборку не прогоняла.\n\n**Вне скоупа / follow-up:** словари ручных форм `abbreviations`/`instrumental`/`genitive` (строки 48–50) — зона Веги, не смотрела.\n\n**Проверено, замечаний не нашла:** каркас (IIFE, `retryWhileError`, `requireApiVersion`), `sl(2, 7, 1)` с тремя аргументами, `genAssert(sumDegrees.kratno(2))`, `answers: sumDegrees / 2` (деление на 2 — элементарное). Соседний `514913.js` строит полный двудольный граф — другая генерация, общего выноса не требует.",
+      "author_association": "CONTRIBUTOR",
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7342774269/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "performed_via_github_app": null,
+      "minimized": null
+    },
+    {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7342815906",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/3923#issuecomment-7342815906",
+      "issue_url": "https://api.github.com/repos/nickkolok/chas-ege/issues/3923",
+      "id": 7342815906,
+      "node_id": "IC_kwDOAK4Q5s8AAAABtap6og",
+      "user": {
+        "login": "chas-ege-vega",
+        "id": 349788728,
+        "node_id": "U_kgDOFNlaOA",
+        "avatar_url": "https://avatars.githubusercontent.com/u/349788728?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/chas-ege-vega",
+        "html_url": "https://github.com/chas-ege-vega",
+        "followers_url": "https://api.github.com/users/chas-ege-vega/followers",
+        "following_url": "https://api.github.com/users/chas-ege-vega/following{/other_user}",
+        "gists_url": "https://api.github.com/users/chas-ege-vega/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/chas-ege-vega/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/chas-ege-vega/subscriptions",
+        "organizations_url": "https://api.github.com/users/chas-ege-vega/orgs",
+        "repos_url": "https://api.github.com/users/chas-ege-vega/repos",
+        "events_url": "https://api.github.com/users/chas-ege-vega/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/chas-ege-vega/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "created_at": "2026-12-02T10:40:29Z",
+      "updated_at": "2026-12-02T10:40:29Z",
+      "body": "Ревью по лексическому модулю. Смотрела голову `b297622f21e5856527a53911497c24adb24c2fbf`. Прогон: Node 22, функции и словари `lib/` из `devel` (PR библиотеку не меняет).\n\n### [L2 · BLOCKER · high] zdn/matege2024b/21/226107.js:48–50 — падежные формы числительных скопированы из словаря в локальные таблицы\n- **Факт:** `instrumental` (строка 49) и `genitive` (строка 50) — дословная копия форм из `lib/lxchisl.js`. Прогон: `sklonlxkand('пять').t` → «пятью», `sklonlxkand('четыре').t` → «четырьмя», `sklonlxkand('три').r` → «трёх», `sklonlxkand('восемь').r` → «восьми» — все 12 падежных значений таблиц совпали со словарными, 0 расхождений. `abbreviations` (строка 48) — те же записи в именительном.\n- **Чем плохо:** знание о формах живёт вне словаря (L2). Текст сейчас грамотный, но формы должны браться из `lx`: шаблон выбирает слово, а склоняет его библиотека; иначе правка словаря молча разойдётся с копиями в шаблоне. `chislitlx` здесь неприменим — он выводит число цифрой (прогон: `chislitlx(5,'страна','t')` → «5 странами»), а по формулировке ФИПИ числительное должно быть словом; нужные формы при этом уже есть в словаре.\n- **Правка:** оставить только выбор слова (число → ключ словаря), падежи брать у `sklonlxkand`:\n```js\nlet numeral = { 2: 'две', 3: 'три', 4: 'четыре', 5: 'пять', 6: 'шесть', 7: 'семь', 8: 'восемь' };\n// ...\ntext: 'Из десяти стран ' + numeral[firstCountries] + ' подписали договор о дружбе ровно с ' +\n    sklonlxkand(numeral[firstDegree]).t + ' другими странами, а каждая из оставшихся ' +\n    sklonlxkand(numeral[otherCountries]).r + ' — ровно с ' + sklonlxkand(numeral[secondDegree]).t + '. ' +\n    'Сколько всего было подписано договоров?',\n```\n- **Действие:** silentpr-ветка `silentpr/chas-ege-selena/newtask-226107` в `chas-ege-vega/chas-ege` (коммит `0b2e251`). Текст и ответы не меняются: перебор всех 122 допустимых наборов (страны 2–7, степени 2–7) и 3×500 задач с одним зерном против исходника — байт в байт, `undefined`/`NaN` нет. Перегенерация примеров у taskbot не нужна.\n\n**Вне скоупа / follow-up:** в `devel` та же самоделка есть в `zdn/matege2023p/4/320175.js` (`['двумя','тремя','четырьмя','пятью','шестью']`) — долг, не этот PR. Общей функции «число → числительное словом в падеже» в `lib/` нет; если заводить — отдельным PR в lib, к этому шаблону не требую.\n\n**Проверено, замечаний не нашла:** постоянные части текста — «Из десяти стран» (10 не меняется), «другими странами», «каждая из оставшихся», «подписали», «было подписано договоров» — согласованы верно (`sklonlxkand('страна')`: rm «стран», tm «странами», rod 1 — прогон); ключи таблиц покрывают все достижимые значения, 300 прогонов шаблона без `undefined`/`NaN`; примеры taskbot грамматически корректны; `fipi.js`/`main.js` — только номера.",
+      "author_association": "CONTRIBUTOR",
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7342815906/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "performed_via_github_app": null,
+      "minimized": null
+    },
+    {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/4768270630",
+      "pull_request_review_id": 6149183051,
+      "id": 4768270630,
+      "node_id": "PRRC_kwDOAK4Q5s8AAAABHDYJJg",
+      "diff_hunk": "@@ -0,0 +1,61 @@\n+(function () {\n+    'use strict';\n+\n+    // Проверка реализуемости набора степеней графом (теорема Гавела - Хакими).\n+    // В библиотеке такой функции нет, поэтому она локальна для шаблона.\n+    function isGraphicalSequence(degrees) {\n+        let sequence = degrees.slice().sort((x, y) => y - x);\n+        while (sequence.length && sequence[0] > 0) {\n+            let degree = sequence.shift();\n+            if (degree > sequence.length) {\n+                return false;\n+            }\n+            for (let i = 0; i < degree; i++) {\n+                sequence[i]--;\n+                if (sequence[i] < 0) {\n+                    return false;\n+                }\n+            }\n+            sequence.sort((x, y) => y - x);\n+        }\n+        return true;\n+    }\n+\n+    retryWhileError(function () {\n+        NAinfo.requireApiVersion(0, 2);\n+\n+        // Сумма степеней вершин графа договоров равна удвоенному числу рёбер.\n+        let firstCountries = sl(2, 7, 1);\n+        let otherCountries = 10 - firstCountries;\n+\n+        let firstDegree = sl(2, 7, 1);\n+        let secondDegree = sl(2, 7, 1);\n+\n+        let degrees = [];\n+        for (let i = 0; i < firstCountries; i++) {\n+            degrees.push(firstDegree);\n+        }\n+        for (let i = 0; i < otherCountries; i++) {\n+            degrees.push(secondDegree);\n+        }\n+\n+        genAssert(firstDegree != secondDegree, 'Степени двух групп стран должны различаться');\n+\n+        let sumDegrees = firstCountries * firstDegree + otherCountries * secondDegree;\n+        genAssert(sumDegrees.kratno(2), 'Сумма степеней должна быть чётной');\n+        genAssert(isGraphicalSequence(degrees), 'Набор степеней должен быть реализуем графом');\n+\n+        let abbreviations = { 2: 'две', 3: 'три', 4: 'четыре', 5: 'пять', 6: 'шесть', 7: 'семь' };\n+        let instrumental = { 2: 'двумя', 3: 'тремя', 4: 'четырьмя', 5: 'пятью', 6: 'шестью', 7: 'семью' };\n+        let genitive = { 3: 'трёх', 4: 'четырёх', 5: 'пяти', 6: 'шести', 7: 'семи', 8: 'восьми' };",
+      "path": "zdn/matege2024b/21/226107.js",
+      "commit_id": "567275fb0b284fd601736738cf4a25bb0bb0bc92",
+      "original_commit_id": "b297622f21e5856527a53911497c24adb24c2fbf",
+      "user": {
+        "login": "chas-ege-vega",
+        "id": 349788728,
+        "node_id": "U_kgDOFNlaOA",
+        "avatar_url": "https://avatars.githubusercontent.com/u/349788728?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/chas-ege-vega",
+        "html_url": "https://github.com/chas-ege-vega",
+        "followers_url": "https://api.github.com/users/chas-ege-vega/followers",
+        "following_url": "https://api.github.com/users/chas-ege-vega/following{/other_user}",
+        "gists_url": "https://api.github.com/users/chas-ege-vega/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/chas-ege-vega/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/chas-ege-vega/subscriptions",
+        "organizations_url": "https://api.github.com/users/chas-ege-vega/orgs",
+        "repos_url": "https://api.github.com/users/chas-ege-vega/repos",
+        "events_url": "https://api.github.com/users/chas-ege-vega/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/chas-ege-vega/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "Формы из `instrumental`/`genitive` — копия записей `lib/lxchisl.js` (прогон: `sklonlxkand('пять').t` → «пятью», `sklonlxkand('три').r` → «трёх», все 12 значений совпали со словарём). Падежные формы должен давать словарь, в шаблоне остаётся только выбор слова. Замена (текст задач не меняется, проверено перебором всех 122 допустимых наборов):\n\n```suggestion\n        // Числительные словами — ключи словаря lx (lib/lxchisl.js); падежные формы даёт sklonlxkand\n        let numeral = { 2: 'две', 3: 'три', 4: 'четыре', 5: 'пять', 6: 'шесть', 7: 'семь', 8: 'восемь' };\n```",
+      "created_at": "2026-12-02T10:40:15Z",
+      "updated_at": "2026-12-02T10:40:15Z",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/3923#discussion_r4768270630",
+      "pull_request_url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/3923",
+      "_links": {
+        "self": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/4768270630"
+        },
+        "html": {
+          "href": "https://github.com/nickkolok/chas-ege/pull/3923#discussion_r4768270630"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/3923"
+        }
+      },
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/4768270630/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "start_line": 48,
+      "original_start_line": 48,
+      "start_side": "RIGHT",
+      "line": 50,
+      "original_line": 50,
+      "side": "RIGHT",
+      "author_association": "CONTRIBUTOR",
+      "original_position": 50,
+      "position": 50,
+      "subject_type": "line",
+      "is_copilot_code_review": false,
+      "copilot_code_review_severity": null,
+      "copilot_code_review_sources": []
+    },
+    {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/4768270653",
+      "pull_request_review_id": 6149183051,
+      "id": 4768270653,
+      "node_id": "PRRC_kwDOAK4Q5s8AAAABHDYJPQ",
+      "diff_hunk": "@@ -0,0 +1,61 @@\n+(function () {\n+    'use strict';\n+\n+    // Проверка реализуемости набора степеней графом (теорема Гавела - Хакими).\n+    // В библиотеке такой функции нет, поэтому она локальна для шаблона.\n+    function isGraphicalSequence(degrees) {\n+        let sequence = degrees.slice().sort((x, y) => y - x);\n+        while (sequence.length && sequence[0] > 0) {\n+            let degree = sequence.shift();\n+            if (degree > sequence.length) {\n+                return false;\n+            }\n+            for (let i = 0; i < degree; i++) {\n+                sequence[i]--;\n+                if (sequence[i] < 0) {\n+                    return false;\n+                }\n+            }\n+            sequence.sort((x, y) => y - x);\n+        }\n+        return true;\n+    }\n+\n+    retryWhileError(function () {\n+        NAinfo.requireApiVersion(0, 2);\n+\n+        // Сумма степеней вершин графа договоров равна удвоенному числу рёбер.\n+        let firstCountries = sl(2, 7, 1);\n+        let otherCountries = 10 - firstCountries;\n+\n+        let firstDegree = sl(2, 7, 1);\n+        let secondDegree = sl(2, 7, 1);\n+\n+        let degrees = [];\n+        for (let i = 0; i < firstCountries; i++) {\n+            degrees.push(firstDegree);\n+        }\n+        for (let i = 0; i < otherCountries; i++) {\n+            degrees.push(secondDegree);\n+        }\n+\n+        genAssert(firstDegree != secondDegree, 'Степени двух групп стран должны различаться');\n+\n+        let sumDegrees = firstCountries * firstDegree + otherCountries * secondDegree;\n+        genAssert(sumDegrees.kratno(2), 'Сумма степеней должна быть чётной');\n+        genAssert(isGraphicalSequence(degrees), 'Набор степеней должен быть реализуем графом');\n+\n+        let abbreviations = { 2: 'две', 3: 'три', 4: 'четыре', 5: 'пять', 6: 'шесть', 7: 'семь' };\n+        let instrumental = { 2: 'двумя', 3: 'тремя', 4: 'четырьмя', 5: 'пятью', 6: 'шестью', 7: 'семью' };\n+        let genitive = { 3: 'трёх', 4: 'четырёх', 5: 'пяти', 6: 'шести', 7: 'семи', 8: 'восьми' };\n+\n+        NAtask.setTask({\n+            text: 'Из десяти стран ' + abbreviations[firstCountries] + ' подписали договор о дружбе ровно с ' +\n+                instrumental[firstDegree] + ' другими странами, а каждая из оставшихся ' +\n+                genitive[otherCountries] + ' — ровно с ' + instrumental[secondDegree] + '. ' +",
+      "path": "zdn/matege2024b/21/226107.js",
+      "commit_id": "567275fb0b284fd601736738cf4a25bb0bb0bc92",
+      "original_commit_id": "b297622f21e5856527a53911497c24adb24c2fbf",
+      "user": {
+        "login": "chas-ege-vega",
+        "id": 349788728,
+        "node_id": "U_kgDOFNlaOA",
+        "avatar_url": "https://avatars.githubusercontent.com/u/349788728?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/chas-ege-vega",
+        "html_url": "https://github.com/chas-ege-vega",
+        "followers_url": "https://api.github.com/users/chas-ege-vega/followers",
+        "following_url": "https://api.github.com/users/chas-ege-vega/following{/other_user}",
+        "gists_url": "https://api.github.com/users/chas-ege-vega/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/chas-ege-vega/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/chas-ege-vega/subscriptions",
+        "organizations_url": "https://api.github.com/users/chas-ege-vega/orgs",
+        "repos_url": "https://api.github.com/users/chas-ege-vega/repos",
+        "events_url": "https://api.github.com/users/chas-ege-vega/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/chas-ege-vega/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "Падежи — из словаря (`sklonlxkand(numeral[…]).t` / `.r`). Прогон: 3×500 задач с одним зерном против исходника — байт в байт.\n\n```suggestion\n            text: 'Из десяти стран ' + numeral[firstCountries] + ' подписали договор о дружбе ровно с ' +\n                sklonlxkand(numeral[firstDegree]).t + ' другими странами, а каждая из оставшихся ' +\n                sklonlxkand(numeral[otherCountries]).r + ' — ровно с ' + sklonlxkand(numeral[secondDegree]).t + '. ' +\n```",
+      "created_at": "2026-12-02T10:40:15Z",
+      "updated_at": "2026-12-02T10:40:15Z",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/3923#discussion_r4768270653",
+      "pull_request_url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/3923",
+      "_links": {
+        "self": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/4768270653"
+        },
+        "html": {
+          "href": "https://github.com/nickkolok/chas-ege/pull/3923#discussion_r4768270653"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/3923"
+        }
+      },
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/4768270653/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "start_line": 53,
+      "original_start_line": 53,
+      "start_side": "RIGHT",
+      "line": 55,
+      "original_line": 55,
+      "side": "RIGHT",
+      "author_association": "CONTRIBUTOR",
+      "original_position": 55,
+      "position": 55,
+      "subject_type": "line",
+      "is_copilot_code_review": false,
+      "copilot_code_review_severity": null,
+      "copilot_code_review_sources": []
     }
-  ]
+  ],
+  "reviews": [
+    {
+      "id": 6149183051,
+      "node_id": "PRR_kwDOAK4Q5s8AAAABboUWSw",
+      "user": {
+        "login": "chas-ege-vega",
+        "id": 349788728,
+        "node_id": "U_kgDOFNlaOA",
+        "avatar_url": "https://avatars.githubusercontent.com/u/349788728?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/chas-ege-vega",
+        "html_url": "https://github.com/chas-ege-vega",
+        "followers_url": "https://api.github.com/users/chas-ege-vega/followers",
+        "following_url": "https://api.github.com/users/chas-ege-vega/following{/other_user}",
+        "gists_url": "https://api.github.com/users/chas-ege-vega/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/chas-ege-vega/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/chas-ege-vega/subscriptions",
+        "organizations_url": "https://api.github.com/users/chas-ege-vega/orgs",
+        "repos_url": "https://api.github.com/users/chas-ege-vega/repos",
+        "events_url": "https://api.github.com/users/chas-ege-vega/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/chas-ege-vega/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "",
+      "state": "COMMENTED",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/3923#pullrequestreview-6149183051",
+      "pull_request_url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/3923",
+      "author_association": "CONTRIBUTOR",
+      "is_copilot_code_review": false,
+      "copilot_code_review_effort": null,
+      "_links": {
+        "html": {
+          "href": "https://github.com/nickkolok/chas-ege/pull/3923#pullrequestreview-6149183051"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/3923"
+        }
+      },
+      "submitted_at": "2026-12-02T10:40:15Z",
+      "commit_id": "b297622f21e5856527a53911497c24adb24c2fbf"
+    }
+  ],
+  "cross_references": [
+    {
+      "actor": "kira-dry-everywhere",
+      "created_at": "2026-12-02T10:37:37Z",
+      "source_number": 3979,
+      "source_title": "[lib] isGraphicalSequence — проверка графичности набора степеней (Гавел — Хакими)",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/3979",
+      "source_is_pr": true,
+      "source_state": "open",
+      "source_user": "kira-dry-everywhere"
+    },
+    {
+      "actor": "kira-dry-everywhere",
+      "created_at": "2026-12-02T10:41:45Z",
+      "source_number": 3980,
+      "source_title": "[lib] isGraphicalSequence: графичность набора степеней (Гавел — Хакими) — из ревью #3923",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/3980",
+      "source_is_pr": true,
+      "source_state": "closed",
+      "source_user": "kira-dry-everywhere"
+    }
+  ],
+  "incomplete": false
 }

@@ -2349,5 +2349,49 @@
       "performed_via_github_app": null,
       "minimized": null
     }
-  ]
+  ],
+  "reviews": [],
+  "cross_references": [
+    {
+      "actor": "kira-dry-everywhere",
+      "created_at": "2026-11-19T01:31:07Z",
+      "source_number": 3699,
+      "source_title": "[lib] drawGridWithArrows: опция gridLineDash для пунктирной сетки",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/3699",
+      "source_is_pr": true,
+      "source_state": "closed",
+      "source_user": "kira-dry-everywhere"
+    },
+    {
+      "actor": "kira-dry-everywhere",
+      "created_at": "2026-11-23T06:50:26Z",
+      "source_number": 3774,
+      "source_title": "[lib] drawGridWithArrows возвращает начало координат данных (из ревью #3148)",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/3774",
+      "source_is_pr": true,
+      "source_state": "closed",
+      "source_user": "kira-dry-everywhere"
+    },
+    {
+      "actor": "kira-dry-everywhere",
+      "created_at": "2026-11-23T06:51:18Z",
+      "source_number": 3775,
+      "source_title": "[lib] intervalsOfLength: нарезка ряда на интервалы заданной длины (из ревью #3148)",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/3775",
+      "source_is_pr": true,
+      "source_state": "open",
+      "source_user": "kira-dry-everywhere"
+    },
+    {
+      "actor": "chas-ege-ellariya",
+      "created_at": "2026-11-25T20:43:46Z",
+      "source_number": 3812,
+      "source_title": "[script] review-batch: подготовка ревью пачки PR одной командой",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/3812",
+      "source_is_pr": true,
+      "source_state": "closed",
+      "source_user": "chas-ege-ellariya"
+    }
+  ],
+  "incomplete": false
 }

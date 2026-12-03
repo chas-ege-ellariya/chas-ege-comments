@@ -1317,8 +1317,8 @@
         "site_admin": false
       },
       "created_at": "2026-11-30T20:58:19Z",
-      "updated_at": "2026-12-01T22:49:21Z",
-      "body": "<details>\n<summary>ПРИМЕРЫ_ЗАДАЧ `zdn/matege2024b/12/10837.js` 1b238477a5875170b4a7724e16940f8c3d19d822 сборка de4430cc455b1dca75f1502a1e9cf442eb463fca</summary>\n\n## Пример 1\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/a19fd6f9-a0dd-435a-945e-426633bbdf58)\n\n\nНа окружности по разные стороны от диаметра $UE$ отмечены точки $P$ и $N$. Известно, что $\\angle PEU = 27^\\circ$. Найдите угол $PNE$. Ответ дайте в градусах.\n\nОтвет:\n\n63\n\n---\n\n## Пример 2\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/b29f7157-393c-49e2-b88f-ad2c15c29f78)\n\n\nНа окружности по разные стороны от диаметра $RN$ отмечены точки $C$ и $U$. Известно, что $\\angle CNR =  37{,}5 ^\\circ$. Найдите угол $CUN$. Ответ дайте в градусах.\n\nОтвет:\n\n52,5\n\n---\n\n## Пример 3\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/a6265088-d568-4c0b-93c0-bb7375938647)\n\n\nНа окружности по разные стороны от диаметра $FK$ отмечены точки $R$ и $D$. Известно, что $\\angle RKF = 15^\\circ$. Найдите угол $RDK$. Ответ дайте в градусах.\n\nОтвет:\n\n75\n\n---\n\n## Пример 4\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/70c93169-85af-4ec8-b871-aaa8891d2418)\n\n\nНа окружности по разные стороны от диаметра $UX$ отмечены точки $A$ и $P$. Известно, что $\\angle AXU =  12{,}5 ^\\circ$. Найдите угол $APX$. Ответ дайте в градусах.\n\nОтвет:\n\n77,5\n\n---\n\n## Пример 5\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/3b0959d1-a070-4521-8e43-5475fcef998e)\n\n\nНа окружности по разные стороны от диаметра $CH$ отмечены точки $N$ и $T$. Известно, что $\\angle NHC = 74^\\circ$. Найдите угол $NTH$. Ответ дайте в градусах.\n\nОтвет:\n\n16\n\n</details>",
+      "updated_at": "2026-12-02T00:18:10Z",
+      "body": "<details>\n<summary>ПРИМЕРЫ_ЗАДАЧ `zdn/matege2024b/12/10837.js` 1b238477a5875170b4a7724e16940f8c3d19d822 сборка f5a6de3151acbbf10f000315962900ff87e81394</summary>\n\n## Пример 1\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/fae65ea8-cf5c-4de2-8738-e99f518d29f3)\n\n\nНа окружности по разные стороны от диаметра $KF$ отмечены точки $V$ и $C$. Известно, что $\\angle VFK =  39{,}5 ^\\circ$. Найдите угол $VCF$. Ответ дайте в градусах.\n\nОтвет:\n\n50,5\n\n---\n\n## Пример 2\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/befe4399-2e17-4a54-a3c9-3c69be671874)\n\n\nНа окружности по разные стороны от диаметра $UZ$ отмечены точки $O$ и $F$. Известно, что $\\angle OZU = 64^\\circ$. Найдите угол $OFZ$. Ответ дайте в градусах.\n\nОтвет:\n\n26\n\n---\n\n## Пример 3\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/d14dc35a-7935-4de7-b738-418380cf6c7a)\n\n\nНа окружности по разные стороны от диаметра $SQ$ отмечены точки $Y$ и $D$. Известно, что $\\angle YQS =  40{,}5 ^\\circ$. Найдите угол $YDQ$. Ответ дайте в градусах.\n\nОтвет:\n\n49,5\n\n---\n\n## Пример 4\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/5eac543b-2205-49ff-8924-5abbb8d9f7d0)\n\n\nНа окружности по разные стороны от диаметра $SJ$ отмечены точки $W$ и $F$. Известно, что $\\angle WJS =  38{,}5 ^\\circ$. Найдите угол $WFJ$. Ответ дайте в градусах.\n\nОтвет:\n\n51,5\n\n---\n\n## Пример 5\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/505299eb-891d-4433-9e3d-b33425daf0d8)\n\n\nНа окружности по разные стороны от диаметра $LZ$ отмечены точки $K$ и $T$. Известно, что $\\angle KZL = 12^\\circ$. Найдите угол $KTZ$. Ответ дайте в градусах.\n\nОтвет:\n\n78\n\n</details>",
       "author_association": "COLLABORATOR",
       "reactions": {
         "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7291729472/reactions",
@@ -1335,5 +1335,8 @@
       "performed_via_github_app": null,
       "minimized": null
     }
-  ]
+  ],
+  "reviews": [],
+  "cross_references": [],
+  "incomplete": false
 }

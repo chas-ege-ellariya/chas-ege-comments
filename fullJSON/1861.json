@@ -1455,8 +1455,8 @@
         "site_admin": false
       },
       "created_at": "2026-12-01T22:53:18Z",
-      "updated_at": "2026-12-01T22:53:18Z",
-      "body": "<details>\n<summary>ПРИМЕРЫ_ЗАДАЧ `zdn/matoge2024/15/348415.js` 36401428cac52c0ea5aca6365273656a78541eae сборка de4430cc455b1dca75f1502a1e9cf442eb463fca</summary>\n\n## Пример 1\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/63d1d80f-9b0b-4bfe-9648-ed67bbfbd074)\n\n\nВ прямоугольном треугольнике катет и гипотенуза равны $9$ и $15$ соответственно. Найдите другой катет этого треугольника.\n\nОтвет:\n\n12\n\n---\n\n## Пример 2\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/3bddaa9b-3f81-4423-8d21-d849f9dec25e)\n\n\nВ прямоугольном треугольнике катет и гипотенуза равны $4$ и $5$ соответственно. Найдите другой катет этого треугольника.\n\nОтвет:\n\n3\n\n---\n\n## Пример 3\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/6f98fa0e-4660-457b-b88b-aca025a50f21)\n\n\nВ прямоугольном треугольнике катеты равны $6$ и $8$. Найдите площадь этого треугольника.\n\nОтвет:\n\n24\n\n---\n\n## Пример 4\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/b252cb6e-2ed4-4d7b-98aa-089248450f14)\n\n\nВ прямоугольном треугольнике катеты равны $12$ и $16$. Найдите площадь этого треугольника.\n\nОтвет:\n\n96\n\n---\n\n## Пример 5\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/066f2bd7-7de7-4b61-9ba9-8e881386f7f2)\n\n\nВ прямоугольном треугольнике катет и гипотенуза равны $12$ и $20$ соответственно. Найдите другой катет этого треугольника.\n\nОтвет:\n\n16\n\n</details>",
+      "updated_at": "2026-12-02T00:15:48Z",
+      "body": "<details>\n<summary>ПРИМЕРЫ_ЗАДАЧ `zdn/matoge2024/15/348415.js` 36401428cac52c0ea5aca6365273656a78541eae сборка f5a6de3151acbbf10f000315962900ff87e81394</summary>\n\n## Пример 1\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/e97d680d-ac1c-47e1-8644-9b5e68dbdb26)\n\n\nВ прямоугольном треугольнике катеты равны $6$ и $8$. Найдите гипотенузу этого треугольника.\n\nОтвет:\n\n10\n\n---\n\n## Пример 2\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/1b52b21d-a380-4dc9-bdb2-221534f91b64)\n\n\nВ прямоугольном треугольнике катеты равны $8$ и $6$. Найдите гипотенузу этого треугольника.\n\nОтвет:\n\n10\n\n---\n\n## Пример 3\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/dceadb66-5f2b-4767-81f7-9a9689976a87)\n\n\nВ прямоугольном треугольнике катеты равны $3$ и $4$. Найдите площадь этого треугольника.\n\nОтвет:\n\n6\n\n---\n\n## Пример 4\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/ca8527a3-fea5-4dff-9ef3-9236f5e6a844)\n\n\nВ прямоугольном треугольнике катет и гипотенуза равны $5$ и $13$ соответственно. Найдите другой катет этого треугольника.\n\nОтвет:\n\n12\n\n---\n\n## Пример 5\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/b20f6014-3995-49a4-aa53-c38f0c72d91d)\n\n\nВ прямоугольном треугольнике катеты равны $15$ и $20$. Найдите площадь этого треугольника.\n\nОтвет:\n\n150\n\n</details>",
       "author_association": "COLLABORATOR",
       "reactions": {
         "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7328463714/reactions",
@@ -1473,5 +1473,8 @@
       "performed_via_github_app": null,
       "minimized": null
     }
-  ]
+  ],
+  "reviews": [],
+  "cross_references": [],
+  "incomplete": false
 }

@@ -719,8 +719,8 @@
         "site_admin": false
       },
       "created_at": "2026-11-30T12:17:29Z",
-      "updated_at": "2026-12-01T22:47:33Z",
-      "body": "<details>\n<summary>ПРИМЕРЫ_ЗАДАЧ `zdn/matege2024p/2/64485004.js` 5db4f5dc53afc48650b8c412cdd108c7422f17bd сборка de4430cc455b1dca75f1502a1e9cf442eb463fca</summary>\n\n## Пример 1\n\nТекст задания:\n\nДаны векторы $\\overrightarrow{r}(s ;3)$, $\\overrightarrow{y}(4 ;7)$ и $\\overrightarrow{u}(3 ;8)$. Найдите $s$, если $\\frac{3}{4}\\vec{r}\\cdot( 0{,}2 \\vec{y} -0{,}2 \\vec{u})=1,5$.\n\nОтвет:\n\n13\n\nРешение:\n\n$\\overrightarrow{r}=(13 ;3)$\n\n$\\overrightarrow{y}=(4 ;7)$\n\n$\\overrightarrow{u}=(3 ;8)$\n\n---\n\n## Пример 2\n\nТекст задания:\n\nДаны векторы $\\overrightarrow{j}(4 ;d)$, $\\overrightarrow{l}(1 ;6)$ и $\\overrightarrow{u}(9 ;5)$. Найдите $d$, если $-\\frac{2}{5}\\vec{j}\\cdot({1}\\vec{l}-\\frac{1}{2}\\vec{u})=-4,2$.\n\nОтвет:\n\n7\n\nРешение:\n\n$\\overrightarrow{j}=(4 ;7)$\n\n$\\overrightarrow{l}=(1 ;6)$\n\n$\\overrightarrow{u}=(9 ;5)$\n\n---\n\n## Пример 3\n\nТекст задания:\n\nДаны векторы $\\overrightarrow{w}(4 ;x)$, $\\overrightarrow{d}(4 ;5)$ и $\\overrightarrow{p}(3 ;5)$. Найдите $x$, если $\\frac{5}{8}\\vec{w}\\cdot(\\frac{8}{9}\\vec{d}-\\vec{p})=0$.\n\nОтвет:\n\n4\n\nРешение:\n\n$\\overrightarrow{w}=(4 ;4)$\n\n$\\overrightarrow{d}=(4 ;5)$\n\n$\\overrightarrow{p}=(3 ;5)$\n\n---\n\n## Пример 4\n\nТекст задания:\n\nДаны векторы $\\overrightarrow{s}(12 ;8)$, $\\overrightarrow{h}(8 ;10)$ и $\\overrightarrow{y}(x ;1)$. Найдите $x$, если $-3\\vec{s}\\cdot( 0{,}5 \\vec{h}-\\vec{y})=48$.\n\nОтвет:\n\n8\n\nРешение:\n\n$\\overrightarrow{s}=(12 ;8)$\n\n$\\overrightarrow{h}=(8 ;10)$\n\n$\\overrightarrow{y}=(8 ;1)$\n\n---\n\n## Пример 5\n\nТекст задания:\n\nДаны векторы $\\overrightarrow{x}(a ;8)$, $\\overrightarrow{j}(8 ;10)$ и $\\overrightarrow{p}(7 ;11)$. Найдите $a$, если $\\frac{2}{15}\\vec{x}\\cdot(-\\frac{7}{3}\\vec{j}+{2}\\frac{1}{3}\\vec{p})=0$.\n\nОтвет:\n\n8\n\nРешение:\n\n$\\overrightarrow{x}=(8 ;8)$\n\n$\\overrightarrow{j}=(8 ;10)$\n\n$\\overrightarrow{p}=(7 ;11)$\n\n</details>",
+      "updated_at": "2026-12-02T00:19:48Z",
+      "body": "<details>\n<summary>ПРИМЕРЫ_ЗАДАЧ `zdn/matege2024p/2/64485004.js` 5db4f5dc53afc48650b8c412cdd108c7422f17bd сборка f5a6de3151acbbf10f000315962900ff87e81394</summary>\n\n## Пример 1\n\nТекст задания:\n\nДаны векторы $\\overrightarrow{y}(11 ;7)$, $\\overrightarrow{u}(2 ;1)$ и $\\overrightarrow{l}(a ;3)$. Найдите $a$, если $-\\frac{1}{6}\\vec{y}\\cdot({-2}\\vec{u}+\\frac{2}{3}\\vec{l})=0$.\n\nОтвет:\n\n6\n\nРешение:\n\n$\\overrightarrow{y}=(11 ;7)$\n\n$\\overrightarrow{u}=(2 ;1)$\n\n$\\overrightarrow{l}=(6 ;3)$\n\n---\n\n## Пример 2\n\nТекст задания:\n\nДаны векторы $\\overrightarrow{r}(w ;4)$, $\\overrightarrow{t}(5 ;4)$ и $\\overrightarrow{m}(5 ;4)$. Найдите $w$, если $0{,}25 \\vec{r}\\cdot(-\\frac{10}{17}\\vec{t}+\\frac{10}{17}\\vec{m})=0$.\n\nОтвет:\n\n8\n\nРешение:\n\n$\\overrightarrow{r}=(8 ;4)$\n\n$\\overrightarrow{t}=(5 ;4)$\n\n$\\overrightarrow{m}=(5 ;4)$\n\n---\n\n## Пример 3\n\nТекст задания:\n\nДаны векторы $\\overrightarrow{q}(2 ;7)$, $\\overrightarrow{l}(g ;3)$ и $\\overrightarrow{f}(1 ;3)$. Найдите $g$, если $-\\frac{7}{9}\\vec{q}\\cdot(\\frac{1}{2}\\vec{l} -0{,}5 \\vec{f})=0$.\n\nОтвет:\n\n1\n\nРешение:\n\n$\\overrightarrow{q}=(2 ;7)$\n\n$\\overrightarrow{l}=(1 ;3)$\n\n$\\overrightarrow{f}=(1 ;3)$\n\n---\n\n## Пример 4\n\nТекст задания:\n\nДаны векторы $\\overrightarrow{r}(d ;6)$, $\\overrightarrow{h}(3 ;11)$ и $\\overrightarrow{g}(5 ;9)$. Найдите $d$, если $-\\frac{9}{4}\\vec{r}\\cdot( 1{,}25 \\vec{h}{-1}\\frac{1}{4}\\vec{g})=-22,5$.\n\nОтвет:\n\n2\n\nРешение:\n\n$\\overrightarrow{r}=(2 ;6)$\n\n$\\overrightarrow{h}=(3 ;11)$\n\n$\\overrightarrow{g}=(5 ;9)$\n\n---\n\n## Пример 5\n\nТекст задания:\n\nДаны векторы $\\overrightarrow{w}(2 ;2)$, $\\overrightarrow{b}(p ;3)$ и $\\overrightarrow{a}(9 ;7)$. Найдите $p$, если $0{,}5 \\vec{w}\\cdot(-\\vec{b}+\\frac{7}{16}\\vec{a})=0$.\n\nОтвет:\n\n4\n\nРешение:\n\n$\\overrightarrow{w}=(2 ;2)$\n\n$\\overrightarrow{b}=(4 ;3)$\n\n$\\overrightarrow{a}=(9 ;7)$\n\n</details>",
       "author_association": "COLLABORATOR",
       "reactions": {
         "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7278225881/reactions",
@@ -1169,5 +1169,62 @@
       "copilot_code_review_severity": null,
       "copilot_code_review_sources": []
     }
-  ]
+  ],
+  "reviews": [
+    {
+      "id": 4930535993,
+      "node_id": "PRR_kwDOAK4Q5s8AAAABJeICOQ",
+      "user": {
+        "login": "chas-ege-polina",
+        "id": 315095797,
+        "node_id": "U_kgDOEsf69Q",
+        "avatar_url": "https://avatars.githubusercontent.com/u/315095797?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/chas-ege-polina",
+        "html_url": "https://github.com/chas-ege-polina",
+        "followers_url": "https://api.github.com/users/chas-ege-polina/followers",
+        "following_url": "https://api.github.com/users/chas-ege-polina/following{/other_user}",
+        "gists_url": "https://api.github.com/users/chas-ege-polina/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/chas-ege-polina/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/chas-ege-polina/subscriptions",
+        "organizations_url": "https://api.github.com/users/chas-ege-polina/orgs",
+        "repos_url": "https://api.github.com/users/chas-ege-polina/repos",
+        "events_url": "https://api.github.com/users/chas-ege-polina/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/chas-ege-polina/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "Первичное ревью.",
+      "state": "COMMENTED",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/1215#pullrequestreview-4930535993",
+      "pull_request_url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/1215",
+      "author_association": "CONTRIBUTOR",
+      "is_copilot_code_review": false,
+      "copilot_code_review_effort": null,
+      "_links": {
+        "html": {
+          "href": "https://github.com/nickkolok/chas-ege/pull/1215#pullrequestreview-4930535993"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/1215"
+        }
+      },
+      "submitted_at": "2026-08-13T18:48:28Z",
+      "commit_id": "039b1659855aae896e4c22840dd6e50eba13b5b3"
+    }
+  ],
+  "cross_references": [
+    {
+      "actor": "kira-dry-everywhere",
+      "created_at": "2026-11-22T01:05:39Z",
+      "source_number": 3746,
+      "source_title": "[lib] Array.prototype.veclength, scalprod, coordVect",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/3746",
+      "source_is_pr": true,
+      "source_state": "closed",
+      "source_user": "kira-dry-everywhere"
+    }
+  ],
+  "incomplete": false
 }

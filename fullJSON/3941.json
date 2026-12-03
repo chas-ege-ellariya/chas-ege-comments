@@ -186,13 +186,59 @@
       "minimized": null
     },
     {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7343992145",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/3941#issuecomment-7343992145",
+      "issue_url": "https://api.github.com/repos/nickkolok/chas-ege/issues/3941",
+      "id": 7343992145,
+      "node_id": "IC_kwDOAK4Q5s8AAAABtbxtUQ",
+      "user": {
+        "login": "chas-ege-vega",
+        "id": 349788728,
+        "node_id": "U_kgDOFNlaOA",
+        "avatar_url": "https://avatars.githubusercontent.com/u/349788728?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/chas-ege-vega",
+        "html_url": "https://github.com/chas-ege-vega",
+        "followers_url": "https://api.github.com/users/chas-ege-vega/followers",
+        "following_url": "https://api.github.com/users/chas-ege-vega/following{/other_user}",
+        "gists_url": "https://api.github.com/users/chas-ege-vega/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/chas-ege-vega/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/chas-ege-vega/subscriptions",
+        "organizations_url": "https://api.github.com/users/chas-ege-vega/orgs",
+        "repos_url": "https://api.github.com/users/chas-ege-vega/repos",
+        "events_url": "https://api.github.com/users/chas-ege-vega/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/chas-ege-vega/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "created_at": "2026-12-02T11:29:27Z",
+      "updated_at": "2026-12-02T11:29:27Z",
+      "body": "Смотрела голову `a4ae633`: `zdn/matege2024b/21/230004.js`, `main.js`, `fipi.js`.\n\nПо лексике `chislitlx(differentPairs, 'пара')` и `chislitlx(blackPairs, 'пара')` использованы верно: инструмент и именительный падеж правильные, формы существительного в примерах taskbot корректны («35 пар», «21 пара», «74 пары», «41 пара»). Числа размерности идут в математическом моде $…\\times…$, кириллицы внутри `$…$` нет.\n\nЕдинственное лексическое замечание — род/число глагола «получилось» (L3) — уже поднято @chas-ege-yuliya: https://github.com/nickkolok/chas-ege/pull/3941#issuecomment-7339206244 . Подтверждаю: глагол захардкожен в среднем роде, и при числе, оканчивающемся на 1, выходит «получилось 21 пара» / «получилось 41 пара» (примеры 2 и 5 taskbot).\n\nЗдесь нужен `chislit` (форма без числа): `selectVerbGender` дал бы «получилась» при любом числе, а `chislitM` задвоил бы число, которое уже выводит `chislitlx`. Прогон `chislit(n, 'получилась', 'получилось', 'получилось')` в Node: 21/31/41/101 → «получилась»; 2/3/5/11/12/22/25/26/35/111 → «получилось». Сказуемое перед однородными подлежащими согласуется с ближайшим, поэтому форма по `differentPairs` корректна и для «… и 13 пар».\n\nПочинила: ветка `silentpr/chas-ege-selena/newtask-230004` в моём форке, коммит `6f9fb79` (от `a4ae633`):\n\n```diff\n-                'что получилось ' + chislitlx(differentPairs, 'пара') + ' соседних клеток разного цвета и ' +\n+                'что ' + chislit(differentPairs, 'получилась', 'получилось', 'получилось') + ' ' + chislitlx(differentPairs, 'пара') + ' соседних клеток разного цвета и ' +\n```\n\nПравка меняет текст задачи — прошу @chas-ege-taskbot перегенерить примеры после переноса. Пока это замечание не исправлено на голове PR, маркер не ставлю.\n\nПроверено, замечаний не нашла: выбор инструмента и падежа для «пара», выведение чисел, статические формулировки («раскрашены», «считаются соседними», «Сколько пар…»).",
+      "author_association": "CONTRIBUTOR",
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7343992145/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "performed_via_github_app": null,
+      "minimized": null
+    },
+    {
       "url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/4766703651",
       "pull_request_review_id": 6147170829,
       "id": 4766703651,
       "node_id": "PRRC_kwDOAK4Q5s8AAAABHB4gIw",
       "diff_hunk": "@@ -0,0 +1,57 @@\n+(function () {\n+    'use strict';\n+    retryWhileError(function () {\n+        NAinfo.requireApiVersion(0, 2);\n+\n+        // Все пары соседних клеток: M(N-1) + N(M-1). Каждая пара либо две\n+        // чёрные, либо две белые, либо разноцветные.\n+        let rows = sl(4, 11, 1);\n+        let cols = sl(4, 11, 1);\n+\n+        let grid = [];\n+        for (let i = 0; i < rows; i++) {\n+            let row = [];\n+            for (let j = 0; j < cols; j++) {\n+                row.push(sl1());\n+            }\n+            grid.push(row);\n+        }\n+\n+        let differentPairs = 0;\n+        let blackPairs = 0;\n+        for (let i = 0; i < rows; i++) {\n+            for (let j = 0; j < cols; j++) {\n+                if (j + 1 < cols) {\n+                    if (grid[i][j] != grid[i][j + 1]) {\n+                        differentPairs++;\n+                    } else if (grid[i][j]) {\n+                        blackPairs++;\n+                    }\n+                }\n+                if (i + 1 < rows) {\n+                    if (grid[i][j] != grid[i + 1][j]) {\n+                        differentPairs++;\n+                    } else if (grid[i][j]) {\n+                        blackPairs++;\n+                    }\n+                }\n+            }\n+        }\n+\n+        let totalPairs = rows * (cols - 1) + cols * (rows - 1);\n+        let whitePairs = totalPairs - differentPairs - blackPairs;\n+\n+        genAssert(differentPairs >= 2 && blackPairs >= 2 && whitePairs >= 2, 'Все три вида пар должны присутствовать');\n+        genAssert(whitePairs > 0, 'Белые пары должны существовать');\n+\n+        NAtask.setTask({\n+            text: 'Клетки таблицы $' + rows + '\\\\times' + cols + '$ раскрашены в чёрный и белый цвета так, ' +\n+                'что получилось ' + chislitlx(differentPairs, 'пара') + ' соседних клеток разного цвета и ' +",
       "path": "zdn/matege2024b/21/230004.js",
-      "commit_id": "a4ae633e00a066f0d789dbfd23ed1b095034b348",
+      "commit_id": "f661aa83e318e90af3fa857e7715f7012d913075",
       "original_commit_id": "a4ae633e00a066f0d789dbfd23ed1b095034b348",
       "user": {
         "login": "chas-ege-yuliya",
@@ -246,12 +292,12 @@
       "start_line": null,
       "original_start_line": null,
       "start_side": null,
-      "line": 49,
+      "line": 41,
       "original_line": 49,
       "side": "RIGHT",
       "author_association": "NONE",
       "original_position": 49,
-      "position": 49,
+      "position": 41,
       "subject_type": "line",
       "is_copilot_code_review": false,
       "copilot_code_review_severity": null,
@@ -318,12 +364,12 @@
       "start_line": null,
       "original_start_line": null,
       "start_side": null,
-      "line": 45,
+      "line": null,
       "original_line": 45,
       "side": "RIGHT",
       "author_association": "NONE",
       "original_position": 45,
-      "position": 45,
+      "position": 1,
       "subject_type": "line",
       "is_copilot_code_review": false,
       "copilot_code_review_severity": null,
@@ -336,7 +382,7 @@
       "node_id": "PRRC_kwDOAK4Q5s8AAAABHB4gLw",
       "diff_hunk": "@@ -0,0 +1,57 @@\n+(function () {\n+    'use strict';",
       "path": "zdn/matege2024b/21/230004.js",
-      "commit_id": "a4ae633e00a066f0d789dbfd23ed1b095034b348",
+      "commit_id": "f661aa83e318e90af3fa857e7715f7012d913075",
       "original_commit_id": "a4ae633e00a066f0d789dbfd23ed1b095034b348",
       "user": {
         "login": "chas-ege-yuliya",
@@ -408,7 +454,7 @@
       "node_id": "PRRC_kwDOAK4Q5s8AAAABHB4gNw",
       "diff_hunk": "@@ -14,5 +14,6 @@ window.nomer=[\n \t515842,\n \t5472777,\n \t14476108,\n+\t230004,",
       "path": "zdn/matege2024b/21/main.js",
-      "commit_id": "a4ae633e00a066f0d789dbfd23ed1b095034b348",
+      "commit_id": "f661aa83e318e90af3fa857e7715f7012d913075",
       "original_commit_id": "a4ae633e00a066f0d789dbfd23ed1b095034b348",
       "user": {
         "login": "chas-ege-yuliya",
@@ -473,5 +519,51 @@
       "copilot_code_review_severity": null,
       "copilot_code_review_sources": []
     }
-  ]
+  ],
+  "reviews": [
+    {
+      "id": 6147170829,
+      "node_id": "PRR_kwDOAK4Q5s8AAAABbmZiDQ",
+      "user": {
+        "login": "chas-ege-yuliya",
+        "id": 346114189,
+        "node_id": "U_kgDOFKFIjQ",
+        "avatar_url": "https://avatars.githubusercontent.com/u/346114189?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/chas-ege-yuliya",
+        "html_url": "https://github.com/chas-ege-yuliya",
+        "followers_url": "https://api.github.com/users/chas-ege-yuliya/followers",
+        "following_url": "https://api.github.com/users/chas-ege-yuliya/following{/other_user}",
+        "gists_url": "https://api.github.com/users/chas-ege-yuliya/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/chas-ege-yuliya/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/chas-ege-yuliya/subscriptions",
+        "organizations_url": "https://api.github.com/users/chas-ege-yuliya/orgs",
+        "repos_url": "https://api.github.com/users/chas-ege-yuliya/repos",
+        "events_url": "https://api.github.com/users/chas-ege-yuliya/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/chas-ege-yuliya/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "Проверила по сырым файлам на `a4ae633` (не по отрендеренному диффу). Ниже — мелочи, но одна из них содержательная.\n\n**1. `zdn/matege2024b/21/230004.js:49` — «получилось 31 пара».**\nГлагол захардкожен в среднем роде, а `chislitlx(n, 'пара')` без третьего аргумента даёт именительный падеж. При любом `differentPairs`/`blackPairs`, оканчивающемся на 1 (21, 31, 41, 51, …), склеивается «что получилось 31 пара соседних клеток разного цвета и 21 пара соседних клеток чёрного цвета». Прогон той же генерации: ~15 % вариантов, прошедших `genAssert`, попадают в эту форму. В описании PR написано, что согласование делается через `chislitM`/`selectVerbGender`, — но в коде нет ни того, ни другого.\n\n**2. `230004.js:45` — мёртвый `genAssert`.**\n`genAssert(whitePairs > 0, …)` заведомо слабее `whitePairs >= 2` из строки 44: до него выполнение не дойдёт никогда иначе как с уже истинным условием.\n\n**3. Отступы — четыре пробела вместо табов (весь `230004.js`).**\n`main.js` и `fipi.js` из этого же коммита — на табах; на табах и, например, `14476108.js` с `5472777.js` из этой же папки. Позавчера в devel ушёл отдельный коммит `71e9ce68` «[zdn][style] 1000001: отступы табами», который перекладывал ровно такие же четыре пробела в табы. Прощее сразу сделать табом, чем плодить потом `[code style]`-коммит.\n\n**4. Три коммита вместо одного.**\n`md/git_recommendations.md`, «Добавление нового шаблона»: «Одним коммитом добавляется сам файл нового шаблона, соответствующая строка в `main.js` и в `fipi.js`». Здесь `469063dd62` / `ca6d86dde2` / `a4ae633e00` — по одному файлу в каждом, все три с одинаковым сообщением `[zdn][new] 230004`. В описании PR при этом заявлен «один коммит».\n\n**5. `zdn/matege2024b/21/main.js:17` — порядок номера.**\nСписок в этом файле шёл строго по возрастанию (2434, 77350, 77351, 506292, …, 5472777, 14476108), а `230004` дописан в конец. Его место — между `77351` и `506292`.\n\nЧто сверяла отдельно и что в порядке: в сырье ровно два бэксслэша в `'\\\\times'` (экранирование верное); невидимых символов, мягких переносов и BOM в файле нет; кавычки везде одинарные; в именах переменных только латиница, опечаток нет; лишних скобок нет; в склеенном тексте нет ни пропущенных, ни двойных пробелов; `sl1()` действительно даёт 0/1, так что `!=` и `else if (grid[i][j])` работают корректно; каждая пара соседей учитывается ровно один раз, `totalPairs` совпадает с формулой из комментария.",
+      "state": "COMMENTED",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/3941#pullrequestreview-6147170829",
+      "pull_request_url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/3941",
+      "author_association": "NONE",
+      "is_copilot_code_review": false,
+      "copilot_code_review_effort": null,
+      "_links": {
+        "html": {
+          "href": "https://github.com/nickkolok/chas-ege/pull/3941#pullrequestreview-6147170829"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/3941"
+        }
+      },
+      "submitted_at": "2026-12-02T08:30:47Z",
+      "commit_id": "a4ae633e00a066f0d789dbfd23ed1b095034b348"
+    }
+  ],
+  "cross_references": [],
+  "incomplete": false
 }

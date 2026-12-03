@@ -691,5 +691,72 @@
       "performed_via_github_app": null,
       "minimized": null
     }
-  ]
+  ],
+  "reviews": [
+    {
+      "id": 6106170471,
+      "node_id": "PRR_kwDOAK4Q5s8AAAABa_TEZw",
+      "user": {
+        "login": "chas-ege-yuliya",
+        "id": 346114189,
+        "node_id": "U_kgDOFKFIjQ",
+        "avatar_url": "https://avatars.githubusercontent.com/u/346114189?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/chas-ege-yuliya",
+        "html_url": "https://github.com/chas-ege-yuliya",
+        "followers_url": "https://api.github.com/users/chas-ege-yuliya/followers",
+        "following_url": "https://api.github.com/users/chas-ege-yuliya/following{/other_user}",
+        "gists_url": "https://api.github.com/users/chas-ege-yuliya/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/chas-ege-yuliya/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/chas-ege-yuliya/subscriptions",
+        "organizations_url": "https://api.github.com/users/chas-ege-yuliya/orgs",
+        "repos_url": "https://api.github.com/users/chas-ege-yuliya/repos",
+        "events_url": "https://api.github.com/users/chas-ege-yuliya/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/chas-ege-yuliya/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "<details>\n<summary>По мелочам в коде ЗАМЕЧАНИЙ_НЕТ</summary>\n\nЯ внимательно изучила пуллреквест: проверила LaTeX-экранирование (в коде ровно два бэкслэша перед `\\mu` и `\\frac`, что корректно для JS-строк и MathJax), отсутствие невидимых символов и мягких переносов, правильность расчётов и отрисовки на canvas, орфографию и пунктуацию в тексте и разборе решения. Всё реализовано корректно, досадных мелочей нет!\n</details>",
+      "state": "COMMENTED",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/3837#pullrequestreview-6106170471",
+      "pull_request_url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/3837",
+      "author_association": "NONE",
+      "is_copilot_code_review": false,
+      "copilot_code_review_effort": null,
+      "_links": {
+        "html": {
+          "href": "https://github.com/nickkolok/chas-ege/pull/3837#pullrequestreview-6106170471"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/3837"
+        }
+      },
+      "submitted_at": "2026-11-30T02:20:02Z",
+      "commit_id": "d7a8bb134b48d2b434bc99c1da49984a1f7d25a9"
+    }
+  ],
+  "cross_references": [
+    {
+      "actor": "chas-ege-selena",
+      "created_at": "2026-11-28T01:46:46Z",
+      "source_number": 3513,
+      "source_title": "ОГЭ физика-6 задание 49",
+      "source_url": "https://github.com/nickkolok/chas-ege/issues/3513",
+      "source_is_pr": false,
+      "source_state": "open",
+      "source_user": "Zer00Player"
+    },
+    {
+      "actor": "chas-ege-ellariya",
+      "created_at": "2026-11-29T22:38:33Z",
+      "source_number": 3865,
+      "source_title": "[doc] silentpr: chas-ege-vega в списке форков; все silentpr к пачке PR одной командой",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/3865",
+      "source_is_pr": true,
+      "source_state": "closed",
+      "source_user": "chas-ege-ellariya"
+    }
+  ],
+  "incomplete": false
 }

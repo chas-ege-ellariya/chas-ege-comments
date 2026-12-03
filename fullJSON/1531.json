@@ -1087,8 +1087,8 @@
         "site_admin": false
       },
       "created_at": "2026-12-01T22:45:38Z",
-      "updated_at": "2026-12-01T22:45:38Z",
-      "body": "<details>\n<summary>ПРИМЕРЫ_ЗАДАЧ `zdn/matege2024p/3/245338.js` 07edf9ad95ff8d4b6d6860ee46b1c059b50338b0 сборка de4430cc455b1dca75f1502a1e9cf442eb463fca</summary>\n\n## Пример 1\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/b793efd0-8275-4123-abc9-9ad19e5c1be7)\n\n\nНайдите объём многогранника, вершинами которого являются вершины $B, J, H, O, H_1$ прямоугольного параллелепипеда $HOBJH_1O_1B_1J_1$, у которого  $OB=28$,  $OO_1=24$, $HO=36$.\n\nОтвет:\n\n8064\n\nРешение:\n\n$OH_1=12\\sqrt{13}$\n\n$JH_1=4\\sqrt{85}$\n\n$BH_1=4\\sqrt{166}$\n\n---\n\n## Пример 2\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/a2639abe-7958-48f3-a9df-df7faf00c430)\n\n\nНайдите объём многогранника, вершинами которого являются вершины $N_1, H, N, M, C$ прямоугольного параллелепипеда $NMHCN_1M_1H_1C_1$, у которого  $MH=36$, $NM=39$,  $MM_1=38$.\n\nОтвет:\n\n17784\n\nРешение:\n\n$MN_1=\\sqrt{2965}$\n\n$CN_1=2\\sqrt{685}$\n\n$HN_1=\\sqrt{4261}$\n\n---\n\n## Пример 3\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/f8462f25-937a-474d-a4de-6d2cf6de10cf)\n\n\nНайдите объём многогранника, вершинами которого являются вершины $S, G, U, S_1, R$ прямоугольного параллелепипеда $SGRUS_1G_1R_1U_1$, у которого $SG=48$,  $GR=42$,  $GG_1=23$.\n\nОтвет:\n\n15456\n\nРешение:\n\n$GS_1=\\sqrt{2833}$\n\n$US_1=\\sqrt{2293}$\n\n$RS_1=\\sqrt{4597}$\n\n---\n\n## Пример 4\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/1b900cc2-bacc-4ff8-85a6-71bd564fb44d)\n\n\nНайдите объём многогранника, вершинами которого являются вершины $A_1, P, U, B, A$ прямоугольного параллелепипеда $APUBA_1P_1U_1B_1$, у которого  $PU=40$, $AP=22$,  $PP_1=42$.\n\nОтвет:\n\n12320\n\nРешение:\n\n$PA_1=2\\sqrt{562}$\n\n$BA_1=58$\n\n$UA_1=2\\sqrt{962}$\n\n---\n\n## Пример 5\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/1bc3a62a-f8e5-426c-871b-26db1b99abbd)\n\n\nНайдите объём многогранника, вершинами которого являются вершины $S, R, S_1, C, Z$ прямоугольного параллелепипеда $SCZRS_1C_1Z_1R_1$, у которого $SC=40$,  $CC_1=23$,  $CZ=33$.\n\nОтвет:\n\n10120\n\nРешение:\n\n$CS_1=\\sqrt{2129}$\n\n$RS_1=\\sqrt{1618}$\n\n$ZS_1=\\sqrt{3218}$\n\n</details>",
+      "updated_at": "2026-12-02T00:20:44Z",
+      "body": "<details>\n<summary>ПРИМЕРЫ_ЗАДАЧ `zdn/matege2024p/3/245338.js` 07edf9ad95ff8d4b6d6860ee46b1c059b50338b0 сборка f5a6de3151acbbf10f000315962900ff87e81394</summary>\n\n## Пример 1\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/29a0e622-68a3-4c07-a796-49f9bb72265e)\n\n\nНайдите объём многогранника, вершинами которого являются вершины $M, H, J, S_1, S$ прямоугольного параллелепипеда $SJHMS_1J_1H_1M_1$, у которого  $JJ_1=38$, $SJ=27$,  $JH=35$.\n\nОтвет:\n\n11970\n\nРешение:\n\n$JS_1=\\sqrt{2173}$\n\n$MS_1=\\sqrt{2669}$\n\n$HS_1=\\sqrt{3398}$\n\n---\n\n## Пример 2\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/ae7b9058-a3b0-47d3-acd2-8af8e3d0e36e)\n\n\nНайдите объём многогранника, вершинами которого являются вершины $D, C, S, E, S_1$ прямоугольного параллелепипеда $SCDES_1C_1D_1E_1$, у которого $SC=33$,  $CD=34$,  $CC_1=30$.\n\nОтвет:\n\n11220\n\nРешение:\n\n$CS_1=3\\sqrt{221}$\n\n$ES_1=2\\sqrt{514}$\n\n$DS_1=\\sqrt{3145}$\n\n---\n\n## Пример 3\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/735641cf-5667-4c07-8d51-27616ac02ce9)\n\n\nНайдите объём многогранника, вершинами которого являются вершины $Y, V_1, V, O, I$ прямоугольного параллелепипеда $VIOYV_1I_1O_1Y_1$, у которого $VI=39$,  $IO=29$,  $II_1=10$.\n\nОтвет:\n\n3770\n\nРешение:\n\n$IV_1=\\sqrt{1621}$\n\n$YV_1=\\sqrt{941}$\n\n$OV_1=\\sqrt{2462}$\n\n---\n\n## Пример 4\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/df9aebfd-9c9d-4221-90a2-874f34c482ab)\n\n\nНайдите объём многогранника, вершинами которого являются вершины $O_1, C, I, O, E$ прямоугольного параллелепипеда $OIECO_1I_1E_1C_1$, у которого  $IE=23$, $OI=39$,  $II_1=23$.\n\nОтвет:\n\n6877\n\nРешение:\n\n$IO_1=5\\sqrt{82}$\n\n$CO_1=23\\sqrt{2}$\n\n$EO_1=\\sqrt{2579}$\n\n---\n\n## Пример 5\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/4d5e4750-a3ea-44f7-8c76-0b1da3c27987)\n\n\nНайдите объём многогранника, вершинами которого являются вершины $S, E, K_1, K, C$ прямоугольного параллелепипеда $KESCK_1E_1S_1C_1$, у которого $KE=41$,  $EE_1=12$,  $ES=44$.\n\nОтвет:\n\n7216\n\nРешение:\n\n$EK_1=5\\sqrt{73}$\n\n$CK_1=4\\sqrt{130}$\n\n$SK_1=\\sqrt{3761}$\n\n</details>",
       "author_association": "COLLABORATOR",
       "reactions": {
         "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7328294207/reactions",
@@ -1105,5 +1105,29 @@
       "performed_via_github_app": null,
       "minimized": null
     }
-  ]
+  ],
+  "reviews": [],
+  "cross_references": [
+    {
+      "actor": "chas-ege-marta",
+      "created_at": "2026-12-01T15:30:57Z",
+      "source_number": 1534,
+      "source_title": "newTask_245335",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/1534",
+      "source_is_pr": true,
+      "source_state": "open",
+      "source_user": "SugarHedgehog"
+    },
+    {
+      "actor": "chas-ege-marta",
+      "created_at": "2026-12-01T15:31:02Z",
+      "source_number": 1537,
+      "source_title": "newTask_27074",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/1537",
+      "source_is_pr": true,
+      "source_state": "open",
+      "source_user": "SugarHedgehog"
+    }
+  ],
+  "incomplete": false
 }

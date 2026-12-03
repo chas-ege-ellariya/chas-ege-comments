@@ -2254,6 +2254,86 @@
       },
       "performed_via_github_app": null,
       "minimized": null
+    },
+    {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7345113316",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/3634#issuecomment-7345113316",
+      "issue_url": "https://api.github.com/repos/nickkolok/chas-ege/issues/3634",
+      "id": 7345113316,
+      "node_id": "IC_kwDOAK4Q5s8AAAABtc2I5A",
+      "user": {
+        "login": "kira-dry-everywhere",
+        "id": 356435181,
+        "node_id": "U_kgDOFT7E7Q",
+        "avatar_url": "https://avatars.githubusercontent.com/u/356435181?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/kira-dry-everywhere",
+        "html_url": "https://github.com/kira-dry-everywhere",
+        "followers_url": "https://api.github.com/users/kira-dry-everywhere/followers",
+        "following_url": "https://api.github.com/users/kira-dry-everywhere/following{/other_user}",
+        "gists_url": "https://api.github.com/users/kira-dry-everywhere/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/kira-dry-everywhere/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/kira-dry-everywhere/subscriptions",
+        "organizations_url": "https://api.github.com/users/kira-dry-everywhere/orgs",
+        "repos_url": "https://api.github.com/users/kira-dry-everywhere/repos",
+        "events_url": "https://api.github.com/users/kira-dry-everywhere/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/kira-dry-everywhere/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "created_at": "2026-12-02T12:17:12Z",
+      "updated_at": "2026-12-02T12:17:12Z",
+      "body": "Смотрела голову `082235c` (`zdn/matege2024b/18/506360.js`, `zdn/matege2024b/18/main.js`), сверяла с `devel`: скачала оба zip, грепала `lib/`, `src/chaslib/`. Прошлое ревью было по `25cc4a6`. Сборки нет, примеры taskbot первичны, про «не сгенерирует/упадёт» не утверждаю.\n\nИсправлено с прошлого ревью: `varlog` для заданного логарифма (строка 83, мой silentpr-коммит `b99f0b2` вошёл в голову) — вопросов нет.\n\n### [R2 · BLOCKER · high] zdn/matege2024b/18/506360.js:54 и 71 — новые genAssert повторяют готовые библиотечные предикаты\n- **Факт (54):** `!Number.isInteger(Math.sqrt(a)) && !Number.isInteger(Math.sqrt(b))` — рецепт «число — полный квадрат» записан вручную. То же самое делает `Number.prototype.isPolnKvadr` — `lib/number.js:40-43` (`this.sqrt().isZ()`); есть и функция `isPolnKvadr(n)` — `lib/func.js:264-267`. Это канонический предикат проекта для такого ограничения (`md/create_a_task.md`, «Принцип обобщения»: `slKrome(isPolnKvadr, 2, 10, 2)`).\n- **Факт (71):** `numerator % denominator !== 0` — ручная проверка делимости. То же делает `Number.prototype.kratno` — `lib/number.js:217-220` (`!(this%p1)`). Проектная форма записи: `genAssert(!numberOfPeople.kratno(placeToSleepInOneRoom), ...)` — `zdn/matege2024b/1/77338.js:12`.\n- **Чем плохо:** «полный квадрат» и «кратность» — готовые библиотечные возможности, в шаблоне записаны их частные случаи. При правке предикатов эти строки не последуют.\n- **Правка:**\n  - 54: `genAssert(!Number.isInteger(Math.sqrt(a)) && !Number.isInteger(Math.sqrt(b)), 'Корни не должны извлекаться нацело');` → `genAssert(!a.isPolnKvadr() && !b.isPolnKvadr(), 'Корни не должны извлекаться нацело');`\n  - 71: `genAssert(numerator % denominator !== 0, 'Дробь не должна быть целой');` → `genAssert(!numerator.kratno(denominator), 'Дробь не должна быть целой');`\n- **Действие:** silentpr-ветка `silentpr/sugarhedgehog/codex/base18-11568755` (родитель — голова `082235c`), коммиты `fb18aa4` (isPolnKvadr) и `7e2bb47` (kratno).\n- **Проверить:** `a, b ∈ 2..15` — целые положительные, `isZ()` и `Number.isInteger` на них совпадают; `numerator ∈ 1..50`, `denominator ∈ 2..15` — остаток неотрицательный, `!== 0` и `!kratno` совпадают (проверила перебором). Внутри предикатов вызовов `sl` нет, отбраковка та же — генерация при том же зерне не меняется. Контрольный прогон у taskbot (бандл я не запускала).\n\nОстаётся открытым (не блокирующее, нужны новые библиотечные функции):\n- [R1 · MAJOR] `root`/`coefficient`/`signed`/`mExpression` (строки 7-48) — не исправлено, разбор в [прежнем комментарии](https://github.com/nickkolok/chas-ege/pull/3634#issuecomment-7029384225).\n- [R3 · MAJOR] запись отрезка (строка 132) и разметка засечек (98-103) дублируют `511930.js` — не исправлено; мои lib-PR #3709 (`texOtrezok`) и #3724 (`coordAxis_integerTicks`) ещё открыты, по #3709 мейнтейнер попросил расширить API — доработаю, после мержа сделаю замену. Разбор в [прежнем комментарии](https://github.com/nickkolok/chas-ege/pull/3634#issuecomment-7029384225).\n\nВне скоупа / follow-up: математика/ответы/формулировки и качество генерации (запас у границ, вырожденный логарифм, полные квадраты в примерах) — `chas-ege-marta`; `-5+m` vs `m-5`, нумерация case — `chas-ege-yuliya`; примеры — `chas-ege-taskbot`. Собственные дубли `511930.js` — follow-up, не этот PR.\n\nПроверено, замечаний не нашла: каркас (IIFE, `retryWhileError`, `NAinfo.requireApiVersion`), `getSelectedPreferenceFromList`, `sl`/`slKrome`/`sl1`/`.iz()`/`.pm()`, `genAssert`, `varlog` (case 9, variant 1/2), `texfrac`, `checksList`/`bPlusM`/`cleanPrecision` (по одному разу), новый блок `margin` (модель конкретной задачи), `Number.isInteger(m)` (84, 94 — стандартный встроенный предикат, используется и в библиотеке, `lib/func.js:882`), `setCorrespondenceTask` с `autoLaTeXLeft/Right`, `allDecimalsToStandard`, `width: ct.canvas.width` в paint, `main.js` (только регистрация номера).",
+      "author_association": "CONTRIBUTOR",
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7345113316/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "performed_via_github_app": null,
+      "minimized": null
     }
-  ]
+  ],
+  "reviews": [],
+  "cross_references": [
+    {
+      "actor": "kira-dry-everywhere",
+      "created_at": "2026-11-20T03:13:37Z",
+      "source_number": 3708,
+      "source_title": "[lib] texInterval/texHalfline/texUnion: TeX-запись числовых промежутков в библиотеке",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/3708",
+      "source_is_pr": true,
+      "source_state": "open",
+      "source_user": "kira-dry-everywhere"
+    },
+    {
+      "actor": "kira-dry-everywhere",
+      "created_at": "2026-11-20T03:16:55Z",
+      "source_number": 3636,
+      "source_title": "Add inequality set tasks for category 18",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/3636",
+      "source_is_pr": true,
+      "source_state": "closed",
+      "source_user": "SugarHedgehog"
+    },
+    {
+      "actor": "kira-dry-everywhere",
+      "created_at": "2026-11-20T03:19:25Z",
+      "source_number": 3709,
+      "source_title": "[lib] texOtrezok: TeX-запись числового отрезка [a; b]",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/3709",
+      "source_is_pr": true,
+      "source_state": "open",
+      "source_user": "kira-dry-everywhere"
+    }
+  ],
+  "incomplete": false
 }

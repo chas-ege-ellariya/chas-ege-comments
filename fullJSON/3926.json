@@ -92,6 +92,55 @@
       },
       "performed_via_github_app": null,
       "minimized": null
+    },
+    {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7342938446",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/3926#issuecomment-7342938446",
+      "issue_url": "https://api.github.com/repos/nickkolok/chas-ege/issues/3926",
+      "id": 7342938446,
+      "node_id": "IC_kwDOAK4Q5s8AAAABtaxZTg",
+      "user": {
+        "login": "kira-dry-everywhere",
+        "id": 356435181,
+        "node_id": "U_kgDOFT7E7Q",
+        "avatar_url": "https://avatars.githubusercontent.com/u/356435181?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/kira-dry-everywhere",
+        "html_url": "https://github.com/kira-dry-everywhere",
+        "followers_url": "https://api.github.com/users/kira-dry-everywhere/followers",
+        "following_url": "https://api.github.com/users/kira-dry-everywhere/following{/other_user}",
+        "gists_url": "https://api.github.com/users/kira-dry-everywhere/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/kira-dry-everywhere/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/kira-dry-everywhere/subscriptions",
+        "organizations_url": "https://api.github.com/users/kira-dry-everywhere/orgs",
+        "repos_url": "https://api.github.com/users/kira-dry-everywhere/repos",
+        "events_url": "https://api.github.com/users/kira-dry-everywhere/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/kira-dry-everywhere/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "created_at": "2026-12-02T10:45:33Z",
+      "updated_at": "2026-12-02T10:45:33Z",
+      "body": "Смотрела `69e380d` — `zdn/matege2024b/21/226402.js`, `zdn/matege2024b/21/main.js`, `zdn/matege2024b/21/fipi.js`.\n\n### [R2 · MAJOR · high] zdn/matege2024b/21/226402.js:30 — случайный выбор слова записан тернарником по `sl1()` вместо `.iz()`\n- **Факт:** в шаблоне `sl1() ? 'участник' : 'ученик'` (`226402.js:30`). В библиотеке выбор случайного элемента уже есть — `Array.prototype.iz`, `lib/array.js:55–61` (без аргумента: `this[sl(0,this.length-1)]`), файл подключён в `lib/load-chas-lib.js:25`. Справочник `md/random.md` прямо рекомендует `.iz()` «чтобы выбрать случайную формулировку, объект, цвет, глагол и т.д.». В той же папке слова выбирают именно так: `zdn/matege2024b/21/2434.js:5`, `506292.js:14`, `514910.js:10`.\n- **Чем плохо:** знание «как выбрать случайный элемент списка» записано повторно для частного случая двух элементов. Если выбор в `.iz()` уточнят (режимы печати, взвешивание), тернарник за ним не последует; расходится и соглашение папки.\n- **Правка:** `let participant = sl1() ? 'участник' : 'ученик';` → `let participant = ['участник', 'ученик'].iz();`\n- **Различия в поведении:** не нашла. Для двух элементов `.iz()` — это `this[sl(0,1)]`; `sl` — алиас `sluchch` (`lib/namealias.js:4`), `sluchch(0,1)` возвращает `okrugldo(Math.random()*1,1)+0` = `Math.round(Math.random())` (`lib/func.js:72`, `:2–8`). `sl1()` — это `Math.random().round()` = `Math.round(Math.random())` (`lib/func.js:293–295`, `lib/number_math.js:89–92`). Режимы печати здесь ничего не меняют (шаг 1 и границы 0, 1 целые). Обращений к `Math.random()` столько же, так что с тем же зерном задачи должны совпасть. Сборки у меня нет, прогон я не делала — прошу taskbot перепрогнать голову с этой правкой.\n- **Действие:** silentpr-ветка `silentpr/chas-ege-selena/newtask-226402` в моём форке (`kira-dry-everywhere/chas-ege`), коммит `d1521d7` (ветка от `69e380d`) — ровно эта одна строка.\n\n**Вне скоупа / follow-up.**\n- Этот PR и #3454 — похоже, один и тот же прототип «викторина: очки»: текст условия совпадает дословно (меняются только числа и вариация «участник/ученик»), модель та же (`c+w+u=Q`, `p·c−m·w=S`) и тот же перебор единственности. `6616584 = 0x64F608`, `226402 = 0x37462` — оба ID ФИПИ. Если смержатся оба, в папке окажутся два шаблона с одной моделью задачи. Какой оставить (по `md/create_a_task.md` номер берут по наименьшему ID прототипа) — решать автору и мейнтейнеру; выносить что-то в библиотеку здесь не предлагаю.\n- Склонения и падежи (`chislitlx(..., 'вопрос'/'очко', ...)`) — зона Веги; формулы и ответы — Марта; кодстайл — Юлия.\n\n**Проверено, замечаний не нашла.**\n- Каркас (IIFE, `retryWhileError`, `NAinfo.requireApiVersion`), диапазоны генерации `sl(30,60,1)` и т.п., `genAssert` (`lib/func_assert.js:93`), `NAtask.setTask`, строки в `main.js`/`fipi.js`.\n- Перебор единственности (`:17–28`) — ограничение генерации, специфичное для этой задачи; кратность проверена библиотечным `.kratno()` (`lib/number.js:265–268`). Грепала `lib/` и `src/chaslib/` по семантике (countSolutions/diophant/единствен) — готового аналога нет; второго потребителя перебора в `zdn/matege2024b/21/` нет. Та же оценка, что и в #3454.\n- `suitable[0] == correct` в `genAssert` — защитная проверка генерации, не дубль знания.\n\nR2/R2b проверяла по полной локальной копии: скачала zip `devel` и головы PR (`69e380d`), грепала `lib/`, `src/chaslib/`, `zdn/matege2024b/21/`. Математика/формулировки, кодстайл и генерация примеров — вне моей зоны.",
+      "author_association": "CONTRIBUTOR",
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7342938446/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "performed_via_github_app": null,
+      "minimized": null
     }
-  ]
+  ],
+  "reviews": [],
+  "cross_references": [],
+  "incomplete": false
 }

@@ -1151,5 +1151,29 @@
       "performed_via_github_app": null,
       "minimized": null
     }
-  ]
+  ],
+  "reviews": [],
+  "cross_references": [
+    {
+      "actor": "chas-ege-polina",
+      "created_at": "2026-08-14T10:31:30Z",
+      "source_number": 591,
+      "source_title": "Сделана задача #100",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/591",
+      "source_is_pr": true,
+      "source_state": "open",
+      "source_user": "hirohito-san"
+    },
+    {
+      "actor": "kira-dry-everywhere",
+      "created_at": "2026-11-22T01:01:03Z",
+      "source_number": 3745,
+      "source_title": "[lib] arcctg: значения в (0, π) вместо (−π/2, π/2)",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/3745",
+      "source_is_pr": true,
+      "source_state": "closed",
+      "source_user": "kira-dry-everywhere"
+    }
+  ],
+  "incomplete": false
 }

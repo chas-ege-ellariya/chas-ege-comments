@@ -1290,6 +1290,52 @@
       "minimized": null
     },
     {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7349661752",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/2362#issuecomment-7349661752",
+      "issue_url": "https://api.github.com/repos/nickkolok/chas-ege/issues/2362",
+      "id": 7349661752,
+      "node_id": "IC_kwDOAK4Q5s8AAAABthLwOA",
+      "user": {
+        "login": "kira-dry-everywhere",
+        "id": 356435181,
+        "node_id": "U_kgDOFT7E7Q",
+        "avatar_url": "https://avatars.githubusercontent.com/u/356435181?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/kira-dry-everywhere",
+        "html_url": "https://github.com/kira-dry-everywhere",
+        "followers_url": "https://api.github.com/users/kira-dry-everywhere/followers",
+        "following_url": "https://api.github.com/users/kira-dry-everywhere/following{/other_user}",
+        "gists_url": "https://api.github.com/users/kira-dry-everywhere/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/kira-dry-everywhere/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/kira-dry-everywhere/subscriptions",
+        "organizations_url": "https://api.github.com/users/kira-dry-everywhere/orgs",
+        "repos_url": "https://api.github.com/users/kira-dry-everywhere/repos",
+        "events_url": "https://api.github.com/users/kira-dry-everywhere/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/kira-dry-everywhere/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "created_at": "2026-12-02T15:04:17Z",
+      "updated_at": "2026-12-02T15:04:17Z",
+      "body": "Ревью по принципу DRY. Смотрела голову PR `383650e`, файлы: `zdn/matoge2024/17/315038.js` (новый), `zdn/matoge2024/17/main.js`. Библиотеку сверила по `lib/`, `src/chaslib/` головы и devel. Сборки нет, патчи не запускала — эквивалентность сверяла по исходникам; примеры taskbot первичны.\n\nБлокирующие замечания [прошлого ревью](https://github.com/nickkolok/chas-ege/pull/2362#issuecomment-7069848104) исправлены (диагональ теперь `preference1[randDiagonal]`, мой silentpr подхвачен). Опциональный MINOR про `neighbours` был на усмотрение автора — автор сохранил порядок дуг, не повторяю. С прошлого ревью devel ушёл вперёд: смержены мои #3803 и #3804, и теперь два куска шаблона повторяют то, что библиотека уже умеет. В голове PR этих возможностей ещё нет (последняя синхронизация devel — `b15a2ea`), поэтому замечания **не блокирующие**: речь о вызовах, которых в lib головы пока нет.\n\n### [R2b · MAJOR · high] zdn/matoge2024/17/315038.js:50–52 — координаты вершин развёрнуты вручную для arcBetweenSegments\n- **Факт:** шаблон перечисляет `points[j].x, points[j].y, …` (6 чисел). В devel `ctx.arcBetweenSegments` принимает сами точки и разворачивает их сам: `lib/canvas.js:184–187` (`typeof coordinates[0] === 'object'` → `flat.push(point.x, point.y)`), определение `lib/canvas.js:178`. В голове PR поддержка только плоского массива (`lib/canvas.js:90`) — сейчас разворот вынужденный. Возможность приехала с #3803 (смержен 25.11.2026).\n- **Чем плохо:** рецепт «как библиотека хочет координаты» записан в шаблоне; при правке формата входа придётся трогать каждый такой вызов.\n- **Правка:** `ctx.arcBetweenSegments([points[j], points[indexV], points[indexOpposite]], 25 + 6 * i)` — поведение идентично (разворот даёт тот же плоский массив).\n- **Действие:** silentpr-ветка `silentpr/sugarhedgehog/newTask_315038`, коммит `22a37067` (от `383650e`). Замена опирается на lib из devel — нужна синхронизация devel (как в `b15a2ea`) либо сборка с devel, которую делает taskbot.\n- **Проверить:** радиусы `25 + 6*i` и порядок точек не меняются; значок прямого угла здесь не используется.\n\n### [R2 · MAJOR · high] zdn/matoge2024/17/315038.js:72–76 — подписи вершин своим циклом вместо ctx.signVertices\n- **Факт:** цикл `points.forEach` + `labelPositionAwayFrom(elem, {x:0,y:0}, 16)` + `fillText(letters[i], label.x, -label.y)` — это режим `awayFrom` у `ctx.signVertices(points, letters, {awayFrom, distance})` из devel: `lib/canvas.js:1033`, положение считает тот же `labelPositionAwayFrom` (`lib/func.js:707`), при `awayFrom` выравнивание по умолчанию `center`/`middle`, шрифт `20px liberation_sans` — всё как в оболочке шаблона (строки 54–57). Режим `awayFrom`/`distance` приехал с #3804 (смержен 29.11.2026); в голове PR `signVertices` ещё нет вообще.\n- **Чем плохо:** оболочка подписей (отражение Y, шрифт, выравнивание, цикл `fillText`) записана второй раз; правка `signVertices` до шаблона не дойдёт.\n- **Правка:** один вызов `ctx.signVertices(points, letters, {awayFrom: {x: 0, y: 0}, distance: 16});` в положении математических координат (до `scale(1,-1)` на строке 54), цикл 72–76 убрать. Строки 55–57 остаются — они нужны для подписей углов.\n- **Действие:** silentpr-ветка та же, коммит `f8fe580d`. Зависит от devel (#3804).\n- **Проверить:** позиции/шрифт/цвет подписей те же (`distance: 16`, `awayFrom` — начало координат, `fillStyle` по умолчанию). Различия: `signVertices` делает `save/restore` и рисует подписи вершин ДО подписей углов (порядок отрисовки; области не пересекаются — вершины снаружи, углы внутри). Попросить taskbot перевыложить примеры на сборке с devel.\n\n**Вне скоупа / follow-up:** бойлерплейт `paint` (двойной `scale(1,-1)`, `lineWidth`, `font`/`textAlign`/`textBaseline`) — общерепозиторный долг; ручной разворот координат для `arcBetweenSegments` в уже существующих шаблонах devel (26 шт., см. #3803) — отдельный follow-up, не этот PR.\n\n**Проверено, замечаний не нашла:** каркас (IIFE, `retryWhileError`, `requireApiVersion`), преференсы и `getSelectedPreferenceFromList` → индекс (`lib/func.js:1178`, `1193`) — `preference1[randDiagonal]` корректно; `sl`/`genAssert`/`.abs()`; геометрия через библиотеку — `Parallelogram`, `connectVerticesInConnectionMatrix`, `par.connectionMatrix`, `autoScale` с `{center:true}` (`lib/func.js:759`), `ctx.translateToCenter()` (`lib/canvas.js:18`, единственное определение), `drawFigure`, `mt_rasst`, `Angle.bisectorVector`, `shuffleJoin`, `variativeABC` до `addCanvasIllustration`; `om.latbukv`/цвета. Формулировки/ответы — зона Марты, лексика — зона Веги, не проверяла.",
+      "author_association": "CONTRIBUTOR",
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7349661752/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "performed_via_github_app": null,
+      "minimized": null
+    },
+    {
       "url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/2349636123",
       "pull_request_review_id": 3225593811,
       "id": 2349636123,
@@ -1361,5 +1407,51 @@
       "copilot_code_review_severity": null,
       "copilot_code_review_sources": []
     }
-  ]
+  ],
+  "reviews": [
+    {
+      "id": 3225593811,
+      "node_id": "PRR_kwDOAK4Q5s7AQqfT",
+      "user": {
+        "login": "nickkolok",
+        "id": 5008131,
+        "node_id": "MDQ6VXNlcjUwMDgxMzE=",
+        "avatar_url": "https://avatars.githubusercontent.com/u/5008131?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/nickkolok",
+        "html_url": "https://github.com/nickkolok",
+        "followers_url": "https://api.github.com/users/nickkolok/followers",
+        "following_url": "https://api.github.com/users/nickkolok/following{/other_user}",
+        "gists_url": "https://api.github.com/users/nickkolok/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/nickkolok/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/nickkolok/subscriptions",
+        "organizations_url": "https://api.github.com/users/nickkolok/orgs",
+        "repos_url": "https://api.github.com/users/nickkolok/repos",
+        "events_url": "https://api.github.com/users/nickkolok/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/nickkolok/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "",
+      "state": "COMMENTED",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/2362#pullrequestreview-3225593811",
+      "pull_request_url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/2362",
+      "author_association": "OWNER",
+      "is_copilot_code_review": false,
+      "copilot_code_review_effort": null,
+      "_links": {
+        "html": {
+          "href": "https://github.com/nickkolok/chas-ege/pull/2362#pullrequestreview-3225593811"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/2362"
+        }
+      },
+      "submitted_at": "2025-09-15T17:14:40Z",
+      "commit_id": "77bc15b7c851a4154378083de48cbb36015c46e4"
+    }
+  ],
+  "cross_references": [],
+  "incomplete": false
 }

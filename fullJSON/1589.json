@@ -737,5 +737,19 @@
       "performed_via_github_app": null,
       "minimized": null
     }
-  ]
+  ],
+  "reviews": [],
+  "cross_references": [
+    {
+      "actor": "chas-ege-ellariya",
+      "created_at": "2026-12-01T13:26:57Z",
+      "source_number": 3953,
+      "source_title": "[lib][fix] autoScale: результат — последний масштаб, при котором фигура в поле, а не первый за ним",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/3953",
+      "source_is_pr": true,
+      "source_state": "closed",
+      "source_user": "chas-ege-ellariya"
+    }
+  ],
+  "incomplete": false
 }
