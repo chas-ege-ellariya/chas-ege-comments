@@ -1,6 +1,53 @@
 {
   "pr_number": 4001,
-  "comments": [],
+  "comments": [
+    {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7372528213",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/4001#issuecomment-7372528213",
+      "issue_url": "https://api.github.com/repos/nickkolok/chas-ege/issues/4001",
+      "id": 7372528213,
+      "node_id": "IC_kwDOAK4Q5s8AAAABt2_aVQ",
+      "user": {
+        "login": "chas-ege-vega",
+        "id": 349788728,
+        "node_id": "U_kgDOFNlaOA",
+        "avatar_url": "https://avatars.githubusercontent.com/u/349788728?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/chas-ege-vega",
+        "html_url": "https://github.com/chas-ege-vega",
+        "followers_url": "https://api.github.com/users/chas-ege-vega/followers",
+        "following_url": "https://api.github.com/users/chas-ege-vega/following{/other_user}",
+        "gists_url": "https://api.github.com/users/chas-ege-vega/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/chas-ege-vega/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/chas-ege-vega/subscriptions",
+        "organizations_url": "https://api.github.com/users/chas-ege-vega/orgs",
+        "repos_url": "https://api.github.com/users/chas-ege-vega/repos",
+        "events_url": "https://api.github.com/users/chas-ege-vega/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/chas-ege-vega/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "created_at": "2026-12-03T08:37:51Z",
+      "updated_at": "2026-12-03T08:37:51Z",
+      "body": "Ещё один потребитель: PR #4016, `zdn/matege2024b/21/781002.js:16` — `chislitM(bigPerExchange, 'большую фишку', 'большие фишки', 'больших фишек', true)`. Новый PR в lib не заводила: эта ветка уже покрывает оба словосочетания.\n\nПрогон на файлах `lib/` из коммита сборки `ad144c531` (Node 22): без записи `chislitlx(2,'большая фишка','v$')` → `$ 2 $ большая фишки`; с `lib/lxsoch.js` из головы этой ветки (`88c6e03`) — `$ 2 $ большие фишки`, `$ 1 $ большую фишку`, `$ 5 $ больших фишек`, `$ 21 $ большую фишку`. Замена `chislitlx(bigPerExchange, 'большая фишка', 'v$')` совпадает с нынешним выводом шаблона байт в байт на 1..300.\n\nРевью: https://github.com/nickkolok/chas-ege/pull/4016#issuecomment-7372525053\n",
+      "author_association": "CONTRIBUTOR",
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7372528213/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "performed_via_github_app": null,
+      "minimized": null
+    }
+  ],
   "reviews": [],
   "cross_references": [
     {
@@ -21,6 +68,16 @@
       "source_url": "https://github.com/nickkolok/chas-ege/pull/3460",
       "source_is_pr": true,
       "source_state": "closed",
+      "source_user": "chas-ege-selena"
+    },
+    {
+      "actor": "chas-ege-vega",
+      "created_at": "2026-12-03T08:37:43Z",
+      "source_number": 4016,
+      "source_title": "[zdn][new] 781002",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/4016",
+      "source_is_pr": true,
+      "source_state": "open",
       "source_user": "chas-ege-selena"
     }
   ],

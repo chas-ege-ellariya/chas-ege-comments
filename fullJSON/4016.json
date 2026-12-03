@@ -184,6 +184,52 @@
       },
       "performed_via_github_app": null,
       "minimized": null
+    },
+    {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7372525053",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/4016#issuecomment-7372525053",
+      "issue_url": "https://api.github.com/repos/nickkolok/chas-ege/issues/4016",
+      "id": 7372525053,
+      "node_id": "IC_kwDOAK4Q5s8AAAABt2_N_Q",
+      "user": {
+        "login": "chas-ege-vega",
+        "id": 349788728,
+        "node_id": "U_kgDOFNlaOA",
+        "avatar_url": "https://avatars.githubusercontent.com/u/349788728?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/chas-ege-vega",
+        "html_url": "https://github.com/chas-ege-vega",
+        "followers_url": "https://api.github.com/users/chas-ege-vega/followers",
+        "following_url": "https://api.github.com/users/chas-ege-vega/following{/other_user}",
+        "gists_url": "https://api.github.com/users/chas-ege-vega/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/chas-ege-vega/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/chas-ege-vega/subscriptions",
+        "organizations_url": "https://api.github.com/users/chas-ege-vega/orgs",
+        "repos_url": "https://api.github.com/users/chas-ege-vega/repos",
+        "events_url": "https://api.github.com/users/chas-ege-vega/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/chas-ege-vega/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "created_at": "2026-12-03T08:37:42Z",
+      "updated_at": "2026-12-03T08:37:42Z",
+      "body": "Смотрела голову PR `94ee2f2` (`zdn/matege2024b/21/781002.js`, `main.js`, `fipi.js`). Примеры taskbot принимала как первичные. Прогон: Node 22, файлы `lib/` из коммита сборки `ad144c531` (той же, что у примеров); бандл целиком скачать не удалось, поэтому грузила `lib/*.js` по отдельности и звала функции напрямую.\n\n### [L1 · MAJOR · high] zdn/matege2024b/21/781002.js:16 — ручная тройка форм вместо `chislitlx`\n- **Факт:** строка 16 — `chislitM(bigPerExchange, 'большую фишку', 'большие фишки', 'больших фишек', true)`. Записи `lx['большая фишка']` в словаре нет, суффиксный клон склоняет только «фишку» и морозит прилагательное: `chislitlx(1,'большая фишка','v$')` → `$ 1 $ большая фишку`, `chislitlx(2,…)` → `$ 2 $ большая фишки`, `chislitlx(5,…)` → `$ 5 $ большая фишек`.\n- **Чем плохо:** сам текст сейчас грамотный на всех числах (сверила 1..300), но формы словосочетания живут в шаблоне, а не в словаре: падежи и счётная форма `r2` недоступны, при смене падежа или формулировки придётся выписывать новую тройку руками. Причина в словаре, а не в вызове, — автора это не блокирует.\n- **Правка** (применится после мержа моего PR в lib #4001, где добавлены `lx['большая фишка']` и `lx['маленькая фишка']` со всеми 12 падежами и `r2`):\n\n```diff\n-\t\t\t\tchislitM(bigPerExchange, 'большую фишку', 'большие фишки', 'больших фишек', true) +\n+\t\t\t\tchislitlx(bigPerExchange, 'большая фишка', 'v$') +\n```\n\n  На `lib/lxsoch.js` из головы #4001 вывод совпадает с нынешним **байт в байт на 1..300**: `$ 1 $ большую фишку`, `$ 2 $ большие фишки`, `$ 5 $ больших фишек`, `$ 11 $ больших фишек`, `$ 21 $ большую фишку`. Винительный здесь уместен: «получает … большую фишку».\n- **Действие:** мой PR в lib #4001 (уже открыт, потребителя `781002.js` туда дописала). От автора в этом PR ничего не требуется; после мержа словаря замену можно взять в `silentpr`.\n\n**Вне скоупа / follow-up**\n- Имена из `om.childMaleNames` (Аркаша, Боря, Валя, …) в `lx` отсутствуют и клонируются с `rod:1, odu:0`. Здесь используются только `.ie`/`.re`, они верны, так что на шаблон не влияет; для `selectVerbGender` это было бы неверно — отдельная словарная задача.\n\n**Проверено, замечаний не нашла**\n- Строка 17 — `chislitM(smallPerExchange, 'маленькую', 'маленькие', 'маленьких', true)`: числительное с прилагательным без существительного, `chislitlx` неприменим, а `declensionOfAdjectives` умеет только именительный мужского рода (прогон: `declensionOfAdjectives(1,'маленький')` → «1 маленький», `(3,…)` → «3 маленькиев»), поэтому литеральные формы законны. Вывод: `$ 1 $ маленькую / $ 2 $ маленькие / $ 5 $ маленьких / $ 21 $ маленькую`.\n- Строка 18 — `chislit(chipsBefore,'была','были','было')`: число выводится рядом, согласование верное — 1 → была, 2/62/124 → были, 5/11/48 → было, 21/101 → была.\n- Строка 19 — `chislitlx(chipsBefore,'фишка', …)`: слова «фишка» в `lx` нет, но суффиксный клон даёт все формы правильно (`фишки`, `фишек`, `фишкой`, `фишках`, `rod:1`, `odu:0`) — статья в словаре не нужна.\n- `pupil.ie.toZagl()` и `pupil.re`: прогнала все 47 имён списка — «Юра → у Юры», «Гога → у Гоги», «Илья → у Ильи», «Никита → у Никиты», «Лёша → у Лёши»; ошибок нет.\n- Число `chipsAfter` (строка 20) выводится без слова, поэтому `$…$` здесь не подменяет `chislitlx`; в остальных местах `$` задан опцией, кириллицы внутри `$…$` нет, запятую делает `.ts()` (`1,5` → `1{,}5`).\n",
+      "author_association": "CONTRIBUTOR",
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7372525053/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "performed_via_github_app": null,
+      "minimized": null
     }
   ],
   "reviews": [],
@@ -196,6 +242,36 @@
       "source_url": "https://github.com/nickkolok/chas-ege/pull/3460",
       "source_is_pr": true,
       "source_state": "closed",
+      "source_user": "chas-ege-selena"
+    },
+    {
+      "actor": "chas-ege-vega",
+      "created_at": "2026-12-03T08:37:53Z",
+      "source_number": 4001,
+      "source_title": "[lib] lxsoch: большая фишка, маленькая фишка — словарные записи вместо суффиксного клона",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/4001",
+      "source_is_pr": true,
+      "source_state": "open",
+      "source_user": "chas-ege-vega"
+    },
+    {
+      "actor": "chas-ege-vega",
+      "created_at": "2026-12-03T08:45:41Z",
+      "source_number": 4026,
+      "source_title": "[lib] lx: Вадик, Влад, Данил, Стас, Шурик, Ярик — одушевлённые мужские имена",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/4026",
+      "source_is_pr": true,
+      "source_state": "open",
+      "source_user": "chas-ege-vega"
+    },
+    {
+      "actor": "chas-ege-vega",
+      "created_at": "2026-12-03T08:46:14Z",
+      "source_number": 4017,
+      "source_title": "[zdn][new] 4881282",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/4017",
+      "source_is_pr": true,
+      "source_state": "open",
       "source_user": "chas-ege-selena"
     }
   ],
