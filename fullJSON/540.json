@@ -1,0 +1,524 @@
+{
+  "pr_number": 540,
+  "comments": [
+    {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/59253034",
+      "pull_request_review_id": null,
+      "id": 59253034,
+      "node_id": "MDI0OlB1bGxSZXF1ZXN0UmV2aWV3Q29tbWVudDU5MjUzMDM0",
+      "diff_hunk": "@@ -0,0 +1,30 @@\n+//\n+//\t10. Потомственный коррупционер Федя Взяткин планирует откосить от армии под\n+//\tуглами 4 и 266. Помогите Феде рассчитать сумму, которую нужно попросить у\n+//\tотца, если она выражается формулой |161293 (cos 4°)/(-sin 266°)|\n+//\n+\n+(function(){'use strict';\n+NAinfo.requireApiVersion(0, 0);\n+\n+var PI = 3.14;\n+var angle1 = sl(3,15);\n+var angle2 = sl(220,300);\n+var angle1rad = angle1 * (PI / 180);\n+var angle2rad = angle2 * (PI / 180);",
+      "path": "zdn/humour2016/10/1.js",
+      "commit_id": "8379b22f69d1b09f73bd2dbb6d2ae7f5610c9ab9",
+      "original_commit_id": "1426d875e622812963a96c93df55a2f8b141ee8d",
+      "user": {
+        "login": "nickkolok",
+        "id": 5008131,
+        "node_id": "MDQ6VXNlcjUwMDgxMzE=",
+        "avatar_url": "https://avatars.githubusercontent.com/u/5008131?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/nickkolok",
+        "html_url": "https://github.com/nickkolok",
+        "followers_url": "https://api.github.com/users/nickkolok/followers",
+        "following_url": "https://api.github.com/users/nickkolok/following{/other_user}",
+        "gists_url": "https://api.github.com/users/nickkolok/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/nickkolok/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/nickkolok/subscriptions",
+        "organizations_url": "https://api.github.com/users/nickkolok/orgs",
+        "repos_url": "https://api.github.com/users/nickkolok/repos",
+        "events_url": "https://api.github.com/users/nickkolok/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/nickkolok/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "Не совсем так генерируется. Просто числа, чтобы выражалось через формулы приведения. Посмотрите, пожалуйста, остальную тригонометрию, как там сделано.\n",
+      "created_at": "2016-04-11T18:10:56Z",
+      "updated_at": "2016-04-19T15:36:48Z",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/540#discussion_r59253034",
+      "pull_request_url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/540",
+      "_links": {
+        "self": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/59253034"
+        },
+        "html": {
+          "href": "https://github.com/nickkolok/chas-ege/pull/540#discussion_r59253034"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/540"
+        }
+      },
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/59253034/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "start_line": null,
+      "original_start_line": null,
+      "start_side": null,
+      "line": 14,
+      "original_line": null,
+      "side": "RIGHT",
+      "author_association": "OWNER",
+      "original_position": 14,
+      "position": 14,
+      "subject_type": "line",
+      "is_copilot_code_review": false,
+      "copilot_code_review_severity": null,
+      "copilot_code_review_sources": []
+    },
+    {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/59253146",
+      "pull_request_review_id": null,
+      "id": 59253146,
+      "node_id": "MDI0OlB1bGxSZXF1ZXN0UmV2aWV3Q29tbWVudDU5MjUzMTQ2",
+      "diff_hunk": "@@ -0,0 +1,38 @@\n+//\n+//\t11. Гламурная выпускница Кандализа Изолентова за 5 дней до последнего звонка\n+//\tпомерила талию и решила похудеть. Кандализа нашла в интернете диету, позволяющую\n+//\tсбросить m = n log_a (b/c) килограмм, где n - количество дней, a - количество яблок,\n+//\tсъедаемых в день, b - количество приседаний в день, с - масса творога в дневном\n+//\tрационе. На сколько килограмм похудеет Кандализа, есть будет в течение недели\n+//\tпитаться только яблоками (2 яблока в день) и творогом (100 г в день), делая\n+//\tежедневно 4 подхода по 50 приседаний?\n+//\n+\n+(function(){'use strict';\n+NAinfo.requireApiVersion(0, 0);\n+\n+var m = sl(6,22,2);\n+var days = m / 2;\n+var apples = sl(2,5);\n+var curd = sl(50,100,10);\n+var squats = curd * Math.pow(apples, m / days);\n+\n+NAtask.setTask({\n+\ttext: 'Гламурная выпускница Кандализа Изолентова за ' + chislitlx(days, 'день') + ' до последнего ' +\n+\t'звонка померила талию и решила похудеть. Кандализа нашла в интернете диету, ' +\n+\t'позволяющую сбросить $n \\\\cdot log_a (b/c)$ килограмм, где $n$ - количество дней, ' +\n+\t'$a$ - количество яблок, съедаемых в день, $b$ - количество приседаний в день, $с$ - ' +\n+\t'масса творога в дневном рационе. На сколько килограмм похудеет Кандализа, есть ' +\n+\t'будет в течение ' + days + ' дней питаться только яблоками (' + chislitlx(apples, 'яблоко') + ' в день) и творогом ' +\n+\t'(' + curd + ' г в день), делая ежедневно ' + chislitlx(10, 'подход') + ' по ' + chislitlx(squats / 10, 'приседание') + '?',",
+      "path": "zdn/humour2016/11/1.js",
+      "commit_id": "8379b22f69d1b09f73bd2dbb6d2ae7f5610c9ab9",
+      "original_commit_id": "1426d875e622812963a96c93df55a2f8b141ee8d",
+      "user": {
+        "login": "nickkolok",
+        "id": 5008131,
+        "node_id": "MDQ6VXNlcjUwMDgxMzE=",
+        "avatar_url": "https://avatars.githubusercontent.com/u/5008131?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/nickkolok",
+        "html_url": "https://github.com/nickkolok",
+        "followers_url": "https://api.github.com/users/nickkolok/followers",
+        "following_url": "https://api.github.com/users/nickkolok/following{/other_user}",
+        "gists_url": "https://api.github.com/users/nickkolok/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/nickkolok/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/nickkolok/subscriptions",
+        "organizations_url": "https://api.github.com/users/nickkolok/orgs",
+        "repos_url": "https://api.github.com/users/nickkolok/repos",
+        "events_url": "https://api.github.com/users/nickkolok/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/nickkolok/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "А не будет ли нецелого числа приседаний?\n",
+      "created_at": "2016-04-11T18:11:32Z",
+      "updated_at": "2016-04-19T15:36:48Z",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/540#discussion_r59253146",
+      "pull_request_url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/540",
+      "_links": {
+        "self": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/59253146"
+        },
+        "html": {
+          "href": "https://github.com/nickkolok/chas-ege/pull/540#discussion_r59253146"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/540"
+        }
+      },
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/59253146/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "start_line": null,
+      "original_start_line": null,
+      "start_side": null,
+      "line": 27,
+      "original_line": null,
+      "side": "RIGHT",
+      "author_association": "OWNER",
+      "original_position": 27,
+      "position": 27,
+      "subject_type": "line",
+      "is_copilot_code_review": false,
+      "copilot_code_review_severity": null,
+      "copilot_code_review_sources": []
+    },
+    {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/59253273",
+      "pull_request_review_id": null,
+      "id": 59253273,
+      "node_id": "MDI0OlB1bGxSZXF1ZXN0UmV2aWV3Q29tbWVudDU5MjUzMjcz",
+      "diff_hunk": "@@ -0,0 +1,50 @@\n+//\n+//\t13. Злостный нарушитель Федя Взяткин нанял одного кандидата наук и одного\n+//\tдоктора, чтобы они решили за него ЕГЭ, перекидывая ответы по телефону.\n+//\tКандидат наук может решить треть КИМа за час, а доктор - половину КИМа за\n+//\t40 минут. За какое время они решат весь КИМ, работая вдвоём?\n+//\n+\n+(function(){'use strict';\n+NAinfo.requireApiVersion(0, 0);\n+\n+var time1 = sl(10,60,10);\n+var time2;\n+switch (time1) {\n+\tcase 10:\n+\t\ttime2 = [10,15,30,35].iz();\n+\t\tbreak;\n+\tcase 20:\n+\t\ttime2 = [10,15,20,30].iz();\n+\t\tbreak;\n+\tcase 30:\n+\t\ttime2 = 30;\n+\t\tbreak;\n+\tcase 40:\n+\t\ttime2 = [15,20,30,40].iz();\n+\t\tbreak;\n+\tcase 50:\n+\t\ttime2 = 15;\n+\t\tbreak;\n+\tcase 60:\n+\t\ttime2 = [10,30].iz();\n+\t\tbreak;\n+\n+}\n+\n+NAtask.setTask({",
+      "path": "zdn/humour2016/13/1.js",
+      "commit_id": "8379b22f69d1b09f73bd2dbb6d2ae7f5610c9ab9",
+      "original_commit_id": "1426d875e622812963a96c93df55a2f8b141ee8d",
+      "user": {
+        "login": "nickkolok",
+        "id": 5008131,
+        "node_id": "MDQ6VXNlcjUwMDgxMzE=",
+        "avatar_url": "https://avatars.githubusercontent.com/u/5008131?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/nickkolok",
+        "html_url": "https://github.com/nickkolok",
+        "followers_url": "https://api.github.com/users/nickkolok/followers",
+        "following_url": "https://api.github.com/users/nickkolok/following{/other_user}",
+        "gists_url": "https://api.github.com/users/nickkolok/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/nickkolok/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/nickkolok/subscriptions",
+        "organizations_url": "https://api.github.com/users/nickkolok/orgs",
+        "repos_url": "https://api.github.com/users/nickkolok/repos",
+        "events_url": "https://api.github.com/users/nickkolok/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/nickkolok/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "Исходный вариант \"за час\", как я понимаю, никогда не выпадает?\n",
+      "created_at": "2016-04-11T18:12:16Z",
+      "updated_at": "2016-04-19T15:36:48Z",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/540#discussion_r59253273",
+      "pull_request_url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/540",
+      "_links": {
+        "self": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/59253273"
+        },
+        "html": {
+          "href": "https://github.com/nickkolok/chas-ege/pull/540#discussion_r59253273"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/540"
+        }
+      },
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/59253273/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "start_line": null,
+      "original_start_line": null,
+      "start_side": null,
+      "line": 39,
+      "original_line": null,
+      "side": "RIGHT",
+      "author_association": "OWNER",
+      "original_position": 35,
+      "position": 1,
+      "subject_type": "line",
+      "is_copilot_code_review": false,
+      "copilot_code_review_severity": null,
+      "copilot_code_review_sources": []
+    },
+    {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/59254175",
+      "pull_request_review_id": null,
+      "id": 59254175,
+      "node_id": "MDI0OlB1bGxSZXF1ZXN0UmV2aWV3Q29tbWVudDU5MjU0MTc1",
+      "diff_hunk": "@@ -0,0 +1,32 @@\n+//\n+//\t8. Наблюдательный гопник Димон Чёткий из 11 \"Ё\" после третьей неудачной\n+//\tпопытки заметил, что горизонтальная скорость (в метрах в секунду) розы, гневно\n+//\tотшвыриваемой отличницей Вероникой из 11 \"А\", изменяется по закону v=1-t/20,\n+//\tгде t - время в секундах, а после 10 секунд полёта роза падает. Как далеко\n+//\tуспевает улететь роза от Вероники, прежде чем коснётся земли?\n+//\n+\n+(function(){'use strict';\n+NAinfo.requireApiVersion(0, 0);\n+\n+var school = sl(9,11);",
+      "path": "zdn/humour2016/8/1.js",
+      "commit_id": "8379b22f69d1b09f73bd2dbb6d2ae7f5610c9ab9",
+      "original_commit_id": "1426d875e622812963a96c93df55a2f8b141ee8d",
+      "user": {
+        "login": "nickkolok",
+        "id": 5008131,
+        "node_id": "MDQ6VXNlcjUwMDgxMzE=",
+        "avatar_url": "https://avatars.githubusercontent.com/u/5008131?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/nickkolok",
+        "html_url": "https://github.com/nickkolok",
+        "followers_url": "https://api.github.com/users/nickkolok/followers",
+        "following_url": "https://api.github.com/users/nickkolok/following{/other_user}",
+        "gists_url": "https://api.github.com/users/nickkolok/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/nickkolok/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/nickkolok/subscriptions",
+        "organizations_url": "https://api.github.com/users/nickkolok/orgs",
+        "repos_url": "https://api.github.com/users/nickkolok/repos",
+        "events_url": "https://api.github.com/users/nickkolok/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/nickkolok/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "Класс менять как раз не надо, как и буквы. Набор-то про выпускной.\n",
+      "created_at": "2016-04-11T18:17:44Z",
+      "updated_at": "2016-04-19T15:36:48Z",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/540#discussion_r59254175",
+      "pull_request_url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/540",
+      "_links": {
+        "self": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/59254175"
+        },
+        "html": {
+          "href": "https://github.com/nickkolok/chas-ege/pull/540#discussion_r59254175"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/540"
+        }
+      },
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/59254175/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "start_line": null,
+      "original_start_line": null,
+      "start_side": null,
+      "line": 12,
+      "original_line": null,
+      "side": "RIGHT",
+      "author_association": "OWNER",
+      "original_position": 12,
+      "position": 12,
+      "subject_type": "line",
+      "is_copilot_code_review": false,
+      "copilot_code_review_severity": null,
+      "copilot_code_review_sources": []
+    },
+    {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/59700493",
+      "pull_request_review_id": null,
+      "id": 59700493,
+      "node_id": "MDI0OlB1bGxSZXF1ZXN0UmV2aWV3Q29tbWVudDU5NzAwNDkz",
+      "diff_hunk": "@@ -0,0 +1,38 @@\n+//\n+//\t11. Гламурная выпускница Кандализа Изолентова за 5 дней до последнего звонка\n+//\tпомерила талию и решила похудеть. Кандализа нашла в интернете диету, позволяющую\n+//\tсбросить m = n log_a (b/c) килограмм, где n - количество дней, a - количество яблок,\n+//\tсъедаемых в день, b - количество приседаний в день, с - масса творога в дневном\n+//\tрационе. На сколько килограмм похудеет Кандализа, есть будет в течение недели\n+//\tпитаться только яблоками (2 яблока в день) и творогом (100 г в день), делая\n+//\tежедневно 4 подхода по 50 приседаний?\n+//\n+\n+(function(){'use strict';\n+NAinfo.requireApiVersion(0, 0);\n+\n+var m = sl(6,22,2);\n+var days = m / 2;\n+var apples = sl(2,5);\n+var curd = sl(50,100,10);\n+var squats = curd * Math.pow(apples, m / days);\n+\n+NAtask.setTask({\n+\ttext: 'Гламурная выпускница Кандализа Изолентова за ' + chislitlx(days, 'день') + ' до последнего ' +\n+\t'звонка померила талию и решила похудеть. Кандализа нашла в интернете диету, ' +\n+\t'позволяющую сбросить $n \\\\cdot log_a (b/c)$ килограмм, где $n$ - количество дней, ' +\n+\t'$a$ - количество яблок, съедаемых в день, $b$ - количество приседаний в день, $с$ - ' +\n+\t'масса творога в дневном рационе. На сколько килограмм похудеет Кандализа, есть ' +\n+\t'будет в течение ' + days + ' дней питаться только яблоками (' + chislitlx(apples, 'яблоко') + ' в день) и творогом ' +\n+\t'(' + curd + ' г в день), делая ежедневно ' + chislitlx(10, 'подход') + ' по ' + chislitlx(squats / 10, 'приседание') + '?',",
+      "path": "zdn/humour2016/11/1.js",
+      "commit_id": "8379b22f69d1b09f73bd2dbb6d2ae7f5610c9ab9",
+      "original_commit_id": "1426d875e622812963a96c93df55a2f8b141ee8d",
+      "user": null,
+      "body": "Нет, не будет - проверено! Да и в формуле значения подобраны так, что всё замечательно!\n",
+      "created_at": "2016-04-14T11:21:18Z",
+      "updated_at": "2016-04-19T15:36:48Z",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/540#discussion_r59700493",
+      "pull_request_url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/540",
+      "_links": {
+        "self": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/59700493"
+        },
+        "html": {
+          "href": "https://github.com/nickkolok/chas-ege/pull/540#discussion_r59700493"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/540"
+        }
+      },
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/59700493/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "start_line": null,
+      "original_start_line": null,
+      "start_side": null,
+      "line": 27,
+      "original_line": null,
+      "side": "RIGHT",
+      "author_association": "NONE",
+      "original_position": 27,
+      "position": 27,
+      "subject_type": "line",
+      "is_copilot_code_review": false,
+      "copilot_code_review_severity": null,
+      "copilot_code_review_sources": []
+    },
+    {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/59700527",
+      "pull_request_review_id": null,
+      "id": 59700527,
+      "node_id": "MDI0OlB1bGxSZXF1ZXN0UmV2aWV3Q29tbWVudDU5NzAwNTI3",
+      "diff_hunk": "@@ -0,0 +1,50 @@\n+//\n+//\t13. Злостный нарушитель Федя Взяткин нанял одного кандидата наук и одного\n+//\tдоктора, чтобы они решили за него ЕГЭ, перекидывая ответы по телефону.\n+//\tКандидат наук может решить треть КИМа за час, а доктор - половину КИМа за\n+//\t40 минут. За какое время они решат весь КИМ, работая вдвоём?\n+//\n+\n+(function(){'use strict';\n+NAinfo.requireApiVersion(0, 0);\n+\n+var time1 = sl(10,60,10);\n+var time2;\n+switch (time1) {\n+\tcase 10:\n+\t\ttime2 = [10,15,30,35].iz();\n+\t\tbreak;\n+\tcase 20:\n+\t\ttime2 = [10,15,20,30].iz();\n+\t\tbreak;\n+\tcase 30:\n+\t\ttime2 = 30;\n+\t\tbreak;\n+\tcase 40:\n+\t\ttime2 = [15,20,30,40].iz();\n+\t\tbreak;\n+\tcase 50:\n+\t\ttime2 = 15;\n+\t\tbreak;\n+\tcase 60:\n+\t\ttime2 = [10,30].iz();\n+\t\tbreak;\n+\n+}\n+\n+NAtask.setTask({",
+      "path": "zdn/humour2016/13/1.js",
+      "commit_id": "8379b22f69d1b09f73bd2dbb6d2ae7f5610c9ab9",
+      "original_commit_id": "1426d875e622812963a96c93df55a2f8b141ee8d",
+      "user": null,
+      "body": "Всё верно - не выпадает.\n",
+      "created_at": "2016-04-14T11:21:34Z",
+      "updated_at": "2016-04-19T15:36:48Z",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/540#discussion_r59700527",
+      "pull_request_url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/540",
+      "_links": {
+        "self": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/59700527"
+        },
+        "html": {
+          "href": "https://github.com/nickkolok/chas-ege/pull/540#discussion_r59700527"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/540"
+        }
+      },
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/59700527/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "start_line": null,
+      "original_start_line": null,
+      "start_side": null,
+      "line": 39,
+      "original_line": null,
+      "side": "RIGHT",
+      "author_association": "NONE",
+      "original_position": 35,
+      "position": 1,
+      "subject_type": "line",
+      "is_copilot_code_review": false,
+      "copilot_code_review_severity": null,
+      "copilot_code_review_sources": []
+    },
+    {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/59700710",
+      "pull_request_review_id": null,
+      "id": 59700710,
+      "node_id": "MDI0OlB1bGxSZXF1ZXN0UmV2aWV3Q29tbWVudDU5NzAwNzEw",
+      "diff_hunk": "@@ -0,0 +1,32 @@\n+//\n+//\t8. Наблюдательный гопник Димон Чёткий из 11 \"Ё\" после третьей неудачной\n+//\tпопытки заметил, что горизонтальная скорость (в метрах в секунду) розы, гневно\n+//\tотшвыриваемой отличницей Вероникой из 11 \"А\", изменяется по закону v=1-t/20,\n+//\tгде t - время в секундах, а после 10 секунд полёта роза падает. Как далеко\n+//\tуспевает улететь роза от Вероники, прежде чем коснётся земли?\n+//\n+\n+(function(){'use strict';\n+NAinfo.requireApiVersion(0, 0);\n+\n+var school = sl(9,11);",
+      "path": "zdn/humour2016/8/1.js",
+      "commit_id": "8379b22f69d1b09f73bd2dbb6d2ae7f5610c9ab9",
+      "original_commit_id": "1426d875e622812963a96c93df55a2f8b141ee8d",
+      "user": null,
+      "body": "Да, но ведь как звучит хорошо - девятиклассник пытается добиться одиннадцатиклассницу. Или наоборот - одиннадцатиклассник девятиклассницу. Правда жизни, прекрасно смотрится! \n",
+      "created_at": "2016-04-14T11:23:42Z",
+      "updated_at": "2016-04-19T15:36:48Z",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/540#discussion_r59700710",
+      "pull_request_url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/540",
+      "_links": {
+        "self": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/59700710"
+        },
+        "html": {
+          "href": "https://github.com/nickkolok/chas-ege/pull/540#discussion_r59700710"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/540"
+        }
+      },
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/59700710/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "start_line": null,
+      "original_start_line": null,
+      "start_side": null,
+      "line": 12,
+      "original_line": null,
+      "side": "RIGHT",
+      "author_association": "NONE",
+      "original_position": 12,
+      "position": 12,
+      "subject_type": "line",
+      "is_copilot_code_review": false,
+      "copilot_code_review_severity": null,
+      "copilot_code_review_sources": []
+    },
+    {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/59731342",
+      "pull_request_review_id": null,
+      "id": 59731342,
+      "node_id": "MDI0OlB1bGxSZXF1ZXN0UmV2aWV3Q29tbWVudDU5NzMxMzQy",
+      "diff_hunk": "@@ -0,0 +1,50 @@\n+//\n+//\t13. Злостный нарушитель Федя Взяткин нанял одного кандидата наук и одного\n+//\tдоктора, чтобы они решили за него ЕГЭ, перекидывая ответы по телефону.\n+//\tКандидат наук может решить треть КИМа за час, а доктор - половину КИМа за\n+//\t40 минут. За какое время они решат весь КИМ, работая вдвоём?\n+//\n+\n+(function(){'use strict';\n+NAinfo.requireApiVersion(0, 0);\n+\n+var time1 = sl(10,60,10);\n+var time2;\n+switch (time1) {\n+\tcase 10:\n+\t\ttime2 = [10,15,30,35].iz();\n+\t\tbreak;\n+\tcase 20:\n+\t\ttime2 = [10,15,20,30].iz();\n+\t\tbreak;\n+\tcase 30:\n+\t\ttime2 = 30;\n+\t\tbreak;\n+\tcase 40:\n+\t\ttime2 = [15,20,30,40].iz();\n+\t\tbreak;\n+\tcase 50:\n+\t\ttime2 = 15;\n+\t\tbreak;\n+\tcase 60:\n+\t\ttime2 = [10,30].iz();\n+\t\tbreak;\n+\n+}\n+\n+NAtask.setTask({",
+      "path": "zdn/humour2016/13/1.js",
+      "commit_id": "8379b22f69d1b09f73bd2dbb6d2ae7f5610c9ab9",
+      "original_commit_id": "1426d875e622812963a96c93df55a2f8b141ee8d",
+      "user": {
+        "login": "nickkolok",
+        "id": 5008131,
+        "node_id": "MDQ6VXNlcjUwMDgxMzE=",
+        "avatar_url": "https://avatars.githubusercontent.com/u/5008131?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/nickkolok",
+        "html_url": "https://github.com/nickkolok",
+        "followers_url": "https://api.github.com/users/nickkolok/followers",
+        "following_url": "https://api.github.com/users/nickkolok/following{/other_user}",
+        "gists_url": "https://api.github.com/users/nickkolok/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/nickkolok/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/nickkolok/subscriptions",
+        "organizations_url": "https://api.github.com/users/nickkolok/orgs",
+        "repos_url": "https://api.github.com/users/nickkolok/repos",
+        "events_url": "https://api.github.com/users/nickkolok/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/nickkolok/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "А надо бы.\n",
+      "created_at": "2016-04-14T14:52:42Z",
+      "updated_at": "2016-04-19T15:36:48Z",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/540#discussion_r59731342",
+      "pull_request_url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/540",
+      "_links": {
+        "self": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/59731342"
+        },
+        "html": {
+          "href": "https://github.com/nickkolok/chas-ege/pull/540#discussion_r59731342"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/540"
+        }
+      },
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/59731342/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "start_line": null,
+      "original_start_line": null,
+      "start_side": null,
+      "line": 39,
+      "original_line": null,
+      "side": "RIGHT",
+      "author_association": "OWNER",
+      "original_position": 35,
+      "position": 1,
+      "subject_type": "line",
+      "is_copilot_code_review": false,
+      "copilot_code_review_severity": null,
+      "copilot_code_review_sources": []
+    }
+  ],
+  "reviews": [],
+  "cross_references": [],
+  "incomplete": false
+}

@@ -1,0 +1,38 @@
+{
+  "pr_number": 3723,
+  "comments": [],
+  "reviews": [],
+  "cross_references": [
+    {
+      "actor": "kira-dry-everywhere",
+      "created_at": "2026-11-20T19:03:03Z",
+      "source_number": 3456,
+      "source_title": "[zdn][new] 14787143: шаблон задачи 21 (book_sheets)",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/3456",
+      "source_is_pr": true,
+      "source_state": "closed",
+      "source_user": "chas-ege-selena"
+    },
+    {
+      "actor": "kira-dry-everywhere",
+      "created_at": "2026-12-02T19:21:54Z",
+      "source_number": 3928,
+      "source_title": "[zdn][new] 226618",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/3928",
+      "source_is_pr": true,
+      "source_state": "closed",
+      "source_user": "chas-ege-selena"
+    },
+    {
+      "actor": "kira-dry-everywhere",
+      "created_at": "2026-12-03T04:37:59Z",
+      "source_number": 3996,
+      "source_title": "[zdn][new] 2849170",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/3996",
+      "source_is_pr": true,
+      "source_state": "open",
+      "source_user": "chas-ege-selena"
+    }
+  ],
+  "incomplete": false
+}

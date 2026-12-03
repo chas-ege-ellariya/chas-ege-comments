@@ -1,0 +1,18 @@
+{
+  "pr_number": 3722,
+  "comments": [],
+  "reviews": [],
+  "cross_references": [
+    {
+      "actor": "kira-dry-everywhere",
+      "created_at": "2026-11-20T18:58:26Z",
+      "source_number": 3567,
+      "source_title": "Add task 320169 to category 5",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/3567",
+      "source_is_pr": true,
+      "source_state": "open",
+      "source_user": "SugarHedgehog"
+    }
+  ],
+  "incomplete": false
+}

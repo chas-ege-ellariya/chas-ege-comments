@@ -1,0 +1,18 @@
+{
+  "pr_number": 3693,
+  "comments": [],
+  "reviews": [],
+  "cross_references": [
+    {
+      "actor": "kira-dry-everywhere",
+      "created_at": "2026-11-18T17:48:03Z",
+      "source_number": 1460,
+      "source_title": "Наброски С1",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/1460",
+      "source_is_pr": true,
+      "source_state": "open",
+      "source_user": "Kalendar2"
+    }
+  ],
+  "incomplete": false
+}

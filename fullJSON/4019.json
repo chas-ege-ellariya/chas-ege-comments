@@ -1,0 +1,18 @@
+{
+  "pr_number": 4019,
+  "comments": [],
+  "reviews": [],
+  "cross_references": [
+    {
+      "actor": "chas-ege-vega",
+      "created_at": "2026-12-02T20:58:16Z",
+      "source_number": 3623,
+      "source_title": "Register category 11 applied stereometry tasks",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/3623",
+      "source_is_pr": true,
+      "source_state": "open",
+      "source_user": "SugarHedgehog"
+    }
+  ],
+  "incomplete": false
+}

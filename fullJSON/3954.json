@@ -1,0 +1,28 @@
+{
+  "pr_number": 3954,
+  "comments": [],
+  "reviews": [],
+  "cross_references": [
+    {
+      "actor": "chas-ege-vega",
+      "created_at": "2026-12-01T15:47:42Z",
+      "source_number": 1500,
+      "source_title": "[zdn][new] Long bodies move",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/1500",
+      "source_is_pr": true,
+      "source_state": "open",
+      "source_user": "nickkolok"
+    },
+    {
+      "actor": "chas-ege-ellariya",
+      "created_at": "2026-12-02T23:20:46Z",
+      "source_number": 4023,
+      "source_title": "[zdn][fix] 26595: целое число деталей у второго; «таких же» — только при множественном числе",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/4023",
+      "source_is_pr": true,
+      "source_state": "open",
+      "source_user": "chas-ege-ellariya"
+    }
+  ],
+  "incomplete": false
+}

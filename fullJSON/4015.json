@@ -1,0 +1,18 @@
+{
+  "pr_number": 4015,
+  "comments": [],
+  "reviews": [],
+  "cross_references": [
+    {
+      "actor": "nickkolok",
+      "created_at": "2026-12-02T22:44:39Z",
+      "source_number": 3931,
+      "source_title": "[zdn][new] 226894",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/3931",
+      "source_is_pr": true,
+      "source_state": "closed",
+      "source_user": "chas-ege-selena"
+    }
+  ],
+  "incomplete": false
+}

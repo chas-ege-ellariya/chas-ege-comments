@@ -1,0 +1,138 @@
+{
+  "pr_number": 3683,
+  "comments": [],
+  "reviews": [],
+  "cross_references": [
+    {
+      "actor": "kira-dry-everywhere",
+      "created_at": "2026-11-16T21:54:20Z",
+      "source_number": 3594,
+      "source_title": "[zdn][fix] 511443: возвращены правки из #3371, откатанные повторной заливкой старых коммитов",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/3594",
+      "source_is_pr": true,
+      "source_state": "open",
+      "source_user": "chas-ege-ellariya"
+    },
+    {
+      "actor": "kira-dry-everywhere",
+      "created_at": "2026-11-17T17:38:31Z",
+      "source_number": 3609,
+      "source_title": "[zdn][new] 16460866",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/3609",
+      "source_is_pr": true,
+      "source_state": "open",
+      "source_user": "chas-ege-ellariya"
+    },
+    {
+      "actor": "kira-dry-everywhere",
+      "created_at": "2026-11-18T17:35:23Z",
+      "source_number": 1094,
+      "source_title": "NewTask_27045",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/1094",
+      "source_is_pr": true,
+      "source_state": "open",
+      "source_user": "SugarHedgehog"
+    },
+    {
+      "actor": "kira-dry-everywhere",
+      "created_at": "2026-11-21T21:15:52Z",
+      "source_number": 1054,
+      "source_title": "newTask_318145",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/1054",
+      "source_is_pr": true,
+      "source_state": "open",
+      "source_user": "SugarHedgehog"
+    },
+    {
+      "actor": "kira-dry-everywhere",
+      "created_at": "2026-11-21T21:22:24Z",
+      "source_number": 1092,
+      "source_title": "NewTask_27058",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/1092",
+      "source_is_pr": true,
+      "source_state": "open",
+      "source_user": "SugarHedgehog"
+    },
+    {
+      "actor": "kira-dry-everywhere",
+      "created_at": "2026-11-21T23:27:47Z",
+      "source_number": 1055,
+      "source_title": "Newtask 27052",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/1055",
+      "source_is_pr": true,
+      "source_state": "open",
+      "source_user": "SugarHedgehog"
+    },
+    {
+      "actor": "kira-dry-everywhere",
+      "created_at": "2026-11-22T00:40:45Z",
+      "source_number": 1053,
+      "source_title": "newTask 27160",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/1053",
+      "source_is_pr": true,
+      "source_state": "open",
+      "source_user": "SugarHedgehog"
+    },
+    {
+      "actor": "kira-dry-everywhere",
+      "created_at": "2026-11-22T01:04:22Z",
+      "source_number": 3221,
+      "source_title": "[zdn] 27118 - добавить уже/ниже к шире/выше - close #1161",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/3221",
+      "source_is_pr": true,
+      "source_state": "open",
+      "source_user": "nickkolok"
+    },
+    {
+      "actor": "kira-dry-everywhere",
+      "created_at": "2026-11-22T01:10:03Z",
+      "source_number": 1051,
+      "source_title": "newTask 27094",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/1051",
+      "source_is_pr": true,
+      "source_state": "open",
+      "source_user": "SugarHedgehog"
+    },
+    {
+      "actor": "kira-dry-everywhere",
+      "created_at": "2026-11-22T19:13:46Z",
+      "source_number": 1082,
+      "source_title": "NewTask_172",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/1082",
+      "source_is_pr": true,
+      "source_state": "open",
+      "source_user": "SugarHedgehog"
+    },
+    {
+      "actor": "kira-dry-everywhere",
+      "created_at": "2026-11-22T21:55:40Z",
+      "source_number": 1093,
+      "source_title": "NewTask_27046",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/1093",
+      "source_is_pr": true,
+      "source_state": "open",
+      "source_user": "SugarHedgehog"
+    },
+    {
+      "actor": "kira-dry-everywhere",
+      "created_at": "2026-11-22T23:07:25Z",
+      "source_number": 1083,
+      "source_title": "newTask_5077",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/1083",
+      "source_is_pr": true,
+      "source_state": "open",
+      "source_user": "SugarHedgehog"
+    },
+    {
+      "actor": "kira-dry-everywhere",
+      "created_at": "2026-11-24T19:54:51Z",
+      "source_number": 1050,
+      "source_title": "newTask 27135",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/1050",
+      "source_is_pr": true,
+      "source_state": "open",
+      "source_user": "SugarHedgehog"
+    }
+  ],
+  "incomplete": false
+}

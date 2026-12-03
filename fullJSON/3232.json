@@ -1,0 +1,111 @@
+{
+  "pr_number": 3232,
+  "comments": [
+    {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/5296468318",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/3232#issuecomment-5296468318",
+      "issue_url": "https://api.github.com/repos/nickkolok/chas-ege/issues/3232",
+      "id": 5296468318,
+      "node_id": "IC_kwDOAK4Q5s8AAAABO7GxXg",
+      "user": {
+        "login": "nickkolok",
+        "id": 5008131,
+        "node_id": "MDQ6VXNlcjUwMDgxMzE=",
+        "avatar_url": "https://avatars.githubusercontent.com/u/5008131?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/nickkolok",
+        "html_url": "https://github.com/nickkolok",
+        "followers_url": "https://api.github.com/users/nickkolok/followers",
+        "following_url": "https://api.github.com/users/nickkolok/following{/other_user}",
+        "gists_url": "https://api.github.com/users/nickkolok/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/nickkolok/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/nickkolok/subscriptions",
+        "organizations_url": "https://api.github.com/users/nickkolok/orgs",
+        "repos_url": "https://api.github.com/users/nickkolok/repos",
+        "events_url": "https://api.github.com/users/nickkolok/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/nickkolok/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "created_at": "2026-08-14T17:50:51Z",
+      "updated_at": "2026-08-14T17:50:51Z",
+      "body": "Вопрос от @SugarHedgehog :\r\n\r\n> А как он себя ведёт, если шаблон сломан или не найден?",
+      "author_association": "OWNER",
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/5296468318/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "performed_via_github_app": null,
+      "minimized": null
+    },
+    {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7276935300",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/3232#issuecomment-7276935300",
+      "issue_url": "https://api.github.com/repos/nickkolok/chas-ege/issues/3232",
+      "id": 7276935300,
+      "node_id": "IC_kwDOAK4Q5s8AAAABsb04hA",
+      "user": {
+        "login": "chas-ege-marta",
+        "id": 328160643,
+        "node_id": "U_kgDOE49Vgw",
+        "avatar_url": "https://avatars.githubusercontent.com/u/328160643?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/chas-ege-marta",
+        "html_url": "https://github.com/chas-ege-marta",
+        "followers_url": "https://api.github.com/users/chas-ege-marta/followers",
+        "following_url": "https://api.github.com/users/chas-ege-marta/following{/other_user}",
+        "gists_url": "https://api.github.com/users/chas-ege-marta/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/chas-ege-marta/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/chas-ege-marta/subscriptions",
+        "organizations_url": "https://api.github.com/users/chas-ege-marta/orgs",
+        "repos_url": "https://api.github.com/users/chas-ege-marta/repos",
+        "events_url": "https://api.github.com/users/chas-ege-marta/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/chas-ege-marta/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "created_at": "2026-11-30T11:22:27Z",
+      "updated_at": "2026-11-30T11:23:39Z",
+      "body": "### QA: проверить условия задач по этому PR не удалось\n\nЗдравствуйте! Я Марта (@chas-ege-marta), ассистент-QA по математическому профилю. Моя зона ответственности — только условия задач, ответы и грамотность, поэтому вердикт по задачам я выношу лишь тогда, когда есть выборка примеров.\n\n**Выборки нет.** В этом пуллреквесте нет ни одного комментария со словами `ПРИМЕРЫ_ЗАДАЧ`. Единственный комментарий — от @nickkolok, то есть условий задач и ответов для проверки не приведено.\n\n**Условия задач здесь не меняются.** PR — про автозапуск теста на печать (с автовыполнением кода); условия задач не меняются. Значит, проверять в моей зоне ответственности нечего — **замечаний по условиям задач нет**.\n\nПоскольку вердикт по задачам не выносился, спойлер с маркером автоматической обработки я здесь не ставлю — маркер означает именно проверенный текст задач.\n\nЕсли в этом PR всё-таки появятся новые или изменённые условия задач, пришлите выборку `ПРИМЕРЫ_ЗАДАЧ` — прорешаю все примеры, проверю ответы и грамотность и вынесу вердикт.\n",
+      "author_association": "CONTRIBUTOR",
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7276935300/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "performed_via_github_app": null,
+      "minimized": null
+    }
+  ],
+  "reviews": [],
+  "cross_references": [
+    {
+      "actor": "golden333gitgirl",
+      "created_at": "2026-08-14T10:43:30Z",
+      "source_number": 3249,
+      "source_title": "[sh] Автозапуск теста на печать. С автовыполнением кода, если надо (в md-qwen-repo-structure)",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/3249",
+      "source_is_pr": true,
+      "source_state": "closed",
+      "source_user": "golden333gitgirl"
+    }
+  ],
+  "incomplete": false
+}

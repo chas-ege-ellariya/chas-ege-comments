@@ -1,0 +1,88 @@
+{
+  "pr_number": 3757,
+  "comments": [],
+  "reviews": [],
+  "cross_references": [
+    {
+      "actor": "kira-dry-everywhere",
+      "created_at": "2026-11-22T01:59:22Z",
+      "source_number": 2918,
+      "source_title": "[zdn] [new] - 509639",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/2918",
+      "source_is_pr": true,
+      "source_state": "open",
+      "source_user": "SugarHedgehog"
+    },
+    {
+      "actor": "kira-dry-everywhere",
+      "created_at": "2026-11-22T18:35:14Z",
+      "source_number": 2816,
+      "source_title": "[zdn] [new] - 510730",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/2816",
+      "source_is_pr": true,
+      "source_state": "open",
+      "source_user": "SugarHedgehog"
+    },
+    {
+      "actor": "kira-dry-everywhere",
+      "created_at": "2026-11-22T23:09:00Z",
+      "source_number": 3144,
+      "source_title": "[zdn] [new] - 509719 -fix #2806",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/3144",
+      "source_is_pr": true,
+      "source_state": "open",
+      "source_user": "SugarHedgehog"
+    },
+    {
+      "actor": "kira-dry-everywhere",
+      "created_at": "2026-11-22T23:10:48Z",
+      "source_number": 2882,
+      "source_title": "[zdn] [new] - 510146",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/2882",
+      "source_is_pr": true,
+      "source_state": "open",
+      "source_user": "SugarHedgehog"
+    },
+    {
+      "actor": "kira-dry-everywhere",
+      "created_at": "2026-11-23T01:24:58Z",
+      "source_number": 2817,
+      "source_title": "[zdn] [new] - 3357",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/2817",
+      "source_is_pr": true,
+      "source_state": "open",
+      "source_user": "SugarHedgehog"
+    },
+    {
+      "actor": "kira-dry-everywhere",
+      "created_at": "2026-11-23T06:53:17Z",
+      "source_number": 3148,
+      "source_title": "[zdn] [new] - 506337 -fix #2809",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/3148",
+      "source_is_pr": true,
+      "source_state": "open",
+      "source_user": "SugarHedgehog"
+    },
+    {
+      "actor": "kira-dry-everywhere",
+      "created_at": "2026-11-25T01:12:37Z",
+      "source_number": 2880,
+      "source_title": "[zdn] [new] - 507094",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/2880",
+      "source_is_pr": true,
+      "source_state": "open",
+      "source_user": "SugarHedgehog"
+    },
+    {
+      "actor": "chas-ege-ellariya",
+      "created_at": "2026-12-01T01:57:09Z",
+      "source_number": 3910,
+      "source_title": "[test] node-unit-tests*.js разложены по файлам test/<Модуль>/<метод>.js",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/3910",
+      "source_is_pr": true,
+      "source_state": "closed",
+      "source_user": "chas-ege-ellariya"
+    }
+  ],
+  "incomplete": false
+}

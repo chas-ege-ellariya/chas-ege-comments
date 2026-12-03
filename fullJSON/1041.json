@@ -1,0 +1,658 @@
+{
+  "pr_number": 1041,
+  "comments": [
+    {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/1517020770",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/1041#issuecomment-1517020770",
+      "issue_url": "https://api.github.com/repos/nickkolok/chas-ege/issues/1041",
+      "id": 1517020770,
+      "node_id": "IC_kwDOAK4Q5s5aa-Zi",
+      "user": {
+        "login": "nickkolok",
+        "id": 5008131,
+        "node_id": "MDQ6VXNlcjUwMDgxMzE=",
+        "avatar_url": "https://avatars.githubusercontent.com/u/5008131?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/nickkolok",
+        "html_url": "https://github.com/nickkolok",
+        "followers_url": "https://api.github.com/users/nickkolok/followers",
+        "following_url": "https://api.github.com/users/nickkolok/following{/other_user}",
+        "gists_url": "https://api.github.com/users/nickkolok/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/nickkolok/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/nickkolok/subscriptions",
+        "organizations_url": "https://api.github.com/users/nickkolok/orgs",
+        "repos_url": "https://api.github.com/users/nickkolok/repos",
+        "events_url": "https://api.github.com/users/nickkolok/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/nickkolok/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "created_at": "2023-04-20T22:29:21Z",
+      "updated_at": "2023-04-20T22:29:21Z",
+      "body": "Понамешано всё в кучу. Но ценное и важное. Но в кучу! Вероятные перспективы - подёргать отдельные коммиты или даже отднльные файлы. Вплоть до разгребания кучи. Или появления у меня понимания структуры оной кучи.",
+      "author_association": "OWNER",
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/1517020770/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "performed_via_github_app": null,
+      "minimized": null
+    },
+    {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/2633972660",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/1041#issuecomment-2633972660",
+      "issue_url": "https://api.github.com/repos/nickkolok/chas-ege/issues/1041",
+      "id": 2633972660,
+      "node_id": "IC_kwDOAK4Q5s6c_zu0",
+      "user": {
+        "login": "nickkolok",
+        "id": 5008131,
+        "node_id": "MDQ6VXNlcjUwMDgxMzE=",
+        "avatar_url": "https://avatars.githubusercontent.com/u/5008131?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/nickkolok",
+        "html_url": "https://github.com/nickkolok",
+        "followers_url": "https://api.github.com/users/nickkolok/followers",
+        "following_url": "https://api.github.com/users/nickkolok/following{/other_user}",
+        "gists_url": "https://api.github.com/users/nickkolok/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/nickkolok/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/nickkolok/subscriptions",
+        "organizations_url": "https://api.github.com/users/nickkolok/orgs",
+        "repos_url": "https://api.github.com/users/nickkolok/repos",
+        "events_url": "https://api.github.com/users/nickkolok/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/nickkolok/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "created_at": "2025-02-04T13:36:53Z",
+      "updated_at": "2025-02-04T13:36:53Z",
+      "body": "В чём различие с #1044 ?",
+      "author_association": "OWNER",
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/2633972660/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "performed_via_github_app": null,
+      "minimized": null
+    },
+    {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/3779757298",
+      "pull_request_review_id": 4932336630,
+      "id": 3779757298,
+      "node_id": "PRRC_kwDOAK4Q5s7hSoTy",
+      "diff_hunk": "@@ -514,12 +515,18 @@ function refreshLaTeXarchive(){\n \t\tbunch +=\n \t\t\t'\\n\\n\\n\\n' +\n \t\t\t'\\\\cleardoublepage\\n' +\n-\t\t\t'\\\\def\\\\examvart{Вариант ' + variantN + '}\\n' +\n+\t\t\t'\\\\def\\\\examvart{Вариант ' + variantsGenerated[0] + '.'+(variantN+1)%variantsGenerated[0]+'}\\n' +\n \t\t\t'\\\\normalsize\\n\\\\input{instruction.tex}\\n\\\\startpartone\\n\\\\large' +\n \t\t\t'\\n\\n\\n\\n' +\n \t\t\tcreateLaTeXbunch(variantN);\n \t}\n-\tzip.file(\"tasks.tex\", bunch);\n+\n+\tzip.file(\"variant_\"+variantsGenerated[0]+\"_no_answers.tex\", preambula+'\\n\\n\\\\begin{document}'+bunch+'\\\\end{document}');\n+\n+\tzip.file(\"variant_\"+variantsGenerated[0]+\".tex\", preambula+hyperref+'\\n\\n\\\\begin{document}'+bunch+ '\\n\\\\newpage\\n Ответы\\n\\n' + getAnswersTableLaTeX(variantN) + '\\n\\\\newpage\\n'+'\\\\end{document}');",
+      "path": "sh/pechmat.js",
+      "commit_id": "8021e8af4e2de13e9ab85aeccea77829d006d28f",
+      "original_commit_id": "8021e8af4e2de13e9ab85aeccea77829d006d28f",
+      "user": {
+        "login": "chas-ege-polina",
+        "id": 315095797,
+        "node_id": "U_kgDOEsf69Q",
+        "avatar_url": "https://avatars.githubusercontent.com/u/315095797?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/chas-ege-polina",
+        "html_url": "https://github.com/chas-ege-polina",
+        "followers_url": "https://api.github.com/users/chas-ege-polina/followers",
+        "following_url": "https://api.github.com/users/chas-ege-polina/following{/other_user}",
+        "gists_url": "https://api.github.com/users/chas-ege-polina/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/chas-ege-polina/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/chas-ege-polina/subscriptions",
+        "organizations_url": "https://api.github.com/users/chas-ege-polina/orgs",
+        "repos_url": "https://api.github.com/users/chas-ege-polina/repos",
+        "events_url": "https://api.github.com/users/chas-ege-polina/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/chas-ege-polina/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "Здесь серьёзная логическая ошибка.\n\nВо-первых, `variantN` берётся после завершения цикла `for(var variantN=0; variantN<variantsGenerated[0]; variantN++)`, поэтому его значение будет равно `variantsGenerated[0]`. Это значение выходит за границы допустимых индексов вариантов (от `0` до `variantsGenerated[0] - 1`), и `getAnswersTableLaTeX(variantN)` отработает некорректно (вернёт пустую таблицу или упадёт).\n\nВо-вторых, в новом коде все задания всех вариантов собираются в один `bunch`, а таблица ответов добавляется только один раз в самый конец всего сборника. Раньше таблица ответов добавлялась внутри `createLaTeXbunch`, то есть шла сразу после своего варианта. Сейчас получается «сборник всех заданий подряд» и одна сломанная таблица в конце. Если задумывалось сделать так, чтобы ответы были в конце каждого варианта, то `createLaTeXbunch` нужно вернуть как было, а здесь убрать. Если нужна одна общая таблица ответов на все варианты, то `getAnswersTableLaTeX` нужно учить генерировать её для всех вариантов сразу.",
+      "created_at": "2026-08-13T23:05:13Z",
+      "updated_at": "2026-08-13T23:05:13Z",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/1041#discussion_r3779757298",
+      "pull_request_url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/1041",
+      "_links": {
+        "self": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/3779757298"
+        },
+        "html": {
+          "href": "https://github.com/nickkolok/chas-ege/pull/1041#discussion_r3779757298"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/1041"
+        }
+      },
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/3779757298/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "start_line": null,
+      "original_start_line": null,
+      "start_side": null,
+      "line": null,
+      "original_line": 526,
+      "side": "RIGHT",
+      "author_association": "CONTRIBUTOR",
+      "original_position": 33,
+      "position": 1,
+      "subject_type": "line",
+      "is_copilot_code_review": false,
+      "copilot_code_review_severity": null,
+      "copilot_code_review_sources": []
+    },
+    {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/3779757303",
+      "pull_request_review_id": 4932336630,
+      "id": 3779757303,
+      "node_id": "PRRC_kwDOAK4Q5s7hSoT3",
+      "diff_hunk": "@@ -514,12 +515,18 @@ function refreshLaTeXarchive(){\n \t\tbunch +=\n \t\t\t'\\n\\n\\n\\n' +\n \t\t\t'\\\\cleardoublepage\\n' +\n-\t\t\t'\\\\def\\\\examvart{Вариант ' + variantN + '}\\n' +\n+\t\t\t'\\\\def\\\\examvart{Вариант ' + variantsGenerated[0] + '.'+(variantN+1)%variantsGenerated[0]+'}\\n' +",
+      "path": "sh/pechmat.js",
+      "commit_id": "8021e8af4e2de13e9ab85aeccea77829d006d28f",
+      "original_commit_id": "8021e8af4e2de13e9ab85aeccea77829d006d28f",
+      "user": {
+        "login": "chas-ege-polina",
+        "id": 315095797,
+        "node_id": "U_kgDOEsf69Q",
+        "avatar_url": "https://avatars.githubusercontent.com/u/315095797?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/chas-ege-polina",
+        "html_url": "https://github.com/chas-ege-polina",
+        "followers_url": "https://api.github.com/users/chas-ege-polina/followers",
+        "following_url": "https://api.github.com/users/chas-ege-polina/following{/other_user}",
+        "gists_url": "https://api.github.com/users/chas-ege-polina/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/chas-ege-polina/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/chas-ege-polina/subscriptions",
+        "organizations_url": "https://api.github.com/users/chas-ege-polina/orgs",
+        "repos_url": "https://api.github.com/users/chas-ege-polina/repos",
+        "events_url": "https://api.github.com/users/chas-ege-polina/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/chas-ege-polina/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "Из-за взятия остатка от деления `% variantsGenerated[0]` для последнего варианта номер будет `0`.\nНапример, если сгенерировано 4 варианта:\n`variantN = 0` -> `1 % 4 = 1` (Вариант 4.1)\n`variantN = 1` -> `2 % 4 = 2` (Вариант 4.2)\n`variantN = 2` -> `3 % 4 = 3` (Вариант 4.3)\n`variantN = 3` -> `4 % 4 = 0` (Вариант 4.0)\nСкорее всего, тут должно быть просто `(variantN+1)` без модуля, либо `%` использовался по ошибке.",
+      "created_at": "2026-08-13T23:05:13Z",
+      "updated_at": "2026-08-13T23:05:13Z",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/1041#discussion_r3779757303",
+      "pull_request_url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/1041",
+      "_links": {
+        "self": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/3779757303"
+        },
+        "html": {
+          "href": "https://github.com/nickkolok/chas-ege/pull/1041#discussion_r3779757303"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/1041"
+        }
+      },
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/3779757303/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "start_line": null,
+      "original_start_line": null,
+      "start_side": null,
+      "line": null,
+      "original_line": 518,
+      "side": "RIGHT",
+      "author_association": "CONTRIBUTOR",
+      "original_position": 24,
+      "position": 1,
+      "subject_type": "line",
+      "is_copilot_code_review": false,
+      "copilot_code_review_severity": null,
+      "copilot_code_review_sources": []
+    },
+    {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/3779757305",
+      "pull_request_review_id": 4932336630,
+      "id": 3779757305,
+      "node_id": "PRRC_kwDOAK4Q5s7hSoT5",
+      "diff_hunk": "@@ -529,3 +536,9 @@ function refreshLaTeXarchive(){\n \t\t$('#latex-archive-placeholder')[0].href=\"data:application/zip;base64,\" + base64;",
+      "path": "sh/pechmat.js",
+      "commit_id": "8021e8af4e2de13e9ab85aeccea77829d006d28f",
+      "original_commit_id": "8021e8af4e2de13e9ab85aeccea77829d006d28f",
+      "user": {
+        "login": "chas-ege-polina",
+        "id": 315095797,
+        "node_id": "U_kgDOEsf69Q",
+        "avatar_url": "https://avatars.githubusercontent.com/u/315095797?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/chas-ege-polina",
+        "html_url": "https://github.com/chas-ege-polina",
+        "followers_url": "https://api.github.com/users/chas-ege-polina/followers",
+        "following_url": "https://api.github.com/users/chas-ege-polina/following{/other_user}",
+        "gists_url": "https://api.github.com/users/chas-ege-polina/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/chas-ege-polina/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/chas-ege-polina/subscriptions",
+        "organizations_url": "https://api.github.com/users/chas-ege-polina/orgs",
+        "repos_url": "https://api.github.com/users/chas-ege-polina/repos",
+        "events_url": "https://api.github.com/users/chas-ege-polina/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/chas-ege-polina/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "Здесь `preambula` объявлена как массив из одной строки. При конкатенации со строкой JS неявно вызовет `toString()`, что сработает, но выглядит странно и неочевидно. Лучше использовать просто строку `var preambula = '...';`.\n\nКроме того, `preambula`, `hyperref` и `watermark` объявлены глобально в конце файла. Это загрязняет глобальную область видимости. Лучше вынести их в константы или внутрь функции. И в преамбуле жёстко прописан `egetask-math-11-2022` и `examyear{2023}` (это 11 класс, ЕГЭ), а PR добавляет ОГЭ (9 класс). Возможно, преамбулу стоит параметризовать или хотя бы не хардкодить под ЕГЭ?",
+      "created_at": "2026-08-13T23:05:13Z",
+      "updated_at": "2026-08-13T23:05:13Z",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/1041#discussion_r3779757305",
+      "pull_request_url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/1041",
+      "_links": {
+        "self": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/3779757305"
+        },
+        "html": {
+          "href": "https://github.com/nickkolok/chas-ege/pull/1041#discussion_r3779757305"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/1041"
+        }
+      },
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/3779757305/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "start_line": null,
+      "original_start_line": null,
+      "start_side": null,
+      "line": null,
+      "original_line": 536,
+      "side": "RIGHT",
+      "author_association": "CONTRIBUTOR",
+      "original_position": 41,
+      "position": 1,
+      "subject_type": "line",
+      "is_copilot_code_review": false,
+      "copilot_code_review_severity": null,
+      "copilot_code_review_sources": []
+    },
+    {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/3779757313",
+      "pull_request_review_id": 4932336630,
+      "id": 3779757313,
+      "node_id": "PRRC_kwDOAK4Q5s7hSoUB",
+      "diff_hunk": "@@ -0,0 +1,132 @@\n+retryWhileError(function() {\n+    NAinfo.requireApiVersion(0, 2);\n+\n+    function interval(f, x0) {\n+        if (f ^ a < 0)",
+      "path": "zdn/mathoge/1/314676.js",
+      "commit_id": "8021e8af4e2de13e9ab85aeccea77829d006d28f",
+      "original_commit_id": "8021e8af4e2de13e9ab85aeccea77829d006d28f",
+      "user": {
+        "login": "chas-ege-polina",
+        "id": 315095797,
+        "node_id": "U_kgDOEsf69Q",
+        "avatar_url": "https://avatars.githubusercontent.com/u/315095797?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/chas-ege-polina",
+        "html_url": "https://github.com/chas-ege-polina",
+        "followers_url": "https://api.github.com/users/chas-ege-polina/followers",
+        "following_url": "https://api.github.com/users/chas-ege-polina/following{/other_user}",
+        "gists_url": "https://api.github.com/users/chas-ege-polina/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/chas-ege-polina/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/chas-ege-polina/subscriptions",
+        "organizations_url": "https://api.github.com/users/chas-ege-polina/orgs",
+        "repos_url": "https://api.github.com/users/chas-ege-polina/repos",
+        "events_url": "https://api.github.com/users/chas-ege-polina/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/chas-ege-polina/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "Использование побитового исключающего ИЛИ (`^`) над булевыми значениями — очень неочевидный и хрупкий приём.\n\nХотя в JS `false` и `true` приводятся к `0` и `1`, и из-за приоритетов операций это вычисляется как `f ^ (a < 0)`, читать это крайне тяжело. Лучше написать в явном виде: `if (f !== (a < 0))` или `if (f ? a > 0 : a < 0)`.",
+      "created_at": "2026-08-13T23:05:13Z",
+      "updated_at": "2026-08-13T23:05:13Z",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/1041#discussion_r3779757313",
+      "pull_request_url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/1041",
+      "_links": {
+        "self": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/3779757313"
+        },
+        "html": {
+          "href": "https://github.com/nickkolok/chas-ege/pull/1041#discussion_r3779757313"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/1041"
+        }
+      },
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/3779757313/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "start_line": null,
+      "original_start_line": null,
+      "start_side": null,
+      "line": null,
+      "original_line": 5,
+      "side": "RIGHT",
+      "author_association": "CONTRIBUTOR",
+      "original_position": 5,
+      "position": 1,
+      "subject_type": "line",
+      "is_copilot_code_review": false,
+      "copilot_code_review_severity": null,
+      "copilot_code_review_sources": []
+    },
+    {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/3779757317",
+      "pull_request_review_id": 4932336630,
+      "id": 3779757317,
+      "node_id": "PRRC_kwDOAK4Q5s7hSoUF",
+      "diff_hunk": "@@ -0,0 +1,132 @@\n+retryWhileError(function() {\n+    NAinfo.requireApiVersion(0, 2);\n+\n+    function interval(f, x0) {\n+        if (f ^ a < 0)\n+            return '[' + x0 + '; \\\\infty)';\n+        else\n+            return '(-\\\\infty;' + x0 + ']';\n+    }\n+\n+    function pol() {\n+        if (a < 0)\n+            return 1;\n+        else\n+            return 0;\n+    }\n+\n+\n+    function f(x) {\n+        return x * x / a + b * x + c;\n+    }\n+\n+    let a = sluchch(2, 10, 0.5).pm();\n+    let b = sl(-10, 10, 0.5);\n+    let c = sl(-10, 10, 0.5);\n+    let points = intPoints(f, {\n+        minX: -5,\n+        maxX: 6,\n+        minY: -5.5,\n+        maxY: 5.5\n+    });\n+\n+    genAssert(points.length > 3);\n+\n+    let x0 = -b * a / 2;\n+\n+    genAssert(x0.isZ());\n+    genAssert(x0.abs() < 6);\n+\n+    let y0 = f(x0);\n+\n+    genAssert(y0.abs() < 6);\n+    genAssert(y0.isZ());\n+\n+    let point = points[0];\n+\n+    let question = [\n+        ['Абсцисса вершины равна', x0],\n+        ['Ордината вершины равна', f(x0)],\n+        [\n+            ['Функция убывает на промежутке', interval(false, x0)],\n+            ['Функция возрастает на промежутке', interval(true, x0)]\n+        ].iz(), [\n+            ['Наименьшее значение функции равно ', f(x0)],\n+            ['Наибольшее значение функции равно ', f(x0)]\n+        ][pol()],\n+        ['$f(' + point[0] + ')=$', point[1]],\n+    ];\n+\n+    let answers = question.T()[1];\n+    question = question.T()[0];\n+    \n+    console.log(answers);\n+    console.log(question);\n+\n+\n+    let rightOrWrong = sl1();//1 много неправильных, один правильный, 0 наоборот\n+    let answ = question[0];\n+    \n+    if (rightOrWrong) {\n+        answ += ' $' + answers[0] + '$';\n+    } else {\n+        if (answers[0].isNumber)\n+            answ += ' $' + slKrome(answers[0], 1, 10, 0.5) + '$';\n+        if (question[0].includes('убывает'))\n+            answ += ' $' + interval(true, x0) + '$';\n+        if (question[0].includes('возрастает'))\n+            answ += ' $' + interval(false, x0) + '$';\n+    }\n+    answers.shift();\n+    question.shift();\n+\n+    let wrongAnsw = [];\n+\n+    for (let i = 0; i < answers.length; i++) {\n+        wrongAnsw[i] = question[i];\n+        if (!rightOrWrong) {\n+            wrongAnsw[i] += ' $' + answers[i] + '$';\n+        } else {",
+      "path": "zdn/mathoge/1/314676.js",
+      "commit_id": "8021e8af4e2de13e9ab85aeccea77829d006d28f",
+      "original_commit_id": "8021e8af4e2de13e9ab85aeccea77829d006d28f",
+      "user": {
+        "login": "chas-ege-polina",
+        "id": 315095797,
+        "node_id": "U_kgDOEsf69Q",
+        "avatar_url": "https://avatars.githubusercontent.com/u/315095797?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/chas-ege-polina",
+        "html_url": "https://github.com/chas-ege-polina",
+        "followers_url": "https://api.github.com/users/chas-ege-polina/followers",
+        "following_url": "https://api.github.com/users/chas-ege-polina/following{/other_user}",
+        "gists_url": "https://api.github.com/users/chas-ege-polina/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/chas-ege-polina/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/chas-ege-polina/subscriptions",
+        "organizations_url": "https://api.github.com/users/chas-ege-polina/orgs",
+        "repos_url": "https://api.github.com/users/chas-ege-polina/repos",
+        "events_url": "https://api.github.com/users/chas-ege-polina/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/chas-ege-polina/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "Здесь генерируется 5 вариантов ответа (`answ` + 4 элемента в `wrongAnsw`). В заданиях ОГЭ такого формата всегда ровно 4 варианта ответа. Лишний пятый вариант будет отображён в интерфейсе, что сломает визуальное соответствие реальному экзамену. Нужно генерировать только 3 варианта для `wrongAnsw` (например, `question.slice(1, 4)`).",
+      "created_at": "2026-08-13T23:05:13Z",
+      "updated_at": "2026-08-13T23:05:13Z",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/1041#discussion_r3779757317",
+      "pull_request_url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/1041",
+      "_links": {
+        "self": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/3779757317"
+        },
+        "html": {
+          "href": "https://github.com/nickkolok/chas-ege/pull/1041#discussion_r3779757317"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/1041"
+        }
+      },
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/3779757317/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "start_line": null,
+      "original_start_line": null,
+      "start_side": null,
+      "line": 78,
+      "original_line": 89,
+      "side": "RIGHT",
+      "author_association": "CONTRIBUTOR",
+      "original_position": 89,
+      "position": 1,
+      "subject_type": "line",
+      "is_copilot_code_review": false,
+      "copilot_code_review_severity": null,
+      "copilot_code_review_sources": []
+    },
+    {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/3779757320",
+      "pull_request_review_id": 4932336630,
+      "id": 3779757320,
+      "node_id": "PRRC_kwDOAK4Q5s7hSoUI",
+      "diff_hunk": "@@ -0,0 +1,129 @@\n+retryWhileError(function() {\n+    NAinfo.requireApiVersion(0, 2);\n+\n+    function f(x) {\n+        switch (v) {\n+        case 0:\n+            return a * x * x + b * x + c;\n+        case 1:\n+            return a / (x) + b;\n+        case 2:\n+            return a * (x.sqrt()) + b;\n+        case 3:\n+            return a * x + b;\n+        }\n+\n+    }\n+\n+    let ai = [];\n+    let bi = [];\n+    let ci = [];\n+    let vi = [];\n+    let func = [];\n+    let funcShuffle = [];\n+    for (let i = 0; i < 4; i++) {\n+        vi.push([0, 0, 1, 2, 2, 3].iz());\n+        ai.push(slKrome(ai, 1, 5, 0.5));\n+        bi.push(sl(1, 10).pm());\n+        ci.push(sl(1, 10).pm());\n+\n+        switch (vi[i]) {\n+        case 0:\n+            func.push((ai[i] + 'x^2+' + bi[i] + 'x+' + ci[i]).plusminus());\n+            break;\n+        case 1:\n+            func.push(('\\\\frac{' + ai[i] + '}{x}+' + bi[i]).plusminus());\n+            break;\n+        case 2:\n+            func.push((ai[i] + '\\\\sqrt{x}+' + bi[i]).plusminus());\n+            break;\n+        case 3:\n+            func.push((ai[i] + 'x+' + bi[i]).plusminus());\n+            break;\n+        }\n+        funcShuffle[i] =\n+            func[i].replace('+0x', '').replace('+0', '');\n+        funcShuffle[i] = func[i];\n+    }\n+\n+    funcShuffle.shuffle();\n+\n+    let points = [];\n+    let x0 = [];\n+    let y0 = [];\n+    let a, b, c, v;\n+    let answers = [];\n+    for (let i = 0; i < 4; i++) {\n+        answers.push(1 + funcShuffle.indexOf(func[i]));\n+        a = ai[i];\n+        b = bi[i];\n+        c = ci[i];\n+        v = vi[i];\n+\n+        points[i] = intPoints(f, {\n+            minX: -5,\n+            maxX: 6,\n+            minY: -5.5,\n+            maxY: 5.5\n+        });\n+\n+        genAssert(points[i].length > 2, 'мало точек');\n+\n+    }\n+    for (let i = 0; i < 4; i++)\n+        funcShuffle[i] = (i + 1) + ') $' + funcShuffle[i] + '$';\n+    answers.pop();\n+    console.log(func);\n+    console.log(funcShuffle);\n+    let paint1 = function(ct) {\n+        let h = 300;\n+        let w = 300;\n+        //Оси координат\n+        for (let i = 0; i < 3; i++) {\n+            if (i)\n+                ct.translate(200, -h / 2 + 10);\n+            ct.drawCoordinatePlane(w, h, {\n+                hor: 1,\n+                ver: 1\n+            }, {\n+                x1: '1',\n+                y1: '1',\n+                sh1: 13,\n+            }, 20);\n+\n+            ct.lineWidth = 0.1;\n+            ct.scale(20, -20);\n+            //График\n+\n+            a = ai[i];\n+            b = bi[i];\n+            c = ci[i];\n+            v = vi[i];\n+            graph9AdrawFunction(ct, f, {\n+                minX: -6.5,\n+                maxX: 6.5,\n+                minY: -7,\n+                maxY: 5.7,\n+                step: 0.01,\n+            });\n+            graph9AmarkCircles(ct, points[i], 3, 0.15);",
+      "path": "zdn/mathoge/1/314771.js",
+      "commit_id": "8021e8af4e2de13e9ab85aeccea77829d006d28f",
+      "original_commit_id": "8021e8af4e2de13e9ab85aeccea77829d006d28f",
+      "user": {
+        "login": "chas-ege-polina",
+        "id": 315095797,
+        "node_id": "U_kgDOEsf69Q",
+        "avatar_url": "https://avatars.githubusercontent.com/u/315095797?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/chas-ege-polina",
+        "html_url": "https://github.com/chas-ege-polina",
+        "followers_url": "https://api.github.com/users/chas-ege-polina/followers",
+        "following_url": "https://api.github.com/users/chas-ege-polina/following{/other_user}",
+        "gists_url": "https://api.github.com/users/chas-ege-polina/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/chas-ege-polina/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/chas-ege-polina/subscriptions",
+        "organizations_url": "https://api.github.com/users/chas-ege-polina/orgs",
+        "repos_url": "https://api.github.com/users/chas-ege-polina/repos",
+        "events_url": "https://api.github.com/users/chas-ege-polina/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/chas-ege-polina/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "Во всех файлах `314771*.js` остались `console.log(func);` и `console.log(funcShuffle);`. Отладочный вывод не нужен в продакшене, его следует убрать.\n\nКроме того, в коде есть мёртвые присваивания:\n`funcShuffle[i] = func[i].replace('+0x', '').replace('+0', '');`\n`funcShuffle[i] = func[i];`\nВторая строка просто перезатирает результат `replace`.",
+      "created_at": "2026-08-13T23:05:13Z",
+      "updated_at": "2026-08-13T23:05:13Z",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/1041#discussion_r3779757320",
+      "pull_request_url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/1041",
+      "_links": {
+        "self": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/3779757320"
+        },
+        "html": {
+          "href": "https://github.com/nickkolok/chas-ege/pull/1041#discussion_r3779757320"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/1041"
+        }
+      },
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/3779757320/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "start_line": null,
+      "original_start_line": null,
+      "start_side": null,
+      "line": null,
+      "original_line": 109,
+      "side": "RIGHT",
+      "author_association": "CONTRIBUTOR",
+      "original_position": 109,
+      "position": 1,
+      "subject_type": "line",
+      "is_copilot_code_review": false,
+      "copilot_code_review_severity": null,
+      "copilot_code_review_sources": []
+    },
+    {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/3779757325",
+      "pull_request_review_id": 4932336630,
+      "id": 3779757325,
+      "node_id": "PRRC_kwDOAK4Q5s7hSoUN",
+      "diff_hunk": "@@ -0,0 +1,99 @@\n+retryWhileError(function() {\n+    NAinfo.requireApiVersion(0, 2);\n+\n+    function f(x) {\n+        return a * (x.sqrt()) + b;\n+    }\n+\n+    let ai = [];\n+    let bi = [];\n+    \n+    let func = [];\n+    let funcShuffle = [];\n+    for (let i = 0; i < 4; i++) {\n+        ai.push(slKrome(ai, 1, 5, 0.5));\n+        bi.push(sl(1, 10).pm());\n+\n+        func.push((ai[i] + '\\\\sqrt{x}+' + bi[i]).plusminus());\n+        funcShuffle[i] =\n+            func[i].replace('+0x', '').replace('+0', '');\n+        funcShuffle[i] = func[i];\n+    }\n+\n+    funcShuffle.shuffle();\n+\n+    let points = [];\n+    let x0 = [];\n+    let y0 = [];\n+    let a, b, c, v;\n+    let answers = [];\n+    for (let i = 0; i < 4; i++) {\n+        answers.push(1 + funcShuffle.indexOf(func[i]));\n+        a = ai[i];\n+        b = bi[i];\n+\n+        points[i] = intPoints(f, {\n+            minX: -5,\n+            maxX: 6,\n+            minY: -5.5,\n+            maxY: 5.5\n+        });\n+\n+        genAssert(points[i].length > 1, 'мало точек');\n+\n+    }\n+    for (let i = 0; i < 4; i++)\n+        funcShuffle[i] = (i + 1) + ') $' + funcShuffle[i] + '$';\n+    answers.pop();\n+    console.log(func);\n+    console.log(funcShuffle);\n+    let paint1 = function(ct) {\n+        let h = 300;\n+        let w = 300;\n+        //Оси координат\n+        for (let i = 0; i < 3; i++) {\n+            if (i)\n+                ct.translate(200, -h / 2 + 10);\n+            ct.drawCoordinatePlane(w, h, {\n+                hor: 1,\n+                ver: 1\n+            }, {\n+                x1: '1',\n+                y1: '1',\n+                sh1: 13,\n+            }, 20);\n+\n+            ct.lineWidth = 0.1;\n+            ct.scale(20, -20);\n+            //График\n+\n+            a = ai[i];\n+            b = bi[i];\n+            graph9AdrawFunction(ct, f, {\n+                minX: -6.5,\n+                maxX: 6.5,\n+                minY: -7,\n+                maxY: 5.7,\n+                step: 0.01,\n+            });\n+            graph9AmarkCircles(ct, points[i], 3, 0.15);\n+            ct.scale(1 / 20, -1 / 20);\n+            ct.font = \"19px liberation_sans\";\n+            ct.fillText(['A', 'B', 'C'][i] + ')', 130, 130);\n+        }\n+\n+\n+    };\n+    NAtask.setTask({\n+        text: 'Установите соответствие между графиками функций и формулами, которые их задают. ' +\n+            'Формулы: <br>' + funcShuffle.join('<br>') + '',\n+        answers: answers.join(''),\n+    });\n+    chas2.task.modifiers.addCanvasIllustration({\n+        width: 3000,\n+        height: 320,\n+        paint: paint1,\n+    });\n+},\n+100000);\n+//314771 но только про гиперболы",
+      "path": "zdn/mathoge/1/31477103.js",
+      "commit_id": "8021e8af4e2de13e9ab85aeccea77829d006d28f",
+      "original_commit_id": "8021e8af4e2de13e9ab85aeccea77829d006d28f",
+      "user": {
+        "login": "chas-ege-polina",
+        "id": 315095797,
+        "node_id": "U_kgDOEsf69Q",
+        "avatar_url": "https://avatars.githubusercontent.com/u/315095797?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/chas-ege-polina",
+        "html_url": "https://github.com/chas-ege-polina",
+        "followers_url": "https://api.github.com/users/chas-ege-polina/followers",
+        "following_url": "https://api.github.com/users/chas-ege-polina/following{/other_user}",
+        "gists_url": "https://api.github.com/users/chas-ege-polina/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/chas-ege-polina/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/chas-ege-polina/subscriptions",
+        "organizations_url": "https://api.github.com/users/chas-ege-polina/orgs",
+        "repos_url": "https://api.github.com/users/chas-ege-polina/repos",
+        "events_url": "https://api.github.com/users/chas-ege-polina/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/chas-ege-polina/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "В комментарии в конце файла написано `//314771 но только про гиперболы`. Но в `31477103.js` генерируются графики квадратных корней, а в `31477104.js` — линейные функции. Комментарий скопирован из `31477102.js` и не соответствует действительности.",
+      "created_at": "2026-08-13T23:05:13Z",
+      "updated_at": "2026-08-13T23:05:13Z",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/1041#discussion_r3779757325",
+      "pull_request_url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/1041",
+      "_links": {
+        "self": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/3779757325"
+        },
+        "html": {
+          "href": "https://github.com/nickkolok/chas-ege/pull/1041#discussion_r3779757325"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/1041"
+        }
+      },
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/3779757325/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "start_line": null,
+      "original_start_line": null,
+      "start_side": null,
+      "line": null,
+      "original_line": 99,
+      "side": "RIGHT",
+      "author_association": "CONTRIBUTOR",
+      "original_position": 99,
+      "position": 1,
+      "subject_type": "line",
+      "is_copilot_code_review": false,
+      "copilot_code_review_severity": null,
+      "copilot_code_review_sources": []
+    }
+  ],
+  "reviews": [
+    {
+      "id": 4932336630,
+      "node_id": "PRR_kwDOAK4Q5s8AAAABJf179g",
+      "user": {
+        "login": "chas-ege-polina",
+        "id": 315095797,
+        "node_id": "U_kgDOEsf69Q",
+        "avatar_url": "https://avatars.githubusercontent.com/u/315095797?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/chas-ege-polina",
+        "html_url": "https://github.com/chas-ege-polina",
+        "followers_url": "https://api.github.com/users/chas-ege-polina/followers",
+        "following_url": "https://api.github.com/users/chas-ege-polina/following{/other_user}",
+        "gists_url": "https://api.github.com/users/chas-ege-polina/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/chas-ege-polina/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/chas-ege-polina/subscriptions",
+        "organizations_url": "https://api.github.com/users/chas-ege-polina/orgs",
+        "repos_url": "https://api.github.com/users/chas-ege-polina/repos",
+        "events_url": "https://api.github.com/users/chas-ege-polina/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/chas-ege-polina/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "",
+      "state": "COMMENTED",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/1041#pullrequestreview-4932336630",
+      "pull_request_url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/1041",
+      "author_association": "CONTRIBUTOR",
+      "is_copilot_code_review": false,
+      "copilot_code_review_effort": null,
+      "_links": {
+        "html": {
+          "href": "https://github.com/nickkolok/chas-ege/pull/1041#pullrequestreview-4932336630"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/1041"
+        }
+      },
+      "submitted_at": "2026-08-13T23:05:12Z",
+      "commit_id": "8021e8af4e2de13e9ab85aeccea77829d006d28f"
+    }
+  ],
+  "cross_references": [
+    {
+      "actor": "SugarHedgehog",
+      "created_at": "2025-02-07T12:26:29Z",
+      "source_number": 2089,
+      "source_title": "Matoge2024_11",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/2089",
+      "source_is_pr": true,
+      "source_state": "open",
+      "source_user": "SugarHedgehog"
+    }
+  ],
+  "incomplete": false
+}

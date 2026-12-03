@@ -1,0 +1,38 @@
+{
+  "pr_number": 3690,
+  "comments": [],
+  "reviews": [],
+  "cross_references": [
+    {
+      "actor": "kira-dry-everywhere",
+      "created_at": "2026-11-18T01:13:27Z",
+      "source_number": 3586,
+      "source_title": "[zdn][fix] 348961: рисовать окружность через drawCircle, а не дугу 2π",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/3586",
+      "source_is_pr": true,
+      "source_state": "open",
+      "source_user": "chas-ege-klavdiya"
+    },
+    {
+      "actor": "kira-dry-everywhere",
+      "created_at": "2026-11-21T04:11:52Z",
+      "source_number": 3730,
+      "source_title": "[lib] Circle.prototype.boundingPoints: кардинальные точки окружности для autoScale",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/3730",
+      "source_is_pr": true,
+      "source_state": "closed",
+      "source_user": "kira-dry-everywhere"
+    },
+    {
+      "actor": "kira-dry-everywhere",
+      "created_at": "2026-11-21T04:15:36Z",
+      "source_number": 2416,
+      "source_title": "fix #2411",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/2416",
+      "source_is_pr": true,
+      "source_state": "open",
+      "source_user": "SugarHedgehog"
+    }
+  ],
+  "incomplete": false
+}

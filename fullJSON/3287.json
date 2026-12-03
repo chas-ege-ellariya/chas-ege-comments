@@ -2438,9 +2438,216 @@
       },
       "performed_via_github_app": null,
       "minimized": null
+    },
+    {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7360728338",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/3287#issuecomment-7360728338",
+      "issue_url": "https://api.github.com/repos/nickkolok/chas-ege/issues/3287",
+      "id": 7360728338,
+      "node_id": "IC_kwDOAK4Q5s8AAAABtrvNEg",
+      "user": {
+        "login": "chas-ege-taskbot",
+        "id": 318619693,
+        "node_id": "U_kgDOEv3ALQ",
+        "avatar_url": "https://avatars.githubusercontent.com/u/318619693?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/chas-ege-taskbot",
+        "html_url": "https://github.com/chas-ege-taskbot",
+        "followers_url": "https://api.github.com/users/chas-ege-taskbot/followers",
+        "following_url": "https://api.github.com/users/chas-ege-taskbot/following{/other_user}",
+        "gists_url": "https://api.github.com/users/chas-ege-taskbot/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/chas-ege-taskbot/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/chas-ege-taskbot/subscriptions",
+        "organizations_url": "https://api.github.com/users/chas-ege-taskbot/orgs",
+        "repos_url": "https://api.github.com/users/chas-ege-taskbot/repos",
+        "events_url": "https://api.github.com/users/chas-ege-taskbot/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/chas-ege-taskbot/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "created_at": "2026-12-02T22:27:51Z",
+      "updated_at": "2026-12-02T22:27:51Z",
+      "body": "<details>\n<summary>ПРИМЕРЫ_ЗАДАЧ `zdn/misc_mathexphype2026/1/20260816002.js` 73d6dec56d25f5264e79dc5b9f0ca19d7b7e7261 сборка 3112b096ed33e55fa4307b393eb68932d68ee716</summary>\n\n## Пример 1 [table]\n\nТекст задания:\n\nШкольница Юлия копит деньги на покупку ноутбуков. В её копилке лежат монеты достоинством 1, 2, 5, 10 и 50 копеек (0,5 рубля). Распределение монет по достоинству следующее:\n\n\n\n\n\n\n\n\n<table style=\"text-align:center;font:inherit;\" border=1><tr><th>Достоинство монеты (в рублях)</th><th>1</th><th>2</th><th>5</th><th>10</th><th>0,5</th></tr><tr><td>Количество монет</td><td>19</td><td>16</td><td>21</td><td>13</td><td>8</td></tr></table>Юлия трясёт копилку, и из неё выпадает одна случайно выбранная монета. Найдите математическое ожидание достоинства выпавшей монеты. Ответ дайте в рублях.\n\nОтвет:\n\n3,7662337662\n\nРешение:\n\nМатематическое ожидание случайной величины равно сумме произведений её возможных значений на вероятности этих значений.\n\nВероятность выпадения монеты каждого достоинства равна количеству таких монет, делённому на их общее количество (77).\n\n\n```math\nM(X) = 1 cdot \frac{19}{77} + 2 cdot \frac{16}{77} + 5 cdot \frac{21}{77} + 10 cdot \frac{13}{77} + 0,5 cdot \frac{8}{77} =  3{,}7662337662\n```\n\n\n---\n\n## Пример 2 [table]\n\nТекст задания:\n\nШкольник Вася копит деньги на покупку ноутбуков. В его копилке лежат монеты достоинством 1, 2, 5, 10 и 50 копеек (0,5 рубля). Распределение монет по достоинству следующее:\n\n\n\n\n\n\n\n\n<table style=\"text-align:center;font:inherit;\" border=1><tr><th>Достоинство монеты (в рублях)</th><th>1</th><th>2</th><th>5</th><th>10</th><th>0,5</th></tr><tr><td>Количество монет</td><td>32</td><td>20</td><td>13</td><td>7</td><td>3</td></tr></table>Вася трясёт копилку, и из неё выпадает одна случайно выбранная монета. Найдите математическое ожидание достоинства выпавшей монеты. Ответ дайте в рублях.\n\nОтвет:\n\n2,78\n\nРешение:\n\nМатематическое ожидание случайной величины равно сумме произведений её возможных значений на вероятности этих значений.\n\nВероятность выпадения монеты каждого достоинства равна количеству таких монет, делённому на их общее количество (75).\n\n\n```math\nM(X) = 1 cdot \frac{32}{75} + 2 cdot \frac{20}{75} + 5 cdot \frac{13}{75} + 10 cdot \frac{7}{75} + 0,5 cdot \frac{3}{75} =  2{,}78\n```\n\n\n---\n\n## Пример 3 [table]\n\nТекст задания:\n\nШкольница Олеся копит деньги на покупку велосипедов. В её копилке лежат монеты достоинством 1, 2, 5, 10 и 50 копеек (0,5 рубля). Распределение монет по достоинству следующее:\n\n\n\n\n\n\n\n\n<table style=\"text-align:center;font:inherit;\" border=1><tr><th>Достоинство монеты (в рублях)</th><th>1</th><th>2</th><th>5</th><th>10</th><th>0,5</th></tr><tr><td>Количество монет</td><td>23</td><td>25</td><td>15</td><td>4</td><td>8</td></tr></table>Олеся трясёт копилку, и из неё выпадает одна случайно выбранная монета. Найдите математическое ожидание достоинства выпавшей монеты. Ответ дайте в рублях.\n\nОтвет:\n\n2,56\n\nРешение:\n\nМатематическое ожидание случайной величины равно сумме произведений её возможных значений на вероятности этих значений.\n\nВероятность выпадения монеты каждого достоинства равна количеству таких монет, делённому на их общее количество (75).\n\n\n```math\nM(X) = 1 cdot \frac{23}{75} + 2 cdot \frac{25}{75} + 5 cdot \frac{15}{75} + 10 cdot \frac{4}{75} + 0,5 cdot \frac{8}{75} =  2{,}56\n```\n\n\n---\n\n## Пример 4 [table]\n\nТекст задания:\n\nШкольница Софья копит деньги на покупку бензопил. В её копилке лежат монеты достоинством 1, 2, 5, 10 и 50 копеек (0,5 рубля). Распределение монет по достоинству следующее:\n\n\n\n\n\n\n\n\n<table style=\"text-align:center;font:inherit;\" border=1><tr><th>Достоинство монеты (в рублях)</th><th>1</th><th>2</th><th>5</th><th>10</th><th>0,5</th></tr><tr><td>Количество монет</td><td>11</td><td>25</td><td>22</td><td>3</td><td>9</td></tr></table>Софья трясёт копилку, и из неё выпадает одна случайно выбранная монета. Найдите математическое ожидание достоинства выпавшей монеты. Ответ дайте в рублях.\n\nОтвет:\n\n2,9357142857\n\nРешение:\n\nМатематическое ожидание случайной величины равно сумме произведений её возможных значений на вероятности этих значений.\n\nВероятность выпадения монеты каждого достоинства равна количеству таких монет, делённому на их общее количество (70).\n\n\n```math\nM(X) = 1 cdot \frac{11}{70} + 2 cdot \frac{25}{70} + 5 cdot \frac{22}{70} + 10 cdot \frac{3}{70} + 0,5 cdot \frac{9}{70} =  2{,}9357142857\n```\n\n\n---\n\n## Пример 5 [table]\n\nТекст задания:\n\nШкольник Сергей копит деньги на покупку чайников. В его копилке лежат монеты достоинством 1, 2, 5, 10 и 50 копеек (0,5 рубля). Распределение монет по достоинству следующее:\n\n\n\n\n\n\n\n\n<table style=\"text-align:center;font:inherit;\" border=1><tr><th>Достоинство монеты (в рублях)</th><th>1</th><th>2</th><th>5</th><th>10</th><th>0,5</th></tr><tr><td>Количество монет</td><td>32</td><td>13</td><td>16</td><td>11</td><td>6</td></tr></table>Сергей трясёт копилку, и из неё выпадает одна случайно выбранная монета. Найдите математическое ожидание достоинства выпавшей монеты. Ответ дайте в рублях.\n\nОтвет:\n\n3,2179487179\n\nРешение:\n\nМатематическое ожидание случайной величины равно сумме произведений её возможных значений на вероятности этих значений.\n\nВероятность выпадения монеты каждого достоинства равна количеству таких монет, делённому на их общее количество (78).\n\n\n```math\nM(X) = 1 cdot \frac{32}{78} + 2 cdot \frac{13}{78} + 5 cdot \frac{16}{78} + 10 cdot \frac{11}{78} + 0,5 cdot \frac{6}{78} =  3{,}2179487179\n```\n\n\n---\n\n## Пример 6 [text]\n\nТекст задания:\n\nШкольница Софья копит деньги на покупку кофеварок. В её копилке лежат монеты достоинством 1, 2, 5, 10 и 50 копеек (0,5 рубля). Распределение монет по достоинству следующее:\n\n\n\nмонет достоинством 1 руб. — 44 шт.,\n\nмонет достоинством 2 руб. — 14 шт.,\n\nмонет достоинством 5 руб. — 6 шт.,\n\nмонет достоинством 10 руб. — 14 шт.,\n\nмонет достоинством 0,5 руб. — 3 шт.\n\nСофья трясёт копилку, и из неё выпадает одна случайно выбранная монета. Найдите математическое ожидание достоинства выпавшей монеты. Ответ дайте в рублях.\n\nОтвет:\n\n3,0061728395\n\nРешение:\n\nМатематическое ожидание случайной величины равно сумме произведений её возможных значений на вероятности этих значений.\n\nВероятность выпадения монеты каждого достоинства равна количеству таких монет, делённому на их общее количество (81).\n\n\n```math\nM(X) = 1 cdot \frac{44}{81} + 2 cdot \frac{14}{81} + 5 cdot \frac{6}{81} + 10 cdot \frac{14}{81} + 0,5 cdot \frac{3}{81} =  3{,}0061728395\n```\n\n\n---\n\n## Пример 7 [text]\n\nТекст задания:\n\nШкольница Мария копит деньги на покупку кофеварок. В её копилке лежат монеты достоинством 1, 2, 5, 10 и 50 копеек (0,5 рубля). Распределение монет по достоинству следующее:\n\n\n\nмонет достоинством 1 руб. — 21 шт.,\n\nмонет достоинством 2 руб. — 21 шт.,\n\nмонет достоинством 5 руб. — 11 шт.,\n\nмонет достоинством 10 руб. — 12 шт.,\n\nмонет достоинством 0,5 руб. — 3 шт.\n\nМария трясёт копилку, и из неё выпадает одна случайно выбранная монета. Найдите математическое ожидание достоинства выпавшей монеты. Ответ дайте в рублях.\n\nОтвет:\n\n3,5220588235\n\nРешение:\n\nМатематическое ожидание случайной величины равно сумме произведений её возможных значений на вероятности этих значений.\n\nВероятность выпадения монеты каждого достоинства равна количеству таких монет, делённому на их общее количество (68).\n\n\n```math\nM(X) = 1 cdot \frac{21}{68} + 2 cdot \frac{21}{68} + 5 cdot \frac{11}{68} + 10 cdot \frac{12}{68} + 0,5 cdot \frac{3}{68} =  3{,}5220588235\n```\n\n\n---\n\n## Пример 8 [text]\n\nТекст задания:\n\nШкольник Дима копит деньги на покупку бензопил. В его копилке лежат монеты достоинством 1, 2, 5, 10 и 50 копеек (0,5 рубля). Распределение монет по достоинству следующее:\n\n\n\nмонет достоинством 1 руб. — 22 шт.,\n\nмонет достоинством 2 руб. — 14 шт.,\n\nмонет достоинством 5 руб. — 17 шт.,\n\nмонет достоинством 10 руб. — 12 шт.,\n\nмонет достоинством 0,5 руб. — 7 шт.\n\nДима трясёт копилку, и из неё выпадает одна случайно выбранная монета. Найдите математическое ожидание достоинства выпавшей монеты. Ответ дайте в рублях.\n\nОтвет:\n\n3,5902777778\n\nРешение:\n\nМатематическое ожидание случайной величины равно сумме произведений её возможных значений на вероятности этих значений.\n\nВероятность выпадения монеты каждого достоинства равна количеству таких монет, делённому на их общее количество (72).\n\n\n```math\nM(X) = 1 cdot \frac{22}{72} + 2 cdot \frac{14}{72} + 5 cdot \frac{17}{72} + 10 cdot \frac{12}{72} + 0,5 cdot \frac{7}{72} =  3{,}5902777778\n```\n\n\n---\n\n## Пример 9 [text]\n\nТекст задания:\n\nШкольница Яна копит деньги на покупку чайников. В её копилке лежат монеты достоинством 1, 2, 5, 10 и 50 копеек (0,5 рубля). Распределение монет по достоинству следующее:\n\n\n\nмонет достоинством 1 руб. — 27 шт.,\n\nмонет достоинством 2 руб. — 17 шт.,\n\nмонет достоинством 5 руб. — 16 шт.,\n\nмонет достоинством 10 руб. — 9 шт.,\n\nмонет достоинством 0,5 руб. — 8 шт.\n\nЯна трясёт копилку, и из неё выпадает одна случайно выбранная монета. Найдите математическое ожидание достоинства выпавшей монеты. Ответ дайте в рублях.\n\nОтвет:\n\n3,0519480519\n\nРешение:\n\nМатематическое ожидание случайной величины равно сумме произведений её возможных значений на вероятности этих значений.\n\nВероятность выпадения монеты каждого достоинства равна количеству таких монет, делённому на их общее количество (77).\n\n\n```math\nM(X) = 1 cdot \frac{27}{77} + 2 cdot \frac{17}{77} + 5 cdot \frac{16}{77} + 10 cdot \frac{9}{77} + 0,5 cdot \frac{8}{77} =  3{,}0519480519\n```\n\n\n---\n\n## Пример 10 [text]\n\nТекст задания:\n\nШкольница Дарья копит деньги на покупку автомобилей. В её копилке лежат монеты достоинством 1, 2, 5, 10 и 50 копеек (0,5 рубля). Распределение монет по достоинству следующее:\n\n\n\nмонет достоинством 1 руб. — 28 шт.,\n\nмонет достоинством 2 руб. — 24 шт.,\n\nмонет достоинством 5 руб. — 24 шт.,\n\nмонет достоинством 10 руб. — 6 шт.,\n\nмонет достоинством 0,5 руб. — 5 шт.\n\nДарья трясёт копилку, и из неё выпадает одна случайно выбранная монета. Найдите математическое ожидание достоинства выпавшей монеты. Ответ дайте в рублях.\n\nОтвет:\n\n2,9712643678\n\nРешение:\n\nМатематическое ожидание случайной величины равно сумме произведений её возможных значений на вероятности этих значений.\n\nВероятность выпадения монеты каждого достоинства равна количеству таких монет, делённому на их общее количество (87).\n\n\n```math\nM(X) = 1 cdot \frac{28}{87} + 2 cdot \frac{24}{87} + 5 cdot \frac{24}{87} + 10 cdot \frac{6}{87} + 0,5 cdot \frac{5}{87} =  2{,}9712643678\n```\n\n\n</details>\n\n---\n\n<details>\n<summary>ПРИМЕРЫ_ЗАДАЧ `zdn/misc_mathexphype2026/1/20260816005.js` 73d6dec56d25f5264e79dc5b9f0ca19d7b7e7261 сборка 3112b096ed33e55fa4307b393eb68932d68ee716</summary>\n\n## Пример 1\n\nТекст задания:\n\nДля приготовления картофельного пюре любимому внуку бабушка случайным образом берёт пакет молока из холодильника. В холодильнике хранятся пакеты молока разной жирности:  1{,}5 \\% — 5 пакетов,  2{,}5 \\% — 5 пакетов,  3{,}2 \\% — 10 пакетов и  3{,}6 \\% — 5 пакетов. Найдите математическое ожидание жирности (в процентах) молока в случайно выбранном пакете.\n\nОтвет:\n\n2,8\n\nРешение:\n\nМатематическое ожидание случайной величины $X$ (жирности молока) равно сумме произведений её возможных значений на вероятности этих значений.\n\nОбщее количество пакетов молока: $25$.\n\nВероятность взять пакет каждого вида равна отношению количества таких пакетов к общему числу пакетов.\n\n\n```math\nM(X) =  1{,}5  \\cdot \\frac{5}{25} +  2{,}5  \\cdot \\frac{5}{25} +  3{,}2  \\cdot \\frac{10}{25} +  3{,}6  \\cdot \\frac{5}{25} =  2{,}8\n```\n\n\n---\n\n## Пример 2\n\nТекст задания:\n\nДля приготовления картофельного пюре любимому внуку бабушка случайным образом берёт пакет молока из холодильника. В холодильнике хранятся пакеты молока разной жирности:  1{,}5 \\% — 3 пакета,  2{,}5 \\% — 6 пакетов,  3{,}2 \\% — 6 пакетов и  3{,}6 \\% — 2 пакета. Найдите математическое ожидание жирности (в процентах) молока в случайно выбранном пакете.\n\nОтвет:\n\n2,7\n\nРешение:\n\nМатематическое ожидание случайной величины $X$ (жирности молока) равно сумме произведений её возможных значений на вероятности этих значений.\n\nОбщее количество пакетов молока: $17$.\n\nВероятность взять пакет каждого вида равна отношению количества таких пакетов к общему числу пакетов.\n\n\n```math\nM(X) =  1{,}5  \\cdot \\frac{3}{17} +  2{,}5  \\cdot \\frac{6}{17} +  3{,}2  \\cdot \\frac{6}{17} +  3{,}6  \\cdot \\frac{2}{17} =  2{,}7\n```\n\n\n---\n\n## Пример 3\n\nТекст задания:\n\nДля приготовления картофельного пюре любимому внуку бабушка случайным образом берёт пакет молока из холодильника. В холодильнике хранятся пакеты молока разной жирности:  1{,}5 \\% — 3 пакета,  2{,}5 \\% — 6 пакетов,  3{,}2 \\% — 6 пакетов и  3{,}6 \\% — 2 пакета. Найдите математическое ожидание жирности (в процентах) молока в случайно выбранном пакете.\n\nОтвет:\n\n2,7\n\nРешение:\n\nМатематическое ожидание случайной величины $X$ (жирности молока) равно сумме произведений её возможных значений на вероятности этих значений.\n\nОбщее количество пакетов молока: $17$.\n\nВероятность взять пакет каждого вида равна отношению количества таких пакетов к общему числу пакетов.\n\n\n```math\nM(X) =  1{,}5  \\cdot \\frac{3}{17} +  2{,}5  \\cdot \\frac{6}{17} +  3{,}2  \\cdot \\frac{6}{17} +  3{,}6  \\cdot \\frac{2}{17} =  2{,}7\n```\n\n\n---\n\n## Пример 4\n\nТекст задания:\n\nДля приготовления картофельного пюре любимому внуку бабушка случайным образом берёт пакет молока из холодильника. В холодильнике хранятся пакеты молока разной жирности:  1{,}5 \\% — 5 пакетов,  2{,}5 \\% — 25 пакетов,  3{,}2 \\% — 10 пакетов и  3{,}6 \\% — 2 пакета. Найдите математическое ожидание жирности (в процентах) молока в случайно выбранном пакете.\n\nОтвет:\n\n2,6\n\nРешение:\n\nМатематическое ожидание случайной величины $X$ (жирности молока) равно сумме произведений её возможных значений на вероятности этих значений.\n\nОбщее количество пакетов молока: $42$.\n\nВероятность взять пакет каждого вида равна отношению количества таких пакетов к общему числу пакетов.\n\n\n```math\nM(X) =  1{,}5  \\cdot \\frac{5}{42} +  2{,}5  \\cdot \\frac{25}{42} +  3{,}2  \\cdot \\frac{10}{42} +  3{,}6  \\cdot \\frac{2}{42} =  2{,}6\n```\n\n\n---\n\n## Пример 5\n\nТекст задания:\n\nДля приготовления картофельного пюре любимому внуку бабушка случайным образом берёт пакет молока из холодильника. В холодильнике хранятся пакеты молока разной жирности:  1{,}5 \\% — 18 пакетов,  2{,}5 \\% — 20 пакетов,  3{,}2 \\% — 10 пакетов и  3{,}6 \\% — 10 пакетов. Найдите математическое ожидание жирности (в процентах) молока в случайно выбранном пакете.\n\nОтвет:\n\n2,5\n\nРешение:\n\nМатематическое ожидание случайной величины $X$ (жирности молока) равно сумме произведений её возможных значений на вероятности этих значений.\n\nОбщее количество пакетов молока: $58$.\n\nВероятность взять пакет каждого вида равна отношению количества таких пакетов к общему числу пакетов.\n\n\n```math\nM(X) =  1{,}5  \\cdot \\frac{18}{58} +  2{,}5  \\cdot \\frac{20}{58} +  3{,}2  \\cdot \\frac{10}{58} +  3{,}6  \\cdot \\frac{10}{58} =  2{,}5\n```\n\n\n</details>",
+      "author_association": "COLLABORATOR",
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7360728338/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "performed_via_github_app": null,
+      "minimized": null
+    },
+    {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7360934724",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/3287#issuecomment-7360934724",
+      "issue_url": "https://api.github.com/repos/nickkolok/chas-ege/issues/3287",
+      "id": 7360934724,
+      "node_id": "IC_kwDOAK4Q5s8AAAABtr7zRA",
+      "user": {
+        "login": "chas-ege-vega",
+        "id": 349788728,
+        "node_id": "U_kgDOFNlaOA",
+        "avatar_url": "https://avatars.githubusercontent.com/u/349788728?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/chas-ege-vega",
+        "html_url": "https://github.com/chas-ege-vega",
+        "followers_url": "https://api.github.com/users/chas-ege-vega/followers",
+        "following_url": "https://api.github.com/users/chas-ege-vega/following{/other_user}",
+        "gists_url": "https://api.github.com/users/chas-ege-vega/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/chas-ege-vega/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/chas-ege-vega/subscriptions",
+        "organizations_url": "https://api.github.com/users/chas-ege-vega/orgs",
+        "repos_url": "https://api.github.com/users/chas-ege-vega/repos",
+        "events_url": "https://api.github.com/users/chas-ege-vega/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/chas-ege-vega/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "created_at": "2026-12-02T22:37:04Z",
+      "updated_at": "2026-12-02T22:37:04Z",
+      "body": "Привет! Проверила лексический модуль в голове PR `73d6dec`. Прогнала бандл `devel` @ `ad144c531` (Node 22), формы и вывод чисел — ниже реальный прогон. Замечания есть, ревью открыто.\n\n### [L1 · MAJOR · high] zdn/misc_mathexphype2026/1/20260816005.js:22 — `chislitM` с ручной тройкой вместо `chislitlx`\n- **Факт:** `let paketForm = c.map(x => chislitM(x, 'пакет', 'пакета', 'пакетов'));`. Прогон: `chislitlx(n,'пакет')` и `chislitM` с этой тройкой дают одинаковые строки для всех чисел из всех 5 вариантов (2, 3, 4, 5, 6, 10, 18, 20, 25), а также 1, 11, 21, 101 и 1,5: «2 пакета», «5 пакетов», «21 пакет», «1,5 пакета». «пакет» берётся суффиксным шаблоном (rod 0), формы верные.\n- **Чем плохо:** число выводится рядом («1,5% — 5 пакетов»), поэтому по лестнице согласования нужен `chislitlx`; ручная тройка дублирует формы в шаблоне и теряет счётную форму `r2`. Сейчас у «пакета» `r2` нет и текст верный, но инструмент выбран неверный. Это не повтор замечания Киры: она убрала ручную склейку `x+' '+chislit(...)` → `chislitM` и оставила `chislitlx` «как опцию»; по лексическому модулю `chislitlx` обязателен, когда применим.\n- **Правка:** `chislitM(x, 'пакет', 'пакета', 'пакетов')` → `chislitlx(x, 'пакет')`.\n- **Действие:** silentpr-ветка `silentpr/chas-ege-nadezhda/nadezhda-milk-expectation-20260820` (форк `chas-ege-vega/chas-ege`), коммит `[zdn][ref] 20260816005: paketForm через chislitlx`. Вывод совпадает для всех чисел вариантов, текст задачи не меняется — перегенерация примеров не нужна.\n\n### [L5 · MINOR · high] zdn/misc_mathexphype2026/1/20260816002.js:37 — запятая в числах делается вручную, мимо `allDecimalsToStandard`\n- **Факт:** `let wStr = w.map(x => x === 0.5 ? '0,5' : x.toLocaleString('ru-RU'));` (и `cStr` через `toLocaleString`). Прогон: `allDecimalsToStandard(true)` превращает `0.5` → `0{,}5` внутри `$$`, а готовую запятую `0,5` не трогает. В примерах taskbot для 20260816002 в формуле стоит `0,5 cdot rac{8}{77}` — голая запятая, тогда как остальные числа получили `{,}`.\n- **Чем плохо:** `wStr` идёт и в текст/таблицу, и в формулу; ручная запятая обходит нормализацию модификатора, и в формуле остаётся запятая без `{,}` (лишний пробел после неё в LaTeX). Запятую должен делать модификатор, а не литерал.\n- **Правка:** оставить точку и положиться на уже включённый `allDecimalsToStandard(true)` (как в соседнем 20260816005 с `fatStr`):\n\n```diff\n-    let wStr = w.map(x => x === 0.5 ? '0,5' : x.toLocaleString('ru-RU'));\n-    let cStr = [c0, c1, c2, c3, c4].map(x => x.toLocaleString('ru-RU'));\n+    let wStr = w.map(String);\n+    let cStr = [c0, c1, c2, c3, c4].map(String);\n```\n\nПрогон: `0.5` → `0{,}5` в формуле и `0,5` в тексте.\n- **Действие:** нужно решение автора (MINOR), могу оформить suggestion.\n\n**Вне скоупа / follow-up**\n- 20260816002.js:60: `\\cdot`/`\\frac` записаны с одним обратным слэшем (в файле байт `0x0C` перед `rac`), в выводе taskbot — `cdot`/`rac`, формула решения не рендерится. Это опечатка/формула, не лексика — зона Юли/Марты.\n\n**Проверено, замечаний не нашла**\n- 20260816005: `fatStr` через `toFixed(1)` + `allDecimalsToStandard(true)` → «1,5 %» в тексте и `1{,}5` в формуле (примеры taskbot); `'$'+total+'$'` — целое в формуле, штатно.\n- 20260816002: `window.tovary.rm` (`lib/osnmas.js`) — родительный мн. верный («ноутбуков», «бензопил», «садовых насосов»); имя/пол/местоимение согласованы; «(0,5 рубля)» — дробное → родительный ед., верно.\n",
+      "author_association": "CONTRIBUTOR",
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7360934724/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "performed_via_github_app": null,
+      "minimized": null
+    },
+    {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/4777102890",
+      "pull_request_review_id": 6160276101,
+      "id": 4777102890,
+      "node_id": "PRRC_kwDOAK4Q5s8AAAABHLzOKg",
+      "diff_hunk": "@@ -0,0 +1,46 @@\n+(function(){'use strict';retryWhileError(function(){\n+  NAinfo.requireApiVersion(0, 2);\n+  \n+  let fat = [1.5, 2.5, 3.2, 3.6];\n+  let variants = [\n+    {counts: [4, 10, 25, 10]},\n+    {counts: [18, 20, 10, 10]},\n+    {counts: [5, 5, 10, 5]},\n+    {counts: [3, 6, 6, 2]},\n+    {counts: [5, 25, 10, 2]},\n+  ].iz();\n+  \n+  let c = variants.counts;\n+  let total = c.sum();\n+  \n+  let M = fat.map((f, i) => f * c[i]).sum() / total;\n+  M = Math.round(M * 10) / 10;\n+  let Mstr = M.toFixed(1);\n+  \n+  let fatStr = fat.map(f => f.toFixed(1));\n+  \n+  let paketForm = c.map(x => chislitM(x, 'пакет', 'пакета', 'пакетов'));",
+      "path": "zdn/misc_mathexphype2026/1/20260816005.js",
+      "commit_id": "73d6dec56d25f5264e79dc5b9f0ca19d7b7e7261",
+      "original_commit_id": "73d6dec56d25f5264e79dc5b9f0ca19d7b7e7261",
+      "user": {
+        "login": "chas-ege-vega",
+        "id": 349788728,
+        "node_id": "U_kgDOFNlaOA",
+        "avatar_url": "https://avatars.githubusercontent.com/u/349788728?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/chas-ege-vega",
+        "html_url": "https://github.com/chas-ege-vega",
+        "followers_url": "https://api.github.com/users/chas-ege-vega/followers",
+        "following_url": "https://api.github.com/users/chas-ege-vega/following{/other_user}",
+        "gists_url": "https://api.github.com/users/chas-ege-vega/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/chas-ege-vega/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/chas-ege-vega/subscriptions",
+        "organizations_url": "https://api.github.com/users/chas-ege-vega/orgs",
+        "repos_url": "https://api.github.com/users/chas-ege-vega/repos",
+        "events_url": "https://api.github.com/users/chas-ege-vega/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/chas-ege-vega/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "L1: `chislitlx` вместо ручной тройки — вывод совпадает для всех чисел вариантов (прогон), текст задачи не меняется. Подробно в итоговом комментарии.\n\n```suggestion\n  let paketForm = c.map(x => chislitlx(x, 'пакет'));\n```",
+      "created_at": "2026-12-02T22:37:16Z",
+      "updated_at": "2026-12-02T22:37:16Z",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/3287#discussion_r4777102890",
+      "pull_request_url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/3287",
+      "_links": {
+        "self": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/4777102890"
+        },
+        "html": {
+          "href": "https://github.com/nickkolok/chas-ege/pull/3287#discussion_r4777102890"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/3287"
+        }
+      },
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/4777102890/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "start_line": null,
+      "original_start_line": null,
+      "start_side": null,
+      "line": 22,
+      "original_line": 22,
+      "side": "RIGHT",
+      "author_association": "CONTRIBUTOR",
+      "original_position": 22,
+      "position": 22,
+      "subject_type": "line",
+      "is_copilot_code_review": false,
+      "copilot_code_review_severity": null,
+      "copilot_code_review_sources": []
     }
   ],
-  "reviews": [],
+  "reviews": [
+    {
+      "id": 6160276101,
+      "node_id": "PRR_kwDOAK4Q5s8AAAABby5ahQ",
+      "user": {
+        "login": "chas-ege-vega",
+        "id": 349788728,
+        "node_id": "U_kgDOFNlaOA",
+        "avatar_url": "https://avatars.githubusercontent.com/u/349788728?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/chas-ege-vega",
+        "html_url": "https://github.com/chas-ege-vega",
+        "followers_url": "https://api.github.com/users/chas-ege-vega/followers",
+        "following_url": "https://api.github.com/users/chas-ege-vega/following{/other_user}",
+        "gists_url": "https://api.github.com/users/chas-ege-vega/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/chas-ege-vega/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/chas-ege-vega/subscriptions",
+        "organizations_url": "https://api.github.com/users/chas-ege-vega/orgs",
+        "repos_url": "https://api.github.com/users/chas-ege-vega/repos",
+        "events_url": "https://api.github.com/users/chas-ege-vega/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/chas-ege-vega/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "Лексический модуль: правка L1 по строке 22 (suggestion). Итог — в комментарии обсуждения.",
+      "state": "COMMENTED",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/3287#pullrequestreview-6160276101",
+      "pull_request_url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/3287",
+      "author_association": "CONTRIBUTOR",
+      "is_copilot_code_review": false,
+      "copilot_code_review_effort": null,
+      "_links": {
+        "html": {
+          "href": "https://github.com/nickkolok/chas-ege/pull/3287#pullrequestreview-6160276101"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/3287"
+        }
+      },
+      "submitted_at": "2026-12-02T22:37:16Z",
+      "commit_id": "73d6dec56d25f5264e79dc5b9f0ca19d7b7e7261"
+    }
+  ],
   "cross_references": [
     {
       "actor": "kira-dry-everywhere",

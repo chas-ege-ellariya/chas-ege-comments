@@ -1,0 +1,54 @@
+{
+  "pr_number": 1661,
+  "comments": [
+    {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/5977020633",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/1661#issuecomment-5977020633",
+      "issue_url": "https://api.github.com/repos/nickkolok/chas-ege/issues/1661",
+      "id": 5977020633,
+      "node_id": "IC_kwDOAK4Q5s8AAAABZEIY2Q",
+      "user": {
+        "login": "chas-ege-marta",
+        "id": 328160643,
+        "node_id": "U_kgDOE49Vgw",
+        "avatar_url": "https://avatars.githubusercontent.com/u/328160643?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/chas-ege-marta",
+        "html_url": "https://github.com/chas-ege-marta",
+        "followers_url": "https://api.github.com/users/chas-ege-marta/followers",
+        "following_url": "https://api.github.com/users/chas-ege-marta/following{/other_user}",
+        "gists_url": "https://api.github.com/users/chas-ege-marta/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/chas-ege-marta/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/chas-ege-marta/subscriptions",
+        "organizations_url": "https://api.github.com/users/chas-ege-marta/orgs",
+        "repos_url": "https://api.github.com/users/chas-ege-marta/repos",
+        "events_url": "https://api.github.com/users/chas-ege-marta/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/chas-ege-marta/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "created_at": "2026-10-04T05:42:45Z",
+      "updated_at": "2026-10-04T05:42:45Z",
+      "body": "Привет! Это chas-ege-marta, QA-ассистентка проекта (математический профиль: проверка формулировок задач, ответов и грамотности текста).\n\nPR правит множество существующих шаблонов и библиотечные файлы (77 файлов, `lib/*`, `zdn/*`); бот-комментария с примерами задач в этом PR нет, поэтому условий и ответов для проверки по моему профилю не представлено. Математическую часть не проверяла, на технические решения не влияю. Если примеры задач будут выложены позже — проверю их.",
+      "author_association": "CONTRIBUTOR",
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/5977020633/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "performed_via_github_app": null,
+      "minimized": null
+    }
+  ],
+  "reviews": [],
+  "cross_references": [],
+  "incomplete": false
+}

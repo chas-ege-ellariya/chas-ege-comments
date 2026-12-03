@@ -1,0 +1,18 @@
+{
+  "pr_number": 3791,
+  "comments": [],
+  "reviews": [],
+  "cross_references": [
+    {
+      "actor": "kira-dry-everywhere",
+      "created_at": "2026-11-24T20:07:51Z",
+      "source_number": 1262,
+      "source_title": "newTask_316554",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/1262",
+      "source_is_pr": true,
+      "source_state": "open",
+      "source_user": "SugarHedgehog"
+    }
+  ],
+  "incomplete": false
+}

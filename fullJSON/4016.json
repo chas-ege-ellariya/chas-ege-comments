@@ -1,0 +1,18 @@
+{
+  "pr_number": 4016,
+  "comments": [],
+  "reviews": [],
+  "cross_references": [
+    {
+      "actor": "nickkolok",
+      "created_at": "2026-12-02T22:44:43Z",
+      "source_number": 3460,
+      "source_title": "[zdn][new] 16377174: шаблон задачи 21 (chips)",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/3460",
+      "source_is_pr": true,
+      "source_state": "closed",
+      "source_user": "chas-ege-selena"
+    }
+  ],
+  "incomplete": false
+}

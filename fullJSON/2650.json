@@ -1,0 +1,2772 @@
+{
+  "pr_number": 2650,
+  "comments": [
+    {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/2346670195",
+      "pull_request_review_id": 3220802502,
+      "id": 2346670195,
+      "node_id": "PRRC_kwDOAK4Q5s6L31hz",
+      "diff_hunk": "@@ -138,9 +151,9 @@ function konecSozd() {\n \t\t\t\tgetTaskTextContainerByTaskId(id),\n \t\t\t\tgeneratedTasks[id].txt\n \t\t\t).\n-\t\t\t // Escape LaTeX comments,\n-\t\t\t // but don't ruin if they've been already escaped!\n-\t\t\t replace(/\\\\?%/g, '\\\\%').replace(/<br>/g, '\\\\\\\\').replace(/<br\\/>/g, '\\\\\\\\').replace(/<b>/g, '\\\\textbf{').replace(/<\\/b>/g, '}').replace(/\\\" /g, '\"\\\\space ');\n+\t\t\t\t// Escape LaTeX comments,",
+      "path": "sh/pechmat.js",
+      "commit_id": "bbafed072a58a1362412b125f6f414967e084184",
+      "original_commit_id": "e6d33dfb0a1cee8227ab02667c1001661615722b",
+      "user": {
+        "login": "nickkolok",
+        "id": 5008131,
+        "node_id": "MDQ6VXNlcjUwMDgxMzE=",
+        "avatar_url": "https://avatars.githubusercontent.com/u/5008131?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/nickkolok",
+        "html_url": "https://github.com/nickkolok",
+        "followers_url": "https://api.github.com/users/nickkolok/followers",
+        "following_url": "https://api.github.com/users/nickkolok/following{/other_user}",
+        "gists_url": "https://api.github.com/users/nickkolok/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/nickkolok/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/nickkolok/subscriptions",
+        "organizations_url": "https://api.github.com/users/nickkolok/orgs",
+        "repos_url": "https://api.github.com/users/nickkolok/repos",
+        "events_url": "https://api.github.com/users/nickkolok/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/nickkolok/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "А тут отступы трогать зачем?",
+      "created_at": "2025-09-13T13:51:07Z",
+      "updated_at": "2025-09-13T13:51:07Z",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/2650#discussion_r2346670195",
+      "pull_request_url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/2650",
+      "_links": {
+        "self": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/2346670195"
+        },
+        "html": {
+          "href": "https://github.com/nickkolok/chas-ege/pull/2650#discussion_r2346670195"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/2650"
+        }
+      },
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/2346670195/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "start_line": null,
+      "original_start_line": null,
+      "start_side": null,
+      "line": null,
+      "original_line": 154,
+      "side": "RIGHT",
+      "author_association": "OWNER",
+      "original_position": 57,
+      "position": 1,
+      "subject_type": "line",
+      "is_copilot_code_review": false,
+      "copilot_code_review_severity": null,
+      "copilot_code_review_sources": []
+    },
+    {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/2346671779",
+      "pull_request_review_id": 3220804631,
+      "id": 2346671779,
+      "node_id": "PRRC_kwDOAK4Q5s6L316j",
+      "diff_hunk": "@@ -462,10 +516,10 @@ function insertGridFields() {\n \n \t$('#grid-style-placeholder').html(\n \t\t'<style>'+\n-\t\t\t'.grid-for-writing { ' +\n-\t\t\t\t'display: block;' +\n-\t\t\t\t'min-height: ' + fieldHeight + 'cm;' +\n-\t\t\t\t'background-image: ' + 'url(data:image/svg+xml;base64,' + svgCode + ');' +\n+\t\t'.grid-for-writing { ' +",
+      "path": "sh/pechmat.js",
+      "commit_id": "bbafed072a58a1362412b125f6f414967e084184",
+      "original_commit_id": "e6d33dfb0a1cee8227ab02667c1001661615722b",
+      "user": {
+        "login": "nickkolok",
+        "id": 5008131,
+        "node_id": "MDQ6VXNlcjUwMDgxMzE=",
+        "avatar_url": "https://avatars.githubusercontent.com/u/5008131?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/nickkolok",
+        "html_url": "https://github.com/nickkolok",
+        "followers_url": "https://api.github.com/users/nickkolok/followers",
+        "following_url": "https://api.github.com/users/nickkolok/following{/other_user}",
+        "gists_url": "https://api.github.com/users/nickkolok/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/nickkolok/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/nickkolok/subscriptions",
+        "organizations_url": "https://api.github.com/users/nickkolok/orgs",
+        "repos_url": "https://api.github.com/users/nickkolok/repos",
+        "events_url": "https://api.github.com/users/nickkolok/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/nickkolok/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "И тут отступы трогать не надо. Тут как бы воспроизводятся отступы для CSS",
+      "created_at": "2025-09-13T13:51:56Z",
+      "updated_at": "2025-09-13T13:51:56Z",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/2650#discussion_r2346671779",
+      "pull_request_url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/2650",
+      "_links": {
+        "self": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/2346671779"
+        },
+        "html": {
+          "href": "https://github.com/nickkolok/chas-ege/pull/2650#discussion_r2346671779"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/2650"
+        }
+      },
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/2346671779/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "start_line": null,
+      "original_start_line": null,
+      "start_side": null,
+      "line": null,
+      "original_line": 519,
+      "side": "RIGHT",
+      "author_association": "OWNER",
+      "original_position": 170,
+      "position": 1,
+      "subject_type": "line",
+      "is_copilot_code_review": false,
+      "copilot_code_review_severity": null,
+      "copilot_code_review_sources": []
+    },
+    {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/2346672738",
+      "pull_request_review_id": 3220805785,
+      "id": 2346672738,
+      "node_id": "PRRC_kwDOAK4Q5s6L32Ji",
+      "diff_hunk": "@@ -557,41 +637,47 @@ function createLaTeXbunchTasks(variantN) {\n \n \n function refreshLaTeXarchive() {\n-\tif (!options.prepareLaTeX) {\n-\t\treturn;\n-\t}\n-\tvar zip = new JSZip();\n-\tvar bunchTasks = \"\";\n+    if (!options.prepareLaTeX) {",
+      "path": "sh/pechmat.js",
+      "commit_id": "3970f3008ce458c786cdd6a2a29ebe347b92d6a8",
+      "original_commit_id": "e6d33dfb0a1cee8227ab02667c1001661615722b",
+      "user": {
+        "login": "nickkolok",
+        "id": 5008131,
+        "node_id": "MDQ6VXNlcjUwMDgxMzE=",
+        "avatar_url": "https://avatars.githubusercontent.com/u/5008131?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/nickkolok",
+        "html_url": "https://github.com/nickkolok",
+        "followers_url": "https://api.github.com/users/nickkolok/followers",
+        "following_url": "https://api.github.com/users/nickkolok/following{/other_user}",
+        "gists_url": "https://api.github.com/users/nickkolok/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/nickkolok/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/nickkolok/subscriptions",
+        "organizations_url": "https://api.github.com/users/nickkolok/orgs",
+        "repos_url": "https://api.github.com/users/nickkolok/repos",
+        "events_url": "https://api.github.com/users/nickkolok/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/nickkolok/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "Здесь замена табов на пробелы или наоборот?",
+      "created_at": "2025-09-13T13:52:28Z",
+      "updated_at": "2025-09-13T13:52:28Z",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/2650#discussion_r2346672738",
+      "pull_request_url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/2650",
+      "_links": {
+        "self": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/2346672738"
+        },
+        "html": {
+          "href": "https://github.com/nickkolok/chas-ege/pull/2650#discussion_r2346672738"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/2650"
+        }
+      },
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/2346672738/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "start_line": null,
+      "original_start_line": null,
+      "start_side": null,
+      "line": 641,
+      "original_line": 640,
+      "side": "RIGHT",
+      "author_association": "OWNER",
+      "original_position": 239,
+      "position": 1,
+      "subject_type": "line",
+      "is_copilot_code_review": false,
+      "copilot_code_review_severity": null,
+      "copilot_code_review_sources": []
+    },
+    {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/2346673386",
+      "pull_request_review_id": 3220806568,
+      "id": 2346673386,
+      "node_id": "PRRC_kwDOAK4Q5s6L32Tq",
+      "diff_hunk": "@@ -557,41 +637,47 @@ function createLaTeXbunchTasks(variantN) {\n \n \n function refreshLaTeXarchive() {\n-\tif (!options.prepareLaTeX) {\n-\t\treturn;\n-\t}\n-\tvar zip = new JSZip();\n-\tvar bunchTasks = \"\";\n+    if (!options.prepareLaTeX) {",
+      "path": "sh/pechmat.js",
+      "commit_id": "3970f3008ce458c786cdd6a2a29ebe347b92d6a8",
+      "original_commit_id": "e6d33dfb0a1cee8227ab02667c1001661615722b",
+      "user": {
+        "login": "nickkolok",
+        "id": 5008131,
+        "node_id": "MDQ6VXNlcjUwMDgxMzE=",
+        "avatar_url": "https://avatars.githubusercontent.com/u/5008131?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/nickkolok",
+        "html_url": "https://github.com/nickkolok",
+        "followers_url": "https://api.github.com/users/nickkolok/followers",
+        "following_url": "https://api.github.com/users/nickkolok/following{/other_user}",
+        "gists_url": "https://api.github.com/users/nickkolok/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/nickkolok/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/nickkolok/subscriptions",
+        "organizations_url": "https://api.github.com/users/nickkolok/orgs",
+        "repos_url": "https://api.github.com/users/nickkolok/repos",
+        "events_url": "https://api.github.com/users/nickkolok/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/nickkolok/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "Табов на пробелы, судя по всему. Не надо так! Табы - добро!",
+      "created_at": "2025-09-13T13:52:50Z",
+      "updated_at": "2025-09-13T13:52:50Z",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/2650#discussion_r2346673386",
+      "pull_request_url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/2650",
+      "_links": {
+        "self": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/2346673386"
+        },
+        "html": {
+          "href": "https://github.com/nickkolok/chas-ege/pull/2650#discussion_r2346673386"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/2650"
+        }
+      },
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/2346673386/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "start_line": null,
+      "original_start_line": null,
+      "start_side": null,
+      "line": 641,
+      "original_line": 640,
+      "side": "RIGHT",
+      "in_reply_to_id": 2346672738,
+      "author_association": "OWNER",
+      "original_position": 239,
+      "position": 1,
+      "subject_type": "line",
+      "is_copilot_code_review": false,
+      "copilot_code_review_severity": null,
+      "copilot_code_review_sources": []
+    },
+    {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/2346674704",
+      "pull_request_review_id": 3220808290,
+      "id": 2346674704,
+      "node_id": "PRRC_kwDOAK4Q5s6L32oQ",
+      "diff_hunk": "@@ -0,0 +1,323 @@\n+// Константы\n+const emptySymbol = '*';\n+const CROSSWORD_STYLES = {\n+\tCELL: {\n+\t\tWIDTH: '35px',\n+\t\tHEIGHT: '35px',\n+\t\tBASE: 'text-align: center; vertical-align: middle; position: relative; font-size: 16px;',\n+\t\tEMPTY: 'background-color: #6e6e6e; border: 1px solid #000;',\n+\t\tFILLED: 'background-color: white; border: 2px solid #000; font-weight: bold;'\n+\t},\n+\tCONTAINER: 'margin: 40px 0; padding: 20px 0; page-break-inside: avoid; border-top: 1px solid #eee;',\n+\tTABLE: 'border-collapse: collapse; border: 2px solid #000; background-color: white; margin: 0 auto;'\n+};\n+\n+// Вспомогательные функции\n+function getVariantTitle(variantNumber) {\n+\treturn options.vanishVariants ? '' : `<h3>Вариант №${options.variantPrefix}${variantNumber}</h3>`;\n+}\n+\n+function getCrosswordId(variantNumber, withAnswers) {\n+\treturn `crossword-variant-${variantNumber}-${withAnswers ? 'with-answers' : 'without-answers'}`;\n+}\n+\n+function getAllAnswersForVariant(variantNum) {\n+\tif (!crosswordAnswers[variantNum]) return [];",
+      "path": "lib/crossword.js",
+      "commit_id": "bbafed072a58a1362412b125f6f414967e084184",
+      "original_commit_id": "e6d33dfb0a1cee8227ab02667c1001661615722b",
+      "user": {
+        "login": "nickkolok",
+        "id": 5008131,
+        "node_id": "MDQ6VXNlcjUwMDgxMzE=",
+        "avatar_url": "https://avatars.githubusercontent.com/u/5008131?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/nickkolok",
+        "html_url": "https://github.com/nickkolok",
+        "followers_url": "https://api.github.com/users/nickkolok/followers",
+        "following_url": "https://api.github.com/users/nickkolok/following{/other_user}",
+        "gists_url": "https://api.github.com/users/nickkolok/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/nickkolok/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/nickkolok/subscriptions",
+        "organizations_url": "https://api.github.com/users/nickkolok/orgs",
+        "repos_url": "https://api.github.com/users/nickkolok/repos",
+        "events_url": "https://api.github.com/users/nickkolok/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/nickkolok/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "Не надо писать иф-однострочник",
+      "created_at": "2025-09-13T13:53:47Z",
+      "updated_at": "2025-09-13T13:53:47Z",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/2650#discussion_r2346674704",
+      "pull_request_url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/2650",
+      "_links": {
+        "self": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/2346674704"
+        },
+        "html": {
+          "href": "https://github.com/nickkolok/chas-ege/pull/2650#discussion_r2346674704"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/2650"
+        }
+      },
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/2346674704/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "start_line": null,
+      "original_start_line": null,
+      "start_side": null,
+      "line": null,
+      "original_line": 25,
+      "side": "RIGHT",
+      "author_association": "OWNER",
+      "original_position": 25,
+      "position": 1,
+      "subject_type": "line",
+      "is_copilot_code_review": false,
+      "copilot_code_review_severity": null,
+      "copilot_code_review_sources": []
+    },
+    {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/2346676600",
+      "pull_request_review_id": 3220810184,
+      "id": 2346676600,
+      "node_id": "PRRC_kwDOAK4Q5s6L33F4",
+      "diff_hunk": "@@ -0,0 +1,323 @@\n+// Константы",
+      "path": "lib/crossword.js",
+      "commit_id": "bbafed072a58a1362412b125f6f414967e084184",
+      "original_commit_id": "e6d33dfb0a1cee8227ab02667c1001661615722b",
+      "user": {
+        "login": "nickkolok",
+        "id": 5008131,
+        "node_id": "MDQ6VXNlcjUwMDgxMzE=",
+        "avatar_url": "https://avatars.githubusercontent.com/u/5008131?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/nickkolok",
+        "html_url": "https://github.com/nickkolok",
+        "followers_url": "https://api.github.com/users/nickkolok/followers",
+        "following_url": "https://api.github.com/users/nickkolok/following{/other_user}",
+        "gists_url": "https://api.github.com/users/nickkolok/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/nickkolok/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/nickkolok/subscriptions",
+        "organizations_url": "https://api.github.com/users/nickkolok/orgs",
+        "repos_url": "https://api.github.com/users/nickkolok/repos",
+        "events_url": "https://api.github.com/users/nickkolok/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/nickkolok/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "Функции из этого файла используются только в \"Тесте на печать\", верно? Значит, он должен быть `sh/crossword.js` и не впаиваться намертво в основную либу, а грузиться только из `pechmat.html` через обычный `<script>` ",
+      "created_at": "2025-09-13T13:56:03Z",
+      "updated_at": "2025-09-13T13:56:03Z",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/2650#discussion_r2346676600",
+      "pull_request_url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/2650",
+      "_links": {
+        "self": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/2346676600"
+        },
+        "html": {
+          "href": "https://github.com/nickkolok/chas-ege/pull/2650#discussion_r2346676600"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/2650"
+        }
+      },
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/2346676600/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "start_line": null,
+      "original_start_line": null,
+      "start_side": null,
+      "line": 1,
+      "original_line": 1,
+      "side": "RIGHT",
+      "author_association": "OWNER",
+      "original_position": 1,
+      "position": 1,
+      "subject_type": "line",
+      "is_copilot_code_review": false,
+      "copilot_code_review_severity": null,
+      "copilot_code_review_sources": []
+    },
+    {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/2346679731",
+      "pull_request_review_id": 3220813960,
+      "id": 2346679731,
+      "node_id": "PRRC_kwDOAK4Q5s6L332z",
+      "diff_hunk": "@@ -87,6 +87,7 @@\n \t\t\t<br/>\n \t\t\t<input type=\"checkbox\" id=\"vanishVariants\" data-chasstorage-id=\"pech-vanishVariants\"/><label for=\"vanishVariants\">\n \t\t\t\tНе указывать данные вариантов (вероятно, вы этого <b>не</b> хотите!)\n+\t\t\t</label>",
+      "path": "sh/pechmat.html",
+      "commit_id": "3970f3008ce458c786cdd6a2a29ebe347b92d6a8",
+      "original_commit_id": "e6d33dfb0a1cee8227ab02667c1001661615722b",
+      "user": {
+        "login": "nickkolok",
+        "id": 5008131,
+        "node_id": "MDQ6VXNlcjUwMDgxMzE=",
+        "avatar_url": "https://avatars.githubusercontent.com/u/5008131?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/nickkolok",
+        "html_url": "https://github.com/nickkolok",
+        "followers_url": "https://api.github.com/users/nickkolok/followers",
+        "following_url": "https://api.github.com/users/nickkolok/following{/other_user}",
+        "gists_url": "https://api.github.com/users/nickkolok/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/nickkolok/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/nickkolok/subscriptions",
+        "organizations_url": "https://api.github.com/users/nickkolok/orgs",
+        "repos_url": "https://api.github.com/users/nickkolok/repos",
+        "events_url": "https://api.github.com/users/nickkolok/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/nickkolok/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "Это ведь добавлено отдельным коммитом, который можно сразу принять, правда ведь?",
+      "created_at": "2025-09-13T13:57:22Z",
+      "updated_at": "2025-09-13T13:57:22Z",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/2650#discussion_r2346679731",
+      "pull_request_url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/2650",
+      "_links": {
+        "self": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/2346679731"
+        },
+        "html": {
+          "href": "https://github.com/nickkolok/chas-ege/pull/2650#discussion_r2346679731"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/2650"
+        }
+      },
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/2346679731/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "start_line": null,
+      "original_start_line": null,
+      "start_side": null,
+      "line": 90,
+      "original_line": 90,
+      "side": "RIGHT",
+      "author_association": "OWNER",
+      "original_position": 4,
+      "position": 1,
+      "subject_type": "line",
+      "is_copilot_code_review": false,
+      "copilot_code_review_severity": null,
+      "copilot_code_review_sources": []
+    },
+    {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/2346681928",
+      "pull_request_review_id": 3220816330,
+      "id": 2346681928,
+      "node_id": "PRRC_kwDOAK4Q5s6L34ZI",
+      "diff_hunk": "@@ -115,16 +119,25 @@ function udalPanel() {\n \n function konecSozd() {\n \tstrOtv = '<h2>Ответы</h2>' + strOtv;\n-\n+\t",
+      "path": "sh/pechmat.js",
+      "commit_id": "bbafed072a58a1362412b125f6f414967e084184",
+      "original_commit_id": "e6d33dfb0a1cee8227ab02667c1001661615722b",
+      "user": {
+        "login": "nickkolok",
+        "id": 5008131,
+        "node_id": "MDQ6VXNlcjUwMDgxMzE=",
+        "avatar_url": "https://avatars.githubusercontent.com/u/5008131?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/nickkolok",
+        "html_url": "https://github.com/nickkolok",
+        "followers_url": "https://api.github.com/users/nickkolok/followers",
+        "following_url": "https://api.github.com/users/nickkolok/following{/other_user}",
+        "gists_url": "https://api.github.com/users/nickkolok/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/nickkolok/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/nickkolok/subscriptions",
+        "organizations_url": "https://api.github.com/users/nickkolok/orgs",
+        "repos_url": "https://api.github.com/users/nickkolok/repos",
+        "events_url": "https://api.github.com/users/nickkolok/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/nickkolok/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "Ыыы??",
+      "created_at": "2025-09-13T13:58:11Z",
+      "updated_at": "2025-09-13T13:58:12Z",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/2650#discussion_r2346681928",
+      "pull_request_url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/2650",
+      "_links": {
+        "self": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/2346681928"
+        },
+        "html": {
+          "href": "https://github.com/nickkolok/chas-ege/pull/2650#discussion_r2346681928"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/2650"
+        }
+      },
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/2346681928/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "start_line": null,
+      "original_start_line": null,
+      "start_side": null,
+      "line": null,
+      "original_line": 122,
+      "side": "RIGHT",
+      "author_association": "OWNER",
+      "original_position": 28,
+      "position": 1,
+      "subject_type": "line",
+      "is_copilot_code_review": false,
+      "copilot_code_review_severity": null,
+      "copilot_code_review_sources": []
+    },
+    {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/2349844227",
+      "pull_request_review_id": 3225894736,
+      "id": 2349844227,
+      "node_id": "PRRC_kwDOAK4Q5s6MD8cD",
+      "diff_hunk": "@@ -0,0 +1,324 @@\n+// Константы\n+const emptySymbol = '*';\n+const CROSSWORD_STYLES = {\n+\tCELL: {\n+\t\tWIDTH: '35px',\n+\t\tHEIGHT: '35px',\n+\t\tBASE: 'text-align: center; vertical-align: middle; position: relative; font-size: 16px;',\n+\t\tEMPTY: 'background-color: #6e6e6e; border: 1px solid #000;',\n+\t\tFILLED: 'background-color: white; border: 2px solid #000; font-weight: bold;'\n+\t},\n+\tCONTAINER: 'margin: 40px 0; padding: 20px 0; page-break-inside: avoid; border-top: 1px solid #eee;',\n+\tTABLE: 'border-collapse: collapse; border: 2px solid #000; background-color: white; margin: 0 auto;'\n+};\n+\n+// Вспомогательные функции\n+function getVariantTitle(variantNumber) {\n+\treturn options.vanishVariants ? '' : `<h3>Вариант №${options.variantPrefix}${variantNumber}</h3>`;\n+}\n+\n+function getCrosswordId(variantNumber, withAnswers) {\n+\treturn `crossword-variant-${variantNumber}-${withAnswers ? 'with-answers' : 'without-answers'}`;\n+}\n+\n+function getAllAnswersForVariant(variantNum) {\n+\tif (!crosswordAnswers[variantNum]) \n+\t\treturn [];\n+\n+\treturn Object.values(crosswordAnswers[variantNum])\n+\t\t.flat()\n+\t\t.map(answerArray => answerArray.join(''));\n+}\n+\n+function getOrientation(word) {\n+\tconst orientationMap = {\n+\t\t'across': 'по горизонтали',\n+\t\t'down': 'по вертикали',\n+\t\t'none': ''\n+\t};\n+\n+\treturn orientationMap[word.orientation] || word.orientation;\n+}\n+\n+// Функции для работы с ячейками\n+function getCellContent(cellValue, cellNumber, showAnswers) {\n+\tif (cellValue === emptySymbol) {\n+\t\treturn '&nbsp;';\n+\t}\n+\n+\tlet content = showAnswers ? cellValue : '&nbsp;';\n+\n+\tif (cellNumber > 0) {\n+\t\tcontent = `\n+            <span style=\"position: absolute; top: 2px; left: 2px; font-size: 10px; font-weight: normal; color: #000;\">\n+                ${cellNumber}\n+            </span>\n+            <span style=\"display: inline-block; margin-top: 8px;\">\n+                ${content === '&nbsp;' ? '&nbsp;' : content}",
+      "path": "sh/crossword.js",
+      "commit_id": "3970f3008ce458c786cdd6a2a29ebe347b92d6a8",
+      "original_commit_id": "bbafed072a58a1362412b125f6f414967e084184",
+      "user": {
+        "login": "nickkolok",
+        "id": 5008131,
+        "node_id": "MDQ6VXNlcjUwMDgxMzE=",
+        "avatar_url": "https://avatars.githubusercontent.com/u/5008131?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/nickkolok",
+        "html_url": "https://github.com/nickkolok",
+        "followers_url": "https://api.github.com/users/nickkolok/followers",
+        "following_url": "https://api.github.com/users/nickkolok/following{/other_user}",
+        "gists_url": "https://api.github.com/users/nickkolok/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/nickkolok/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/nickkolok/subscriptions",
+        "organizations_url": "https://api.github.com/users/nickkolok/orgs",
+        "repos_url": "https://api.github.com/users/nickkolok/repos",
+        "events_url": "https://api.github.com/users/nickkolok/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/nickkolok/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "От этой строчки веет дзеном.",
+      "created_at": "2025-09-15T18:54:23Z",
+      "updated_at": "2025-09-15T18:54:23Z",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/2650#discussion_r2349844227",
+      "pull_request_url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/2650",
+      "_links": {
+        "self": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/2349844227"
+        },
+        "html": {
+          "href": "https://github.com/nickkolok/chas-ege/pull/2650#discussion_r2349844227"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/2650"
+        }
+      },
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/2349844227/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "start_line": null,
+      "original_start_line": null,
+      "start_side": null,
+      "line": 57,
+      "original_line": 57,
+      "side": "RIGHT",
+      "author_association": "OWNER",
+      "original_position": 57,
+      "position": 1,
+      "subject_type": "line",
+      "is_copilot_code_review": false,
+      "copilot_code_review_severity": null,
+      "copilot_code_review_sources": []
+    },
+    {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/2349849429",
+      "pull_request_review_id": 3225901925,
+      "id": 2349849429,
+      "node_id": "PRRC_kwDOAK4Q5s6MD9tV",
+      "diff_hunk": "@@ -0,0 +1,324 @@\n+// Константы\n+const emptySymbol = '*';\n+const CROSSWORD_STYLES = {",
+      "path": "sh/crossword.js",
+      "commit_id": "3970f3008ce458c786cdd6a2a29ebe347b92d6a8",
+      "original_commit_id": "bbafed072a58a1362412b125f6f414967e084184",
+      "user": {
+        "login": "nickkolok",
+        "id": 5008131,
+        "node_id": "MDQ6VXNlcjUwMDgxMzE=",
+        "avatar_url": "https://avatars.githubusercontent.com/u/5008131?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/nickkolok",
+        "html_url": "https://github.com/nickkolok",
+        "followers_url": "https://api.github.com/users/nickkolok/followers",
+        "following_url": "https://api.github.com/users/nickkolok/following{/other_user}",
+        "gists_url": "https://api.github.com/users/nickkolok/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/nickkolok/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/nickkolok/subscriptions",
+        "organizations_url": "https://api.github.com/users/nickkolok/orgs",
+        "repos_url": "https://api.github.com/users/nickkolok/repos",
+        "events_url": "https://api.github.com/users/nickkolok/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/nickkolok/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "Есть мнение (хотя и не самое популярное), что CSS-код надо не смешивать с JS-кодом, а держать в отдельных файлах в папке `/css/`. А элементам присваивать классы. Впрочем, это только мнение...",
+      "created_at": "2025-09-15T18:57:04Z",
+      "updated_at": "2025-09-15T18:57:04Z",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/2650#discussion_r2349849429",
+      "pull_request_url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/2650",
+      "_links": {
+        "self": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/2349849429"
+        },
+        "html": {
+          "href": "https://github.com/nickkolok/chas-ege/pull/2650#discussion_r2349849429"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/2650"
+        }
+      },
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/2349849429/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "start_line": null,
+      "original_start_line": null,
+      "start_side": null,
+      "line": 3,
+      "original_line": 3,
+      "side": "RIGHT",
+      "author_association": "OWNER",
+      "original_position": 3,
+      "position": 1,
+      "subject_type": "line",
+      "is_copilot_code_review": false,
+      "copilot_code_review_severity": null,
+      "copilot_code_review_sources": []
+    },
+    {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/2349852657",
+      "pull_request_review_id": 3225906466,
+      "id": 2349852657,
+      "node_id": "PRRC_kwDOAK4Q5s6MD-fx",
+      "diff_hunk": "@@ -133,6 +136,11 @@\n \t\t<button class=\"spoiler-hide noprint\" hidden>Скрыть решения</button>\n \t\t<div id=\"rsh\" class=\"d spoiler-body\" style=\"padding-left:0\">\n \t\t</div>\n+\t\t<!-- Добавлена вкладка для кроссворда -->",
+      "path": "sh/pechmat.html",
+      "commit_id": "3970f3008ce458c786cdd6a2a29ebe347b92d6a8",
+      "original_commit_id": "bbafed072a58a1362412b125f6f414967e084184",
+      "user": {
+        "login": "nickkolok",
+        "id": 5008131,
+        "node_id": "MDQ6VXNlcjUwMDgxMzE=",
+        "avatar_url": "https://avatars.githubusercontent.com/u/5008131?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/nickkolok",
+        "html_url": "https://github.com/nickkolok",
+        "followers_url": "https://api.github.com/users/nickkolok/followers",
+        "following_url": "https://api.github.com/users/nickkolok/following{/other_user}",
+        "gists_url": "https://api.github.com/users/nickkolok/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/nickkolok/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/nickkolok/subscriptions",
+        "organizations_url": "https://api.github.com/users/nickkolok/orgs",
+        "repos_url": "https://api.github.com/users/nickkolok/repos",
+        "events_url": "https://api.github.com/users/nickkolok/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/nickkolok/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "Но если галочка \"Ответы в кроссворде\" снята, то получается, что тут будет пустая вкладка?",
+      "created_at": "2025-09-15T18:58:33Z",
+      "updated_at": "2025-09-15T18:58:34Z",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/2650#discussion_r2349852657",
+      "pull_request_url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/2650",
+      "_links": {
+        "self": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/2349852657"
+        },
+        "html": {
+          "href": "https://github.com/nickkolok/chas-ege/pull/2650#discussion_r2349852657"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/2650"
+        }
+      },
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/2349852657/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "start_line": null,
+      "original_start_line": null,
+      "start_side": null,
+      "line": 139,
+      "original_line": 139,
+      "side": "RIGHT",
+      "author_association": "OWNER",
+      "original_position": 21,
+      "position": 1,
+      "subject_type": "line",
+      "is_copilot_code_review": false,
+      "copilot_code_review_severity": null,
+      "copilot_code_review_sources": []
+    },
+    {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/2349853878",
+      "pull_request_review_id": 3225908134,
+      "id": 2349853878,
+      "node_id": "PRRC_kwDOAK4Q5s6MD-y2",
+      "diff_hunk": "@@ -18,6 +18,7 @@\n \t\t'lib/array_mp.js',\n \t\t'lib/array_mn.js',\n \t\t'lib/array_pe.js',\n+\t\t'lib/crossword.js',",
+      "path": "lib/load-chas-lib.js",
+      "commit_id": "bbafed072a58a1362412b125f6f414967e084184",
+      "original_commit_id": "bbafed072a58a1362412b125f6f414967e084184",
+      "user": {
+        "login": "nickkolok",
+        "id": 5008131,
+        "node_id": "MDQ6VXNlcjUwMDgxMzE=",
+        "avatar_url": "https://avatars.githubusercontent.com/u/5008131?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/nickkolok",
+        "html_url": "https://github.com/nickkolok",
+        "followers_url": "https://api.github.com/users/nickkolok/followers",
+        "following_url": "https://api.github.com/users/nickkolok/following{/other_user}",
+        "gists_url": "https://api.github.com/users/nickkolok/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/nickkolok/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/nickkolok/subscriptions",
+        "organizations_url": "https://api.github.com/users/nickkolok/orgs",
+        "repos_url": "https://api.github.com/users/nickkolok/repos",
+        "events_url": "https://api.github.com/users/nickkolok/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/nickkolok/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "А вот это уже не надо, так?",
+      "created_at": "2025-09-15T18:59:12Z",
+      "updated_at": "2025-09-15T18:59:13Z",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/2650#discussion_r2349853878",
+      "pull_request_url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/2650",
+      "_links": {
+        "self": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/2349853878"
+        },
+        "html": {
+          "href": "https://github.com/nickkolok/chas-ege/pull/2650#discussion_r2349853878"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/2650"
+        }
+      },
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/2349853878/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "start_line": null,
+      "original_start_line": null,
+      "start_side": null,
+      "line": null,
+      "original_line": 21,
+      "side": "RIGHT",
+      "author_association": "OWNER",
+      "original_position": 4,
+      "position": 1,
+      "subject_type": "line",
+      "is_copilot_code_review": false,
+      "copilot_code_review_severity": null,
+      "copilot_code_review_sources": []
+    },
+    {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/2349862052",
+      "pull_request_review_id": 3225919966,
+      "id": 2349862052,
+      "node_id": "PRRC_kwDOAK4Q5s6MEAyk",
+      "diff_hunk": "@@ -0,0 +1,324 @@\n+// Константы\n+const emptySymbol = '*';\n+const CROSSWORD_STYLES = {\n+\tCELL: {\n+\t\tWIDTH: '35px',\n+\t\tHEIGHT: '35px',\n+\t\tBASE: 'text-align: center; vertical-align: middle; position: relative; font-size: 16px;',\n+\t\tEMPTY: 'background-color: #6e6e6e; border: 1px solid #000;',\n+\t\tFILLED: 'background-color: white; border: 2px solid #000; font-weight: bold;'\n+\t},\n+\tCONTAINER: 'margin: 40px 0; padding: 20px 0; page-break-inside: avoid; border-top: 1px solid #eee;',\n+\tTABLE: 'border-collapse: collapse; border: 2px solid #000; background-color: white; margin: 0 auto;'\n+};\n+\n+// Вспомогательные функции\n+function getVariantTitle(variantNumber) {\n+\treturn options.vanishVariants ? '' : `<h3>Вариант №${options.variantPrefix}${variantNumber}</h3>`;\n+}\n+\n+function getCrosswordId(variantNumber, withAnswers) {\n+\treturn `crossword-variant-${variantNumber}-${withAnswers ? 'with-answers' : 'without-answers'}`;\n+}\n+\n+function getAllAnswersForVariant(variantNum) {\n+\tif (!crosswordAnswers[variantNum]) \n+\t\treturn [];\n+\n+\treturn Object.values(crosswordAnswers[variantNum])\n+\t\t.flat()\n+\t\t.map(answerArray => answerArray.join(''));\n+}\n+\n+function getOrientation(word) {\n+\tconst orientationMap = {\n+\t\t'across': 'по горизонтали',\n+\t\t'down': 'по вертикали',\n+\t\t'none': ''\n+\t};\n+\n+\treturn orientationMap[word.orientation] || word.orientation;\n+}\n+\n+// Функции для работы с ячейками\n+function getCellContent(cellValue, cellNumber, showAnswers) {\n+\tif (cellValue === emptySymbol) {\n+\t\treturn '&nbsp;';\n+\t}\n+\n+\tlet content = showAnswers ? cellValue : '&nbsp;';\n+\n+\tif (cellNumber > 0) {\n+\t\tcontent = `\n+            <span style=\"position: absolute; top: 2px; left: 2px; font-size: 10px; font-weight: normal; color: #000;\">\n+                ${cellNumber}\n+            </span>\n+            <span style=\"display: inline-block; margin-top: 8px;\">\n+                ${content === '&nbsp;' ? '&nbsp;' : content}\n+            </span>\n+        `;\n+\t}\n+\n+\treturn content;\n+}\n+\n+function getCellStyle(cellValue) {\n+\tconst baseStyle = `${CROSSWORD_STYLES.CELL.BASE} width: ${CROSSWORD_STYLES.CELL.WIDTH}; height: ${CROSSWORD_STYLES.CELL.HEIGHT};`;\n+\n+\tif (cellValue === emptySymbol) {\n+\t\treturn `${baseStyle} ${CROSSWORD_STYLES.CELL.EMPTY}`;\n+\t}\n+\n+\treturn `${baseStyle} ${CROSSWORD_STYLES.CELL.FILLED}`;\n+}\n+\n+// Функции для работы с номерами ячеек\n+function initializeCellNumbers(rows, cols) {\n+\treturn Array(rows).fill().map(() => Array(cols).fill(0));\n+}\n+\n+function populateCellNumbers(cellNumbers, words) {\n+\twords.forEach(word => {\n+\t\tconst x = word.startx - 1;\n+\t\tconst y = word.starty - 1;\n+\n+\t\tif (y >= 0 && y < cellNumbers.length && x >= 0 && x < cellNumbers[0]?.length) {\n+\t\t\tcellNumbers[y][x] = word.position;\n+\t\t}\n+\t});\n+}\n+\n+// Функции для создания таблицы\n+function addTable(crosswordData, cellNumbers, showAnswers = false) {\n+\tvalidateCrosswordData(crosswordData);\n+\n+\tlet html = '';\n+\n+\tfor (let y = 0; y < crosswordData.rows; y++) {\n+\t\thtml += '<tr>';\n+\n+\t\tfor (let x = 0; x < crosswordData.cols; x++) {\n+\t\t\tconst cellValue = crosswordData.table[y][x];\n+\t\t\tconst cellNumber = cellNumbers[y]?.[x] || 0;\n+\t\t\tconst cellContent = getCellContent(cellValue, cellNumber, showAnswers);\n+\t\t\tconst cellStyle = getCellStyle(cellValue);\n+\n+\t\t\thtml += `<td style=\"${cellStyle}\">${cellContent}</td>`;\n+\t\t}\n+\n+\t\thtml += '</tr>';\n+\t}\n+\n+\treturn html;\n+}\n+\n+// Функции для списка вопросов\n+function addList(word, withAnswers = false) {\n+\tlet string = word.position ? `${word.position} ${getOrientation(word)}` : 'не присутствует в кроссворде';\n+\n+\tif (withAnswers) {\n+\t\tstring += ` Ответ: ${word.answer}`;\n+\t} else {\n+\t\tstring += ' ____________________';\n+\t}\n+\n+\treturn `<li style=\"margin-bottom: 10px;\">${string}</li>`;\n+}\n+\n+function addQuestionList(words, title, showAnswers) {\n+\tlet html = `\n+        <div style=\"margin-top: 20px;\">\n+            <h4>${title}</h4>\n+            <ol>\n+    `;\n+\n+\twords.forEach(word => {\n+\t\thtml += addList(word, showAnswers);\n+\t});\n+\n+\thtml += '</ol></div>';\n+\treturn html;\n+}\n+\n+// Основные функции кроссворда\n+function createCrosswordDataFromAnyArray(flatArray) {\n+\treturn flatArray.map(answer => ({\n+\t\tclue: \"\",\n+\t\tanswer: answer\n+\t}));\n+}\n+\n+function createCrosswordTable(crosswordData, showAnswers = false, variantNumber) {\n+\tif (!crosswordData?.table) \n+\t\treturn '';\n+\n+\tconst title = `${showAnswers ? 'Кроссворд из ответов' : 'Кроссворд без ответов'} для Варианта № ${variantNumber}`;\n+\tconst listTitle = showAnswers ? 'Ответы: ' : 'Вопросы для заполнения: ';\n+\tconst crosswordId = getCrosswordId(variantNumber, showAnswers);\n+\n+\tlet html = `\n+        <div class=\"crossword-container\" id=\"${crosswordId}\" style=\"${CROSSWORD_STYLES.CONTAINER}\">\n+            <h3>${title}</h3>\n+            <table class=\"crossword-table\" style=\"${CROSSWORD_STYLES.TABLE}\">\n+    `;\n+\n+\tconst cellNumbers = initializeCellNumbers(crosswordData.rows, crosswordData.cols);\n+\tpopulateCellNumbers(cellNumbers, crosswordData.result);\n+\n+\thtml += addTable(crosswordData, cellNumbers, showAnswers);\n+\thtml += '</table>';\n+\thtml += addQuestionList(crosswordData.result, listTitle, showAnswers);\n+\thtml += '</div>';\n+\n+\treturn html;\n+}\n+\n+function addCrossword(withAnswers = false) {\n+\tconst allAnswers = getAllAnswersForVariant(variantNumber);\n+\tconst crosswordInput = createCrosswordDataFromAnyArray(allAnswers);\n+\n+\ttry {\n+\t\tcrosswordData[variantNumber] = generateLayout(crosswordInput, emptySymbol);\n+\n+\t\treturn `\n+            <div class=\"variant-crossword\" id=\"${getCrosswordId(variantNumber, withAnswers)}\" \n+                 style=\"page-break-before: always; margin-bottom: 30px;\">",
+      "path": "sh/crossword.js",
+      "commit_id": "3970f3008ce458c786cdd6a2a29ebe347b92d6a8",
+      "original_commit_id": "bbafed072a58a1362412b125f6f414967e084184",
+      "user": {
+        "login": "nickkolok",
+        "id": 5008131,
+        "node_id": "MDQ6VXNlcjUwMDgxMzE=",
+        "avatar_url": "https://avatars.githubusercontent.com/u/5008131?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/nickkolok",
+        "html_url": "https://github.com/nickkolok",
+        "followers_url": "https://api.github.com/users/nickkolok/followers",
+        "following_url": "https://api.github.com/users/nickkolok/following{/other_user}",
+        "gists_url": "https://api.github.com/users/nickkolok/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/nickkolok/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/nickkolok/subscriptions",
+        "organizations_url": "https://api.github.com/users/nickkolok/orgs",
+        "repos_url": "https://api.github.com/users/nickkolok/repos",
+        "events_url": "https://api.github.com/users/nickkolok/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/nickkolok/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "Содержимое атрибута `style` вполне можно запихнуть в определение класса `.variant-crossword`",
+      "created_at": "2025-09-15T19:03:36Z",
+      "updated_at": "2025-09-15T19:03:37Z",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/2650#discussion_r2349862052",
+      "pull_request_url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/2650",
+      "_links": {
+        "self": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/2349862052"
+        },
+        "html": {
+          "href": "https://github.com/nickkolok/chas-ege/pull/2650#discussion_r2349862052"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/2650"
+        }
+      },
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/2349862052/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "start_line": null,
+      "original_start_line": null,
+      "start_side": null,
+      "line": 185,
+      "original_line": 185,
+      "side": "RIGHT",
+      "author_association": "OWNER",
+      "original_position": 185,
+      "position": 1,
+      "subject_type": "line",
+      "is_copilot_code_review": false,
+      "copilot_code_review_severity": null,
+      "copilot_code_review_sources": []
+    },
+    {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/2349890883",
+      "pull_request_review_id": 3225965414,
+      "id": 2349890883,
+      "node_id": "PRRC_kwDOAK4Q5s6MEH1D",
+      "diff_hunk": "@@ -0,0 +1,324 @@\n+// Константы\n+const emptySymbol = '*';\n+const CROSSWORD_STYLES = {\n+\tCELL: {\n+\t\tWIDTH: '35px',\n+\t\tHEIGHT: '35px',\n+\t\tBASE: 'text-align: center; vertical-align: middle; position: relative; font-size: 16px;',\n+\t\tEMPTY: 'background-color: #6e6e6e; border: 1px solid #000;',\n+\t\tFILLED: 'background-color: white; border: 2px solid #000; font-weight: bold;'\n+\t},\n+\tCONTAINER: 'margin: 40px 0; padding: 20px 0; page-break-inside: avoid; border-top: 1px solid #eee;',\n+\tTABLE: 'border-collapse: collapse; border: 2px solid #000; background-color: white; margin: 0 auto;'\n+};\n+\n+// Вспомогательные функции\n+function getVariantTitle(variantNumber) {\n+\treturn options.vanishVariants ? '' : `<h3>Вариант №${options.variantPrefix}${variantNumber}</h3>`;\n+}\n+\n+function getCrosswordId(variantNumber, withAnswers) {\n+\treturn `crossword-variant-${variantNumber}-${withAnswers ? 'with-answers' : 'without-answers'}`;\n+}\n+\n+function getAllAnswersForVariant(variantNum) {\n+\tif (!crosswordAnswers[variantNum]) \n+\t\treturn [];\n+\n+\treturn Object.values(crosswordAnswers[variantNum])\n+\t\t.flat()\n+\t\t.map(answerArray => answerArray.join(''));\n+}\n+\n+function getOrientation(word) {\n+\tconst orientationMap = {\n+\t\t'across': 'по горизонтали',\n+\t\t'down': 'по вертикали',\n+\t\t'none': ''\n+\t};\n+\n+\treturn orientationMap[word.orientation] || word.orientation;\n+}\n+\n+// Функции для работы с ячейками\n+function getCellContent(cellValue, cellNumber, showAnswers) {\n+\tif (cellValue === emptySymbol) {\n+\t\treturn '&nbsp;';\n+\t}\n+\n+\tlet content = showAnswers ? cellValue : '&nbsp;';\n+\n+\tif (cellNumber > 0) {\n+\t\tcontent = `\n+            <span style=\"position: absolute; top: 2px; left: 2px; font-size: 10px; font-weight: normal; color: #000;\">\n+                ${cellNumber}\n+            </span>\n+            <span style=\"display: inline-block; margin-top: 8px;\">\n+                ${content === '&nbsp;' ? '&nbsp;' : content}\n+            </span>\n+        `;\n+\t}\n+\n+\treturn content;\n+}\n+\n+function getCellStyle(cellValue) {\n+\tconst baseStyle = `${CROSSWORD_STYLES.CELL.BASE} width: ${CROSSWORD_STYLES.CELL.WIDTH}; height: ${CROSSWORD_STYLES.CELL.HEIGHT};`;\n+\n+\tif (cellValue === emptySymbol) {\n+\t\treturn `${baseStyle} ${CROSSWORD_STYLES.CELL.EMPTY}`;\n+\t}\n+\n+\treturn `${baseStyle} ${CROSSWORD_STYLES.CELL.FILLED}`;\n+}\n+\n+// Функции для работы с номерами ячеек\n+function initializeCellNumbers(rows, cols) {\n+\treturn Array(rows).fill().map(() => Array(cols).fill(0));\n+}\n+\n+function populateCellNumbers(cellNumbers, words) {\n+\twords.forEach(word => {\n+\t\tconst x = word.startx - 1;\n+\t\tconst y = word.starty - 1;\n+\n+\t\tif (y >= 0 && y < cellNumbers.length && x >= 0 && x < cellNumbers[0]?.length) {\n+\t\t\tcellNumbers[y][x] = word.position;\n+\t\t}\n+\t});\n+}\n+\n+// Функции для создания таблицы\n+function addTable(crosswordData, cellNumbers, showAnswers = false) {\n+\tvalidateCrosswordData(crosswordData);\n+\n+\tlet html = '';\n+\n+\tfor (let y = 0; y < crosswordData.rows; y++) {\n+\t\thtml += '<tr>';\n+\n+\t\tfor (let x = 0; x < crosswordData.cols; x++) {\n+\t\t\tconst cellValue = crosswordData.table[y][x];\n+\t\t\tconst cellNumber = cellNumbers[y]?.[x] || 0;\n+\t\t\tconst cellContent = getCellContent(cellValue, cellNumber, showAnswers);\n+\t\t\tconst cellStyle = getCellStyle(cellValue);\n+\n+\t\t\thtml += `<td style=\"${cellStyle}\">${cellContent}</td>`;\n+\t\t}\n+\n+\t\thtml += '</tr>';\n+\t}\n+\n+\treturn html;\n+}\n+\n+// Функции для списка вопросов\n+function addList(word, withAnswers = false) {\n+\tlet string = word.position ? `${word.position} ${getOrientation(word)}` : 'не присутствует в кроссворде';\n+\n+\tif (withAnswers) {\n+\t\tstring += ` Ответ: ${word.answer}`;\n+\t} else {\n+\t\tstring += ' ____________________';\n+\t}\n+\n+\treturn `<li style=\"margin-bottom: 10px;\">${string}</li>`;\n+}\n+\n+function addQuestionList(words, title, showAnswers) {\n+\tlet html = `\n+        <div style=\"margin-top: 20px;\">\n+            <h4>${title}</h4>\n+            <ol>\n+    `;\n+\n+\twords.forEach(word => {\n+\t\thtml += addList(word, showAnswers);\n+\t});\n+\n+\thtml += '</ol></div>';\n+\treturn html;\n+}\n+\n+// Основные функции кроссворда\n+function createCrosswordDataFromAnyArray(flatArray) {\n+\treturn flatArray.map(answer => ({\n+\t\tclue: \"\",\n+\t\tanswer: answer\n+\t}));\n+}\n+\n+function createCrosswordTable(crosswordData, showAnswers = false, variantNumber) {\n+\tif (!crosswordData?.table) \n+\t\treturn '';\n+\n+\tconst title = `${showAnswers ? 'Кроссворд из ответов' : 'Кроссворд без ответов'} для Варианта № ${variantNumber}`;\n+\tconst listTitle = showAnswers ? 'Ответы: ' : 'Вопросы для заполнения: ';\n+\tconst crosswordId = getCrosswordId(variantNumber, showAnswers);\n+\n+\tlet html = `\n+        <div class=\"crossword-container\" id=\"${crosswordId}\" style=\"${CROSSWORD_STYLES.CONTAINER}\">\n+            <h3>${title}</h3>\n+            <table class=\"crossword-table\" style=\"${CROSSWORD_STYLES.TABLE}\">\n+    `;\n+\n+\tconst cellNumbers = initializeCellNumbers(crosswordData.rows, crosswordData.cols);\n+\tpopulateCellNumbers(cellNumbers, crosswordData.result);\n+\n+\thtml += addTable(crosswordData, cellNumbers, showAnswers);\n+\thtml += '</table>';\n+\thtml += addQuestionList(crosswordData.result, listTitle, showAnswers);\n+\thtml += '</div>';\n+\n+\treturn html;\n+}\n+\n+function addCrossword(withAnswers = false) {\n+\tconst allAnswers = getAllAnswersForVariant(variantNumber);\n+\tconst crosswordInput = createCrosswordDataFromAnyArray(allAnswers);\n+\n+\ttry {\n+\t\tcrosswordData[variantNumber] = generateLayout(crosswordInput, emptySymbol);\n+\n+\t\treturn `\n+            <div class=\"variant-crossword\" id=\"${getCrosswordId(variantNumber, withAnswers)}\" \n+                 style=\"page-break-before: always; margin-bottom: 30px;\">\n+                ${getVariantTitle(variantNumber)}\n+                ${createCrosswordTable(crosswordData[variantNumber], withAnswers, variantNumber)}\n+            </div>\n+        `;\n+\t} catch (error) {\n+\t\tconsole.error('Ошибка при создании кроссворда:', error);\n+\t\treturn `<div style=\"color: red;\">\n+            Ошибка при создании кроссворда из ответов для варианта ${options.variantPrefix}${variantNumber}\n+        </div>`;\n+\t}\n+}\n+\n+// Функции обновления\n+function updateCrosswordForVariant(variantNum) {\n+\tconst allAnswers = getAllAnswersForVariant(variantNum);\n+\tconst crosswordInput = createCrosswordDataFromAnyArray(allAnswers);\n+\n+\ttry {\n+\t\tcrosswordData[variantNum] = generateLayout(crosswordInput, emptySymbol);\n+\t\tupdateCrosswordInContent(variantNum, false);\n+\t\tupdateCrosswordInTab(variantNum, true);\n+\t} catch (error) {\n+\t\tconsole.error('Ошибка при обновлении кроссворда:', error);\n+\t}\n+}\n+\n+function updateCrosswordInContent(variantNum, withAnswers) {\n+\tconst crosswordId = getCrosswordId(variantNum, withAnswers);\n+\tconst crosswordContainer = $(`#${crosswordId}`);\n+\n+\tif (crosswordContainer.length) {\n+\t\tconst newContent = getVariantTitle(variantNum) +\n+\t\t\tcreateCrosswordTable(crosswordData[variantNum], withAnswers, variantNum);\n+\t\tcrosswordContainer.html(newContent);\n+\t}\n+}\n+\n+function updateCrosswordInTab(variantNum, withAnswers) {\n+\tconst crosswordId = getCrosswordId(variantNum, withAnswers);\n+\tconst crosswordContainer = $(`#cross #${crosswordId}`);\n+\n+\tif (crosswordContainer.length) {\n+\t\tconst newContent = getVariantTitle(variantNum) +\n+\t\t\tcreateCrosswordTable(crosswordData[variantNum], withAnswers, variantNum);\n+\t\tcrosswordContainer.html(newContent);\n+\t}\n+}\n+\n+// Валидация\n+function validateCrosswordData(crosswordData) {\n+\tif (!crosswordData || !crosswordData.table) {\n+\t\tthrow new Error('Invalid crossword data structure');\n+\t}\n+\n+\tif (!Array.isArray(crosswordData.table) || crosswordData.table.length === 0) {\n+\t\tthrow new Error('Crossword table must be a non-empty array');\n+\t}\n+}\n+\n+// LaTeX функции (базовый вариант)\n+function crosswordToLatex(crosswordData, variantNumber, showAnswers = false) {\n+\tif (!crosswordData?.table) \n+\t\treturn '';\n+\n+\tlet latex = `% Кроссворд для варианта ${options.variantPrefix}${variantNumber}\\n`;\n+\tlatex += `\\\\begin{Puzzle}{${crosswordData.cols}}{${crosswordData.rows}}\\n`;",
+      "path": "sh/crossword.js",
+      "commit_id": "3970f3008ce458c786cdd6a2a29ebe347b92d6a8",
+      "original_commit_id": "bbafed072a58a1362412b125f6f414967e084184",
+      "user": {
+        "login": "nickkolok",
+        "id": 5008131,
+        "node_id": "MDQ6VXNlcjUwMDgxMzE=",
+        "avatar_url": "https://avatars.githubusercontent.com/u/5008131?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/nickkolok",
+        "html_url": "https://github.com/nickkolok",
+        "followers_url": "https://api.github.com/users/nickkolok/followers",
+        "following_url": "https://api.github.com/users/nickkolok/following{/other_user}",
+        "gists_url": "https://api.github.com/users/nickkolok/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/nickkolok/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/nickkolok/subscriptions",
+        "organizations_url": "https://api.github.com/users/nickkolok/orgs",
+        "repos_url": "https://api.github.com/users/nickkolok/repos",
+        "events_url": "https://api.github.com/users/nickkolok/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/nickkolok/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "Ох.\r\n\r\nВообще вот этот кусок должен быть отдельной библиотекой. Серьёзно, отдельной библиотекой, которая имеет зависимость от самого генератора кроссвордов и называется как-то типа `crossword-layout-generator-latex`. И выложена на NPM. И покрыта тестами. И забыта нафиг.\r\nНо пока - хотя бы отдельную функцию с пометкой \"TODO: выложить как библиотеку\". Хотя лучше, конечно, сразу библиотеку. И для портфолио пригодится.\r\n",
+      "created_at": "2025-09-15T19:19:22Z",
+      "updated_at": "2025-09-15T19:19:22Z",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/2650#discussion_r2349890883",
+      "pull_request_url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/2650",
+      "_links": {
+        "self": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/2349890883"
+        },
+        "html": {
+          "href": "https://github.com/nickkolok/chas-ege/pull/2650#discussion_r2349890883"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/2650"
+        }
+      },
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/2349890883/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "start_line": null,
+      "original_start_line": null,
+      "start_side": null,
+      "line": 251,
+      "original_line": 251,
+      "side": "RIGHT",
+      "author_association": "OWNER",
+      "original_position": 251,
+      "position": 1,
+      "subject_type": "line",
+      "is_copilot_code_review": false,
+      "copilot_code_review_severity": null,
+      "copilot_code_review_sources": []
+    },
+    {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/2349895187",
+      "pull_request_review_id": 3225971618,
+      "id": 2349895187,
+      "node_id": "PRRC_kwDOAK4Q5s6MEI4T",
+      "diff_hunk": "@@ -87,6 +87,7 @@\n \t\t\t<br/>\n \t\t\t<input type=\"checkbox\" id=\"vanishVariants\" data-chasstorage-id=\"pech-vanishVariants\"/><label for=\"vanishVariants\">\n \t\t\t\tНе указывать данные вариантов (вероятно, вы этого <b>не</b> хотите!)\n+\t\t\t</label>",
+      "path": "sh/pechmat.html",
+      "commit_id": "3970f3008ce458c786cdd6a2a29ebe347b92d6a8",
+      "original_commit_id": "e6d33dfb0a1cee8227ab02667c1001661615722b",
+      "user": {
+        "login": "nickkolok",
+        "id": 5008131,
+        "node_id": "MDQ6VXNlcjUwMDgxMzE=",
+        "avatar_url": "https://avatars.githubusercontent.com/u/5008131?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/nickkolok",
+        "html_url": "https://github.com/nickkolok",
+        "followers_url": "https://api.github.com/users/nickkolok/followers",
+        "following_url": "https://api.github.com/users/nickkolok/following{/other_user}",
+        "gists_url": "https://api.github.com/users/nickkolok/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/nickkolok/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/nickkolok/subscriptions",
+        "organizations_url": "https://api.github.com/users/nickkolok/orgs",
+        "repos_url": "https://api.github.com/users/nickkolok/repos",
+        "events_url": "https://api.github.com/users/nickkolok/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/nickkolok/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "<img width=\"857\" height=\"530\" alt=\"изображение\" src=\"https://github.com/user-attachments/assets/9c324286-555d-4c10-9fca-f68fcab3c0fd\" />\r\n",
+      "created_at": "2025-09-15T19:21:31Z",
+      "updated_at": "2025-09-15T19:21:32Z",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/2650#discussion_r2349895187",
+      "pull_request_url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/2650",
+      "_links": {
+        "self": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/2349895187"
+        },
+        "html": {
+          "href": "https://github.com/nickkolok/chas-ege/pull/2650#discussion_r2349895187"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/2650"
+        }
+      },
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/2349895187/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "start_line": null,
+      "original_start_line": null,
+      "start_side": null,
+      "line": 90,
+      "original_line": 90,
+      "side": "RIGHT",
+      "in_reply_to_id": 2346679731,
+      "author_association": "OWNER",
+      "original_position": 4,
+      "position": 1,
+      "subject_type": "line",
+      "is_copilot_code_review": false,
+      "copilot_code_review_severity": null,
+      "copilot_code_review_sources": []
+    },
+    {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/2349907196",
+      "pull_request_review_id": 3225987515,
+      "id": 2349907196,
+      "node_id": "PRRC_kwDOAK4Q5s6MELz8",
+      "diff_hunk": "@@ -269,15 +288,31 @@ function createHtmlForTask(nazvzad) {\n \tvopr.taskCategory = nazvzad;\n \tvopr.variantNumber = variantNumber;\n \n+\tif (options.crosswordAnswers && window.vopr.ver) {\n+\t\tif (!crosswordAnswers[variantNumber]) {\n+\t\t\tcrosswordAnswers[variantNumber] = {};\n+\t\t}\n+\t\tcrosswordAnswers[variantNumber][nazvzad] = window.vopr.ver.map(answer => {\n+\t\t\tif (typeof answer === 'number') {\n+\t\t\t\treturn answer.toString().split('');\n+\t\t\t} else if (typeof answer === 'string') {\n+\t\t\t\treturn answer.split('');\n+\t\t\t} else if (Array.isArray(answer)) {\n+\t\t\t\treturn answer.map(item => item.toString());\n+\t\t\t}\n+\t\t\treturn [answer.toString()];\n+\t\t});\n+\t}\n+\n \treturn {\n \t\ttxt:\n \t\t\t'<div class=\"d\" data-task-id=\"'+taskId+'\" data-task-number=\"'+nZ+'\" data-variant-number=\"'+variantNumber+'\">'+\n \t\t\t\t'<div class=\"b\">'+nazvzad+'</div>'+\n \t\t\t\t'<div class=\"z\">'+\n \t\t\t\t\twindow.vopr.txt+\n \t\t\t\t\t'<button class=\"noprint renewbutton\" title=\"Заменить задание на похожее\"'+\n-\t\t\t\t\t'>' +\n-\t\t\t\t\t\t'&#x27F3;' +\n+\t\t\t'>' +",
+      "path": "sh/pechmat.js",
+      "commit_id": "3970f3008ce458c786cdd6a2a29ebe347b92d6a8",
+      "original_commit_id": "bbafed072a58a1362412b125f6f414967e084184",
+      "user": {
+        "login": "nickkolok",
+        "id": 5008131,
+        "node_id": "MDQ6VXNlcjUwMDgxMzE=",
+        "avatar_url": "https://avatars.githubusercontent.com/u/5008131?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/nickkolok",
+        "html_url": "https://github.com/nickkolok",
+        "followers_url": "https://api.github.com/users/nickkolok/followers",
+        "following_url": "https://api.github.com/users/nickkolok/following{/other_user}",
+        "gists_url": "https://api.github.com/users/nickkolok/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/nickkolok/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/nickkolok/subscriptions",
+        "organizations_url": "https://api.github.com/users/nickkolok/orgs",
+        "repos_url": "https://api.github.com/users/nickkolok/repos",
+        "events_url": "https://api.github.com/users/nickkolok/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/nickkolok/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "Не трогаем отступы :(",
+      "created_at": "2025-09-15T19:27:50Z",
+      "updated_at": "2025-09-15T19:27:50Z",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/2650#discussion_r2349907196",
+      "pull_request_url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/2650",
+      "_links": {
+        "self": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/2349907196"
+        },
+        "html": {
+          "href": "https://github.com/nickkolok/chas-ege/pull/2650#discussion_r2349907196"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/2650"
+        }
+      },
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/2349907196/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "start_line": null,
+      "original_start_line": null,
+      "start_side": null,
+      "line": 315,
+      "original_line": 314,
+      "side": "RIGHT",
+      "author_association": "OWNER",
+      "original_position": 116,
+      "position": 1,
+      "subject_type": "line",
+      "is_copilot_code_review": false,
+      "copilot_code_review_severity": null,
+      "copilot_code_review_sources": []
+    },
+    {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/2349907753",
+      "pull_request_review_id": 3225988248,
+      "id": 2349907753,
+      "node_id": "PRRC_kwDOAK4Q5s6MEL8p",
+      "diff_hunk": "@@ -291,12 +326,12 @@ function createHtmlForTask(nazvzad) {\n \t\t\t'</tr>',\n \t\trsh:\n \t\t\t'<div class=\"solution-container\" data-task-id=\"'+variantNumber+'-'+nazvzad+'\">'+\n-\t\t\t\t(\n+\t\t\t(\n \t\t\t\t\t'<h3>'+\n \t\t\t\t\t\t('Вариант №'+options.variantPrefix+variantNumber+', ').esli(!options.vanishVariants) +\n \t\t\t\t\t\t'задача '+nazvzad+\n \t\t\t\t\t'</h3><br/>'+\n-\t\t\t\t\tvopr.rsh\n+\t\t\t\tvopr.rsh",
+      "path": "sh/pechmat.js",
+      "commit_id": "3970f3008ce458c786cdd6a2a29ebe347b92d6a8",
+      "original_commit_id": "bbafed072a58a1362412b125f6f414967e084184",
+      "user": {
+        "login": "nickkolok",
+        "id": 5008131,
+        "node_id": "MDQ6VXNlcjUwMDgxMzE=",
+        "avatar_url": "https://avatars.githubusercontent.com/u/5008131?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/nickkolok",
+        "html_url": "https://github.com/nickkolok",
+        "followers_url": "https://api.github.com/users/nickkolok/followers",
+        "following_url": "https://api.github.com/users/nickkolok/following{/other_user}",
+        "gists_url": "https://api.github.com/users/nickkolok/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/nickkolok/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/nickkolok/subscriptions",
+        "organizations_url": "https://api.github.com/users/nickkolok/orgs",
+        "repos_url": "https://api.github.com/users/nickkolok/repos",
+        "events_url": "https://api.github.com/users/nickkolok/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/nickkolok/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "И вот по сих",
+      "created_at": "2025-09-15T19:28:07Z",
+      "updated_at": "2025-09-15T19:28:07Z",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/2650#discussion_r2349907753",
+      "pull_request_url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/2650",
+      "_links": {
+        "self": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/2349907753"
+        },
+        "html": {
+          "href": "https://github.com/nickkolok/chas-ege/pull/2650#discussion_r2349907753"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/2650"
+        }
+      },
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/2349907753/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "start_line": null,
+      "original_start_line": null,
+      "start_side": null,
+      "line": 335,
+      "original_line": 334,
+      "side": "RIGHT",
+      "author_association": "OWNER",
+      "original_position": 132,
+      "position": 1,
+      "subject_type": "line",
+      "is_copilot_code_review": false,
+      "copilot_code_review_severity": null,
+      "copilot_code_review_sources": []
+    },
+    {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/2349908122",
+      "pull_request_review_id": 3225988805,
+      "id": 2349908122,
+      "node_id": "PRRC_kwDOAK4Q5s6MEMCa",
+      "diff_hunk": "@@ -533,7 +612,7 @@ function replaceCanvasWithImgInTask(element, text) {\n \t\t\t'\\\\ifdefined\\\\OnBeforeIllustratedTask\\\\OnBeforeIllustratedTask\\\\fi\\n' +\n \t\t\ttext.trim() +\n \t\t\t'\\n\\\\ifdefined\\\\OnAfterIllustratedTask\\\\OnAfterIllustratedTask\\\\fi' +\n-\t\t'';\n+\t\t\t'';",
+      "path": "sh/pechmat.js",
+      "commit_id": "3970f3008ce458c786cdd6a2a29ebe347b92d6a8",
+      "original_commit_id": "bbafed072a58a1362412b125f6f414967e084184",
+      "user": {
+        "login": "nickkolok",
+        "id": 5008131,
+        "node_id": "MDQ6VXNlcjUwMDgxMzE=",
+        "avatar_url": "https://avatars.githubusercontent.com/u/5008131?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/nickkolok",
+        "html_url": "https://github.com/nickkolok",
+        "followers_url": "https://api.github.com/users/nickkolok/followers",
+        "following_url": "https://api.github.com/users/nickkolok/following{/other_user}",
+        "gists_url": "https://api.github.com/users/nickkolok/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/nickkolok/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/nickkolok/subscriptions",
+        "organizations_url": "https://api.github.com/users/nickkolok/orgs",
+        "repos_url": "https://api.github.com/users/nickkolok/repos",
+        "events_url": "https://api.github.com/users/nickkolok/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/nickkolok/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "И тут",
+      "created_at": "2025-09-15T19:28:20Z",
+      "updated_at": "2025-09-15T19:28:20Z",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/2650#discussion_r2349908122",
+      "pull_request_url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/2650",
+      "_links": {
+        "self": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/2349908122"
+        },
+        "html": {
+          "href": "https://github.com/nickkolok/chas-ege/pull/2650#discussion_r2349908122"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/2650"
+        }
+      },
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/2349908122/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "start_line": null,
+      "original_start_line": null,
+      "start_side": null,
+      "line": 617,
+      "original_line": 615,
+      "side": "RIGHT",
+      "author_association": "OWNER",
+      "original_position": 199,
+      "position": 1,
+      "subject_type": "line",
+      "is_copilot_code_review": false,
+      "copilot_code_review_severity": null,
+      "copilot_code_review_sources": []
+    },
+    {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/2349908417",
+      "pull_request_review_id": 3225989178,
+      "id": 2349908417,
+      "node_id": "PRRC_kwDOAK4Q5s6MEMHB",
+      "diff_hunk": "@@ -546,8 +625,8 @@ function createLaTeXbunchTasks(variantN) {\n \t\t\tbunchText +=\n \t\t\t\t'\\n' +\n \t\t\t\t'\\\\begin{taskBN}{' + generatedTasks[taskId].taskCategory + '}' + '\\n' +\n-\t\t\t\t\t'% ' + generatedTasks[taskId].address + '\\n' +\n-\t\t\t\t\ttasksInLaTeX[taskId] + '\\n' +\n+\t\t\t\t'% ' + generatedTasks[taskId].address + '\\n' +",
+      "path": "sh/pechmat.js",
+      "commit_id": "3970f3008ce458c786cdd6a2a29ebe347b92d6a8",
+      "original_commit_id": "bbafed072a58a1362412b125f6f414967e084184",
+      "user": {
+        "login": "nickkolok",
+        "id": 5008131,
+        "node_id": "MDQ6VXNlcjUwMDgxMzE=",
+        "avatar_url": "https://avatars.githubusercontent.com/u/5008131?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/nickkolok",
+        "html_url": "https://github.com/nickkolok",
+        "followers_url": "https://api.github.com/users/nickkolok/followers",
+        "following_url": "https://api.github.com/users/nickkolok/following{/other_user}",
+        "gists_url": "https://api.github.com/users/nickkolok/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/nickkolok/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/nickkolok/subscriptions",
+        "organizations_url": "https://api.github.com/users/nickkolok/orgs",
+        "repos_url": "https://api.github.com/users/nickkolok/repos",
+        "events_url": "https://api.github.com/users/nickkolok/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/nickkolok/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "И тут",
+      "created_at": "2025-09-15T19:28:29Z",
+      "updated_at": "2025-09-15T19:28:29Z",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/2650#discussion_r2349908417",
+      "pull_request_url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/2650",
+      "_links": {
+        "self": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/2349908417"
+        },
+        "html": {
+          "href": "https://github.com/nickkolok/chas-ege/pull/2650#discussion_r2349908417"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/2650"
+        }
+      },
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/2349908417/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "start_line": null,
+      "original_start_line": null,
+      "start_side": null,
+      "line": 630,
+      "original_line": 628,
+      "side": "RIGHT",
+      "author_association": "OWNER",
+      "original_position": 209,
+      "position": 1,
+      "subject_type": "line",
+      "is_copilot_code_review": false,
+      "copilot_code_review_severity": null,
+      "copilot_code_review_sources": []
+    },
+    {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/2349909175",
+      "pull_request_review_id": 3225990226,
+      "id": 2349909175,
+      "node_id": "PRRC_kwDOAK4Q5s6MEMS3",
+      "diff_hunk": "@@ -557,41 +636,47 @@ function createLaTeXbunchTasks(variantN) {\n \n \n function refreshLaTeXarchive() {\n-\tif (!options.prepareLaTeX) {\n+    if (!options.prepareLaTeX) {\n \t\treturn;\n-\t}\n-\tvar zip = new JSZip();\n-\tvar bunchTasks = \"\";\n+    }",
+      "path": "sh/pechmat.js",
+      "commit_id": "3970f3008ce458c786cdd6a2a29ebe347b92d6a8",
+      "original_commit_id": "bbafed072a58a1362412b125f6f414967e084184",
+      "user": {
+        "login": "nickkolok",
+        "id": 5008131,
+        "node_id": "MDQ6VXNlcjUwMDgxMzE=",
+        "avatar_url": "https://avatars.githubusercontent.com/u/5008131?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/nickkolok",
+        "html_url": "https://github.com/nickkolok",
+        "followers_url": "https://api.github.com/users/nickkolok/followers",
+        "following_url": "https://api.github.com/users/nickkolok/following{/other_user}",
+        "gists_url": "https://api.github.com/users/nickkolok/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/nickkolok/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/nickkolok/subscriptions",
+        "organizations_url": "https://api.github.com/users/nickkolok/orgs",
+        "repos_url": "https://api.github.com/users/nickkolok/repos",
+        "events_url": "https://api.github.com/users/nickkolok/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/nickkolok/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "Не трогаем!",
+      "created_at": "2025-09-15T19:28:51Z",
+      "updated_at": "2025-09-15T19:28:51Z",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/2650#discussion_r2349909175",
+      "pull_request_url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/2650",
+      "_links": {
+        "self": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/2349909175"
+        },
+        "html": {
+          "href": "https://github.com/nickkolok/chas-ege/pull/2650#discussion_r2349909175"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/2650"
+        }
+      },
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/2349909175/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "start_line": null,
+      "original_start_line": null,
+      "start_side": null,
+      "line": 643,
+      "original_line": 641,
+      "side": "RIGHT",
+      "author_association": "OWNER",
+      "original_position": 224,
+      "position": 1,
+      "subject_type": "line",
+      "is_copilot_code_review": false,
+      "copilot_code_review_severity": null,
+      "copilot_code_review_sources": []
+    },
+    {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/2351079670",
+      "pull_request_review_id": 3227829334,
+      "id": 2351079670,
+      "node_id": "PRRC_kwDOAK4Q5s6MIqD2",
+      "diff_hunk": "@@ -0,0 +1,324 @@\n+// Константы\n+const emptySymbol = '*';\n+const CROSSWORD_STYLES = {\n+\tCELL: {\n+\t\tWIDTH: '35px',\n+\t\tHEIGHT: '35px',\n+\t\tBASE: 'text-align: center; vertical-align: middle; position: relative; font-size: 16px;',\n+\t\tEMPTY: 'background-color: #6e6e6e; border: 1px solid #000;',\n+\t\tFILLED: 'background-color: white; border: 2px solid #000; font-weight: bold;'\n+\t},\n+\tCONTAINER: 'margin: 40px 0; padding: 20px 0; page-break-inside: avoid; border-top: 1px solid #eee;',\n+\tTABLE: 'border-collapse: collapse; border: 2px solid #000; background-color: white; margin: 0 auto;'\n+};\n+\n+// Вспомогательные функции\n+function getVariantTitle(variantNumber) {\n+\treturn options.vanishVariants ? '' : `<h3>Вариант №${options.variantPrefix}${variantNumber}</h3>`;\n+}\n+\n+function getCrosswordId(variantNumber, withAnswers) {\n+\treturn `crossword-variant-${variantNumber}-${withAnswers ? 'with-answers' : 'without-answers'}`;\n+}\n+\n+function getAllAnswersForVariant(variantNum) {\n+\tif (!crosswordAnswers[variantNum]) \n+\t\treturn [];\n+\n+\treturn Object.values(crosswordAnswers[variantNum])\n+\t\t.flat()\n+\t\t.map(answerArray => answerArray.join(''));\n+}\n+\n+function getOrientation(word) {\n+\tconst orientationMap = {\n+\t\t'across': 'по горизонтали',\n+\t\t'down': 'по вертикали',\n+\t\t'none': ''\n+\t};\n+\n+\treturn orientationMap[word.orientation] || word.orientation;\n+}\n+\n+// Функции для работы с ячейками\n+function getCellContent(cellValue, cellNumber, showAnswers) {\n+\tif (cellValue === emptySymbol) {\n+\t\treturn '&nbsp;';\n+\t}\n+\n+\tlet content = showAnswers ? cellValue : '&nbsp;';\n+\n+\tif (cellNumber > 0) {\n+\t\tcontent = `\n+            <span style=\"position: absolute; top: 2px; left: 2px; font-size: 10px; font-weight: normal; color: #000;\">\n+                ${cellNumber}\n+            </span>\n+            <span style=\"display: inline-block; margin-top: 8px;\">\n+                ${content === '&nbsp;' ? '&nbsp;' : content}\n+            </span>\n+        `;\n+\t}\n+\n+\treturn content;\n+}\n+\n+function getCellStyle(cellValue) {\n+\tconst baseStyle = `${CROSSWORD_STYLES.CELL.BASE} width: ${CROSSWORD_STYLES.CELL.WIDTH}; height: ${CROSSWORD_STYLES.CELL.HEIGHT};`;\n+\n+\tif (cellValue === emptySymbol) {\n+\t\treturn `${baseStyle} ${CROSSWORD_STYLES.CELL.EMPTY}`;\n+\t}\n+\n+\treturn `${baseStyle} ${CROSSWORD_STYLES.CELL.FILLED}`;\n+}\n+\n+// Функции для работы с номерами ячеек\n+function initializeCellNumbers(rows, cols) {\n+\treturn Array(rows).fill().map(() => Array(cols).fill(0));\n+}\n+\n+function populateCellNumbers(cellNumbers, words) {\n+\twords.forEach(word => {\n+\t\tconst x = word.startx - 1;\n+\t\tconst y = word.starty - 1;\n+\n+\t\tif (y >= 0 && y < cellNumbers.length && x >= 0 && x < cellNumbers[0]?.length) {\n+\t\t\tcellNumbers[y][x] = word.position;\n+\t\t}\n+\t});\n+}\n+\n+// Функции для создания таблицы\n+function addTable(crosswordData, cellNumbers, showAnswers = false) {\n+\tvalidateCrosswordData(crosswordData);\n+\n+\tlet html = '';\n+\n+\tfor (let y = 0; y < crosswordData.rows; y++) {\n+\t\thtml += '<tr>';\n+\n+\t\tfor (let x = 0; x < crosswordData.cols; x++) {\n+\t\t\tconst cellValue = crosswordData.table[y][x];\n+\t\t\tconst cellNumber = cellNumbers[y]?.[x] || 0;\n+\t\t\tconst cellContent = getCellContent(cellValue, cellNumber, showAnswers);\n+\t\t\tconst cellStyle = getCellStyle(cellValue);\n+\n+\t\t\thtml += `<td style=\"${cellStyle}\">${cellContent}</td>`;\n+\t\t}\n+\n+\t\thtml += '</tr>';\n+\t}\n+\n+\treturn html;\n+}\n+\n+// Функции для списка вопросов\n+function addList(word, withAnswers = false) {\n+\tlet string = word.position ? `${word.position} ${getOrientation(word)}` : 'не присутствует в кроссворде';\n+\n+\tif (withAnswers) {\n+\t\tstring += ` Ответ: ${word.answer}`;\n+\t} else {\n+\t\tstring += ' ____________________';\n+\t}\n+\n+\treturn `<li style=\"margin-bottom: 10px;\">${string}</li>`;\n+}\n+\n+function addQuestionList(words, title, showAnswers) {\n+\tlet html = `\n+        <div style=\"margin-top: 20px;\">\n+            <h4>${title}</h4>\n+            <ol>\n+    `;\n+\n+\twords.forEach(word => {\n+\t\thtml += addList(word, showAnswers);\n+\t});\n+\n+\thtml += '</ol></div>';\n+\treturn html;\n+}\n+\n+// Основные функции кроссворда\n+function createCrosswordDataFromAnyArray(flatArray) {\n+\treturn flatArray.map(answer => ({\n+\t\tclue: \"\",\n+\t\tanswer: answer\n+\t}));\n+}\n+\n+function createCrosswordTable(crosswordData, showAnswers = false, variantNumber) {\n+\tif (!crosswordData?.table) \n+\t\treturn '';\n+\n+\tconst title = `${showAnswers ? 'Кроссворд из ответов' : 'Кроссворд без ответов'} для Варианта № ${variantNumber}`;\n+\tconst listTitle = showAnswers ? 'Ответы: ' : 'Вопросы для заполнения: ';\n+\tconst crosswordId = getCrosswordId(variantNumber, showAnswers);\n+\n+\tlet html = `\n+        <div class=\"crossword-container\" id=\"${crosswordId}\" style=\"${CROSSWORD_STYLES.CONTAINER}\">\n+            <h3>${title}</h3>\n+            <table class=\"crossword-table\" style=\"${CROSSWORD_STYLES.TABLE}\">\n+    `;\n+\n+\tconst cellNumbers = initializeCellNumbers(crosswordData.rows, crosswordData.cols);\n+\tpopulateCellNumbers(cellNumbers, crosswordData.result);\n+\n+\thtml += addTable(crosswordData, cellNumbers, showAnswers);\n+\thtml += '</table>';\n+\thtml += addQuestionList(crosswordData.result, listTitle, showAnswers);\n+\thtml += '</div>';\n+\n+\treturn html;\n+}\n+\n+function addCrossword(withAnswers = false) {\n+\tconst allAnswers = getAllAnswersForVariant(variantNumber);\n+\tconst crosswordInput = createCrosswordDataFromAnyArray(allAnswers);\n+\n+\ttry {\n+\t\tcrosswordData[variantNumber] = generateLayout(crosswordInput, emptySymbol);\n+\n+\t\treturn `\n+            <div class=\"variant-crossword\" id=\"${getCrosswordId(variantNumber, withAnswers)}\" \n+                 style=\"page-break-before: always; margin-bottom: 30px;\">\n+                ${getVariantTitle(variantNumber)}\n+                ${createCrosswordTable(crosswordData[variantNumber], withAnswers, variantNumber)}\n+            </div>\n+        `;\n+\t} catch (error) {\n+\t\tconsole.error('Ошибка при создании кроссворда:', error);\n+\t\treturn `<div style=\"color: red;\">\n+            Ошибка при создании кроссворда из ответов для варианта ${options.variantPrefix}${variantNumber}\n+        </div>`;\n+\t}\n+}\n+\n+// Функции обновления\n+function updateCrosswordForVariant(variantNum) {\n+\tconst allAnswers = getAllAnswersForVariant(variantNum);\n+\tconst crosswordInput = createCrosswordDataFromAnyArray(allAnswers);\n+\n+\ttry {\n+\t\tcrosswordData[variantNum] = generateLayout(crosswordInput, emptySymbol);\n+\t\tupdateCrosswordInContent(variantNum, false);\n+\t\tupdateCrosswordInTab(variantNum, true);\n+\t} catch (error) {\n+\t\tconsole.error('Ошибка при обновлении кроссворда:', error);\n+\t}\n+}\n+\n+function updateCrosswordInContent(variantNum, withAnswers) {\n+\tconst crosswordId = getCrosswordId(variantNum, withAnswers);\n+\tconst crosswordContainer = $(`#${crosswordId}`);\n+\n+\tif (crosswordContainer.length) {\n+\t\tconst newContent = getVariantTitle(variantNum) +\n+\t\t\tcreateCrosswordTable(crosswordData[variantNum], withAnswers, variantNum);\n+\t\tcrosswordContainer.html(newContent);\n+\t}\n+}\n+\n+function updateCrosswordInTab(variantNum, withAnswers) {\n+\tconst crosswordId = getCrosswordId(variantNum, withAnswers);\n+\tconst crosswordContainer = $(`#cross #${crosswordId}`);\n+\n+\tif (crosswordContainer.length) {\n+\t\tconst newContent = getVariantTitle(variantNum) +\n+\t\t\tcreateCrosswordTable(crosswordData[variantNum], withAnswers, variantNum);\n+\t\tcrosswordContainer.html(newContent);\n+\t}\n+}\n+\n+// Валидация\n+function validateCrosswordData(crosswordData) {\n+\tif (!crosswordData || !crosswordData.table) {\n+\t\tthrow new Error('Invalid crossword data structure');\n+\t}\n+\n+\tif (!Array.isArray(crosswordData.table) || crosswordData.table.length === 0) {\n+\t\tthrow new Error('Crossword table must be a non-empty array');\n+\t}\n+}\n+\n+// LaTeX функции (базовый вариант)\n+function crosswordToLatex(crosswordData, variantNumber, showAnswers = false) {\n+\tif (!crosswordData?.table) \n+\t\treturn '';\n+\n+\tlet latex = `% Кроссворд для варианта ${options.variantPrefix}${variantNumber}\\n`;\n+\tlatex += `\\\\begin{Puzzle}{${crosswordData.cols}}{${crosswordData.rows}}\\n`;",
+      "path": "sh/crossword.js",
+      "commit_id": "3970f3008ce458c786cdd6a2a29ebe347b92d6a8",
+      "original_commit_id": "bbafed072a58a1362412b125f6f414967e084184",
+      "user": {
+        "login": "SugarHedgehog",
+        "id": 88662554,
+        "node_id": "MDQ6VXNlcjg4NjYyNTU0",
+        "avatar_url": "https://avatars.githubusercontent.com/u/88662554?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/SugarHedgehog",
+        "html_url": "https://github.com/SugarHedgehog",
+        "followers_url": "https://api.github.com/users/SugarHedgehog/followers",
+        "following_url": "https://api.github.com/users/SugarHedgehog/following{/other_user}",
+        "gists_url": "https://api.github.com/users/SugarHedgehog/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/SugarHedgehog/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/SugarHedgehog/subscriptions",
+        "organizations_url": "https://api.github.com/users/SugarHedgehog/orgs",
+        "repos_url": "https://api.github.com/users/SugarHedgehog/repos",
+        "events_url": "https://api.github.com/users/SugarHedgehog/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/SugarHedgehog/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "И для каких целей ЕЩЁ РАЗ кому-то нужна такая либа?",
+      "created_at": "2025-09-16T06:49:23Z",
+      "updated_at": "2025-09-16T06:49:23Z",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/2650#discussion_r2351079670",
+      "pull_request_url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/2650",
+      "_links": {
+        "self": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/2351079670"
+        },
+        "html": {
+          "href": "https://github.com/nickkolok/chas-ege/pull/2650#discussion_r2351079670"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/2650"
+        }
+      },
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/2351079670/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "start_line": null,
+      "original_start_line": null,
+      "start_side": null,
+      "line": 251,
+      "original_line": 251,
+      "side": "RIGHT",
+      "in_reply_to_id": 2349890883,
+      "author_association": "COLLABORATOR",
+      "original_position": 251,
+      "position": 1,
+      "subject_type": "line",
+      "is_copilot_code_review": false,
+      "copilot_code_review_severity": null,
+      "copilot_code_review_sources": []
+    },
+    {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/2351082303",
+      "pull_request_review_id": 3227833530,
+      "id": 2351082303,
+      "node_id": "PRRC_kwDOAK4Q5s6MIqs_",
+      "diff_hunk": "@@ -87,6 +87,7 @@\n \t\t\t<br/>\n \t\t\t<input type=\"checkbox\" id=\"vanishVariants\" data-chasstorage-id=\"pech-vanishVariants\"/><label for=\"vanishVariants\">\n \t\t\t\tНе указывать данные вариантов (вероятно, вы этого <b>не</b> хотите!)\n+\t\t\t</label>",
+      "path": "sh/pechmat.html",
+      "commit_id": "3970f3008ce458c786cdd6a2a29ebe347b92d6a8",
+      "original_commit_id": "e6d33dfb0a1cee8227ab02667c1001661615722b",
+      "user": {
+        "login": "SugarHedgehog",
+        "id": 88662554,
+        "node_id": "MDQ6VXNlcjg4NjYyNTU0",
+        "avatar_url": "https://avatars.githubusercontent.com/u/88662554?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/SugarHedgehog",
+        "html_url": "https://github.com/SugarHedgehog",
+        "followers_url": "https://api.github.com/users/SugarHedgehog/followers",
+        "following_url": "https://api.github.com/users/SugarHedgehog/following{/other_user}",
+        "gists_url": "https://api.github.com/users/SugarHedgehog/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/SugarHedgehog/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/SugarHedgehog/subscriptions",
+        "organizations_url": "https://api.github.com/users/SugarHedgehog/orgs",
+        "repos_url": "https://api.github.com/users/SugarHedgehog/repos",
+        "events_url": "https://api.github.com/users/SugarHedgehog/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/SugarHedgehog/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "И он будет утерян в горе PR",
+      "created_at": "2025-09-16T06:50:12Z",
+      "updated_at": "2025-09-16T06:50:12Z",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/2650#discussion_r2351082303",
+      "pull_request_url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/2650",
+      "_links": {
+        "self": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/2351082303"
+        },
+        "html": {
+          "href": "https://github.com/nickkolok/chas-ege/pull/2650#discussion_r2351082303"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/2650"
+        }
+      },
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/2351082303/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "start_line": null,
+      "original_start_line": null,
+      "start_side": null,
+      "line": 90,
+      "original_line": 90,
+      "side": "RIGHT",
+      "in_reply_to_id": 2346679731,
+      "author_association": "COLLABORATOR",
+      "original_position": 4,
+      "position": 1,
+      "subject_type": "line",
+      "is_copilot_code_review": false,
+      "copilot_code_review_severity": null,
+      "copilot_code_review_sources": []
+    },
+    {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/2366397408",
+      "pull_request_review_id": 3250164765,
+      "id": 2366397408,
+      "node_id": "PRRC_kwDOAK4Q5s6NDFvg",
+      "diff_hunk": "@@ -0,0 +1,324 @@\n+// Константы\n+const emptySymbol = '*';\n+const CROSSWORD_STYLES = {\n+\tCELL: {\n+\t\tWIDTH: '35px',\n+\t\tHEIGHT: '35px',\n+\t\tBASE: 'text-align: center; vertical-align: middle; position: relative; font-size: 16px;',\n+\t\tEMPTY: 'background-color: #6e6e6e; border: 1px solid #000;',\n+\t\tFILLED: 'background-color: white; border: 2px solid #000; font-weight: bold;'\n+\t},\n+\tCONTAINER: 'margin: 40px 0; padding: 20px 0; page-break-inside: avoid; border-top: 1px solid #eee;',\n+\tTABLE: 'border-collapse: collapse; border: 2px solid #000; background-color: white; margin: 0 auto;'\n+};\n+\n+// Вспомогательные функции\n+function getVariantTitle(variantNumber) {\n+\treturn options.vanishVariants ? '' : `<h3>Вариант №${options.variantPrefix}${variantNumber}</h3>`;\n+}\n+\n+function getCrosswordId(variantNumber, withAnswers) {\n+\treturn `crossword-variant-${variantNumber}-${withAnswers ? 'with-answers' : 'without-answers'}`;\n+}\n+\n+function getAllAnswersForVariant(variantNum) {\n+\tif (!crosswordAnswers[variantNum]) \n+\t\treturn [];\n+\n+\treturn Object.values(crosswordAnswers[variantNum])\n+\t\t.flat()\n+\t\t.map(answerArray => answerArray.join(''));\n+}\n+\n+function getOrientation(word) {\n+\tconst orientationMap = {\n+\t\t'across': 'по горизонтали',\n+\t\t'down': 'по вертикали',\n+\t\t'none': ''\n+\t};\n+\n+\treturn orientationMap[word.orientation] || word.orientation;\n+}\n+\n+// Функции для работы с ячейками\n+function getCellContent(cellValue, cellNumber, showAnswers) {\n+\tif (cellValue === emptySymbol) {\n+\t\treturn '&nbsp;';\n+\t}\n+\n+\tlet content = showAnswers ? cellValue : '&nbsp;';\n+\n+\tif (cellNumber > 0) {\n+\t\tcontent = `\n+            <span style=\"position: absolute; top: 2px; left: 2px; font-size: 10px; font-weight: normal; color: #000;\">\n+                ${cellNumber}\n+            </span>\n+            <span style=\"display: inline-block; margin-top: 8px;\">\n+                ${content === '&nbsp;' ? '&nbsp;' : content}\n+            </span>\n+        `;\n+\t}\n+\n+\treturn content;\n+}\n+\n+function getCellStyle(cellValue) {\n+\tconst baseStyle = `${CROSSWORD_STYLES.CELL.BASE} width: ${CROSSWORD_STYLES.CELL.WIDTH}; height: ${CROSSWORD_STYLES.CELL.HEIGHT};`;\n+\n+\tif (cellValue === emptySymbol) {\n+\t\treturn `${baseStyle} ${CROSSWORD_STYLES.CELL.EMPTY}`;\n+\t}\n+\n+\treturn `${baseStyle} ${CROSSWORD_STYLES.CELL.FILLED}`;\n+}\n+\n+// Функции для работы с номерами ячеек\n+function initializeCellNumbers(rows, cols) {\n+\treturn Array(rows).fill().map(() => Array(cols).fill(0));\n+}\n+\n+function populateCellNumbers(cellNumbers, words) {\n+\twords.forEach(word => {\n+\t\tconst x = word.startx - 1;\n+\t\tconst y = word.starty - 1;\n+\n+\t\tif (y >= 0 && y < cellNumbers.length && x >= 0 && x < cellNumbers[0]?.length) {\n+\t\t\tcellNumbers[y][x] = word.position;\n+\t\t}\n+\t});\n+}\n+\n+// Функции для создания таблицы\n+function addTable(crosswordData, cellNumbers, showAnswers = false) {\n+\tvalidateCrosswordData(crosswordData);\n+\n+\tlet html = '';\n+\n+\tfor (let y = 0; y < crosswordData.rows; y++) {\n+\t\thtml += '<tr>';\n+\n+\t\tfor (let x = 0; x < crosswordData.cols; x++) {\n+\t\t\tconst cellValue = crosswordData.table[y][x];\n+\t\t\tconst cellNumber = cellNumbers[y]?.[x] || 0;\n+\t\t\tconst cellContent = getCellContent(cellValue, cellNumber, showAnswers);\n+\t\t\tconst cellStyle = getCellStyle(cellValue);\n+\n+\t\t\thtml += `<td style=\"${cellStyle}\">${cellContent}</td>`;\n+\t\t}\n+\n+\t\thtml += '</tr>';\n+\t}\n+\n+\treturn html;\n+}\n+\n+// Функции для списка вопросов\n+function addList(word, withAnswers = false) {\n+\tlet string = word.position ? `${word.position} ${getOrientation(word)}` : 'не присутствует в кроссворде';\n+\n+\tif (withAnswers) {\n+\t\tstring += ` Ответ: ${word.answer}`;\n+\t} else {\n+\t\tstring += ' ____________________';\n+\t}\n+\n+\treturn `<li style=\"margin-bottom: 10px;\">${string}</li>`;\n+}\n+\n+function addQuestionList(words, title, showAnswers) {\n+\tlet html = `\n+        <div style=\"margin-top: 20px;\">\n+            <h4>${title}</h4>\n+            <ol>\n+    `;\n+\n+\twords.forEach(word => {\n+\t\thtml += addList(word, showAnswers);\n+\t});\n+\n+\thtml += '</ol></div>';\n+\treturn html;\n+}\n+\n+// Основные функции кроссворда\n+function createCrosswordDataFromAnyArray(flatArray) {\n+\treturn flatArray.map(answer => ({\n+\t\tclue: \"\",\n+\t\tanswer: answer\n+\t}));\n+}\n+\n+function createCrosswordTable(crosswordData, showAnswers = false, variantNumber) {\n+\tif (!crosswordData?.table) \n+\t\treturn '';\n+\n+\tconst title = `${showAnswers ? 'Кроссворд из ответов' : 'Кроссворд без ответов'} для Варианта № ${variantNumber}`;\n+\tconst listTitle = showAnswers ? 'Ответы: ' : 'Вопросы для заполнения: ';\n+\tconst crosswordId = getCrosswordId(variantNumber, showAnswers);\n+\n+\tlet html = `\n+        <div class=\"crossword-container\" id=\"${crosswordId}\" style=\"${CROSSWORD_STYLES.CONTAINER}\">\n+            <h3>${title}</h3>\n+            <table class=\"crossword-table\" style=\"${CROSSWORD_STYLES.TABLE}\">\n+    `;\n+\n+\tconst cellNumbers = initializeCellNumbers(crosswordData.rows, crosswordData.cols);\n+\tpopulateCellNumbers(cellNumbers, crosswordData.result);\n+\n+\thtml += addTable(crosswordData, cellNumbers, showAnswers);\n+\thtml += '</table>';\n+\thtml += addQuestionList(crosswordData.result, listTitle, showAnswers);\n+\thtml += '</div>';\n+\n+\treturn html;\n+}\n+\n+function addCrossword(withAnswers = false) {\n+\tconst allAnswers = getAllAnswersForVariant(variantNumber);\n+\tconst crosswordInput = createCrosswordDataFromAnyArray(allAnswers);\n+\n+\ttry {\n+\t\tcrosswordData[variantNumber] = generateLayout(crosswordInput, emptySymbol);\n+\n+\t\treturn `\n+            <div class=\"variant-crossword\" id=\"${getCrosswordId(variantNumber, withAnswers)}\" \n+                 style=\"page-break-before: always; margin-bottom: 30px;\">\n+                ${getVariantTitle(variantNumber)}\n+                ${createCrosswordTable(crosswordData[variantNumber], withAnswers, variantNumber)}\n+            </div>\n+        `;\n+\t} catch (error) {\n+\t\tconsole.error('Ошибка при создании кроссворда:', error);\n+\t\treturn `<div style=\"color: red;\">\n+            Ошибка при создании кроссворда из ответов для варианта ${options.variantPrefix}${variantNumber}\n+        </div>`;\n+\t}\n+}\n+\n+// Функции обновления\n+function updateCrosswordForVariant(variantNum) {\n+\tconst allAnswers = getAllAnswersForVariant(variantNum);\n+\tconst crosswordInput = createCrosswordDataFromAnyArray(allAnswers);\n+\n+\ttry {\n+\t\tcrosswordData[variantNum] = generateLayout(crosswordInput, emptySymbol);\n+\t\tupdateCrosswordInContent(variantNum, false);\n+\t\tupdateCrosswordInTab(variantNum, true);\n+\t} catch (error) {\n+\t\tconsole.error('Ошибка при обновлении кроссворда:', error);\n+\t}\n+}\n+\n+function updateCrosswordInContent(variantNum, withAnswers) {\n+\tconst crosswordId = getCrosswordId(variantNum, withAnswers);\n+\tconst crosswordContainer = $(`#${crosswordId}`);\n+\n+\tif (crosswordContainer.length) {\n+\t\tconst newContent = getVariantTitle(variantNum) +\n+\t\t\tcreateCrosswordTable(crosswordData[variantNum], withAnswers, variantNum);\n+\t\tcrosswordContainer.html(newContent);\n+\t}\n+}\n+\n+function updateCrosswordInTab(variantNum, withAnswers) {\n+\tconst crosswordId = getCrosswordId(variantNum, withAnswers);\n+\tconst crosswordContainer = $(`#cross #${crosswordId}`);\n+\n+\tif (crosswordContainer.length) {\n+\t\tconst newContent = getVariantTitle(variantNum) +\n+\t\t\tcreateCrosswordTable(crosswordData[variantNum], withAnswers, variantNum);\n+\t\tcrosswordContainer.html(newContent);\n+\t}\n+}\n+\n+// Валидация\n+function validateCrosswordData(crosswordData) {\n+\tif (!crosswordData || !crosswordData.table) {\n+\t\tthrow new Error('Invalid crossword data structure');\n+\t}\n+\n+\tif (!Array.isArray(crosswordData.table) || crosswordData.table.length === 0) {\n+\t\tthrow new Error('Crossword table must be a non-empty array');\n+\t}\n+}\n+\n+// LaTeX функции (базовый вариант)\n+function crosswordToLatex(crosswordData, variantNumber, showAnswers = false) {\n+\tif (!crosswordData?.table) \n+\t\treturn '';\n+\n+\tlet latex = `% Кроссворд для варианта ${options.variantPrefix}${variantNumber}\\n`;\n+\tlatex += `\\\\begin{Puzzle}{${crosswordData.cols}}{${crosswordData.rows}}\\n`;",
+      "path": "sh/crossword.js",
+      "commit_id": "3970f3008ce458c786cdd6a2a29ebe347b92d6a8",
+      "original_commit_id": "bbafed072a58a1362412b125f6f414967e084184",
+      "user": {
+        "login": "nickkolok",
+        "id": 5008131,
+        "node_id": "MDQ6VXNlcjUwMDgxMzE=",
+        "avatar_url": "https://avatars.githubusercontent.com/u/5008131?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/nickkolok",
+        "html_url": "https://github.com/nickkolok",
+        "followers_url": "https://api.github.com/users/nickkolok/followers",
+        "following_url": "https://api.github.com/users/nickkolok/following{/other_user}",
+        "gists_url": "https://api.github.com/users/nickkolok/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/nickkolok/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/nickkolok/subscriptions",
+        "organizations_url": "https://api.github.com/users/nickkolok/orgs",
+        "repos_url": "https://api.github.com/users/nickkolok/repos",
+        "events_url": "https://api.github.com/users/nickkolok/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/nickkolok/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "Перегонка генератора кроссвордов из джаваскрипта в латех? Ну, мало ли!",
+      "created_at": "2025-09-21T21:17:19Z",
+      "updated_at": "2025-09-21T21:17:20Z",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/2650#discussion_r2366397408",
+      "pull_request_url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/2650",
+      "_links": {
+        "self": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/2366397408"
+        },
+        "html": {
+          "href": "https://github.com/nickkolok/chas-ege/pull/2650#discussion_r2366397408"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/2650"
+        }
+      },
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/2366397408/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "start_line": null,
+      "original_start_line": null,
+      "start_side": null,
+      "line": 251,
+      "original_line": 251,
+      "side": "RIGHT",
+      "in_reply_to_id": 2349890883,
+      "author_association": "OWNER",
+      "original_position": 251,
+      "position": 1,
+      "subject_type": "line",
+      "is_copilot_code_review": false,
+      "copilot_code_review_severity": null,
+      "copilot_code_review_sources": []
+    },
+    {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/2367168120",
+      "pull_request_review_id": 3251235840,
+      "id": 2367168120,
+      "node_id": "PRRC_kwDOAK4Q5s6NGB54",
+      "diff_hunk": "@@ -0,0 +1,324 @@\n+// Константы\n+const emptySymbol = '*';\n+const CROSSWORD_STYLES = {\n+\tCELL: {\n+\t\tWIDTH: '35px',\n+\t\tHEIGHT: '35px',\n+\t\tBASE: 'text-align: center; vertical-align: middle; position: relative; font-size: 16px;',\n+\t\tEMPTY: 'background-color: #6e6e6e; border: 1px solid #000;',\n+\t\tFILLED: 'background-color: white; border: 2px solid #000; font-weight: bold;'\n+\t},\n+\tCONTAINER: 'margin: 40px 0; padding: 20px 0; page-break-inside: avoid; border-top: 1px solid #eee;',\n+\tTABLE: 'border-collapse: collapse; border: 2px solid #000; background-color: white; margin: 0 auto;'\n+};\n+\n+// Вспомогательные функции\n+function getVariantTitle(variantNumber) {\n+\treturn options.vanishVariants ? '' : `<h3>Вариант №${options.variantPrefix}${variantNumber}</h3>`;\n+}\n+\n+function getCrosswordId(variantNumber, withAnswers) {\n+\treturn `crossword-variant-${variantNumber}-${withAnswers ? 'with-answers' : 'without-answers'}`;\n+}\n+\n+function getAllAnswersForVariant(variantNum) {\n+\tif (!crosswordAnswers[variantNum]) \n+\t\treturn [];\n+\n+\treturn Object.values(crosswordAnswers[variantNum])\n+\t\t.flat()\n+\t\t.map(answerArray => answerArray.join(''));\n+}\n+\n+function getOrientation(word) {\n+\tconst orientationMap = {\n+\t\t'across': 'по горизонтали',\n+\t\t'down': 'по вертикали',\n+\t\t'none': ''\n+\t};\n+\n+\treturn orientationMap[word.orientation] || word.orientation;\n+}\n+\n+// Функции для работы с ячейками\n+function getCellContent(cellValue, cellNumber, showAnswers) {\n+\tif (cellValue === emptySymbol) {\n+\t\treturn '&nbsp;';\n+\t}\n+\n+\tlet content = showAnswers ? cellValue : '&nbsp;';\n+\n+\tif (cellNumber > 0) {\n+\t\tcontent = `\n+            <span style=\"position: absolute; top: 2px; left: 2px; font-size: 10px; font-weight: normal; color: #000;\">\n+                ${cellNumber}\n+            </span>\n+            <span style=\"display: inline-block; margin-top: 8px;\">\n+                ${content === '&nbsp;' ? '&nbsp;' : content}\n+            </span>\n+        `;\n+\t}\n+\n+\treturn content;\n+}\n+\n+function getCellStyle(cellValue) {\n+\tconst baseStyle = `${CROSSWORD_STYLES.CELL.BASE} width: ${CROSSWORD_STYLES.CELL.WIDTH}; height: ${CROSSWORD_STYLES.CELL.HEIGHT};`;\n+\n+\tif (cellValue === emptySymbol) {\n+\t\treturn `${baseStyle} ${CROSSWORD_STYLES.CELL.EMPTY}`;\n+\t}\n+\n+\treturn `${baseStyle} ${CROSSWORD_STYLES.CELL.FILLED}`;\n+}\n+\n+// Функции для работы с номерами ячеек\n+function initializeCellNumbers(rows, cols) {\n+\treturn Array(rows).fill().map(() => Array(cols).fill(0));\n+}\n+\n+function populateCellNumbers(cellNumbers, words) {\n+\twords.forEach(word => {\n+\t\tconst x = word.startx - 1;\n+\t\tconst y = word.starty - 1;\n+\n+\t\tif (y >= 0 && y < cellNumbers.length && x >= 0 && x < cellNumbers[0]?.length) {\n+\t\t\tcellNumbers[y][x] = word.position;\n+\t\t}\n+\t});\n+}\n+\n+// Функции для создания таблицы\n+function addTable(crosswordData, cellNumbers, showAnswers = false) {\n+\tvalidateCrosswordData(crosswordData);\n+\n+\tlet html = '';\n+\n+\tfor (let y = 0; y < crosswordData.rows; y++) {\n+\t\thtml += '<tr>';\n+\n+\t\tfor (let x = 0; x < crosswordData.cols; x++) {\n+\t\t\tconst cellValue = crosswordData.table[y][x];\n+\t\t\tconst cellNumber = cellNumbers[y]?.[x] || 0;\n+\t\t\tconst cellContent = getCellContent(cellValue, cellNumber, showAnswers);\n+\t\t\tconst cellStyle = getCellStyle(cellValue);\n+\n+\t\t\thtml += `<td style=\"${cellStyle}\">${cellContent}</td>`;\n+\t\t}\n+\n+\t\thtml += '</tr>';\n+\t}\n+\n+\treturn html;\n+}\n+\n+// Функции для списка вопросов\n+function addList(word, withAnswers = false) {\n+\tlet string = word.position ? `${word.position} ${getOrientation(word)}` : 'не присутствует в кроссворде';\n+\n+\tif (withAnswers) {\n+\t\tstring += ` Ответ: ${word.answer}`;\n+\t} else {\n+\t\tstring += ' ____________________';\n+\t}\n+\n+\treturn `<li style=\"margin-bottom: 10px;\">${string}</li>`;\n+}\n+\n+function addQuestionList(words, title, showAnswers) {\n+\tlet html = `\n+        <div style=\"margin-top: 20px;\">\n+            <h4>${title}</h4>\n+            <ol>\n+    `;\n+\n+\twords.forEach(word => {\n+\t\thtml += addList(word, showAnswers);\n+\t});\n+\n+\thtml += '</ol></div>';\n+\treturn html;\n+}\n+\n+// Основные функции кроссворда\n+function createCrosswordDataFromAnyArray(flatArray) {\n+\treturn flatArray.map(answer => ({\n+\t\tclue: \"\",\n+\t\tanswer: answer\n+\t}));\n+}\n+\n+function createCrosswordTable(crosswordData, showAnswers = false, variantNumber) {\n+\tif (!crosswordData?.table) \n+\t\treturn '';\n+\n+\tconst title = `${showAnswers ? 'Кроссворд из ответов' : 'Кроссворд без ответов'} для Варианта № ${variantNumber}`;\n+\tconst listTitle = showAnswers ? 'Ответы: ' : 'Вопросы для заполнения: ';\n+\tconst crosswordId = getCrosswordId(variantNumber, showAnswers);\n+\n+\tlet html = `\n+        <div class=\"crossword-container\" id=\"${crosswordId}\" style=\"${CROSSWORD_STYLES.CONTAINER}\">\n+            <h3>${title}</h3>\n+            <table class=\"crossword-table\" style=\"${CROSSWORD_STYLES.TABLE}\">\n+    `;\n+\n+\tconst cellNumbers = initializeCellNumbers(crosswordData.rows, crosswordData.cols);\n+\tpopulateCellNumbers(cellNumbers, crosswordData.result);\n+\n+\thtml += addTable(crosswordData, cellNumbers, showAnswers);\n+\thtml += '</table>';\n+\thtml += addQuestionList(crosswordData.result, listTitle, showAnswers);\n+\thtml += '</div>';\n+\n+\treturn html;\n+}\n+\n+function addCrossword(withAnswers = false) {\n+\tconst allAnswers = getAllAnswersForVariant(variantNumber);\n+\tconst crosswordInput = createCrosswordDataFromAnyArray(allAnswers);\n+\n+\ttry {\n+\t\tcrosswordData[variantNumber] = generateLayout(crosswordInput, emptySymbol);\n+\n+\t\treturn `\n+            <div class=\"variant-crossword\" id=\"${getCrosswordId(variantNumber, withAnswers)}\" \n+                 style=\"page-break-before: always; margin-bottom: 30px;\">\n+                ${getVariantTitle(variantNumber)}\n+                ${createCrosswordTable(crosswordData[variantNumber], withAnswers, variantNumber)}\n+            </div>\n+        `;\n+\t} catch (error) {\n+\t\tconsole.error('Ошибка при создании кроссворда:', error);\n+\t\treturn `<div style=\"color: red;\">\n+            Ошибка при создании кроссворда из ответов для варианта ${options.variantPrefix}${variantNumber}\n+        </div>`;\n+\t}\n+}\n+\n+// Функции обновления\n+function updateCrosswordForVariant(variantNum) {\n+\tconst allAnswers = getAllAnswersForVariant(variantNum);\n+\tconst crosswordInput = createCrosswordDataFromAnyArray(allAnswers);\n+\n+\ttry {\n+\t\tcrosswordData[variantNum] = generateLayout(crosswordInput, emptySymbol);\n+\t\tupdateCrosswordInContent(variantNum, false);\n+\t\tupdateCrosswordInTab(variantNum, true);\n+\t} catch (error) {\n+\t\tconsole.error('Ошибка при обновлении кроссворда:', error);\n+\t}\n+}\n+\n+function updateCrosswordInContent(variantNum, withAnswers) {\n+\tconst crosswordId = getCrosswordId(variantNum, withAnswers);\n+\tconst crosswordContainer = $(`#${crosswordId}`);\n+\n+\tif (crosswordContainer.length) {\n+\t\tconst newContent = getVariantTitle(variantNum) +\n+\t\t\tcreateCrosswordTable(crosswordData[variantNum], withAnswers, variantNum);\n+\t\tcrosswordContainer.html(newContent);\n+\t}\n+}\n+\n+function updateCrosswordInTab(variantNum, withAnswers) {\n+\tconst crosswordId = getCrosswordId(variantNum, withAnswers);\n+\tconst crosswordContainer = $(`#cross #${crosswordId}`);\n+\n+\tif (crosswordContainer.length) {\n+\t\tconst newContent = getVariantTitle(variantNum) +\n+\t\t\tcreateCrosswordTable(crosswordData[variantNum], withAnswers, variantNum);\n+\t\tcrosswordContainer.html(newContent);\n+\t}\n+}\n+\n+// Валидация\n+function validateCrosswordData(crosswordData) {\n+\tif (!crosswordData || !crosswordData.table) {\n+\t\tthrow new Error('Invalid crossword data structure');\n+\t}\n+\n+\tif (!Array.isArray(crosswordData.table) || crosswordData.table.length === 0) {\n+\t\tthrow new Error('Crossword table must be a non-empty array');\n+\t}\n+}\n+\n+// LaTeX функции (базовый вариант)\n+function crosswordToLatex(crosswordData, variantNumber, showAnswers = false) {\n+\tif (!crosswordData?.table) \n+\t\treturn '';\n+\n+\tlet latex = `% Кроссворд для варианта ${options.variantPrefix}${variantNumber}\\n`;\n+\tlatex += `\\\\begin{Puzzle}{${crosswordData.cols}}{${crosswordData.rows}}\\n`;",
+      "path": "sh/crossword.js",
+      "commit_id": "3970f3008ce458c786cdd6a2a29ebe347b92d6a8",
+      "original_commit_id": "bbafed072a58a1362412b125f6f414967e084184",
+      "user": {
+        "login": "SugarHedgehog",
+        "id": 88662554,
+        "node_id": "MDQ6VXNlcjg4NjYyNTU0",
+        "avatar_url": "https://avatars.githubusercontent.com/u/88662554?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/SugarHedgehog",
+        "html_url": "https://github.com/SugarHedgehog",
+        "followers_url": "https://api.github.com/users/SugarHedgehog/followers",
+        "following_url": "https://api.github.com/users/SugarHedgehog/following{/other_user}",
+        "gists_url": "https://api.github.com/users/SugarHedgehog/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/SugarHedgehog/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/SugarHedgehog/subscriptions",
+        "organizations_url": "https://api.github.com/users/SugarHedgehog/orgs",
+        "repos_url": "https://api.github.com/users/SugarHedgehog/repos",
+        "events_url": "https://api.github.com/users/SugarHedgehog/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/SugarHedgehog/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "Не придумывай не необходимых задач, пожалуйста",
+      "created_at": "2025-09-22T08:49:51Z",
+      "updated_at": "2025-09-22T08:49:52Z",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/2650#discussion_r2367168120",
+      "pull_request_url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/2650",
+      "_links": {
+        "self": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/2367168120"
+        },
+        "html": {
+          "href": "https://github.com/nickkolok/chas-ege/pull/2650#discussion_r2367168120"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/2650"
+        }
+      },
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/2367168120/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "start_line": null,
+      "original_start_line": null,
+      "start_side": null,
+      "line": 251,
+      "original_line": 251,
+      "side": "RIGHT",
+      "in_reply_to_id": 2349890883,
+      "author_association": "COLLABORATOR",
+      "original_position": 251,
+      "position": 1,
+      "subject_type": "line",
+      "is_copilot_code_review": false,
+      "copilot_code_review_severity": null,
+      "copilot_code_review_sources": []
+    }
+  ],
+  "reviews": [
+    {
+      "id": 3220802502,
+      "node_id": "PRR_kwDOAK4Q5s6_-YvG",
+      "user": {
+        "login": "nickkolok",
+        "id": 5008131,
+        "node_id": "MDQ6VXNlcjUwMDgxMzE=",
+        "avatar_url": "https://avatars.githubusercontent.com/u/5008131?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/nickkolok",
+        "html_url": "https://github.com/nickkolok",
+        "followers_url": "https://api.github.com/users/nickkolok/followers",
+        "following_url": "https://api.github.com/users/nickkolok/following{/other_user}",
+        "gists_url": "https://api.github.com/users/nickkolok/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/nickkolok/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/nickkolok/subscriptions",
+        "organizations_url": "https://api.github.com/users/nickkolok/orgs",
+        "repos_url": "https://api.github.com/users/nickkolok/repos",
+        "events_url": "https://api.github.com/users/nickkolok/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/nickkolok/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "",
+      "state": "COMMENTED",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/2650#pullrequestreview-3220802502",
+      "pull_request_url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/2650",
+      "author_association": "OWNER",
+      "is_copilot_code_review": false,
+      "copilot_code_review_effort": null,
+      "_links": {
+        "html": {
+          "href": "https://github.com/nickkolok/chas-ege/pull/2650#pullrequestreview-3220802502"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/2650"
+        }
+      },
+      "submitted_at": "2025-09-13T13:51:07Z",
+      "commit_id": "e6d33dfb0a1cee8227ab02667c1001661615722b"
+    },
+    {
+      "id": 3220804631,
+      "node_id": "PRR_kwDOAK4Q5s6_-ZQX",
+      "user": {
+        "login": "nickkolok",
+        "id": 5008131,
+        "node_id": "MDQ6VXNlcjUwMDgxMzE=",
+        "avatar_url": "https://avatars.githubusercontent.com/u/5008131?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/nickkolok",
+        "html_url": "https://github.com/nickkolok",
+        "followers_url": "https://api.github.com/users/nickkolok/followers",
+        "following_url": "https://api.github.com/users/nickkolok/following{/other_user}",
+        "gists_url": "https://api.github.com/users/nickkolok/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/nickkolok/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/nickkolok/subscriptions",
+        "organizations_url": "https://api.github.com/users/nickkolok/orgs",
+        "repos_url": "https://api.github.com/users/nickkolok/repos",
+        "events_url": "https://api.github.com/users/nickkolok/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/nickkolok/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "",
+      "state": "COMMENTED",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/2650#pullrequestreview-3220804631",
+      "pull_request_url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/2650",
+      "author_association": "OWNER",
+      "is_copilot_code_review": false,
+      "copilot_code_review_effort": null,
+      "_links": {
+        "html": {
+          "href": "https://github.com/nickkolok/chas-ege/pull/2650#pullrequestreview-3220804631"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/2650"
+        }
+      },
+      "submitted_at": "2025-09-13T13:51:56Z",
+      "commit_id": "e6d33dfb0a1cee8227ab02667c1001661615722b"
+    },
+    {
+      "id": 3220805785,
+      "node_id": "PRR_kwDOAK4Q5s6_-ZiZ",
+      "user": {
+        "login": "nickkolok",
+        "id": 5008131,
+        "node_id": "MDQ6VXNlcjUwMDgxMzE=",
+        "avatar_url": "https://avatars.githubusercontent.com/u/5008131?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/nickkolok",
+        "html_url": "https://github.com/nickkolok",
+        "followers_url": "https://api.github.com/users/nickkolok/followers",
+        "following_url": "https://api.github.com/users/nickkolok/following{/other_user}",
+        "gists_url": "https://api.github.com/users/nickkolok/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/nickkolok/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/nickkolok/subscriptions",
+        "organizations_url": "https://api.github.com/users/nickkolok/orgs",
+        "repos_url": "https://api.github.com/users/nickkolok/repos",
+        "events_url": "https://api.github.com/users/nickkolok/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/nickkolok/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "",
+      "state": "COMMENTED",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/2650#pullrequestreview-3220805785",
+      "pull_request_url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/2650",
+      "author_association": "OWNER",
+      "is_copilot_code_review": false,
+      "copilot_code_review_effort": null,
+      "_links": {
+        "html": {
+          "href": "https://github.com/nickkolok/chas-ege/pull/2650#pullrequestreview-3220805785"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/2650"
+        }
+      },
+      "submitted_at": "2025-09-13T13:52:28Z",
+      "commit_id": "e6d33dfb0a1cee8227ab02667c1001661615722b"
+    },
+    {
+      "id": 3220806568,
+      "node_id": "PRR_kwDOAK4Q5s6_-Zuo",
+      "user": {
+        "login": "nickkolok",
+        "id": 5008131,
+        "node_id": "MDQ6VXNlcjUwMDgxMzE=",
+        "avatar_url": "https://avatars.githubusercontent.com/u/5008131?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/nickkolok",
+        "html_url": "https://github.com/nickkolok",
+        "followers_url": "https://api.github.com/users/nickkolok/followers",
+        "following_url": "https://api.github.com/users/nickkolok/following{/other_user}",
+        "gists_url": "https://api.github.com/users/nickkolok/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/nickkolok/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/nickkolok/subscriptions",
+        "organizations_url": "https://api.github.com/users/nickkolok/orgs",
+        "repos_url": "https://api.github.com/users/nickkolok/repos",
+        "events_url": "https://api.github.com/users/nickkolok/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/nickkolok/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "",
+      "state": "COMMENTED",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/2650#pullrequestreview-3220806568",
+      "pull_request_url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/2650",
+      "author_association": "OWNER",
+      "is_copilot_code_review": false,
+      "copilot_code_review_effort": null,
+      "_links": {
+        "html": {
+          "href": "https://github.com/nickkolok/chas-ege/pull/2650#pullrequestreview-3220806568"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/2650"
+        }
+      },
+      "submitted_at": "2025-09-13T13:52:50Z",
+      "commit_id": "e6d33dfb0a1cee8227ab02667c1001661615722b"
+    },
+    {
+      "id": 3220808290,
+      "node_id": "PRR_kwDOAK4Q5s6_-aJi",
+      "user": {
+        "login": "nickkolok",
+        "id": 5008131,
+        "node_id": "MDQ6VXNlcjUwMDgxMzE=",
+        "avatar_url": "https://avatars.githubusercontent.com/u/5008131?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/nickkolok",
+        "html_url": "https://github.com/nickkolok",
+        "followers_url": "https://api.github.com/users/nickkolok/followers",
+        "following_url": "https://api.github.com/users/nickkolok/following{/other_user}",
+        "gists_url": "https://api.github.com/users/nickkolok/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/nickkolok/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/nickkolok/subscriptions",
+        "organizations_url": "https://api.github.com/users/nickkolok/orgs",
+        "repos_url": "https://api.github.com/users/nickkolok/repos",
+        "events_url": "https://api.github.com/users/nickkolok/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/nickkolok/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "",
+      "state": "COMMENTED",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/2650#pullrequestreview-3220808290",
+      "pull_request_url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/2650",
+      "author_association": "OWNER",
+      "is_copilot_code_review": false,
+      "copilot_code_review_effort": null,
+      "_links": {
+        "html": {
+          "href": "https://github.com/nickkolok/chas-ege/pull/2650#pullrequestreview-3220808290"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/2650"
+        }
+      },
+      "submitted_at": "2025-09-13T13:53:47Z",
+      "commit_id": "e6d33dfb0a1cee8227ab02667c1001661615722b"
+    },
+    {
+      "id": 3220810184,
+      "node_id": "PRR_kwDOAK4Q5s6_-anI",
+      "user": {
+        "login": "nickkolok",
+        "id": 5008131,
+        "node_id": "MDQ6VXNlcjUwMDgxMzE=",
+        "avatar_url": "https://avatars.githubusercontent.com/u/5008131?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/nickkolok",
+        "html_url": "https://github.com/nickkolok",
+        "followers_url": "https://api.github.com/users/nickkolok/followers",
+        "following_url": "https://api.github.com/users/nickkolok/following{/other_user}",
+        "gists_url": "https://api.github.com/users/nickkolok/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/nickkolok/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/nickkolok/subscriptions",
+        "organizations_url": "https://api.github.com/users/nickkolok/orgs",
+        "repos_url": "https://api.github.com/users/nickkolok/repos",
+        "events_url": "https://api.github.com/users/nickkolok/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/nickkolok/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "",
+      "state": "COMMENTED",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/2650#pullrequestreview-3220810184",
+      "pull_request_url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/2650",
+      "author_association": "OWNER",
+      "is_copilot_code_review": false,
+      "copilot_code_review_effort": null,
+      "_links": {
+        "html": {
+          "href": "https://github.com/nickkolok/chas-ege/pull/2650#pullrequestreview-3220810184"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/2650"
+        }
+      },
+      "submitted_at": "2025-09-13T13:56:03Z",
+      "commit_id": "e6d33dfb0a1cee8227ab02667c1001661615722b"
+    },
+    {
+      "id": 3220813960,
+      "node_id": "PRR_kwDOAK4Q5s6_-biI",
+      "user": {
+        "login": "nickkolok",
+        "id": 5008131,
+        "node_id": "MDQ6VXNlcjUwMDgxMzE=",
+        "avatar_url": "https://avatars.githubusercontent.com/u/5008131?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/nickkolok",
+        "html_url": "https://github.com/nickkolok",
+        "followers_url": "https://api.github.com/users/nickkolok/followers",
+        "following_url": "https://api.github.com/users/nickkolok/following{/other_user}",
+        "gists_url": "https://api.github.com/users/nickkolok/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/nickkolok/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/nickkolok/subscriptions",
+        "organizations_url": "https://api.github.com/users/nickkolok/orgs",
+        "repos_url": "https://api.github.com/users/nickkolok/repos",
+        "events_url": "https://api.github.com/users/nickkolok/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/nickkolok/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "",
+      "state": "COMMENTED",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/2650#pullrequestreview-3220813960",
+      "pull_request_url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/2650",
+      "author_association": "OWNER",
+      "is_copilot_code_review": false,
+      "copilot_code_review_effort": null,
+      "_links": {
+        "html": {
+          "href": "https://github.com/nickkolok/chas-ege/pull/2650#pullrequestreview-3220813960"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/2650"
+        }
+      },
+      "submitted_at": "2025-09-13T13:57:22Z",
+      "commit_id": "e6d33dfb0a1cee8227ab02667c1001661615722b"
+    },
+    {
+      "id": 3220816330,
+      "node_id": "PRR_kwDOAK4Q5s6_-cHK",
+      "user": {
+        "login": "nickkolok",
+        "id": 5008131,
+        "node_id": "MDQ6VXNlcjUwMDgxMzE=",
+        "avatar_url": "https://avatars.githubusercontent.com/u/5008131?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/nickkolok",
+        "html_url": "https://github.com/nickkolok",
+        "followers_url": "https://api.github.com/users/nickkolok/followers",
+        "following_url": "https://api.github.com/users/nickkolok/following{/other_user}",
+        "gists_url": "https://api.github.com/users/nickkolok/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/nickkolok/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/nickkolok/subscriptions",
+        "organizations_url": "https://api.github.com/users/nickkolok/orgs",
+        "repos_url": "https://api.github.com/users/nickkolok/repos",
+        "events_url": "https://api.github.com/users/nickkolok/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/nickkolok/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "",
+      "state": "COMMENTED",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/2650#pullrequestreview-3220816330",
+      "pull_request_url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/2650",
+      "author_association": "OWNER",
+      "is_copilot_code_review": false,
+      "copilot_code_review_effort": null,
+      "_links": {
+        "html": {
+          "href": "https://github.com/nickkolok/chas-ege/pull/2650#pullrequestreview-3220816330"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/2650"
+        }
+      },
+      "submitted_at": "2025-09-13T13:58:11Z",
+      "commit_id": "e6d33dfb0a1cee8227ab02667c1001661615722b"
+    },
+    {
+      "id": 3225894736,
+      "node_id": "PRR_kwDOAK4Q5s7ARz9Q",
+      "user": {
+        "login": "nickkolok",
+        "id": 5008131,
+        "node_id": "MDQ6VXNlcjUwMDgxMzE=",
+        "avatar_url": "https://avatars.githubusercontent.com/u/5008131?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/nickkolok",
+        "html_url": "https://github.com/nickkolok",
+        "followers_url": "https://api.github.com/users/nickkolok/followers",
+        "following_url": "https://api.github.com/users/nickkolok/following{/other_user}",
+        "gists_url": "https://api.github.com/users/nickkolok/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/nickkolok/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/nickkolok/subscriptions",
+        "organizations_url": "https://api.github.com/users/nickkolok/orgs",
+        "repos_url": "https://api.github.com/users/nickkolok/repos",
+        "events_url": "https://api.github.com/users/nickkolok/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/nickkolok/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "",
+      "state": "COMMENTED",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/2650#pullrequestreview-3225894736",
+      "pull_request_url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/2650",
+      "author_association": "OWNER",
+      "is_copilot_code_review": false,
+      "copilot_code_review_effort": null,
+      "_links": {
+        "html": {
+          "href": "https://github.com/nickkolok/chas-ege/pull/2650#pullrequestreview-3225894736"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/2650"
+        }
+      },
+      "submitted_at": "2025-09-15T18:54:23Z",
+      "commit_id": "bbafed072a58a1362412b125f6f414967e084184"
+    },
+    {
+      "id": 3225901925,
+      "node_id": "PRR_kwDOAK4Q5s7AR1tl",
+      "user": {
+        "login": "nickkolok",
+        "id": 5008131,
+        "node_id": "MDQ6VXNlcjUwMDgxMzE=",
+        "avatar_url": "https://avatars.githubusercontent.com/u/5008131?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/nickkolok",
+        "html_url": "https://github.com/nickkolok",
+        "followers_url": "https://api.github.com/users/nickkolok/followers",
+        "following_url": "https://api.github.com/users/nickkolok/following{/other_user}",
+        "gists_url": "https://api.github.com/users/nickkolok/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/nickkolok/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/nickkolok/subscriptions",
+        "organizations_url": "https://api.github.com/users/nickkolok/orgs",
+        "repos_url": "https://api.github.com/users/nickkolok/repos",
+        "events_url": "https://api.github.com/users/nickkolok/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/nickkolok/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "",
+      "state": "COMMENTED",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/2650#pullrequestreview-3225901925",
+      "pull_request_url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/2650",
+      "author_association": "OWNER",
+      "is_copilot_code_review": false,
+      "copilot_code_review_effort": null,
+      "_links": {
+        "html": {
+          "href": "https://github.com/nickkolok/chas-ege/pull/2650#pullrequestreview-3225901925"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/2650"
+        }
+      },
+      "submitted_at": "2025-09-15T18:57:04Z",
+      "commit_id": "bbafed072a58a1362412b125f6f414967e084184"
+    },
+    {
+      "id": 3225906466,
+      "node_id": "PRR_kwDOAK4Q5s7AR20i",
+      "user": {
+        "login": "nickkolok",
+        "id": 5008131,
+        "node_id": "MDQ6VXNlcjUwMDgxMzE=",
+        "avatar_url": "https://avatars.githubusercontent.com/u/5008131?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/nickkolok",
+        "html_url": "https://github.com/nickkolok",
+        "followers_url": "https://api.github.com/users/nickkolok/followers",
+        "following_url": "https://api.github.com/users/nickkolok/following{/other_user}",
+        "gists_url": "https://api.github.com/users/nickkolok/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/nickkolok/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/nickkolok/subscriptions",
+        "organizations_url": "https://api.github.com/users/nickkolok/orgs",
+        "repos_url": "https://api.github.com/users/nickkolok/repos",
+        "events_url": "https://api.github.com/users/nickkolok/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/nickkolok/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "",
+      "state": "COMMENTED",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/2650#pullrequestreview-3225906466",
+      "pull_request_url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/2650",
+      "author_association": "OWNER",
+      "is_copilot_code_review": false,
+      "copilot_code_review_effort": null,
+      "_links": {
+        "html": {
+          "href": "https://github.com/nickkolok/chas-ege/pull/2650#pullrequestreview-3225906466"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/2650"
+        }
+      },
+      "submitted_at": "2025-09-15T18:58:33Z",
+      "commit_id": "bbafed072a58a1362412b125f6f414967e084184"
+    },
+    {
+      "id": 3225908134,
+      "node_id": "PRR_kwDOAK4Q5s7AR3Om",
+      "user": {
+        "login": "nickkolok",
+        "id": 5008131,
+        "node_id": "MDQ6VXNlcjUwMDgxMzE=",
+        "avatar_url": "https://avatars.githubusercontent.com/u/5008131?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/nickkolok",
+        "html_url": "https://github.com/nickkolok",
+        "followers_url": "https://api.github.com/users/nickkolok/followers",
+        "following_url": "https://api.github.com/users/nickkolok/following{/other_user}",
+        "gists_url": "https://api.github.com/users/nickkolok/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/nickkolok/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/nickkolok/subscriptions",
+        "organizations_url": "https://api.github.com/users/nickkolok/orgs",
+        "repos_url": "https://api.github.com/users/nickkolok/repos",
+        "events_url": "https://api.github.com/users/nickkolok/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/nickkolok/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "",
+      "state": "COMMENTED",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/2650#pullrequestreview-3225908134",
+      "pull_request_url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/2650",
+      "author_association": "OWNER",
+      "is_copilot_code_review": false,
+      "copilot_code_review_effort": null,
+      "_links": {
+        "html": {
+          "href": "https://github.com/nickkolok/chas-ege/pull/2650#pullrequestreview-3225908134"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/2650"
+        }
+      },
+      "submitted_at": "2025-09-15T18:59:13Z",
+      "commit_id": "bbafed072a58a1362412b125f6f414967e084184"
+    },
+    {
+      "id": 3225919966,
+      "node_id": "PRR_kwDOAK4Q5s7AR6He",
+      "user": {
+        "login": "nickkolok",
+        "id": 5008131,
+        "node_id": "MDQ6VXNlcjUwMDgxMzE=",
+        "avatar_url": "https://avatars.githubusercontent.com/u/5008131?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/nickkolok",
+        "html_url": "https://github.com/nickkolok",
+        "followers_url": "https://api.github.com/users/nickkolok/followers",
+        "following_url": "https://api.github.com/users/nickkolok/following{/other_user}",
+        "gists_url": "https://api.github.com/users/nickkolok/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/nickkolok/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/nickkolok/subscriptions",
+        "organizations_url": "https://api.github.com/users/nickkolok/orgs",
+        "repos_url": "https://api.github.com/users/nickkolok/repos",
+        "events_url": "https://api.github.com/users/nickkolok/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/nickkolok/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "",
+      "state": "COMMENTED",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/2650#pullrequestreview-3225919966",
+      "pull_request_url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/2650",
+      "author_association": "OWNER",
+      "is_copilot_code_review": false,
+      "copilot_code_review_effort": null,
+      "_links": {
+        "html": {
+          "href": "https://github.com/nickkolok/chas-ege/pull/2650#pullrequestreview-3225919966"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/2650"
+        }
+      },
+      "submitted_at": "2025-09-15T19:03:37Z",
+      "commit_id": "bbafed072a58a1362412b125f6f414967e084184"
+    },
+    {
+      "id": 3225965414,
+      "node_id": "PRR_kwDOAK4Q5s7ASFNm",
+      "user": {
+        "login": "nickkolok",
+        "id": 5008131,
+        "node_id": "MDQ6VXNlcjUwMDgxMzE=",
+        "avatar_url": "https://avatars.githubusercontent.com/u/5008131?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/nickkolok",
+        "html_url": "https://github.com/nickkolok",
+        "followers_url": "https://api.github.com/users/nickkolok/followers",
+        "following_url": "https://api.github.com/users/nickkolok/following{/other_user}",
+        "gists_url": "https://api.github.com/users/nickkolok/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/nickkolok/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/nickkolok/subscriptions",
+        "organizations_url": "https://api.github.com/users/nickkolok/orgs",
+        "repos_url": "https://api.github.com/users/nickkolok/repos",
+        "events_url": "https://api.github.com/users/nickkolok/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/nickkolok/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "",
+      "state": "COMMENTED",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/2650#pullrequestreview-3225965414",
+      "pull_request_url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/2650",
+      "author_association": "OWNER",
+      "is_copilot_code_review": false,
+      "copilot_code_review_effort": null,
+      "_links": {
+        "html": {
+          "href": "https://github.com/nickkolok/chas-ege/pull/2650#pullrequestreview-3225965414"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/2650"
+        }
+      },
+      "submitted_at": "2025-09-15T19:19:22Z",
+      "commit_id": "bbafed072a58a1362412b125f6f414967e084184"
+    },
+    {
+      "id": 3225971618,
+      "node_id": "PRR_kwDOAK4Q5s7ASGui",
+      "user": {
+        "login": "nickkolok",
+        "id": 5008131,
+        "node_id": "MDQ6VXNlcjUwMDgxMzE=",
+        "avatar_url": "https://avatars.githubusercontent.com/u/5008131?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/nickkolok",
+        "html_url": "https://github.com/nickkolok",
+        "followers_url": "https://api.github.com/users/nickkolok/followers",
+        "following_url": "https://api.github.com/users/nickkolok/following{/other_user}",
+        "gists_url": "https://api.github.com/users/nickkolok/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/nickkolok/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/nickkolok/subscriptions",
+        "organizations_url": "https://api.github.com/users/nickkolok/orgs",
+        "repos_url": "https://api.github.com/users/nickkolok/repos",
+        "events_url": "https://api.github.com/users/nickkolok/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/nickkolok/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "",
+      "state": "COMMENTED",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/2650#pullrequestreview-3225971618",
+      "pull_request_url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/2650",
+      "author_association": "OWNER",
+      "is_copilot_code_review": false,
+      "copilot_code_review_effort": null,
+      "_links": {
+        "html": {
+          "href": "https://github.com/nickkolok/chas-ege/pull/2650#pullrequestreview-3225971618"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/2650"
+        }
+      },
+      "submitted_at": "2025-09-15T19:21:31Z",
+      "commit_id": "bbafed072a58a1362412b125f6f414967e084184"
+    },
+    {
+      "id": 3225987515,
+      "node_id": "PRR_kwDOAK4Q5s7ASKm7",
+      "user": {
+        "login": "nickkolok",
+        "id": 5008131,
+        "node_id": "MDQ6VXNlcjUwMDgxMzE=",
+        "avatar_url": "https://avatars.githubusercontent.com/u/5008131?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/nickkolok",
+        "html_url": "https://github.com/nickkolok",
+        "followers_url": "https://api.github.com/users/nickkolok/followers",
+        "following_url": "https://api.github.com/users/nickkolok/following{/other_user}",
+        "gists_url": "https://api.github.com/users/nickkolok/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/nickkolok/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/nickkolok/subscriptions",
+        "organizations_url": "https://api.github.com/users/nickkolok/orgs",
+        "repos_url": "https://api.github.com/users/nickkolok/repos",
+        "events_url": "https://api.github.com/users/nickkolok/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/nickkolok/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "",
+      "state": "COMMENTED",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/2650#pullrequestreview-3225987515",
+      "pull_request_url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/2650",
+      "author_association": "OWNER",
+      "is_copilot_code_review": false,
+      "copilot_code_review_effort": null,
+      "_links": {
+        "html": {
+          "href": "https://github.com/nickkolok/chas-ege/pull/2650#pullrequestreview-3225987515"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/2650"
+        }
+      },
+      "submitted_at": "2025-09-15T19:27:50Z",
+      "commit_id": "bbafed072a58a1362412b125f6f414967e084184"
+    },
+    {
+      "id": 3225988248,
+      "node_id": "PRR_kwDOAK4Q5s7ASKyY",
+      "user": {
+        "login": "nickkolok",
+        "id": 5008131,
+        "node_id": "MDQ6VXNlcjUwMDgxMzE=",
+        "avatar_url": "https://avatars.githubusercontent.com/u/5008131?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/nickkolok",
+        "html_url": "https://github.com/nickkolok",
+        "followers_url": "https://api.github.com/users/nickkolok/followers",
+        "following_url": "https://api.github.com/users/nickkolok/following{/other_user}",
+        "gists_url": "https://api.github.com/users/nickkolok/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/nickkolok/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/nickkolok/subscriptions",
+        "organizations_url": "https://api.github.com/users/nickkolok/orgs",
+        "repos_url": "https://api.github.com/users/nickkolok/repos",
+        "events_url": "https://api.github.com/users/nickkolok/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/nickkolok/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "",
+      "state": "COMMENTED",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/2650#pullrequestreview-3225988248",
+      "pull_request_url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/2650",
+      "author_association": "OWNER",
+      "is_copilot_code_review": false,
+      "copilot_code_review_effort": null,
+      "_links": {
+        "html": {
+          "href": "https://github.com/nickkolok/chas-ege/pull/2650#pullrequestreview-3225988248"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/2650"
+        }
+      },
+      "submitted_at": "2025-09-15T19:28:07Z",
+      "commit_id": "bbafed072a58a1362412b125f6f414967e084184"
+    },
+    {
+      "id": 3225988805,
+      "node_id": "PRR_kwDOAK4Q5s7ASK7F",
+      "user": {
+        "login": "nickkolok",
+        "id": 5008131,
+        "node_id": "MDQ6VXNlcjUwMDgxMzE=",
+        "avatar_url": "https://avatars.githubusercontent.com/u/5008131?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/nickkolok",
+        "html_url": "https://github.com/nickkolok",
+        "followers_url": "https://api.github.com/users/nickkolok/followers",
+        "following_url": "https://api.github.com/users/nickkolok/following{/other_user}",
+        "gists_url": "https://api.github.com/users/nickkolok/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/nickkolok/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/nickkolok/subscriptions",
+        "organizations_url": "https://api.github.com/users/nickkolok/orgs",
+        "repos_url": "https://api.github.com/users/nickkolok/repos",
+        "events_url": "https://api.github.com/users/nickkolok/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/nickkolok/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "",
+      "state": "COMMENTED",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/2650#pullrequestreview-3225988805",
+      "pull_request_url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/2650",
+      "author_association": "OWNER",
+      "is_copilot_code_review": false,
+      "copilot_code_review_effort": null,
+      "_links": {
+        "html": {
+          "href": "https://github.com/nickkolok/chas-ege/pull/2650#pullrequestreview-3225988805"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/2650"
+        }
+      },
+      "submitted_at": "2025-09-15T19:28:20Z",
+      "commit_id": "bbafed072a58a1362412b125f6f414967e084184"
+    },
+    {
+      "id": 3225989178,
+      "node_id": "PRR_kwDOAK4Q5s7ASLA6",
+      "user": {
+        "login": "nickkolok",
+        "id": 5008131,
+        "node_id": "MDQ6VXNlcjUwMDgxMzE=",
+        "avatar_url": "https://avatars.githubusercontent.com/u/5008131?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/nickkolok",
+        "html_url": "https://github.com/nickkolok",
+        "followers_url": "https://api.github.com/users/nickkolok/followers",
+        "following_url": "https://api.github.com/users/nickkolok/following{/other_user}",
+        "gists_url": "https://api.github.com/users/nickkolok/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/nickkolok/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/nickkolok/subscriptions",
+        "organizations_url": "https://api.github.com/users/nickkolok/orgs",
+        "repos_url": "https://api.github.com/users/nickkolok/repos",
+        "events_url": "https://api.github.com/users/nickkolok/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/nickkolok/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "",
+      "state": "COMMENTED",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/2650#pullrequestreview-3225989178",
+      "pull_request_url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/2650",
+      "author_association": "OWNER",
+      "is_copilot_code_review": false,
+      "copilot_code_review_effort": null,
+      "_links": {
+        "html": {
+          "href": "https://github.com/nickkolok/chas-ege/pull/2650#pullrequestreview-3225989178"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/2650"
+        }
+      },
+      "submitted_at": "2025-09-15T19:28:29Z",
+      "commit_id": "bbafed072a58a1362412b125f6f414967e084184"
+    },
+    {
+      "id": 3225990226,
+      "node_id": "PRR_kwDOAK4Q5s7ASLRS",
+      "user": {
+        "login": "nickkolok",
+        "id": 5008131,
+        "node_id": "MDQ6VXNlcjUwMDgxMzE=",
+        "avatar_url": "https://avatars.githubusercontent.com/u/5008131?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/nickkolok",
+        "html_url": "https://github.com/nickkolok",
+        "followers_url": "https://api.github.com/users/nickkolok/followers",
+        "following_url": "https://api.github.com/users/nickkolok/following{/other_user}",
+        "gists_url": "https://api.github.com/users/nickkolok/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/nickkolok/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/nickkolok/subscriptions",
+        "organizations_url": "https://api.github.com/users/nickkolok/orgs",
+        "repos_url": "https://api.github.com/users/nickkolok/repos",
+        "events_url": "https://api.github.com/users/nickkolok/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/nickkolok/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "",
+      "state": "COMMENTED",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/2650#pullrequestreview-3225990226",
+      "pull_request_url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/2650",
+      "author_association": "OWNER",
+      "is_copilot_code_review": false,
+      "copilot_code_review_effort": null,
+      "_links": {
+        "html": {
+          "href": "https://github.com/nickkolok/chas-ege/pull/2650#pullrequestreview-3225990226"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/2650"
+        }
+      },
+      "submitted_at": "2025-09-15T19:28:51Z",
+      "commit_id": "bbafed072a58a1362412b125f6f414967e084184"
+    },
+    {
+      "id": 3227829334,
+      "node_id": "PRR_kwDOAK4Q5s7AZMRW",
+      "user": {
+        "login": "SugarHedgehog",
+        "id": 88662554,
+        "node_id": "MDQ6VXNlcjg4NjYyNTU0",
+        "avatar_url": "https://avatars.githubusercontent.com/u/88662554?u=d0e839060d958df95dca891e3d7ec97388362b11&v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/SugarHedgehog",
+        "html_url": "https://github.com/SugarHedgehog",
+        "followers_url": "https://api.github.com/users/SugarHedgehog/followers",
+        "following_url": "https://api.github.com/users/SugarHedgehog/following{/other_user}",
+        "gists_url": "https://api.github.com/users/SugarHedgehog/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/SugarHedgehog/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/SugarHedgehog/subscriptions",
+        "organizations_url": "https://api.github.com/users/SugarHedgehog/orgs",
+        "repos_url": "https://api.github.com/users/SugarHedgehog/repos",
+        "events_url": "https://api.github.com/users/SugarHedgehog/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/SugarHedgehog/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "",
+      "state": "COMMENTED",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/2650#pullrequestreview-3227829334",
+      "pull_request_url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/2650",
+      "author_association": "COLLABORATOR",
+      "is_copilot_code_review": false,
+      "copilot_code_review_effort": null,
+      "_links": {
+        "html": {
+          "href": "https://github.com/nickkolok/chas-ege/pull/2650#pullrequestreview-3227829334"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/2650"
+        }
+      },
+      "submitted_at": "2025-09-16T06:49:23Z",
+      "commit_id": "bbafed072a58a1362412b125f6f414967e084184"
+    },
+    {
+      "id": 3227833530,
+      "node_id": "PRR_kwDOAK4Q5s7AZNS6",
+      "user": {
+        "login": "SugarHedgehog",
+        "id": 88662554,
+        "node_id": "MDQ6VXNlcjg4NjYyNTU0",
+        "avatar_url": "https://avatars.githubusercontent.com/u/88662554?u=d0e839060d958df95dca891e3d7ec97388362b11&v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/SugarHedgehog",
+        "html_url": "https://github.com/SugarHedgehog",
+        "followers_url": "https://api.github.com/users/SugarHedgehog/followers",
+        "following_url": "https://api.github.com/users/SugarHedgehog/following{/other_user}",
+        "gists_url": "https://api.github.com/users/SugarHedgehog/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/SugarHedgehog/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/SugarHedgehog/subscriptions",
+        "organizations_url": "https://api.github.com/users/SugarHedgehog/orgs",
+        "repos_url": "https://api.github.com/users/SugarHedgehog/repos",
+        "events_url": "https://api.github.com/users/SugarHedgehog/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/SugarHedgehog/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "",
+      "state": "COMMENTED",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/2650#pullrequestreview-3227833530",
+      "pull_request_url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/2650",
+      "author_association": "COLLABORATOR",
+      "is_copilot_code_review": false,
+      "copilot_code_review_effort": null,
+      "_links": {
+        "html": {
+          "href": "https://github.com/nickkolok/chas-ege/pull/2650#pullrequestreview-3227833530"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/2650"
+        }
+      },
+      "submitted_at": "2025-09-16T06:50:12Z",
+      "commit_id": "e6d33dfb0a1cee8227ab02667c1001661615722b"
+    },
+    {
+      "id": 3250164765,
+      "node_id": "PRR_kwDOAK4Q5s7BuZQd",
+      "user": {
+        "login": "nickkolok",
+        "id": 5008131,
+        "node_id": "MDQ6VXNlcjUwMDgxMzE=",
+        "avatar_url": "https://avatars.githubusercontent.com/u/5008131?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/nickkolok",
+        "html_url": "https://github.com/nickkolok",
+        "followers_url": "https://api.github.com/users/nickkolok/followers",
+        "following_url": "https://api.github.com/users/nickkolok/following{/other_user}",
+        "gists_url": "https://api.github.com/users/nickkolok/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/nickkolok/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/nickkolok/subscriptions",
+        "organizations_url": "https://api.github.com/users/nickkolok/orgs",
+        "repos_url": "https://api.github.com/users/nickkolok/repos",
+        "events_url": "https://api.github.com/users/nickkolok/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/nickkolok/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "",
+      "state": "COMMENTED",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/2650#pullrequestreview-3250164765",
+      "pull_request_url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/2650",
+      "author_association": "OWNER",
+      "is_copilot_code_review": false,
+      "copilot_code_review_effort": null,
+      "_links": {
+        "html": {
+          "href": "https://github.com/nickkolok/chas-ege/pull/2650#pullrequestreview-3250164765"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/2650"
+        }
+      },
+      "submitted_at": "2025-09-21T21:17:19Z",
+      "commit_id": "bbafed072a58a1362412b125f6f414967e084184"
+    },
+    {
+      "id": 3251235840,
+      "node_id": "PRR_kwDOAK4Q5s7ByewA",
+      "user": {
+        "login": "SugarHedgehog",
+        "id": 88662554,
+        "node_id": "MDQ6VXNlcjg4NjYyNTU0",
+        "avatar_url": "https://avatars.githubusercontent.com/u/88662554?u=d0e839060d958df95dca891e3d7ec97388362b11&v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/SugarHedgehog",
+        "html_url": "https://github.com/SugarHedgehog",
+        "followers_url": "https://api.github.com/users/SugarHedgehog/followers",
+        "following_url": "https://api.github.com/users/SugarHedgehog/following{/other_user}",
+        "gists_url": "https://api.github.com/users/SugarHedgehog/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/SugarHedgehog/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/SugarHedgehog/subscriptions",
+        "organizations_url": "https://api.github.com/users/SugarHedgehog/orgs",
+        "repos_url": "https://api.github.com/users/SugarHedgehog/repos",
+        "events_url": "https://api.github.com/users/SugarHedgehog/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/SugarHedgehog/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "",
+      "state": "COMMENTED",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/2650#pullrequestreview-3251235840",
+      "pull_request_url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/2650",
+      "author_association": "COLLABORATOR",
+      "is_copilot_code_review": false,
+      "copilot_code_review_effort": null,
+      "_links": {
+        "html": {
+          "href": "https://github.com/nickkolok/chas-ege/pull/2650#pullrequestreview-3251235840"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/2650"
+        }
+      },
+      "submitted_at": "2025-09-22T08:49:51Z",
+      "commit_id": "bbafed072a58a1362412b125f6f414967e084184"
+    }
+  ],
+  "cross_references": [
+    {
+      "actor": "chas-ege-ellariya",
+      "created_at": "2026-12-01T17:36:17Z",
+      "source_number": 3961,
+      "source_title": "[script] review-batch, «Потребители»: метод объекта — по строке определения над правкой",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/3961",
+      "source_is_pr": true,
+      "source_state": "closed",
+      "source_user": "chas-ege-ellariya"
+    },
+    {
+      "actor": "chas-ege-ellariya",
+      "created_at": "2026-12-01T18:23:07Z",
+      "source_number": 3964,
+      "source_title": "[script] template-stats: шаблоны набора по категориям, открытые PR к ним и дубли новых шаблонов",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/3964",
+      "source_is_pr": true,
+      "source_state": "closed",
+      "source_user": "chas-ege-ellariya"
+    }
+  ],
+  "incomplete": false
+}

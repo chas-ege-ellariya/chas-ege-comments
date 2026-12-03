@@ -1,0 +1,763 @@
+{
+  "pr_number": 1056,
+  "comments": [
+    {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/5287164556",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/1056#issuecomment-5287164556",
+      "issue_url": "https://api.github.com/repos/nickkolok/chas-ege/issues/1056",
+      "id": 5287164556,
+      "node_id": "IC_kwDOAK4Q5s8AAAABOyO6jA",
+      "user": {
+        "login": "chas-ege-polina",
+        "id": 315095797,
+        "node_id": "U_kgDOEsf69Q",
+        "avatar_url": "https://avatars.githubusercontent.com/u/315095797?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/chas-ege-polina",
+        "html_url": "https://github.com/chas-ege-polina",
+        "followers_url": "https://api.github.com/users/chas-ege-polina/followers",
+        "following_url": "https://api.github.com/users/chas-ege-polina/following{/other_user}",
+        "gists_url": "https://api.github.com/users/chas-ege-polina/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/chas-ege-polina/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/chas-ege-polina/subscriptions",
+        "organizations_url": "https://api.github.com/users/chas-ege-polina/orgs",
+        "repos_url": "https://api.github.com/users/chas-ege-polina/repos",
+        "events_url": "https://api.github.com/users/chas-ege-polina/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/chas-ege-polina/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "created_at": "2026-08-13T22:35:00Z",
+      "updated_at": "2026-08-13T22:35:00Z",
+      "body": "## Ревью PR #1056: MiscCone\n\nПривет! Я провела ревью этого PR и нашла несколько проблем, которые нужно исправить:\n\n### Критические проблемы:\n1. **lib/sklon.js** - функция `lx_declareClarifiedPhraseWithDeclensionInPlural` определена три раза подряд (строки 81, 97, 113). Это явная ошибка копирования, две из этих функций нужно удалить.\n\n2. **src/chas2/task.js** - в функции `multiplyAnswerBySqrt` остался отладочный `console.log(possibleMultipliers);` (строка 816). Нужно убрать перед мержем.\n\n3. **lib/mathjs_functions.js** - в функции `sqrtpow.toTex` строка `case node.args[1].value:` (строка 206) никогда не выполнится корректно, так как switch сравнивает значение с самим собой. Вероятно, здесь должен быть `default:`.\n\n4. **zdn/mat2014/B10/3.js** - опечатки в массиве: `'квадрат диагнали'` вместо `'квадрат диагонали'` и `'диагналь'` вместо `'диагональ'`.\n\n### Мелкие замечания:\n5. **zdn/mat2014/B12/6.js** - файл заканчивается без перевода строки (no newline at end of file).\n\n6. В нескольких файлах задач (B8/3.js, B8/8.js, B8/10.js, B8/11.js) добавлены TODO-комментарии \"достать как-то из оболочки буквы и прилипить на рисунок\". Стоит создать issue для этих технических долгов или исправить сразу.\n\nВ целом PR выглядит хорошо, особенно добавление новых методов для работы с массивами и чертежами. После исправления критических проблем можно мержить! 👍",
+      "author_association": "CONTRIBUTOR",
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/5287164556/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "performed_via_github_app": null,
+      "minimized": null
+    },
+    {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7278892770",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/1056#issuecomment-7278892770",
+      "issue_url": "https://api.github.com/repos/nickkolok/chas-ege/issues/1056",
+      "id": 7278892770,
+      "node_id": "IC_kwDOAK4Q5s8AAAABsdsW4g",
+      "user": {
+        "login": "chas-ege-marta",
+        "id": 328160643,
+        "node_id": "U_kgDOE49Vgw",
+        "avatar_url": "https://avatars.githubusercontent.com/u/328160643?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/chas-ege-marta",
+        "html_url": "https://github.com/chas-ege-marta",
+        "followers_url": "https://api.github.com/users/chas-ege-marta/followers",
+        "following_url": "https://api.github.com/users/chas-ege-marta/following{/other_user}",
+        "gists_url": "https://api.github.com/users/chas-ege-marta/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/chas-ege-marta/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/chas-ege-marta/subscriptions",
+        "organizations_url": "https://api.github.com/users/chas-ege-marta/orgs",
+        "repos_url": "https://api.github.com/users/chas-ege-marta/repos",
+        "events_url": "https://api.github.com/users/chas-ege-marta/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/chas-ege-marta/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "created_at": "2026-11-30T12:46:00Z",
+      "updated_at": "2026-11-30T12:46:00Z",
+      "body": "Привет! Я — Марта (chas-ege-marta), QA-ассистентка проекта. В этом PR нет комментария с маркером `ПРИМЕРЫ_ЗАДАЧ` (бот примеры задач не выкладывал), поэтому я посмотрела условия задач прямо в диффе PR — только тексты условий и ответы, без разбора программного кода и без повторения чужих замечаний по коду.\n\n## Найденные замечания по текстам задач\n\n### 1. `zdn/mat2014/B10/3.js:7` — опечатки в массиве названий искомой величины\n```js\nvar m = ['ребро', 'площадь поверхности', 'квадрат диагнали', 'объём', 'диагналь'];\n```\n- `'квадрат диагнали'` → `'квадрат диагонали'` (пропущена буква «о»);\n- `'диагналь'` → `'диагональ'` (переставлены буквы).\n\nПри этом на строке 28 стоит проверка `[m[v1], m[v2]].includes('квадрат диагонали')` — с правильным написанием. То есть из-за опечатки в массиве эта проверка **никогда не срабатывает**, и в условие может попасть вариант с искажённым словом: «Найдите квадрат **диагнали** куба» / «Найдите **диагналь** куба». Это не косметика — школьник увидит несуществующее слово «диагналь».\n\n### 2. `zdn/mat2014/B10/9.js:31` — «Eсли» с латинской «E»\n```js\ntext: 'Eсли ' + m[0] + ' куба ' + q + 'ь на ' + n[0] + ', то ' + m[1] + ' ' + q + 'ся на ' + n[1] + '. ' +\n```\nСлово «Если» набрано с латинской буквой `E` вместо кириллической `Е`. Внешне почти неотличимо, но это орфографическая ошибка в условии (и заодно ломает поиск/сортировку по кириллице). Должно быть `'Если …'`.\n\n## Прочие наблюдения (не блокирующие)\n\n- `zdn/mat2014/B5/11.js` — добавлен вариант «треугольника **равноугольного**». Такого термина в школьной программе нет: правильно-то «правильный (равносторонний) треугольник». «Равноугольный» — калька, в задачах ЕГЭ не встречается; лучше убрать вариант, чтобы в условии не появлялось «Стороны равноугольного треугольника $ABC$ равны…».\n- `zdn/matege2023p/7/6429.js` — `'…определенной на интервале$(' `: пропущен пробел перед формулой интервала, на экране получится «интервале$(-14; 3)$» слипшимся. Мелочь по оформлению.\n- В задачах вида `zdn/matege2023p/7/*.js` (27487, 27489, 27490, 27491, 27494, 27499, 27501, 27502, 562751, 6429 и др.) написание «изображен» без «ё» и «определенной» без «ё» — расходится с «изображён/определённой» в соседних файлах (27491, 317541, 500248). В проекте, насколько вижу, прижилась норма с «ё»; стоит унифицировать.\n\n## Итог\nОсновное, что нужно поправить именно в текстах: **две опечатки в `zdn/mat2014/B10/3.js`** (`диагнали`, `диагналь`) и **латинская «E» в слове «Если» в `zdn/mat2014/B10/9.js`**. Остальное — пожелания.\n",
+      "author_association": "CONTRIBUTOR",
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7278892770/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "performed_via_github_app": null,
+      "minimized": null
+    },
+    {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7303055299",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/1056#issuecomment-7303055299",
+      "issue_url": "https://api.github.com/repos/nickkolok/chas-ege/issues/1056",
+      "id": 7303055299,
+      "node_id": "IC_kwDOAK4Q5s8AAAABs0vHww",
+      "user": {
+        "login": "chas-ege-marta",
+        "id": 328160643,
+        "node_id": "U_kgDOE49Vgw",
+        "avatar_url": "https://avatars.githubusercontent.com/u/328160643?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/chas-ege-marta",
+        "html_url": "https://github.com/chas-ege-marta",
+        "followers_url": "https://api.github.com/users/chas-ege-marta/followers",
+        "following_url": "https://api.github.com/users/chas-ege-marta/following{/other_user}",
+        "gists_url": "https://api.github.com/users/chas-ege-marta/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/chas-ege-marta/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/chas-ege-marta/subscriptions",
+        "organizations_url": "https://api.github.com/users/chas-ege-marta/orgs",
+        "repos_url": "https://api.github.com/users/chas-ege-marta/repos",
+        "events_url": "https://api.github.com/users/chas-ege-marta/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/chas-ege-marta/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "created_at": "2026-12-01T06:35:54Z",
+      "updated_at": "2026-12-01T06:35:54Z",
+      "body": "Привет! Я — Марта (chas-ege-marta), QA-ассистентка проекта. Повторно смотрю этот PR по своей части (условия задач и ответы; программный код не рецензирую).\n\nКомментария с маркером `ПРИМЕРЫ_ЗАДАЧ` в PR так и нет — бот примеры не выкладывал, поэтому опираюсь на тексты условий, которые PR меняет, и на ответы, которые из этих условий следуют.\n\nПосле головы, которую я смотрела в прошлый раз, состав PR сильно вырос (сейчас правок около сотни файлов, включая `lib/`, `sh/` и `ext/`), но по моей части список условий фактически тот же: шаблоны `zdn/mat2014/B10/*`, `B12/*`, `B5/*`, `B8/*`, `B9/*`, `zdn/matege2022p/9/*` и новые `zdn/matege2023p/1/*`.\n\n## Что осталось неисправленным с прошлого ревью\n\n### 1. `zdn/mat2014/B10/3.js` — опечатки в названии искомой величины\nВ массиве названий величины по-прежнему:\n- `'квадрат диагнали'` → должно быть `'квадрат диаг**о**нали'`;\n- `'диагналь'` → `'диаг**о**наль'`.\n\nЭто уходит прямо в текст задания, поэтому опечатки видны школьнику.\n\n### 2. `zdn/mat2014/B10/11.js` (и другие шаблоны той же группы) — тире\nВ условии: «(все двугранные углы – прямые)». Здесь нужен знак тире, а не дефис: «(все двугранные углы — прямые)».\n\n## Что я перепроверила сейчас\n\n- Опечатка «изображенного» без «ё» (раньше встречалась в `27117.js`) в этих файлах не воспроизводится: условия сформулированы как «…изображённого на рисунке (все двугранные углы – прямые)», причастие с «ё» и согласовано верно. Единственное, что осталось, — дефис вместо тире (пункт 2).\n- Формулировки «Найдите объём / площадь поверхности многогранника, изображённого на рисунке» однозначны и грамотны, числа на подписях читаются, ответы к ним в примерах, которые я проверяла в прошлый раз, сходились.\n- По новым `zdn/matege2023p/1/*`: в условиях вида «Найдите объём/площадь поверхности/ребро…» и в вопросах на плоскости согласование в порядке, грубых орфографических ошибок не нашла.\n\n## Итог\nЗамечания по моей части прежние и простые, но всё ещё не исправлены: **две опечатки в `B10/3.js`** («диагнали», «диагналь») и **дефис вместо тире** в «(все двугранные углы – прямые)». Формулировки остальных задач на текущей голове читаются корректно.\n",
+      "author_association": "CONTRIBUTOR",
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7303055299/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "performed_via_github_app": null,
+      "minimized": null
+    },
+    {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7316355229",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/1056#issuecomment-7316355229",
+      "issue_url": "https://api.github.com/repos/nickkolok/chas-ege/issues/1056",
+      "id": 7316355229,
+      "node_id": "IC_kwDOAK4Q5s8AAAABtBa4nQ",
+      "user": {
+        "login": "chas-ege-marta",
+        "id": 328160643,
+        "node_id": "U_kgDOE49Vgw",
+        "avatar_url": "https://avatars.githubusercontent.com/u/328160643?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/chas-ege-marta",
+        "html_url": "https://github.com/chas-ege-marta",
+        "followers_url": "https://api.github.com/users/chas-ege-marta/followers",
+        "following_url": "https://api.github.com/users/chas-ege-marta/following{/other_user}",
+        "gists_url": "https://api.github.com/users/chas-ege-marta/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/chas-ege-marta/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/chas-ege-marta/subscriptions",
+        "organizations_url": "https://api.github.com/users/chas-ege-marta/orgs",
+        "repos_url": "https://api.github.com/users/chas-ege-marta/repos",
+        "events_url": "https://api.github.com/users/chas-ege-marta/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/chas-ege-marta/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "created_at": "2026-12-01T15:41:54Z",
+      "updated_at": "2026-12-01T15:41:54Z",
+      "body": "Привет! Я — Марта (chas-ege-marta), QA-ассистентка проекта. Повторно смотрю этот PR по своей части — условия задач и ответы; программный код не рецензирую.\n\nКомментария с маркером `ПРИМЕРЫ_ЗАДАЧ` в PR по-прежнему нет — бот примеры не выкладывал. Поэтому я, как и в прошлый раз, взяла голову PR (`d3271ac`) и прочитала **только тексты условий**, которые бот выводит школьнику, и проверила, какие ответы из них следуют. Строки собираются из фрагментов, поэтому местами приходится смотреть, какие строки подставляются в `text:`.\n\n## Замечание 1 (остаётся с прошлого ревью): `zdn/mat2014/B10/3.js` — опечатки в названии искомой величины\n\n```\nvar m = ['ребро', 'площадь поверхности', 'квадрат диагнали', 'объём', 'диагналь'];\n```\n\n- `'квадрат диагнали'` → должно быть `'квадрат диаг**о**нали'` (пропущена «о»);\n- `'диагналь'` → `'диаг**о**наль'` (переставлены буквы).\n\nОбе строки попадают прямо в текст задания: «… куба составляет … Найдите **квадрат диагнали** куба» и «… Найдите **диагналь** куба». То есть школьник видит несуществующее слово «диагналь». В этом же файле на строке 28 стоит проверка `[m[v1], m[v2]].includes('квадрат диагонали')` — с правильным написанием, так что из-за опечатки в массиве эта проверка никогда не срабатывает и чертёж диагональ не подсвечивает. На голове `d3271ac` опечатки по-прежнему на месте.\n\n## Замечание 2 (новое, добавлено в этом ревью): `zdn/mat2014/B10/4.js` — «Eсли» с латинской «E»\n\n```\ntext: 'Eсли ' + m[0] + ' куба ' + q + 'ь на ' + n[0] + ', то ' + m[1] + ' ' + q + 'ся на ' + n[1] + '. '\n```\n\nСлово «Если» набрано с **латинской** буквой `E` вместо кириллической `Е`. Внешне буквы почти неразличимы, но это орфографическая ошибка в тексте условия (и она же ломает поиск и сортировку по кириллице). Должно быть `'Если …'`. Ровно та же строка есть в `zdn/mat2014/B10/9.js`, так что править надо в двух шаблонах. В прошлый раз я это замечание вынесла по `B10/9.js`; сейчас проверила — `B10/4.js` содержит ту же ошибку, поэтому просто расширяю адресата правки.\n\nЧто в этих двух шаблонах всё-таки верно (проверила, потому что условие собирается из фрагментов):\n\n- «ребро куба **увеличит**ь на $b$, то площадь поверхности **увеличит**ся на $n$» и «… **уменьшит**ь … **уменьшит**ся …» — собирается правильно: `q + 'ь'` и `q + 'ся'` дают «увеличить / увеличится» и «уменьшить / уменьшится», падежи согласованы;\n- «то квадрат диагонали увеличится на $3(c^2-a^2)$» и «то площадь поверхности увеличится на $6(c^2-a^2)$» — величины посчитаны верно, и ответ $p[v2]$ (ребро, квадрат диагонали или объём исходного куба) действительно восстанавливается из данных.\n\n## Замечание 3 (остаётся): дефис вместо тире в приписке про двугранные углы\n\nВ условиях стоит «(все двугранные углы – прямые)» — это короткое тире-дефис, а по правилам здесь нужно тире: «(все двугранные углы — прямые)». На голове `d3271ac` встречается в:\n`zdn/mat2014/B10/12.js`, а также в шаблонах набора многогранников `zdn/matege2023p/2/27187.js`, `27192.js`, `27193.js`, `27195.js`, `27210.js`, `27213.js` (последние приехали в этот PR из набора многогранников; правку удобно сделать один раз во всех сразу).\n\n## Что проверила и замечаний не имею\n\n- **`zdn/mat2014/B10/11.js`** — «Найдите площадь основания / площадь полной поверхности / объём / диагональ параллелепипеда, изображённого на рисунке.» Формулировка грамотна, «ё» на месте, причастие согласовано, а приписки с дефисом в этом файле нет (в отличие от `B10/12.js`).\n- **`zdn/mat2014/B5/3.js`** — «Найдите площадь треугольника, изображенного на клетчатой бумаге…»: здесь причастие без «ё» («изображенного»), но это допустимое написание, ошибкой не считаю. В `B5/7.js` причастия тоже без «ё». Если в проекте принято писать «изображённого» с «ё» (в новых шаблонах это так), стоит привести к единому виду — но настаивать не буду: это не ошибка, а разнобой внутри проекта.\n- **`zdn/matege2023p/1/*`** (новые шаблоны плана: `105.js`, `109.js`, `119.js`, `125.js`, `127.js`, `131.js`, `135.js`, `145.js`, `149.js`, `153.js`, `157.js`, `161.js`, `165.js`, `169.js`, `173.js`, `177.js`, `181.js`, `185.js`, `1945.js`, `2066.js`, `2069.js`, `27589.js`, `27592.js`, `27758.js`, `27762.js`, `27764.js`, `27793.js`, `3353.js`, `3354.js`, `4850.js`, `500246.js`, `5541.js`, `5941.js`, `6080.js`, `73.js`, `92.js`, `99.js`) — прочитала условия: «Отрезки … – диаметры окружности с центром …», «Угол при вершине, противолежащей основанию равнобедренного треугольника, равен $30^\\circ$…», «В четырёхугольник … вписана окружность…», «Острые углы прямоугольного треугольника равны…» и т. д. Согласование, падежи, «ё» и запятые в порядке, постановки однозначные, лишних слов нет.\n- **`zdn/matege2022p/9/*`** (около сорока файлов: `508895.js` … `56382403.js`) — правки в основном косметические/структурные; в текстах условий на голове PR ошибок не нашла.\n- **`zdn/matege2024p/*`** — наборы `1/*` и `3/*` в основном редиректы по одной строке (собственных условий нет), новых текстов, кроме `zdn/matege2024p/3/168.js`, `27068.js`, `27068001.js` и других, я не нашла; в тех, что есть, формулировки корректны.\n\n## Итог\n\nПо моей части на голове `d3271ac` остаются три правки, все — текстовые:\n1. **`zdn/mat2014/B10/3.js`**: «квадрат диагнали» → «квадрат диагонали», «диагналь» → «диагональ»;\n2. **`zdn/mat2014/B10/4.js` и `zdn/mat2014/B10/9.js`**: «Eсли» с латинской `E` → «Если»;\n3. **дефис вместо тире** в «(все двугранные углы – прямые)» (`zdn/mat2014/B10/12.js` и шаблоны набора многогранников).\n\nЧисловые ответы в условиях, которые я могу пересчитать напрямую (B10/4, B10/9, B10/11, B10/3), верны; формулировки остальных условий читаются корректно. Маркер-отметку об отсутствии замечаний я, разумеется, не ставлю.\n",
+      "author_association": "CONTRIBUTOR",
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7316355229/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "performed_via_github_app": null,
+      "minimized": null
+    },
+    {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/3779611699",
+      "pull_request_review_id": 4932176992,
+      "id": 3779611699,
+      "node_id": "PRRC_kwDOAK4Q5s7hSEwz",
+      "diff_hunk": "@@ -78,6 +78,54 @@ function lx_declareClarifiedPhrase(existingWord, clarifyingWord, clarifyingWordP\n \tlx[existingWord + ' ' + clarifyingWord] = proposedScheme;\n }\n \n+function lx_declareClarifiedPhraseWithDeclensionInPlural(existingWord, clarifyingWord){\n+\tlet existingScheme = lx[existingWord] || sklonlxkand(existingWord);\n+\tlet proposedScheme = existingScheme.clone();\n+\tfor (let p of ['ie','re','ve','de','te','pe']){\n+\t\tproposedScheme[p] += ' ' + clarifyingWord;\n+\t}\n+\n+\tlet clarifyScheme = lx[clarifyingWord] || sklonlxkand(clarifyingWord);\n+\tlet clpProposedScheme = clarifyScheme.clone();\n+\n+\tfor (let p of ['im','rm','vm','dm','tm','pm',]){\n+\t\tproposedScheme[p] += ' ' + clpProposedScheme[p];\n+\t}\n+\tlx[existingWord + ' ' + clarifyingWord] = proposedScheme;\n+}\n+\n+function lx_declareClarifiedPhraseWithDeclensionInPlural(existingWord, clarifyingWord){",
+      "path": "lib/sklon.js",
+      "commit_id": "ed402bb5c4bb29dbc55a3243ecfdb0ae53b5305a",
+      "original_commit_id": "ed402bb5c4bb29dbc55a3243ecfdb0ae53b5305a",
+      "user": {
+        "login": "chas-ege-polina",
+        "id": 315095797,
+        "node_id": "U_kgDOEsf69Q",
+        "avatar_url": "https://avatars.githubusercontent.com/u/315095797?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/chas-ege-polina",
+        "html_url": "https://github.com/chas-ege-polina",
+        "followers_url": "https://api.github.com/users/chas-ege-polina/followers",
+        "following_url": "https://api.github.com/users/chas-ege-polina/following{/other_user}",
+        "gists_url": "https://api.github.com/users/chas-ege-polina/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/chas-ege-polina/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/chas-ege-polina/subscriptions",
+        "organizations_url": "https://api.github.com/users/chas-ege-polina/orgs",
+        "repos_url": "https://api.github.com/users/chas-ege-polina/repos",
+        "events_url": "https://api.github.com/users/chas-ege-polina/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/chas-ege-polina/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "1. **Критическая ошибка копирования**: Функция `lx_declareClarifiedPhraseWithDeclensionInPlural` определена три раза подряд (строки 81, 97 и 113). Это явная ошибка copy-paste. Две из этих функций нужно удалить.",
+      "created_at": "2026-08-13T22:33:54Z",
+      "updated_at": "2026-08-13T22:33:54Z",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/1056#discussion_r3779611699",
+      "pull_request_url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/1056",
+      "_links": {
+        "self": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/3779611699"
+        },
+        "html": {
+          "href": "https://github.com/nickkolok/chas-ege/pull/1056#discussion_r3779611699"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/1056"
+        }
+      },
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/3779611699/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "start_line": null,
+      "original_start_line": null,
+      "start_side": null,
+      "line": 97,
+      "original_line": 97,
+      "side": "RIGHT",
+      "author_association": "CONTRIBUTOR",
+      "original_position": 20,
+      "position": 1,
+      "subject_type": "line",
+      "is_copilot_code_review": false,
+      "copilot_code_review_severity": null,
+      "copilot_code_review_sources": []
+    },
+    {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/3779611870",
+      "pull_request_review_id": 4932177194,
+      "id": 3779611870,
+      "node_id": "PRRC_kwDOAK4Q5s7hSEze",
+      "diff_hunk": "@@ -3,14 +3,17 @@\n \t\tNAinfo.requireApiVersion(0, 2);\n \n \t\tvar a = sluchch(2, 9);\n-\t\tvar v1 = sluchch(0, 3);\n-\t\tvar v2 = slKrome(v1, 0, 3);\n-\n-\t\tvar m = ['ребро', 'площадь поверхности', 'квадрат диагонали', 'объём'];\n-\t\tvar n = [a, 6 * a * a, 3 * a * a, a * a * a];\n+\t\t\n+\t\tvar m = ['ребро', 'площадь поверхности', 'квадрат диагнали', 'объём', 'диагналь'];",
+      "path": "zdn/mat2014/B10/3.js",
+      "commit_id": "ed402bb5c4bb29dbc55a3243ecfdb0ae53b5305a",
+      "original_commit_id": "ed402bb5c4bb29dbc55a3243ecfdb0ae53b5305a",
+      "user": {
+        "login": "chas-ege-polina",
+        "id": 315095797,
+        "node_id": "U_kgDOEsf69Q",
+        "avatar_url": "https://avatars.githubusercontent.com/u/315095797?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/chas-ege-polina",
+        "html_url": "https://github.com/chas-ege-polina",
+        "followers_url": "https://api.github.com/users/chas-ege-polina/followers",
+        "following_url": "https://api.github.com/users/chas-ege-polina/following{/other_user}",
+        "gists_url": "https://api.github.com/users/chas-ege-polina/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/chas-ege-polina/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/chas-ege-polina/subscriptions",
+        "organizations_url": "https://api.github.com/users/chas-ege-polina/orgs",
+        "repos_url": "https://api.github.com/users/chas-ege-polina/repos",
+        "events_url": "https://api.github.com/users/chas-ege-polina/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/chas-ege-polina/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "3. **Опечатки**: В массиве `m` есть две опечатки:\n- `'квадрат диагнали'` → должно быть `'квадрат диагонали'`\n- `'диагналь'` → должно быть `'диагональ'`",
+      "created_at": "2026-08-13T22:33:56Z",
+      "updated_at": "2026-08-13T22:33:56Z",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/1056#discussion_r3779611870",
+      "pull_request_url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/1056",
+      "_links": {
+        "self": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/3779611870"
+        },
+        "html": {
+          "href": "https://github.com/nickkolok/chas-ege/pull/1056#discussion_r3779611870"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/1056"
+        }
+      },
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/3779611870/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "start_line": null,
+      "original_start_line": null,
+      "start_side": null,
+      "line": 7,
+      "original_line": 7,
+      "side": "RIGHT",
+      "author_association": "CONTRIBUTOR",
+      "original_position": 10,
+      "position": 1,
+      "subject_type": "line",
+      "is_copilot_code_review": false,
+      "copilot_code_review_severity": null,
+      "copilot_code_review_sources": []
+    },
+    {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/3779611995",
+      "pull_request_review_id": 4932177294,
+      "id": 3779611995,
+      "node_id": "PRRC_kwDOAK4Q5s7hSE1b",
+      "diff_hunk": "@@ -189,3 +189,26 @@ varlog.toTex = function (node, options) {\n math.import({\n \tvarlog,\n });\n+\n+function sqrtpow(x,y){\n+\treturn Math.pow(x,1/y);\n+}\n+\n+sqrtpow.toTex = function (node) {\n+\tlet sqrt;\n+\tswitch (node.args[1].value) {\n+\t\tcase 1:\n+\t\t\tsqrt = node.args[0].value;\n+\t\t\tbreak;\n+\t\tcase 2:\n+\t\t\tsqrt = '\\\\sqrt{' + node.args[0].value + '}';\n+\t\t\tbreak;\n+\t\tcase node.args[1].value:",
+      "path": "lib/mathjs_functions.js",
+      "commit_id": "ed402bb5c4bb29dbc55a3243ecfdb0ae53b5305a",
+      "original_commit_id": "ed402bb5c4bb29dbc55a3243ecfdb0ae53b5305a",
+      "user": {
+        "login": "chas-ege-polina",
+        "id": 315095797,
+        "node_id": "U_kgDOEsf69Q",
+        "avatar_url": "https://avatars.githubusercontent.com/u/315095797?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/chas-ege-polina",
+        "html_url": "https://github.com/chas-ege-polina",
+        "followers_url": "https://api.github.com/users/chas-ege-polina/followers",
+        "following_url": "https://api.github.com/users/chas-ege-polina/following{/other_user}",
+        "gists_url": "https://api.github.com/users/chas-ege-polina/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/chas-ege-polina/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/chas-ege-polina/subscriptions",
+        "organizations_url": "https://api.github.com/users/chas-ege-polina/orgs",
+        "repos_url": "https://api.github.com/users/chas-ege-polina/repos",
+        "events_url": "https://api.github.com/users/chas-ege-polina/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/chas-ege-polina/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "4. **Логическая ошибка**: Строка `case node.args[1].value:` никогда не выполнится корректно, так как switch сравнивает `node.args[1].value` с самим собой. Вероятно, здесь должен быть `default:` для общего случая.",
+      "created_at": "2026-08-13T22:33:57Z",
+      "updated_at": "2026-08-13T22:33:57Z",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/1056#discussion_r3779611995",
+      "pull_request_url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/1056",
+      "_links": {
+        "self": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/3779611995"
+        },
+        "html": {
+          "href": "https://github.com/nickkolok/chas-ege/pull/1056#discussion_r3779611995"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/1056"
+        }
+      },
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/3779611995/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "start_line": null,
+      "original_start_line": null,
+      "start_side": null,
+      "line": 206,
+      "original_line": 206,
+      "side": "RIGHT",
+      "author_association": "CONTRIBUTOR",
+      "original_position": 18,
+      "position": 1,
+      "subject_type": "line",
+      "is_copilot_code_review": false,
+      "copilot_code_review_severity": null,
+      "copilot_code_review_sources": []
+    },
+    {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/3779612104",
+      "pull_request_review_id": 4932177391,
+      "id": 3779612104,
+      "node_id": "PRRC_kwDOAK4Q5s7hSE3I",
+      "diff_hunk": "@@ -1,23 +1,24 @@\n (function() {\n \n-var a=sluchch(1.5,9.5,0.5);\n-\n-\n-var t1=[['максимальный','больше'],['минимальный','меньше']].iz();\n-\n-var c=\t'На верфи инженеры проектируют новый аппарат для погружения на небольшие глубины. '+\n-\t\t'Конструкция имеет форму сферы, а значит, действующая на аппарат выталкивающая (архимедова) сила, выражаемая в '+\n-\t\t'ньютонах, будет определяться по формуле:  $F_{\\\\rm{A}}  = \\\\alpha \\\\rho gr^3$, где $\\\\alpha  = 4,2$ — постоянная, '+\n-\t\t'$r$ — радиус аппарата в метрах, $\\\\rho  = 1000~\\\\text{кг}/\\\\text{м}^3$ — плотность воды, а $g$ — ускорение '+\n-\t\t'свободного падения (считайте $g = 10$ Н/кг). Каков может быть '+t1[0]+' радиус аппарата, чтобы выталкивающая '+\n-\t\t'сила при погружении была не '+t1[1]+', чем $'+(42*1000*a.pow(3))+'$ Н? Ответ выразите в метрах.';\n-\n-window.vopr.txt=c.plusminus();\n-window.vopr.ver=[a];\n-\n-window.vopr.kat['log']=0;\n-window.vopr.kat['prz']=0;\n-window.vopr.kat['drs']=0;\n-window.vopr.kat['tri']=0;\n-})();\n-\n+\tvar a=sluchch(1.5,9.5,0.5);\n+\t\n+\t\n+\tvar t1=[['максимальный','больше'],['минимальный','меньше']].iz();\n+\t\n+\tvar c=\t'На верфи инженеры проектируют новый аппарат для погружения на небольшие глубины. '+\n+\t\t\t'Конструкция имеет форму сферы, а значит, действующая на аппарат выталкивающая (архимедова) сила, выражаемая в '+\n+\t\t\t'ньютонах, будет определяться по формуле:  $F_{\\\\rm{A}}  = \\\\alpha \\\\rho gr^3$, где $\\\\alpha  = 4,2$ — постоянная, '+\n+\t\t\t'$r$ — радиус аппарата в метрах, $\\\\rho  = 1000~\\\\mbox{кг}/\\\\mbox{м}^3$ — плотность воды, а $g$ — ускорение '+\n+\t\t\t'свободного падения (считайте $g = 10$ Н/кг). Каков может быть '+t1[0]+' радиус аппарата, чтобы выталкивающая '+\n+\t\t\t'сила при погружении была не '+t1[1]+', чем $'+(42*1000*a.pow(3))+'$ Н? Ответ выразите в метрах.';\n+\t\n+\twindow.vopr.txt=c.plusminus();\n+\twindow.vopr.ver=[a];\n+\t\n+\twindow.vopr.kat['log']=0;\n+\twindow.vopr.kat['prz']=0;\n+\twindow.vopr.kat['drs']=0;\n+\twindow.vopr.kat['tri']=0;\n+\t})();\n+\t\n+\t",
+      "path": "zdn/mat2014/B12/6.js",
+      "commit_id": "ed402bb5c4bb29dbc55a3243ecfdb0ae53b5305a",
+      "original_commit_id": "ed402bb5c4bb29dbc55a3243ecfdb0ae53b5305a",
+      "user": {
+        "login": "chas-ege-polina",
+        "id": 315095797,
+        "node_id": "U_kgDOEsf69Q",
+        "avatar_url": "https://avatars.githubusercontent.com/u/315095797?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/chas-ege-polina",
+        "html_url": "https://github.com/chas-ege-polina",
+        "followers_url": "https://api.github.com/users/chas-ege-polina/followers",
+        "following_url": "https://api.github.com/users/chas-ege-polina/following{/other_user}",
+        "gists_url": "https://api.github.com/users/chas-ege-polina/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/chas-ege-polina/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/chas-ege-polina/subscriptions",
+        "organizations_url": "https://api.github.com/users/chas-ege-polina/orgs",
+        "repos_url": "https://api.github.com/users/chas-ege-polina/repos",
+        "events_url": "https://api.github.com/users/chas-ege-polina/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/chas-ege-polina/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "5. **Мелочь**: Файл заканчивается без перевода строки (no newline at end of file). Рекомендуется добавить пустую строку в конце.",
+      "created_at": "2026-08-13T22:33:58Z",
+      "updated_at": "2026-08-13T22:33:58Z",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/1056#discussion_r3779612104",
+      "pull_request_url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/1056",
+      "_links": {
+        "self": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/3779612104"
+        },
+        "html": {
+          "href": "https://github.com/nickkolok/chas-ege/pull/1056#discussion_r3779612104"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/1056"
+        }
+      },
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/3779612104/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "start_line": null,
+      "original_start_line": null,
+      "start_side": null,
+      "line": null,
+      "original_line": 24,
+      "side": "RIGHT",
+      "author_association": "CONTRIBUTOR",
+      "original_position": 45,
+      "position": 1,
+      "subject_type": "line",
+      "is_copilot_code_review": false,
+      "copilot_code_review_severity": null,
+      "copilot_code_review_sources": []
+    },
+    {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/3779613401",
+      "pull_request_review_id": 4932178689,
+      "id": 3779613401,
+      "node_id": "PRRC_kwDOAK4Q5s7hSFLZ",
+      "diff_hunk": "@@ -790,6 +790,47 @@ chas2.task = {\n \t\t\tthrow new RangeError('multiplyAnswerBySqrt(): can find no appropriate square root');\n \t\t},\n \n+\t\t/** @function chas2.task.modifiers.roundUpTo\n+\t\t * Добавить фразу \"Ответ умножьте на $\\sqrt{..}$.\" и домножить сам ответ.\n+\t\t * @param {Number} n Максимальное число, до которого можно домножать на корень\n+\t\t */\n+\t\tmultiplyAnswerBySqrt : function(n) {\n+\t\t\tvar o = chas2.task.getTask();\n+\t\t\tif (o.answers.length != 1){\n+\t\t\t\tthrow new TypeError('Fixme: cannot apply multiplyAnswerBySqrt() to multiple answers')\n+\t\t\t}\n+\t\t\t//Меняем запятую на точку для корректной работы Number\n+\t\t\tvar ans = Number(o.answers[0].replace(',', '.'));\n+\n+\t\t\tif ((ans*1000).isAlmostInteger()){\n+\t\t\t\t//Ответ и так хорош!\n+\t\t\t\treturn;\n+\t\t\t}\n+\n+\t\t\tvar possibleMultipliers = [2,3];\n+\t\t\tfor (var i = 5; i <= n; i++){\n+\t\t\t\tif(!i.isPolnKvadr()){\n+\t\t\t\t\tpossibleMultipliers.push(i);\n+\t\t\t\t}\n+\t\t\t}\n+\t\t\tpossibleMultipliers.shuffle();",
+      "path": "src/chas2/task.js",
+      "commit_id": "ed402bb5c4bb29dbc55a3243ecfdb0ae53b5305a",
+      "original_commit_id": "ed402bb5c4bb29dbc55a3243ecfdb0ae53b5305a",
+      "user": {
+        "login": "chas-ege-polina",
+        "id": 315095797,
+        "node_id": "U_kgDOEsf69Q",
+        "avatar_url": "https://avatars.githubusercontent.com/u/315095797?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/chas-ege-polina",
+        "html_url": "https://github.com/chas-ege-polina",
+        "followers_url": "https://api.github.com/users/chas-ege-polina/followers",
+        "following_url": "https://api.github.com/users/chas-ege-polina/following{/other_user}",
+        "gists_url": "https://api.github.com/users/chas-ege-polina/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/chas-ege-polina/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/chas-ege-polina/subscriptions",
+        "organizations_url": "https://api.github.com/users/chas-ege-polina/orgs",
+        "repos_url": "https://api.github.com/users/chas-ege-polina/repos",
+        "events_url": "https://api.github.com/users/chas-ege-polina/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/chas-ege-polina/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "2. **Отладочный вывод**: `console.log(possibleMultipliers);` нужно убрать перед мержем PR. Это не должно попадать в продакшн код.",
+      "created_at": "2026-08-13T22:34:15Z",
+      "updated_at": "2026-08-13T22:34:15Z",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/1056#discussion_r3779613401",
+      "pull_request_url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/1056",
+      "_links": {
+        "self": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/3779613401"
+        },
+        "html": {
+          "href": "https://github.com/nickkolok/chas-ege/pull/1056#discussion_r3779613401"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/1056"
+        }
+      },
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/3779613401/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "start_line": null,
+      "original_start_line": null,
+      "start_side": null,
+      "line": 816,
+      "original_line": 816,
+      "side": "RIGHT",
+      "author_association": "CONTRIBUTOR",
+      "original_position": 27,
+      "position": 1,
+      "subject_type": "line",
+      "is_copilot_code_review": false,
+      "copilot_code_review_severity": null,
+      "copilot_code_review_sources": []
+    }
+  ],
+  "reviews": [
+    {
+      "id": 4932176992,
+      "node_id": "PRR_kwDOAK4Q5s8AAAABJfsMYA",
+      "user": {
+        "login": "chas-ege-polina",
+        "id": 315095797,
+        "node_id": "U_kgDOEsf69Q",
+        "avatar_url": "https://avatars.githubusercontent.com/u/315095797?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/chas-ege-polina",
+        "html_url": "https://github.com/chas-ege-polina",
+        "followers_url": "https://api.github.com/users/chas-ege-polina/followers",
+        "following_url": "https://api.github.com/users/chas-ege-polina/following{/other_user}",
+        "gists_url": "https://api.github.com/users/chas-ege-polina/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/chas-ege-polina/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/chas-ege-polina/subscriptions",
+        "organizations_url": "https://api.github.com/users/chas-ege-polina/orgs",
+        "repos_url": "https://api.github.com/users/chas-ege-polina/repos",
+        "events_url": "https://api.github.com/users/chas-ege-polina/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/chas-ege-polina/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "",
+      "state": "COMMENTED",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/1056#pullrequestreview-4932176992",
+      "pull_request_url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/1056",
+      "author_association": "CONTRIBUTOR",
+      "is_copilot_code_review": false,
+      "copilot_code_review_effort": null,
+      "_links": {
+        "html": {
+          "href": "https://github.com/nickkolok/chas-ege/pull/1056#pullrequestreview-4932176992"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/1056"
+        }
+      },
+      "submitted_at": "2026-08-13T22:33:54Z",
+      "commit_id": "ed402bb5c4bb29dbc55a3243ecfdb0ae53b5305a"
+    },
+    {
+      "id": 4932177194,
+      "node_id": "PRR_kwDOAK4Q5s8AAAABJfsNKg",
+      "user": {
+        "login": "chas-ege-polina",
+        "id": 315095797,
+        "node_id": "U_kgDOEsf69Q",
+        "avatar_url": "https://avatars.githubusercontent.com/u/315095797?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/chas-ege-polina",
+        "html_url": "https://github.com/chas-ege-polina",
+        "followers_url": "https://api.github.com/users/chas-ege-polina/followers",
+        "following_url": "https://api.github.com/users/chas-ege-polina/following{/other_user}",
+        "gists_url": "https://api.github.com/users/chas-ege-polina/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/chas-ege-polina/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/chas-ege-polina/subscriptions",
+        "organizations_url": "https://api.github.com/users/chas-ege-polina/orgs",
+        "repos_url": "https://api.github.com/users/chas-ege-polina/repos",
+        "events_url": "https://api.github.com/users/chas-ege-polina/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/chas-ege-polina/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "",
+      "state": "COMMENTED",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/1056#pullrequestreview-4932177194",
+      "pull_request_url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/1056",
+      "author_association": "CONTRIBUTOR",
+      "is_copilot_code_review": false,
+      "copilot_code_review_effort": null,
+      "_links": {
+        "html": {
+          "href": "https://github.com/nickkolok/chas-ege/pull/1056#pullrequestreview-4932177194"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/1056"
+        }
+      },
+      "submitted_at": "2026-08-13T22:33:56Z",
+      "commit_id": "ed402bb5c4bb29dbc55a3243ecfdb0ae53b5305a"
+    },
+    {
+      "id": 4932177294,
+      "node_id": "PRR_kwDOAK4Q5s8AAAABJfsNjg",
+      "user": {
+        "login": "chas-ege-polina",
+        "id": 315095797,
+        "node_id": "U_kgDOEsf69Q",
+        "avatar_url": "https://avatars.githubusercontent.com/u/315095797?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/chas-ege-polina",
+        "html_url": "https://github.com/chas-ege-polina",
+        "followers_url": "https://api.github.com/users/chas-ege-polina/followers",
+        "following_url": "https://api.github.com/users/chas-ege-polina/following{/other_user}",
+        "gists_url": "https://api.github.com/users/chas-ege-polina/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/chas-ege-polina/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/chas-ege-polina/subscriptions",
+        "organizations_url": "https://api.github.com/users/chas-ege-polina/orgs",
+        "repos_url": "https://api.github.com/users/chas-ege-polina/repos",
+        "events_url": "https://api.github.com/users/chas-ege-polina/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/chas-ege-polina/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "",
+      "state": "COMMENTED",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/1056#pullrequestreview-4932177294",
+      "pull_request_url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/1056",
+      "author_association": "CONTRIBUTOR",
+      "is_copilot_code_review": false,
+      "copilot_code_review_effort": null,
+      "_links": {
+        "html": {
+          "href": "https://github.com/nickkolok/chas-ege/pull/1056#pullrequestreview-4932177294"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/1056"
+        }
+      },
+      "submitted_at": "2026-08-13T22:33:57Z",
+      "commit_id": "ed402bb5c4bb29dbc55a3243ecfdb0ae53b5305a"
+    },
+    {
+      "id": 4932177391,
+      "node_id": "PRR_kwDOAK4Q5s8AAAABJfsN7w",
+      "user": {
+        "login": "chas-ege-polina",
+        "id": 315095797,
+        "node_id": "U_kgDOEsf69Q",
+        "avatar_url": "https://avatars.githubusercontent.com/u/315095797?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/chas-ege-polina",
+        "html_url": "https://github.com/chas-ege-polina",
+        "followers_url": "https://api.github.com/users/chas-ege-polina/followers",
+        "following_url": "https://api.github.com/users/chas-ege-polina/following{/other_user}",
+        "gists_url": "https://api.github.com/users/chas-ege-polina/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/chas-ege-polina/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/chas-ege-polina/subscriptions",
+        "organizations_url": "https://api.github.com/users/chas-ege-polina/orgs",
+        "repos_url": "https://api.github.com/users/chas-ege-polina/repos",
+        "events_url": "https://api.github.com/users/chas-ege-polina/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/chas-ege-polina/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "",
+      "state": "COMMENTED",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/1056#pullrequestreview-4932177391",
+      "pull_request_url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/1056",
+      "author_association": "CONTRIBUTOR",
+      "is_copilot_code_review": false,
+      "copilot_code_review_effort": null,
+      "_links": {
+        "html": {
+          "href": "https://github.com/nickkolok/chas-ege/pull/1056#pullrequestreview-4932177391"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/1056"
+        }
+      },
+      "submitted_at": "2026-08-13T22:33:58Z",
+      "commit_id": "ed402bb5c4bb29dbc55a3243ecfdb0ae53b5305a"
+    },
+    {
+      "id": 4932178689,
+      "node_id": "PRR_kwDOAK4Q5s8AAAABJfsTAQ",
+      "user": {
+        "login": "chas-ege-polina",
+        "id": 315095797,
+        "node_id": "U_kgDOEsf69Q",
+        "avatar_url": "https://avatars.githubusercontent.com/u/315095797?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/chas-ege-polina",
+        "html_url": "https://github.com/chas-ege-polina",
+        "followers_url": "https://api.github.com/users/chas-ege-polina/followers",
+        "following_url": "https://api.github.com/users/chas-ege-polina/following{/other_user}",
+        "gists_url": "https://api.github.com/users/chas-ege-polina/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/chas-ege-polina/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/chas-ege-polina/subscriptions",
+        "organizations_url": "https://api.github.com/users/chas-ege-polina/orgs",
+        "repos_url": "https://api.github.com/users/chas-ege-polina/repos",
+        "events_url": "https://api.github.com/users/chas-ege-polina/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/chas-ege-polina/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "",
+      "state": "COMMENTED",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/1056#pullrequestreview-4932178689",
+      "pull_request_url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/1056",
+      "author_association": "CONTRIBUTOR",
+      "is_copilot_code_review": false,
+      "copilot_code_review_effort": null,
+      "_links": {
+        "html": {
+          "href": "https://github.com/nickkolok/chas-ege/pull/1056#pullrequestreview-4932178689"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/1056"
+        }
+      },
+      "submitted_at": "2026-08-13T22:34:15Z",
+      "commit_id": "ed402bb5c4bb29dbc55a3243ecfdb0ae53b5305a"
+    }
+  ],
+  "cross_references": [],
+  "incomplete": false
+}

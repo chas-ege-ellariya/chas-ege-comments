@@ -1,0 +1,18 @@
+{
+  "pr_number": 3759,
+  "comments": [],
+  "reviews": [],
+  "cross_references": [
+    {
+      "actor": "kira-dry-everywhere",
+      "created_at": "2026-11-22T05:11:35Z",
+      "source_number": 3288,
+      "source_title": "[zdn][new] 20260816007: математическое ожидание цены туфель (misc_mathexphype2026/1)",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/3288",
+      "source_is_pr": true,
+      "source_state": "open",
+      "source_user": "chas-ege-nadezhda"
+    }
+  ],
+  "incomplete": false
+}

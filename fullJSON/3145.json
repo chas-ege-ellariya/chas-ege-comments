@@ -1,0 +1,781 @@
+{
+  "pr_number": 3145,
+  "comments": [
+    {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/4140968518",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/3145#issuecomment-4140968518",
+      "issue_url": "https://api.github.com/repos/nickkolok/chas-ege/issues/3145",
+      "id": 4140968518,
+      "node_id": "IC_kwDOAK4Q5s720ipG",
+      "user": {
+        "login": "SugarHedgehog",
+        "id": 88662554,
+        "node_id": "MDQ6VXNlcjg4NjYyNTU0",
+        "avatar_url": "https://avatars.githubusercontent.com/u/88662554?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/SugarHedgehog",
+        "html_url": "https://github.com/SugarHedgehog",
+        "followers_url": "https://api.github.com/users/SugarHedgehog/followers",
+        "following_url": "https://api.github.com/users/SugarHedgehog/following{/other_user}",
+        "gists_url": "https://api.github.com/users/SugarHedgehog/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/SugarHedgehog/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/SugarHedgehog/subscriptions",
+        "organizations_url": "https://api.github.com/users/SugarHedgehog/orgs",
+        "repos_url": "https://api.github.com/users/SugarHedgehog/repos",
+        "events_url": "https://api.github.com/users/SugarHedgehog/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/SugarHedgehog/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "created_at": "2026-03-27T08:26:31Z",
+      "updated_at": "2026-03-27T08:26:31Z",
+      "body": "Теперь это работает\r\nА не добавить ли автоматическую генерацию решения\r\nЕсли не предложено своего",
+      "author_association": "COLLABORATOR",
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/4140968518/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "performed_via_github_app": null,
+      "minimized": null
+    },
+    {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/4182581386",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/3145#issuecomment-4182581386",
+      "issue_url": "https://api.github.com/repos/nickkolok/chas-ege/issues/3145",
+      "id": 4182581386,
+      "node_id": "IC_kwDOAK4Q5s75TSCK",
+      "user": {
+        "login": "SugarHedgehog",
+        "id": 88662554,
+        "node_id": "MDQ6VXNlcjg4NjYyNTU0",
+        "avatar_url": "https://avatars.githubusercontent.com/u/88662554?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/SugarHedgehog",
+        "html_url": "https://github.com/SugarHedgehog",
+        "followers_url": "https://api.github.com/users/SugarHedgehog/followers",
+        "following_url": "https://api.github.com/users/SugarHedgehog/following{/other_user}",
+        "gists_url": "https://api.github.com/users/SugarHedgehog/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/SugarHedgehog/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/SugarHedgehog/subscriptions",
+        "organizations_url": "https://api.github.com/users/SugarHedgehog/orgs",
+        "repos_url": "https://api.github.com/users/SugarHedgehog/repos",
+        "events_url": "https://api.github.com/users/SugarHedgehog/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/SugarHedgehog/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "created_at": "2026-04-03T08:45:41Z",
+      "updated_at": "2026-04-03T08:45:41Z",
+      "body": "> Это вообще тестировалось?\r\n\r\nУ меня появляется ощущение, что всё отдаётся на откуп нейросетям\r\nПри чём тут знак эквивалентности?\r\nВ коде тоже ахинея",
+      "author_association": "COLLABORATOR",
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/4182581386/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "performed_via_github_app": null,
+      "minimized": null
+    },
+    {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/4251539055",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/3145#issuecomment-4251539055",
+      "issue_url": "https://api.github.com/repos/nickkolok/chas-ege/issues/3145",
+      "id": 4251539055,
+      "node_id": "IC_kwDOAK4Q5s79aVZv",
+      "user": {
+        "login": "SugarHedgehog",
+        "id": 88662554,
+        "node_id": "MDQ6VXNlcjg4NjYyNTU0",
+        "avatar_url": "https://avatars.githubusercontent.com/u/88662554?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/SugarHedgehog",
+        "html_url": "https://github.com/SugarHedgehog",
+        "followers_url": "https://api.github.com/users/SugarHedgehog/followers",
+        "following_url": "https://api.github.com/users/SugarHedgehog/following{/other_user}",
+        "gists_url": "https://api.github.com/users/SugarHedgehog/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/SugarHedgehog/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/SugarHedgehog/subscriptions",
+        "organizations_url": "https://api.github.com/users/SugarHedgehog/orgs",
+        "repos_url": "https://api.github.com/users/SugarHedgehog/repos",
+        "events_url": "https://api.github.com/users/SugarHedgehog/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/SugarHedgehog/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "created_at": "2026-04-15T11:18:08Z",
+      "updated_at": "2026-04-15T11:18:08Z",
+      "body": "> <img alt=\"Image\" width=\"887\" height=\"174\" src=\"https://private-user-images.githubusercontent.com/88662554/578511738-7d438280-eaea-4ace-a114-9e686a9be13a.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3NzYyNTIxNjUsIm5iZiI6MTc3NjI1MTg2NSwicGF0aCI6Ii84ODY2MjU1NC81Nzg1MTE3MzgtN2Q0MzgyODAtZWFlYS00YWNlLWExMTQtOWU2ODZhOWJlMTNhLnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNjA0MTUlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjYwNDE1VDExMTc0NVomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPWFjM2M0ZTU3NGY2MWEyMGVmMGYxMTdjMWI2NDc1YTZkNTZlNmNjM2NjMjU5ZWZhYzM0YTZiNGUxNGNlNWFiMTImWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JnJlc3BvbnNlLWNvbnRlbnQtdHlwZT1pbWFnZSUyRnBuZyJ9.qH5LLAwJfwcSy_IwuV7d6O39jGVKgHdnfKWXjGZFKhQ\">\r\n> \r\n> Имеются вопросики, если ответы не содержат формул\r\n\r\nНе решено",
+      "author_association": "COLLABORATOR",
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/4251539055/reactions",
+        "total_count": 1,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 1,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "performed_via_github_app": null,
+      "minimized": null
+    },
+    {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/3008619585",
+      "pull_request_review_id": 4029254455,
+      "id": 3008619585,
+      "node_id": "PRRC_kwDOAK4Q5s6zU-RB",
+      "diff_hunk": "@@ -507,14 +507,29 @@ chas2.task = {\n \n \t\tleft.shuffle();\n \t\tlet shuffledSolutions = [...right].shuffle();\n+\n+\t\tlet solutionToIndex = {};\n+\t\tfor (let i = 0; i < shuffledSolutions.length; i++) {\n+\t\t\tsolutionToIndex[shuffledSolutions[i]] = i + 1;\n+\t\t}\n+\t\tif (!analys) {\n+\t\t\tlet parts = [];\n+\t\t\tfor (let i = 0; i < left.length; i++) {\n+\t\t\t\tlet letter = String.fromCharCode(65 + i);",
+      "path": "src/chas2/task.js",
+      "commit_id": "745f8b4cfc5aa7030541ca6c9ba885f6b1ea0bf3",
+      "original_commit_id": "745f8b4cfc5aa7030541ca6c9ba885f6b1ea0bf3",
+      "user": {
+        "login": "SugarHedgehog",
+        "id": 88662554,
+        "node_id": "MDQ6VXNlcjg4NjYyNTU0",
+        "avatar_url": "https://avatars.githubusercontent.com/u/88662554?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/SugarHedgehog",
+        "html_url": "https://github.com/SugarHedgehog",
+        "followers_url": "https://api.github.com/users/SugarHedgehog/followers",
+        "following_url": "https://api.github.com/users/SugarHedgehog/following{/other_user}",
+        "gists_url": "https://api.github.com/users/SugarHedgehog/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/SugarHedgehog/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/SugarHedgehog/subscriptions",
+        "organizations_url": "https://api.github.com/users/SugarHedgehog/orgs",
+        "repos_url": "https://api.github.com/users/SugarHedgehog/repos",
+        "events_url": "https://api.github.com/users/SugarHedgehog/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/SugarHedgehog/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "Для этого есть массив в lib",
+      "created_at": "2026-03-30T09:30:52Z",
+      "updated_at": "2026-03-30T09:30:52Z",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/3145#discussion_r3008619585",
+      "pull_request_url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/3145",
+      "_links": {
+        "self": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/3008619585"
+        },
+        "html": {
+          "href": "https://github.com/nickkolok/chas-ege/pull/3145#discussion_r3008619585"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/3145"
+        }
+      },
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/3008619585/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "start_line": null,
+      "original_start_line": null,
+      "start_side": null,
+      "line": null,
+      "original_line": 518,
+      "side": "RIGHT",
+      "author_association": "COLLABORATOR",
+      "original_position": 12,
+      "position": 1,
+      "subject_type": "line",
+      "is_copilot_code_review": false,
+      "copilot_code_review_severity": null,
+      "copilot_code_review_sources": []
+    },
+    {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/3008638324",
+      "pull_request_review_id": 4029274985,
+      "id": 3008638324,
+      "node_id": "PRRC_kwDOAK4Q5s6zVC10",
+      "diff_hunk": "@@ -507,14 +507,29 @@ chas2.task = {\n \n \t\tleft.shuffle();\n \t\tlet shuffledSolutions = [...right].shuffle();\n+\n+\t\tlet solutionToIndex = {};\n+\t\tfor (let i = 0; i < shuffledSolutions.length; i++) {\n+\t\t\tsolutionToIndex[shuffledSolutions[i]] = i + 1;\n+\t\t}\n+\t\tif (!analys) {\n+\t\t\tlet parts = [];\n+\t\t\tfor (let i = 0; i < left.length; i++) {\n+\t\t\t\tlet letter = String.fromCharCode(65 + i);\n+\t\t\t\tlet sol = left[i].solution;\n+\t\t\t\tlet num = solutionToIndex[sol];\n+\t\t\t\tparts.push(`${letter}–${num}`);\n+\t\t\t}\n+\t\t\tanalys = 'Правильное сопоставление: ' + parts.join(', ') + '.';",
+      "path": "src/chas2/task.js",
+      "commit_id": "745f8b4cfc5aa7030541ca6c9ba885f6b1ea0bf3",
+      "original_commit_id": "745f8b4cfc5aa7030541ca6c9ba885f6b1ea0bf3",
+      "user": {
+        "login": "SugarHedgehog",
+        "id": 88662554,
+        "node_id": "MDQ6VXNlcjg4NjYyNTU0",
+        "avatar_url": "https://avatars.githubusercontent.com/u/88662554?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/SugarHedgehog",
+        "html_url": "https://github.com/SugarHedgehog",
+        "followers_url": "https://api.github.com/users/SugarHedgehog/followers",
+        "following_url": "https://api.github.com/users/SugarHedgehog/following{/other_user}",
+        "gists_url": "https://api.github.com/users/SugarHedgehog/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/SugarHedgehog/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/SugarHedgehog/subscriptions",
+        "organizations_url": "https://api.github.com/users/SugarHedgehog/orgs",
+        "repos_url": "https://api.github.com/users/SugarHedgehog/repos",
+        "events_url": "https://api.github.com/users/SugarHedgehog/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/SugarHedgehog/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "Во-первых, в столбик\nВо вторых, это тупо повторение ответа\nВ третьих, буквы не всегда английские в задании изначально\n\nПоэтому давай развёрнутую форму <Левая часть> тире <Правая часть>",
+      "created_at": "2026-03-30T09:34:36Z",
+      "updated_at": "2026-03-30T09:35:54Z",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/3145#discussion_r3008638324",
+      "pull_request_url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/3145",
+      "_links": {
+        "self": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/3008638324"
+        },
+        "html": {
+          "href": "https://github.com/nickkolok/chas-ege/pull/3145#discussion_r3008638324"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/3145"
+        }
+      },
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/3008638324/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "start_line": null,
+      "original_start_line": null,
+      "start_side": null,
+      "line": null,
+      "original_line": 523,
+      "side": "RIGHT",
+      "author_association": "COLLABORATOR",
+      "original_position": 17,
+      "position": 1,
+      "subject_type": "line",
+      "is_copilot_code_review": false,
+      "copilot_code_review_severity": null,
+      "copilot_code_review_sources": []
+    },
+    {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/3075679463",
+      "pull_request_review_id": 4101778953,
+      "id": 3075679463,
+      "node_id": "PRRC_kwDOAK4Q5s63UyTn",
+      "diff_hunk": "@@ -503,23 +503,40 @@ chas2.task = {\n \t},\n \n \n-\tsetCorrespondenceTask: function({ left, right, text, leftHeader, rightHeader, postText, autoLaTeXLeft, autoLaTeXRight, preference }) {\n-\n+\tsetCorrespondenceTask: function({ left, right, text, leftHeader, rightHeader, postText, autoLaTeXLeft, autoLaTeXRight, preference,analys }) {\n+\t\tfunction stripDollars(str) {",
+      "path": "src/chas2/task.js",
+      "commit_id": "cf0cecde0cf8fb193d04ae4f87ca4d00d78eda7b",
+      "original_commit_id": "cf0cecde0cf8fb193d04ae4f87ca4d00d78eda7b",
+      "user": {
+        "login": "nickkolok",
+        "id": 5008131,
+        "node_id": "MDQ6VXNlcjUwMDgxMzE=",
+        "avatar_url": "https://avatars.githubusercontent.com/u/5008131?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/nickkolok",
+        "html_url": "https://github.com/nickkolok",
+        "followers_url": "https://api.github.com/users/nickkolok/followers",
+        "following_url": "https://api.github.com/users/nickkolok/following{/other_user}",
+        "gists_url": "https://api.github.com/users/nickkolok/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/nickkolok/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/nickkolok/subscriptions",
+        "organizations_url": "https://api.github.com/users/nickkolok/orgs",
+        "repos_url": "https://api.github.com/users/nickkolok/repos",
+        "events_url": "https://api.github.com/users/nickkolok/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/nickkolok/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "Прошу прощения, а зачем удалять доллары? Формула - это вполне самодостаточный объект, зачем её \"разворачивать\" и \"раскурочивать\"? Чтобы стрелочку поставить? Но ведь можно смело сделать так:\n```\n$$x-3 > 0$$\n$\\quad \\Leftrightarrow \\quad$\n$x > 3$\n```\n",
+      "created_at": "2026-04-13T20:39:29Z",
+      "updated_at": "2026-04-13T20:39:29Z",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/3145#discussion_r3075679463",
+      "pull_request_url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/3145",
+      "_links": {
+        "self": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/3075679463"
+        },
+        "html": {
+          "href": "https://github.com/nickkolok/chas-ege/pull/3145#discussion_r3075679463"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/3145"
+        }
+      },
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/3075679463/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "start_line": null,
+      "original_start_line": null,
+      "start_side": null,
+      "line": null,
+      "original_line": 507,
+      "side": "RIGHT",
+      "author_association": "OWNER",
+      "original_position": 7,
+      "position": 1,
+      "subject_type": "line",
+      "is_copilot_code_review": false,
+      "copilot_code_review_severity": null,
+      "copilot_code_review_sources": []
+    },
+    {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/3085300257",
+      "pull_request_review_id": 4112256527,
+      "id": 3085300257,
+      "node_id": "PRRC_kwDOAK4Q5s635fIh",
+      "diff_hunk": "@@ -503,23 +503,40 @@ chas2.task = {\n \t},\n \n \n-\tsetCorrespondenceTask: function({ left, right, text, leftHeader, rightHeader, postText, autoLaTeXLeft, autoLaTeXRight, preference }) {\n-\n+\tsetCorrespondenceTask: function({ left, right, text, leftHeader, rightHeader, postText, autoLaTeXLeft, autoLaTeXRight, preference,analys }) {\n+\t\tfunction stripDollars(str) {",
+      "path": "src/chas2/task.js",
+      "commit_id": "cf0cecde0cf8fb193d04ae4f87ca4d00d78eda7b",
+      "original_commit_id": "cf0cecde0cf8fb193d04ae4f87ca4d00d78eda7b",
+      "user": {
+        "login": "SugarHedgehog",
+        "id": 88662554,
+        "node_id": "MDQ6VXNlcjg4NjYyNTU0",
+        "avatar_url": "https://avatars.githubusercontent.com/u/88662554?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/SugarHedgehog",
+        "html_url": "https://github.com/SugarHedgehog",
+        "followers_url": "https://api.github.com/users/SugarHedgehog/followers",
+        "following_url": "https://api.github.com/users/SugarHedgehog/following{/other_user}",
+        "gists_url": "https://api.github.com/users/SugarHedgehog/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/SugarHedgehog/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/SugarHedgehog/subscriptions",
+        "organizations_url": "https://api.github.com/users/SugarHedgehog/orgs",
+        "repos_url": "https://api.github.com/users/SugarHedgehog/repos",
+        "events_url": "https://api.github.com/users/SugarHedgehog/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/SugarHedgehog/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "нам не нужна эта стрелочка",
+      "created_at": "2026-04-15T09:07:46Z",
+      "updated_at": "2026-04-15T09:19:00Z",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/3145#discussion_r3085300257",
+      "pull_request_url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/3145",
+      "_links": {
+        "self": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/3085300257"
+        },
+        "html": {
+          "href": "https://github.com/nickkolok/chas-ege/pull/3145#discussion_r3085300257"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/3145"
+        }
+      },
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/3085300257/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "start_line": null,
+      "original_start_line": null,
+      "start_side": null,
+      "line": null,
+      "original_line": 507,
+      "side": "RIGHT",
+      "in_reply_to_id": 3075679463,
+      "author_association": "COLLABORATOR",
+      "original_position": 7,
+      "position": 1,
+      "subject_type": "line",
+      "is_copilot_code_review": false,
+      "copilot_code_review_severity": null,
+      "copilot_code_review_sources": []
+    },
+    {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/3085302885",
+      "pull_request_review_id": 4112256527,
+      "id": 3085302885,
+      "node_id": "PRRC_kwDOAK4Q5s635fxl",
+      "diff_hunk": "@@ -503,23 +503,40 @@ chas2.task = {\n \t},\n \n \n-\tsetCorrespondenceTask: function({ left, right, text, leftHeader, rightHeader, postText, autoLaTeXLeft, autoLaTeXRight, preference }) {\n-\n+\tsetCorrespondenceTask: function({ left, right, text, leftHeader, rightHeader, postText, autoLaTeXLeft, autoLaTeXRight, preference,analys }) {\n+\t\tfunction stripDollars(str) {\n+\t\t\tif (typeof str !== 'string') return str;",
+      "path": "src/chas2/task.js",
+      "commit_id": "cf0cecde0cf8fb193d04ae4f87ca4d00d78eda7b",
+      "original_commit_id": "cf0cecde0cf8fb193d04ae4f87ca4d00d78eda7b",
+      "user": {
+        "login": "SugarHedgehog",
+        "id": 88662554,
+        "node_id": "MDQ6VXNlcjg4NjYyNTU0",
+        "avatar_url": "https://avatars.githubusercontent.com/u/88662554?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/SugarHedgehog",
+        "html_url": "https://github.com/SugarHedgehog",
+        "followers_url": "https://api.github.com/users/SugarHedgehog/followers",
+        "following_url": "https://api.github.com/users/SugarHedgehog/following{/other_user}",
+        "gists_url": "https://api.github.com/users/SugarHedgehog/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/SugarHedgehog/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/SugarHedgehog/subscriptions",
+        "organizations_url": "https://api.github.com/users/SugarHedgehog/orgs",
+        "repos_url": "https://api.github.com/users/SugarHedgehog/repos",
+        "events_url": "https://api.github.com/users/SugarHedgehog/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/SugarHedgehog/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "Кстати однострочник",
+      "created_at": "2026-04-15T09:08:12Z",
+      "updated_at": "2026-04-15T09:19:00Z",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/3145#discussion_r3085302885",
+      "pull_request_url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/3145",
+      "_links": {
+        "self": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/3085302885"
+        },
+        "html": {
+          "href": "https://github.com/nickkolok/chas-ege/pull/3145#discussion_r3085302885"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/3145"
+        }
+      },
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/3085302885/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "start_line": null,
+      "original_start_line": null,
+      "start_side": null,
+      "line": null,
+      "original_line": 508,
+      "side": "RIGHT",
+      "author_association": "COLLABORATOR",
+      "original_position": 8,
+      "position": 1,
+      "subject_type": "line",
+      "is_copilot_code_review": false,
+      "copilot_code_review_severity": null,
+      "copilot_code_review_sources": []
+    }
+  ],
+  "reviews": [
+    {
+      "id": 4029254455,
+      "node_id": "PRR_kwDOAK4Q5s7wKYs3",
+      "user": {
+        "login": "SugarHedgehog",
+        "id": 88662554,
+        "node_id": "MDQ6VXNlcjg4NjYyNTU0",
+        "avatar_url": "https://avatars.githubusercontent.com/u/88662554?u=d0e839060d958df95dca891e3d7ec97388362b11&v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/SugarHedgehog",
+        "html_url": "https://github.com/SugarHedgehog",
+        "followers_url": "https://api.github.com/users/SugarHedgehog/followers",
+        "following_url": "https://api.github.com/users/SugarHedgehog/following{/other_user}",
+        "gists_url": "https://api.github.com/users/SugarHedgehog/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/SugarHedgehog/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/SugarHedgehog/subscriptions",
+        "organizations_url": "https://api.github.com/users/SugarHedgehog/orgs",
+        "repos_url": "https://api.github.com/users/SugarHedgehog/repos",
+        "events_url": "https://api.github.com/users/SugarHedgehog/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/SugarHedgehog/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "",
+      "state": "COMMENTED",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/3145#pullrequestreview-4029254455",
+      "pull_request_url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/3145",
+      "author_association": "COLLABORATOR",
+      "is_copilot_code_review": false,
+      "copilot_code_review_effort": null,
+      "_links": {
+        "html": {
+          "href": "https://github.com/nickkolok/chas-ege/pull/3145#pullrequestreview-4029254455"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/3145"
+        }
+      },
+      "submitted_at": "2026-03-30T09:30:52Z",
+      "commit_id": "745f8b4cfc5aa7030541ca6c9ba885f6b1ea0bf3"
+    },
+    {
+      "id": 4029274985,
+      "node_id": "PRR_kwDOAK4Q5s7wKdtp",
+      "user": {
+        "login": "SugarHedgehog",
+        "id": 88662554,
+        "node_id": "MDQ6VXNlcjg4NjYyNTU0",
+        "avatar_url": "https://avatars.githubusercontent.com/u/88662554?u=d0e839060d958df95dca891e3d7ec97388362b11&v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/SugarHedgehog",
+        "html_url": "https://github.com/SugarHedgehog",
+        "followers_url": "https://api.github.com/users/SugarHedgehog/followers",
+        "following_url": "https://api.github.com/users/SugarHedgehog/following{/other_user}",
+        "gists_url": "https://api.github.com/users/SugarHedgehog/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/SugarHedgehog/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/SugarHedgehog/subscriptions",
+        "organizations_url": "https://api.github.com/users/SugarHedgehog/orgs",
+        "repos_url": "https://api.github.com/users/SugarHedgehog/repos",
+        "events_url": "https://api.github.com/users/SugarHedgehog/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/SugarHedgehog/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "",
+      "state": "COMMENTED",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/3145#pullrequestreview-4029274985",
+      "pull_request_url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/3145",
+      "author_association": "COLLABORATOR",
+      "is_copilot_code_review": false,
+      "copilot_code_review_effort": null,
+      "_links": {
+        "html": {
+          "href": "https://github.com/nickkolok/chas-ege/pull/3145#pullrequestreview-4029274985"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/3145"
+        }
+      },
+      "submitted_at": "2026-03-30T09:34:36Z",
+      "commit_id": "745f8b4cfc5aa7030541ca6c9ba885f6b1ea0bf3"
+    },
+    {
+      "id": 4054849710,
+      "node_id": "PRR_kwDOAK4Q5s7xsBiu",
+      "user": {
+        "login": "SugarHedgehog",
+        "id": 88662554,
+        "node_id": "MDQ6VXNlcjg4NjYyNTU0",
+        "avatar_url": "https://avatars.githubusercontent.com/u/88662554?u=d0e839060d958df95dca891e3d7ec97388362b11&v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/SugarHedgehog",
+        "html_url": "https://github.com/SugarHedgehog",
+        "followers_url": "https://api.github.com/users/SugarHedgehog/followers",
+        "following_url": "https://api.github.com/users/SugarHedgehog/following{/other_user}",
+        "gists_url": "https://api.github.com/users/SugarHedgehog/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/SugarHedgehog/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/SugarHedgehog/subscriptions",
+        "organizations_url": "https://api.github.com/users/SugarHedgehog/orgs",
+        "repos_url": "https://api.github.com/users/SugarHedgehog/repos",
+        "events_url": "https://api.github.com/users/SugarHedgehog/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/SugarHedgehog/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "<img width=\"1508\" height=\"602\" alt=\"изображение\" src=\"https://github.com/user-attachments/assets/0c0c5bf9-e0be-428b-b29b-3a327356a446\" />\r\n\r\nЭто вообще тестировалось?",
+      "state": "COMMENTED",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/3145#pullrequestreview-4054849710",
+      "pull_request_url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/3145",
+      "author_association": "COLLABORATOR",
+      "is_copilot_code_review": false,
+      "copilot_code_review_effort": null,
+      "_links": {
+        "html": {
+          "href": "https://github.com/nickkolok/chas-ege/pull/3145#pullrequestreview-4054849710"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/3145"
+        }
+      },
+      "submitted_at": "2026-04-03T08:37:10Z",
+      "commit_id": "995e56e2b5074c7e6ee9d0ccd3e85d72a5edf073"
+    },
+    {
+      "id": 4074739991,
+      "node_id": "PRR_kwDOAK4Q5s7y35kX",
+      "user": {
+        "login": "SugarHedgehog",
+        "id": 88662554,
+        "node_id": "MDQ6VXNlcjg4NjYyNTU0",
+        "avatar_url": "https://avatars.githubusercontent.com/u/88662554?u=d0e839060d958df95dca891e3d7ec97388362b11&v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/SugarHedgehog",
+        "html_url": "https://github.com/SugarHedgehog",
+        "followers_url": "https://api.github.com/users/SugarHedgehog/followers",
+        "following_url": "https://api.github.com/users/SugarHedgehog/following{/other_user}",
+        "gists_url": "https://api.github.com/users/SugarHedgehog/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/SugarHedgehog/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/SugarHedgehog/subscriptions",
+        "organizations_url": "https://api.github.com/users/SugarHedgehog/orgs",
+        "repos_url": "https://api.github.com/users/SugarHedgehog/repos",
+        "events_url": "https://api.github.com/users/SugarHedgehog/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/SugarHedgehog/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "<img width=\"512\" height=\"293\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/b7668a2b-3a4d-42cd-8e6a-ad3887ee29f3\" />\r\n\r\nУбрать лишнюю фразу\r\nЭто скрин из каталога",
+      "state": "COMMENTED",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/3145#pullrequestreview-4074739991",
+      "pull_request_url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/3145",
+      "author_association": "COLLABORATOR",
+      "is_copilot_code_review": false,
+      "copilot_code_review_effort": null,
+      "_links": {
+        "html": {
+          "href": "https://github.com/nickkolok/chas-ege/pull/3145#pullrequestreview-4074739991"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/3145"
+        }
+      },
+      "submitted_at": "2026-04-08T11:25:22Z",
+      "commit_id": "ae5ed57b5743341691eea91e8759159904457373"
+    },
+    {
+      "id": 4101778953,
+      "node_id": "PRR_kwDOAK4Q5s70fC4J",
+      "user": {
+        "login": "nickkolok",
+        "id": 5008131,
+        "node_id": "MDQ6VXNlcjUwMDgxMzE=",
+        "avatar_url": "https://avatars.githubusercontent.com/u/5008131?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/nickkolok",
+        "html_url": "https://github.com/nickkolok",
+        "followers_url": "https://api.github.com/users/nickkolok/followers",
+        "following_url": "https://api.github.com/users/nickkolok/following{/other_user}",
+        "gists_url": "https://api.github.com/users/nickkolok/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/nickkolok/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/nickkolok/subscriptions",
+        "organizations_url": "https://api.github.com/users/nickkolok/orgs",
+        "repos_url": "https://api.github.com/users/nickkolok/repos",
+        "events_url": "https://api.github.com/users/nickkolok/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/nickkolok/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "",
+      "state": "COMMENTED",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/3145#pullrequestreview-4101778953",
+      "pull_request_url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/3145",
+      "author_association": "OWNER",
+      "is_copilot_code_review": false,
+      "copilot_code_review_effort": null,
+      "_links": {
+        "html": {
+          "href": "https://github.com/nickkolok/chas-ege/pull/3145#pullrequestreview-4101778953"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/3145"
+        }
+      },
+      "submitted_at": "2026-04-13T20:39:29Z",
+      "commit_id": "cf0cecde0cf8fb193d04ae4f87ca4d00d78eda7b"
+    },
+    {
+      "id": 4112256527,
+      "node_id": "PRR_kwDOAK4Q5s71HA4P",
+      "user": {
+        "login": "SugarHedgehog",
+        "id": 88662554,
+        "node_id": "MDQ6VXNlcjg4NjYyNTU0",
+        "avatar_url": "https://avatars.githubusercontent.com/u/88662554?u=d0e839060d958df95dca891e3d7ec97388362b11&v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/SugarHedgehog",
+        "html_url": "https://github.com/SugarHedgehog",
+        "followers_url": "https://api.github.com/users/SugarHedgehog/followers",
+        "following_url": "https://api.github.com/users/SugarHedgehog/following{/other_user}",
+        "gists_url": "https://api.github.com/users/SugarHedgehog/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/SugarHedgehog/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/SugarHedgehog/subscriptions",
+        "organizations_url": "https://api.github.com/users/SugarHedgehog/orgs",
+        "repos_url": "https://api.github.com/users/SugarHedgehog/repos",
+        "events_url": "https://api.github.com/users/SugarHedgehog/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/SugarHedgehog/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "<img width=\"887\" height=\"174\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/7d438280-eaea-4ace-a114-9e686a9be13a\" />\n\nИмеются вопросики, если ответы не содержат формул",
+      "state": "COMMENTED",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/3145#pullrequestreview-4112256527",
+      "pull_request_url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/3145",
+      "author_association": "COLLABORATOR",
+      "is_copilot_code_review": false,
+      "copilot_code_review_effort": null,
+      "_links": {
+        "html": {
+          "href": "https://github.com/nickkolok/chas-ege/pull/3145#pullrequestreview-4112256527"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/3145"
+        }
+      },
+      "submitted_at": "2026-04-15T09:19:00Z",
+      "commit_id": "cf0cecde0cf8fb193d04ae4f87ca4d00d78eda7b"
+    }
+  ],
+  "cross_references": [
+    {
+      "actor": "kira-dry-everywhere",
+      "created_at": "2026-11-22T01:54:11Z",
+      "source_number": 3146,
+      "source_title": "[zdn] [new] - 507051 -fix #2807",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/3146",
+      "source_is_pr": true,
+      "source_state": "open",
+      "source_user": "SugarHedgehog"
+    },
+    {
+      "actor": "chas-ege-ellariya",
+      "created_at": "2026-12-01T17:36:17Z",
+      "source_number": 3961,
+      "source_title": "[script] review-batch, «Потребители»: метод объекта — по строке определения над правкой",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/3961",
+      "source_is_pr": true,
+      "source_state": "closed",
+      "source_user": "chas-ege-ellariya"
+    }
+  ],
+  "incomplete": false
+}

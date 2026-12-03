@@ -1,0 +1,18 @@
+{
+  "pr_number": 3737,
+  "comments": [],
+  "reviews": [],
+  "cross_references": [
+    {
+      "actor": "kira-dry-everywhere",
+      "created_at": "2026-11-21T19:16:00Z",
+      "source_number": 3630,
+      "source_title": "Add incomplete quadratic equations for category 17",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/3630",
+      "source_is_pr": true,
+      "source_state": "open",
+      "source_user": "SugarHedgehog"
+    }
+  ],
+  "incomplete": false
+}

@@ -1,0 +1,98 @@
+{
+  "pr_number": 3701,
+  "comments": [],
+  "reviews": [],
+  "cross_references": [
+    {
+      "actor": "kira-dry-everywhere",
+      "created_at": "2026-11-19T17:49:40Z",
+      "source_number": 1541,
+      "source_title": "newTask_245344",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/1541",
+      "source_is_pr": true,
+      "source_state": "open",
+      "source_user": "SugarHedgehog"
+    },
+    {
+      "actor": "kira-dry-everywhere",
+      "created_at": "2026-11-19T18:03:18Z",
+      "source_number": 3703,
+      "source_title": "[lib] RegularPyramid.faces: грани правильной пирамиды для facesVisibility/dashHiddenEdges",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/3703",
+      "source_is_pr": true,
+      "source_state": "open",
+      "source_user": "kira-dry-everywhere"
+    },
+    {
+      "actor": "kira-dry-everywhere",
+      "created_at": "2026-11-19T18:07:22Z",
+      "source_number": 1295,
+      "source_title": "newTask_3011",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/1295",
+      "source_is_pr": true,
+      "source_state": "open",
+      "source_user": "SugarHedgehog"
+    },
+    {
+      "actor": "kira-dry-everywhere",
+      "created_at": "2026-11-22T00:53:34Z",
+      "source_number": 1279,
+      "source_title": "newTask_956",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/1279",
+      "source_is_pr": true,
+      "source_state": "open",
+      "source_user": "SugarHedgehog"
+    },
+    {
+      "actor": "kira-dry-everywhere",
+      "created_at": "2026-11-22T01:34:38Z",
+      "source_number": 3750,
+      "source_title": "[lib] Array.prototype.withSubscriptedCopy: буквы двух оснований призмы (из ревью #1283)",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/3750",
+      "source_is_pr": true,
+      "source_state": "open",
+      "source_user": "kira-dry-everywhere"
+    },
+    {
+      "actor": "kira-dry-everywhere",
+      "created_at": "2026-11-22T01:37:24Z",
+      "source_number": 1283,
+      "source_title": "newTask_316553",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/1283",
+      "source_is_pr": true,
+      "source_state": "open",
+      "source_user": "SugarHedgehog"
+    },
+    {
+      "actor": "kira-dry-everywhere",
+      "created_at": "2026-11-22T08:42:04Z",
+      "source_number": 3761,
+      "source_title": "[lib] ctx.drawStandardParallelepiped: стандартный ракурс параллелепипеда в одном месте",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/3761",
+      "source_is_pr": true,
+      "source_state": "open",
+      "source_user": "kira-dry-everywhere"
+    },
+    {
+      "actor": "kira-dry-everywhere",
+      "created_at": "2026-11-24T21:39:47Z",
+      "source_number": 3794,
+      "source_title": "[lib] Parallelepiped.faces: грани параллелепипеда для facesVisibility/dashHiddenEdges",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/3794",
+      "source_is_pr": true,
+      "source_state": "closed",
+      "source_user": "kira-dry-everywhere"
+    },
+    {
+      "actor": "kira-dry-everywhere",
+      "created_at": "2026-11-28T21:05:00Z",
+      "source_number": 1539,
+      "source_title": "newTask_245341",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/1539",
+      "source_is_pr": true,
+      "source_state": "open",
+      "source_user": "SugarHedgehog"
+    }
+  ],
+  "incomplete": false
+}

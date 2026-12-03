@@ -1,0 +1,28 @@
+{
+  "pr_number": 3766,
+  "comments": [],
+  "reviews": [],
+  "cross_references": [
+    {
+      "actor": "kira-dry-everywhere",
+      "created_at": "2026-11-22T23:04:13Z",
+      "source_number": 3274,
+      "source_title": "[zdn] [ref] - 509113",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/3274",
+      "source_is_pr": true,
+      "source_state": "open",
+      "source_user": "SugarHedgehog"
+    },
+    {
+      "actor": "kira-dry-everywhere",
+      "created_at": "2026-11-26T23:58:35Z",
+      "source_number": 1205,
+      "source_title": "newTask_64485002",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/1205",
+      "source_is_pr": true,
+      "source_state": "open",
+      "source_user": "SugarHedgehog"
+    }
+  ],
+  "incomplete": false
+}

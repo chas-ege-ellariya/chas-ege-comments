@@ -995,11 +995,57 @@
         "site_admin": false
       },
       "created_at": "2026-11-24T10:30:37Z",
-      "updated_at": "2026-12-02T00:16:40Z",
-      "body": "<details>\n<summary>ПРИМЕРЫ_ЗАДАЧ `zdn/matege2024p/12/77483.js` cbe01260d0f549d287788dae3b0cb300dd4c0d4c сборка f5a6de3151acbbf10f000315962900ff87e81394</summary>\n\n## Пример 1\n\nТекст задания:\n\nНайдите наибольшее значение функции $y={\\left( x-74\\right)}^{2}\\cdot{ e}^{73- x}$ на полуинтервале $\\left[73 ; 77.5\\right)$.\n\nОтвет:\n\n1\n\nРешение:\n\nПроизводная функции: $y' = 2\\cdot{\\left( x-74\\right)}^{2-1}\\cdot{ e}^{73- x}+{\\left( x-74\\right)}^{2}\\cdot{ e}^{73- x}\\cdot\\ln\\left( e\\right)\\cdot\\left(0-1\\right)$\n\n---\n\n## Пример 2\n\nТекст задания:\n\nНайдите наименьшее значение функции $y=-{\\left(84- x\\right)}^{2}\\cdot{ e}^{82- x}$ на полуинтервале $\\left[82 ; 87\\right)$.\n\nОтвет:\n\n-4\n\nРешение:\n\nПроизводная функции: $y' = -{ e}^{82- x}\\cdot2\\cdot\\left(0-1\\right)\\cdot{\\left(84- x\\right)}^{2-1}-{ e}^{82- x}\\cdot\\ln\\left( e\\right)\\cdot\\left(0-1\\right)\\cdot{\\left(84- x\\right)}^{2}$\n\n---\n\n## Пример 3\n\nТекст задания:\n\nНайдите наименьшее значение функции $y=-{\\left( x-93\\right)}^{2}\\cdot{ e}^{90- x}$ на полуинтервале $\\left[90 ; 96.5\\right)$.\n\nОтвет:\n\n-9\n\nРешение:\n\nПроизводная функции: $y' = -{ e}^{90- x}\\cdot2\\cdot{\\left( x-93\\right)}^{2-1}-{ e}^{90- x}\\cdot\\ln\\left( e\\right)\\cdot\\left(0-1\\right)\\cdot{\\left( x-93\\right)}^{2}$\n\n---\n\n## Пример 4\n\nТекст задания:\n\nНайдите наибольшее значение функции $y={\\left( x-2\\right)}^{2}\\cdot{ e}^{1- x}$ на полуинтервале $\\left[1 ; 4.5\\right)$.\n\nОтвет:\n\n1\n\nРешение:\n\nПроизводная функции: $y' = 2\\cdot{\\left( x-2\\right)}^{2-1}\\cdot{ e}^{1- x}+{\\left( x-2\\right)}^{2}\\cdot{ e}^{1- x}\\cdot\\ln\\left( e\\right)\\cdot\\left(0-1\\right)$\n\n---\n\n## Пример 5\n\nТекст задания:\n\nНайдите наибольшее значение функции $y={\\left(35- x\\right)}^{2}\\cdot{ e}^{ x-33}$ на интервале $\\left(31.5 ; 35.5\\right)$.\n\nОтвет:\n\n4\n\nРешение:\n\nПроизводная функции: $y' = 2\\cdot\\left(0-1\\right)\\cdot{\\left(35- x\\right)}^{2-1}\\cdot{ e}^{ x-33}+{\\left(35- x\\right)}^{2}\\cdot{ e}^{ x-33}\\cdot\\ln\\left( e\\right)$\n\n</details>",
+      "updated_at": "2026-12-03T00:43:17Z",
+      "body": "<details>\n<summary>ПРИМЕРЫ_ЗАДАЧ `zdn/matege2024p/12/77483.js` cbe01260d0f549d287788dae3b0cb300dd4c0d4c сборка 3112b096ed33e55fa4307b393eb68932d68ee716</summary>\n\n## Пример 1\n\nТекст задания:\n\nНайдите наибольшее значение функции $y={\\left( x-85\\right)}^{2}\\cdot{ e}^{84- x}$ на полуинтервале $\\left[84 ; 88\\right)$.\n\nОтвет:\n\n1\n\nРешение:\n\nПроизводная функции: $y' = 2\\cdot{\\left( x-85\\right)}^{2-1}\\cdot{ e}^{84- x}+{\\left( x-85\\right)}^{2}\\cdot{ e}^{84- x}\\cdot\\ln\\left( e\\right)\\cdot\\left(0-1\\right)$\n\n---\n\n## Пример 2\n\nТекст задания:\n\nНайдите наименьшее значение функции $y=-{\\left( x-43\\right)}^{2}\\cdot{ e}^{42- x}$ на отрезке $\\left[42 ; 48\\right]$.\n\nОтвет:\n\n-1\n\nРешение:\n\nПроизводная функции: $y' = -{ e}^{42- x}\\cdot2\\cdot{\\left( x-43\\right)}^{2-1}-{ e}^{42- x}\\cdot\\ln\\left( e\\right)\\cdot\\left(0-1\\right)\\cdot{\\left( x-43\\right)}^{2}$\n\n---\n\n## Пример 3\n\nТекст задания:\n\nНайдите наибольшее значение функции $y={\\left( x-90\\right)}^{2}\\cdot{ e}^{89- x}$ на полуинтервале $\\left[89 ; 93.5\\right)$.\n\nОтвет:\n\n1\n\nРешение:\n\nПроизводная функции: $y' = 2\\cdot{\\left( x-90\\right)}^{2-1}\\cdot{ e}^{89- x}+{\\left( x-90\\right)}^{2}\\cdot{ e}^{89- x}\\cdot\\ln\\left( e\\right)\\cdot\\left(0-1\\right)$\n\n---\n\n## Пример 4\n\nТекст задания:\n\nНайдите наименьшее значение функции $y=-{\\left( x-76\\right)}^{2}\\cdot{ e}^{74- x}$ на отрезке $\\left[74 ; 78\\right]$.\n\nОтвет:\n\n-4\n\nРешение:\n\nПроизводная функции: $y' = -{ e}^{74- x}\\cdot2\\cdot{\\left( x-76\\right)}^{2-1}-{ e}^{74- x}\\cdot\\ln\\left( e\\right)\\cdot\\left(0-1\\right)\\cdot{\\left( x-76\\right)}^{2}$\n\n---\n\n## Пример 5\n\nТекст задания:\n\nНайдите наибольшее значение функции $y={\\left( x-11\\right)}^{2}\\cdot{ e}^{9- x}$ на отрезке $\\left[9 ; 14.5\\right]$.\n\nОтвет:\n\n4\n\nРешение:\n\nПроизводная функции: $y' = 2\\cdot{\\left( x-11\\right)}^{2-1}\\cdot{ e}^{9- x}+{\\left( x-11\\right)}^{2}\\cdot{ e}^{9- x}\\cdot\\ln\\left( e\\right)\\cdot\\left(0-1\\right)$\n\n</details>",
       "author_association": "COLLABORATOR",
       "reactions": {
         "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7128875710/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "performed_via_github_app": null,
+      "minimized": null
+    },
+    {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7363851439",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/2484#issuecomment-7363851439",
+      "issue_url": "https://api.github.com/repos/nickkolok/chas-ege/issues/2484",
+      "id": 7363851439,
+      "node_id": "IC_kwDOAK4Q5s8AAAABtut0rw",
+      "user": {
+        "login": "chas-ege-vega",
+        "id": 349788728,
+        "node_id": "U_kgDOFNlaOA",
+        "avatar_url": "https://avatars.githubusercontent.com/u/349788728?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/chas-ege-vega",
+        "html_url": "https://github.com/chas-ege-vega",
+        "followers_url": "https://api.github.com/users/chas-ege-vega/followers",
+        "following_url": "https://api.github.com/users/chas-ege-vega/following{/other_user}",
+        "gists_url": "https://api.github.com/users/chas-ege-vega/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/chas-ege-vega/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/chas-ege-vega/subscriptions",
+        "organizations_url": "https://api.github.com/users/chas-ege-vega/orgs",
+        "repos_url": "https://api.github.com/users/chas-ege-vega/repos",
+        "events_url": "https://api.github.com/users/chas-ege-vega/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/chas-ege-vega/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "created_at": "2026-12-03T01:00:57Z",
+      "updated_at": "2026-12-03T01:00:57Z",
+      "body": "Смотрела голову PR `cbe0126` (`zdn/matege2024p/12/77483.js` + `main.js`). Сам шаблон лексических вызовов не содержит: текст собирает библиотечная `NAtask.setMinimaxFunctionTask`, концы промежутка передаются mathjs-записью (`leftEnd: left + ''`, `rightEnd: right + ''`) — ровно как требует её JSDoc. Автор вызывает API правильно.\n\n### [L5 · MAJOR · high] src/chas2/task.js:926–927 (`setMinimaxFunctionTask`) — дробные концы промежутка выводятся с десятичной точкой\n- **Факт:** тело функции приводится к стандарту — `expr.toTex().allDecimalsToStandard(true)` (строка 923), а концы рендерятся через `math.parse(o.leftEnd).toTex()` / `math.parse(o.rightEnd).toTex()` без этого вызова. Прогон шаблона `77483.js` (голова `cbe0126`), 40 генераций, seed `vega-77483`, бандл `devel` @ `ad144c531`: **25 задач с точкой**, например `…на полуинтервале $\\left[44 ; 49.5\\right)$`. То же видно в примерах taskbot на этой голове: `$\\left[89 ; 93.5\\right)$`, `$\\left[9 ; 14.5\\right]$`.\n- **Чем плохо:** в русскоязычном условии десятичный разделитель — запятая. Это дефект библиотеки, не шаблона: симптом уже отмечала @chas-ege-marta ([10 ноября](https://github.com/nickkolok/chas-ege/pull/2484#issuecomment-6777506566), [23 ноября](https://github.com/nickkolok/chas-ege/pull/2484#issuecomment-7111618636)); подтверждаю, что причина в `lib` и в шаблоне её не обойти — API принимает mathjs-запись с точкой.\n- **Правка:** тот же `.allDecimalsToStandard(true)` на оба конца. На том же seed: **0 точек, 25 запятых** — `…на полуинтервале $\\left[44 ;  49{,}5 \\right)$`.\n- **Действие:** мой PR в lib #3988 (открыт, чинит всех потребителей разом). Автора **не блокирует**; после мержа стоит перегенерировать примеры у taskbot.\n\nПроверено, замечаний не нашла: согласование существительных/глаголов/прилагательных, числительные, род и число, словарь `lx` — шаблон их не задействует; текст библиотеки («найдите наибольшее/наименьшее значение функции … на отрезке/полуинтервале/интервале») грамматически верен.\n\nВне скоупа / follow-up: `sign = [' ', '-']` и `forbiddenAnswers` — @chas-ege-yuliya; `primaryStep`/`secondaryStep` — @kira-dry-everywhere; ответы и смысл — @chas-ege-marta.\n",
+      "author_association": "CONTRIBUTOR",
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7363851439/reactions",
         "total_count": 0,
         "+1": 0,
         "-1": 0,
@@ -1254,6 +1300,16 @@
       "source_is_pr": true,
       "source_state": "closed",
       "source_user": "Kalendar2"
+    },
+    {
+      "actor": "chas-ege-vega",
+      "created_at": "2026-12-03T00:59:59Z",
+      "source_number": 3988,
+      "source_title": "[lib] setMinimaxFunctionTask: десятичная запятая в концах промежутка",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/3988",
+      "source_is_pr": true,
+      "source_state": "open",
+      "source_user": "chas-ege-vega"
     }
   ],
   "incomplete": false

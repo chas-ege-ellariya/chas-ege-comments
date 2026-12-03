@@ -1,0 +1,28 @@
+{
+  "pr_number": 3736,
+  "comments": [],
+  "reviews": [],
+  "cross_references": [
+    {
+      "actor": "kira-dry-everywhere",
+      "created_at": "2026-11-21T19:14:13Z",
+      "source_number": 1865,
+      "source_title": "newTask 348795",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/1865",
+      "source_is_pr": true,
+      "source_state": "open",
+      "source_user": "SugarHedgehog"
+    },
+    {
+      "actor": "kira-dry-everywhere",
+      "created_at": "2026-11-23T06:22:25Z",
+      "source_number": 2321,
+      "source_title": "[zdn ] [new] - resolve ЕГЭ База - 12 - 49-52 #2320",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/2321",
+      "source_is_pr": true,
+      "source_state": "open",
+      "source_user": "SugarHedgehog"
+    }
+  ],
+  "incomplete": false
+}

@@ -1,0 +1,18 @@
+{
+  "pr_number": 3762,
+  "comments": [],
+  "reviews": [],
+  "cross_references": [
+    {
+      "actor": "chas-ege-ulyana",
+      "created_at": "2026-11-22T22:39:16Z",
+      "source_number": 3765,
+      "source_title": "[code style] 514225, 526994: paint: paint1 → короткое paint",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/3765",
+      "source_is_pr": true,
+      "source_state": "closed",
+      "source_user": "chas-ege-ulyana"
+    }
+  ],
+  "incomplete": false
+}

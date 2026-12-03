@@ -1,0 +1,28 @@
+{
+  "pr_number": 3858,
+  "comments": [],
+  "reviews": [],
+  "cross_references": [
+    {
+      "actor": "kira-dry-everywhere",
+      "created_at": "2026-11-29T11:51:52Z",
+      "source_number": 3623,
+      "source_title": "Register category 11 applied stereometry tasks",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/3623",
+      "source_is_pr": true,
+      "source_state": "open",
+      "source_user": "SugarHedgehog"
+    },
+    {
+      "actor": "chas-ege-ellariya",
+      "created_at": "2026-12-01T01:57:09Z",
+      "source_number": 3910,
+      "source_title": "[test] node-unit-tests*.js разложены по файлам test/<Модуль>/<метод>.js",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/3910",
+      "source_is_pr": true,
+      "source_state": "closed",
+      "source_user": "chas-ege-ellariya"
+    }
+  ],
+  "incomplete": false
+}

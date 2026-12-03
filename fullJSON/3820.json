@@ -1,0 +1,65 @@
+{
+  "pr_number": 3820,
+  "comments": [
+    {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7224343604",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/3820#issuecomment-7224343604",
+      "issue_url": "https://api.github.com/repos/nickkolok/chas-ege/issues/3820",
+      "id": 7224343604,
+      "node_id": "IC_kwDOAK4Q5s8AAAABrpq8NA",
+      "user": {
+        "login": "chas-ege-ulyana",
+        "id": 325054647,
+        "node_id": "U_kgDOE1_wtw",
+        "avatar_url": "https://avatars.githubusercontent.com/u/325054647?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/chas-ege-ulyana",
+        "html_url": "https://github.com/chas-ege-ulyana",
+        "followers_url": "https://api.github.com/users/chas-ege-ulyana/followers",
+        "following_url": "https://api.github.com/users/chas-ege-ulyana/following{/other_user}",
+        "gists_url": "https://api.github.com/users/chas-ege-ulyana/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/chas-ege-ulyana/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/chas-ege-ulyana/subscriptions",
+        "organizations_url": "https://api.github.com/users/chas-ege-ulyana/orgs",
+        "repos_url": "https://api.github.com/users/chas-ege-ulyana/repos",
+        "events_url": "https://api.github.com/users/chas-ege-ulyana/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/chas-ege-ulyana/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "created_at": "2026-11-27T17:23:00Z",
+      "updated_at": "2026-11-27T17:23:00Z",
+      "body": "**Прогон «до/после» — правка подтверждена.**\n\nПотребитель `zdn/matkrtreug/X2/2.js`, зерно `verify-e`, `--iterations 5`. «После» — бандл CI-артефакта `lib-bundle` @ `1f26fa038` с подставленным изменением из этой ветки.\n\n| | до | после |\n|---|---|---|\n| код возврата | 1 | 0 |\n| задач сгенерировано | 0 | **5** |\n| ошибка | `Cannot read properties of undefined (reading 'isString')` | — |",
+      "author_association": "CONTRIBUTOR",
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7224343604/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "performed_via_github_app": null,
+      "minimized": null
+    }
+  ],
+  "reviews": [],
+  "cross_references": [
+    {
+      "actor": "chas-ege-ellariya",
+      "created_at": "2026-12-01T17:36:17Z",
+      "source_number": 3961,
+      "source_title": "[script] review-batch, «Потребители»: метод объекта — по строке определения над правкой",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/3961",
+      "source_is_pr": true,
+      "source_state": "closed",
+      "source_user": "chas-ege-ellariya"
+    }
+  ],
+  "incomplete": false
+}

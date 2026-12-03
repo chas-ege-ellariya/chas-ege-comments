@@ -1,0 +1,68 @@
+{
+  "pr_number": 3771,
+  "comments": [],
+  "reviews": [],
+  "cross_references": [
+    {
+      "actor": "Zer00Player",
+      "created_at": "2026-11-23T01:04:55Z",
+      "source_number": 3657,
+      "source_title": "[zdn][new] 3512 - fix #3512 - график силы трения для двух брусков",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/3657",
+      "source_is_pr": true,
+      "source_state": "closed",
+      "source_user": "chas-ege-selena"
+    },
+    {
+      "actor": "kira-dry-everywhere",
+      "created_at": "2026-11-23T06:50:26Z",
+      "source_number": 3774,
+      "source_title": "[lib] drawGridWithArrows возвращает начало координат данных (из ревью #3148)",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/3774",
+      "source_is_pr": true,
+      "source_state": "closed",
+      "source_user": "kira-dry-everywhere"
+    },
+    {
+      "actor": "chas-ege-ellariya",
+      "created_at": "2026-11-25T20:43:46Z",
+      "source_number": 3812,
+      "source_title": "[script] review-batch: подготовка ревью пачки PR одной командой",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/3812",
+      "source_is_pr": true,
+      "source_state": "closed",
+      "source_user": "chas-ege-ellariya"
+    },
+    {
+      "actor": "kira-dry-everywhere",
+      "created_at": "2026-11-28T11:08:51Z",
+      "source_number": 3840,
+      "source_title": "[zdn][new] 3510 fix #3506 fix #3510 fix #3511 - анализ графика x(t)",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/3840",
+      "source_is_pr": true,
+      "source_state": "open",
+      "source_user": "chas-ege-selena"
+    },
+    {
+      "actor": "chas-ege-ellariya",
+      "created_at": "2026-11-30T01:26:03Z",
+      "source_number": 3876,
+      "source_title": "[script] review-batch: dist — только с --dist; размер кеша и --prune; колонка silentpr; сбой merge-tree",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/3876",
+      "source_is_pr": true,
+      "source_state": "closed",
+      "source_user": "chas-ege-ellariya"
+    },
+    {
+      "actor": "kira-dry-everywhere",
+      "created_at": "2026-11-30T02:18:53Z",
+      "source_number": 3837,
+      "source_title": "[zdn][new] 3513 fix #3513 - отношение коэффициентов трения по графику",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/3837",
+      "source_is_pr": true,
+      "source_state": "open",
+      "source_user": "chas-ege-selena"
+    }
+  ],
+  "incomplete": false
+}

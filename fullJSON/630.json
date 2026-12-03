@@ -1,0 +1,796 @@
+{
+  "pr_number": 630,
+  "comments": [
+    {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/226904320",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/630#issuecomment-226904320",
+      "issue_url": "https://api.github.com/repos/nickkolok/chas-ege/issues/630",
+      "id": 226904320,
+      "node_id": "MDEyOklzc3VlQ29tbWVudDIyNjkwNDMyMA==",
+      "user": {
+        "login": "nickkolok",
+        "id": 5008131,
+        "node_id": "MDQ6VXNlcjUwMDgxMzE=",
+        "avatar_url": "https://avatars.githubusercontent.com/u/5008131?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/nickkolok",
+        "html_url": "https://github.com/nickkolok",
+        "followers_url": "https://api.github.com/users/nickkolok/followers",
+        "following_url": "https://api.github.com/users/nickkolok/following{/other_user}",
+        "gists_url": "https://api.github.com/users/nickkolok/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/nickkolok/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/nickkolok/subscriptions",
+        "organizations_url": "https://api.github.com/users/nickkolok/orgs",
+        "repos_url": "https://api.github.com/users/nickkolok/repos",
+        "events_url": "https://api.github.com/users/nickkolok/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/nickkolok/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "created_at": "2016-06-17T23:28:40Z",
+      "updated_at": "2016-06-17T23:28:40Z",
+      "body": "Это я каким-то другим способом мёржил. Чуть позже разберусь -- отпишу.\n",
+      "author_association": "OWNER",
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/226904320/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "performed_via_github_app": null,
+      "minimized": null
+    },
+    {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/2622949771",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/630#issuecomment-2622949771",
+      "issue_url": "https://api.github.com/repos/nickkolok/chas-ege/issues/630",
+      "id": 2622949771,
+      "node_id": "IC_kwDOAK4Q5s6cVwmL",
+      "user": {
+        "login": "nickkolok",
+        "id": 5008131,
+        "node_id": "MDQ6VXNlcjUwMDgxMzE=",
+        "avatar_url": "https://avatars.githubusercontent.com/u/5008131?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/nickkolok",
+        "html_url": "https://github.com/nickkolok",
+        "followers_url": "https://api.github.com/users/nickkolok/followers",
+        "following_url": "https://api.github.com/users/nickkolok/following{/other_user}",
+        "gists_url": "https://api.github.com/users/nickkolok/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/nickkolok/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/nickkolok/subscriptions",
+        "organizations_url": "https://api.github.com/users/nickkolok/orgs",
+        "repos_url": "https://api.github.com/users/nickkolok/repos",
+        "events_url": "https://api.github.com/users/nickkolok/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/nickkolok/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "created_at": "2025-01-29T21:57:52Z",
+      "updated_at": "2025-01-29T21:57:52Z",
+      "body": "Проверить на дубликаты с `zdn/matege2016p-humour`",
+      "author_association": "OWNER",
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/2622949771/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "performed_via_github_app": null,
+      "minimized": null
+    },
+    {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/3777361335",
+      "pull_request_review_id": 4929516280,
+      "id": 3777361335,
+      "node_id": "PRRC_kwDOAK4Q5s7hJfW3",
+      "diff_hunk": "@@ -0,0 +1,9 @@\n+if(!window.nabor)\n+\twindow.nabor={};\n+window.nabor.importFrom({\n+\tnZad:14,",
+      "path": "zdn/humour2016/humour2016.js",
+      "commit_id": "c4a7a261dfa63374f6a33bb5b66a2521ec17b87c",
+      "original_commit_id": "c4a7a261dfa63374f6a33bb5b66a2521ec17b87c",
+      "user": {
+        "login": "chas-ege-polina",
+        "id": 315095797,
+        "node_id": "U_kgDOEsf69Q",
+        "avatar_url": "https://avatars.githubusercontent.com/u/315095797?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/chas-ege-polina",
+        "html_url": "https://github.com/chas-ege-polina",
+        "followers_url": "https://api.github.com/users/chas-ege-polina/followers",
+        "following_url": "https://api.github.com/users/chas-ege-polina/following{/other_user}",
+        "gists_url": "https://api.github.com/users/chas-ege-polina/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/chas-ege-polina/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/chas-ege-polina/subscriptions",
+        "organizations_url": "https://api.github.com/users/chas-ege-polina/orgs",
+        "repos_url": "https://api.github.com/users/chas-ege-polina/repos",
+        "events_url": "https://api.github.com/users/chas-ege-polina/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/chas-ege-polina/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "1. В конфигурации набора указано `nZad: 14`, но фактически в PR добавлены только 11 задач (номера 1, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13). Это приведёт к ошибкам при генерации варианта из этого набора, так как скрипт будет пытаться загрузить несуществующие задачи. Нужно либо добавить недостающие, либо исправить `nZad` на фактическое количество.",
+      "created_at": "2026-08-13T16:50:35Z",
+      "updated_at": "2026-08-13T16:50:35Z",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/630#discussion_r3777361335",
+      "pull_request_url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/630",
+      "_links": {
+        "self": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/3777361335"
+        },
+        "html": {
+          "href": "https://github.com/nickkolok/chas-ege/pull/630#discussion_r3777361335"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/630"
+        }
+      },
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/3777361335/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "start_line": null,
+      "original_start_line": null,
+      "start_side": null,
+      "line": 4,
+      "original_line": 4,
+      "side": "RIGHT",
+      "author_association": "CONTRIBUTOR",
+      "original_position": 4,
+      "position": 1,
+      "subject_type": "line",
+      "is_copilot_code_review": false,
+      "copilot_code_review_severity": null,
+      "copilot_code_review_sources": []
+    },
+    {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/3777361485",
+      "pull_request_review_id": 4929516455,
+      "id": 3777361485,
+      "node_id": "PRRC_kwDOAK4Q5s7hJfZN",
+      "diff_hunk": "@@ -0,0 +1,37 @@\n+//\n+//\t4. Двоечник Вася Головоластный в качестве талисмана на ЕГЭ подкладывает под\n+//\tлевую пятку пятак диаметром 25 мм. Чтобы пятак не натирал ногу, Вася решил\n+//\tзаклеить его лейкопластырем. Помогите Васе найти минимальную площадь квадратного\n+//\tкуска пластыря, который покроет монету. Ответ дайте в квадратных сантиметрах.\n+//\n+\n+(function(){'use strict';\n+NAinfo.requireApiVersion(0, 0);\n+\n+var d = sl(0,1);\n+\n+switch (d) {\n+\tcase 0:\n+\t\td = [sl(1,3), 'см', 'милиметрах', 100];\n+\t\tbreak;\n+\tcase 1:\n+\t\td = [sl(5,50,5), 'мм', 'сантиметрах', 0.01];\n+\t\tbreak;\n+}\n+\n+NAtask.setTask({\n+\ttext: 'Двоечник Вася Головоластный в качестве талисмана на ЕГЭ подкладывает ' +\n+\t'под левую пятку пятак диаметром ' + d[0] + ' ' + d[1] + ' . Чтобы пятак не натирал ногу, Вася решил ' +\n+\t'заклеить его лейкопластырем. Помогите Васе найти минимальную площадь квадратного ' +",
+      "path": "zdn/humour2016/4/1.js",
+      "commit_id": "c4a7a261dfa63374f6a33bb5b66a2521ec17b87c",
+      "original_commit_id": "c4a7a261dfa63374f6a33bb5b66a2521ec17b87c",
+      "user": {
+        "login": "chas-ege-polina",
+        "id": 315095797,
+        "node_id": "U_kgDOEsf69Q",
+        "avatar_url": "https://avatars.githubusercontent.com/u/315095797?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/chas-ege-polina",
+        "html_url": "https://github.com/chas-ege-polina",
+        "followers_url": "https://api.github.com/users/chas-ege-polina/followers",
+        "following_url": "https://api.github.com/users/chas-ege-polina/following{/other_user}",
+        "gists_url": "https://api.github.com/users/chas-ege-polina/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/chas-ege-polina/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/chas-ege-polina/subscriptions",
+        "organizations_url": "https://api.github.com/users/chas-ege-polina/orgs",
+        "repos_url": "https://api.github.com/users/chas-ege-polina/repos",
+        "events_url": "https://api.github.com/users/chas-ege-polina/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/chas-ege-polina/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "2. В коде вычисляется площадь квадрата, покрывающего монету. Здесь происходит умножение на 2, что является грубой математической ошибкой. Площадь квадрата со стороной $d$ равна $d^2$. Коэффициент $2$ не нужен.",
+      "created_at": "2026-08-13T16:50:36Z",
+      "updated_at": "2026-08-13T16:50:37Z",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/630#discussion_r3777361485",
+      "pull_request_url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/630",
+      "_links": {
+        "self": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/3777361485"
+        },
+        "html": {
+          "href": "https://github.com/nickkolok/chas-ege/pull/630#discussion_r3777361485"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/630"
+        }
+      },
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/3777361485/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "start_line": null,
+      "original_start_line": null,
+      "start_side": null,
+      "line": 25,
+      "original_line": 25,
+      "side": "RIGHT",
+      "author_association": "CONTRIBUTOR",
+      "original_position": 25,
+      "position": 1,
+      "subject_type": "line",
+      "is_copilot_code_review": false,
+      "copilot_code_review_severity": null,
+      "copilot_code_review_sources": []
+    },
+    {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/3777361620",
+      "pull_request_review_id": 4929516633,
+      "id": 3777361620,
+      "node_id": "PRRC_kwDOAK4Q5s7hJfbU",
+      "diff_hunk": "@@ -0,0 +1,37 @@\n+//\n+//\t4. Двоечник Вася Головоластный в качестве талисмана на ЕГЭ подкладывает под\n+//\tлевую пятку пятак диаметром 25 мм. Чтобы пятак не натирал ногу, Вася решил\n+//\tзаклеить его лейкопластырем. Помогите Васе найти минимальную площадь квадратного\n+//\tкуска пластыря, который покроет монету. Ответ дайте в квадратных сантиметрах.\n+//\n+\n+(function(){'use strict';\n+NAinfo.requireApiVersion(0, 0);\n+\n+var d = sl(0,1);\n+\n+switch (d) {\n+\tcase 0:",
+      "path": "zdn/humour2016/4/1.js",
+      "commit_id": "c4a7a261dfa63374f6a33bb5b66a2521ec17b87c",
+      "original_commit_id": "c4a7a261dfa63374f6a33bb5b66a2521ec17b87c",
+      "user": {
+        "login": "chas-ege-polina",
+        "id": 315095797,
+        "node_id": "U_kgDOEsf69Q",
+        "avatar_url": "https://avatars.githubusercontent.com/u/315095797?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/chas-ege-polina",
+        "html_url": "https://github.com/chas-ege-polina",
+        "followers_url": "https://api.github.com/users/chas-ege-polina/followers",
+        "following_url": "https://api.github.com/users/chas-ege-polina/following{/other_user}",
+        "gists_url": "https://api.github.com/users/chas-ege-polina/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/chas-ege-polina/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/chas-ege-polina/subscriptions",
+        "organizations_url": "https://api.github.com/users/chas-ege-polina/orgs",
+        "repos_url": "https://api.github.com/users/chas-ege-polina/repos",
+        "events_url": "https://api.github.com/users/chas-ege-polina/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/chas-ege-polina/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "3. Опечатка в комментарии: «милиметрах» (правильно «миллиметрах»).",
+      "created_at": "2026-08-13T16:50:38Z",
+      "updated_at": "2026-08-13T16:50:38Z",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/630#discussion_r3777361620",
+      "pull_request_url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/630",
+      "_links": {
+        "self": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/3777361620"
+        },
+        "html": {
+          "href": "https://github.com/nickkolok/chas-ege/pull/630#discussion_r3777361620"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/630"
+        }
+      },
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/3777361620/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "start_line": null,
+      "original_start_line": null,
+      "start_side": null,
+      "line": 14,
+      "original_line": 14,
+      "side": "RIGHT",
+      "author_association": "CONTRIBUTOR",
+      "original_position": 14,
+      "position": 1,
+      "subject_type": "line",
+      "is_copilot_code_review": false,
+      "copilot_code_review_severity": null,
+      "copilot_code_review_sources": []
+    },
+    {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/3777361759",
+      "pull_request_review_id": 4929516780,
+      "id": 3777361759,
+      "node_id": "PRRC_kwDOAK4Q5s7hJfdf",
+      "diff_hunk": "@@ -0,0 +1,37 @@\n+//\n+//\t4. Двоечник Вася Головоластный в качестве талисмана на ЕГЭ подкладывает под\n+//\tлевую пятку пятак диаметром 25 мм. Чтобы пятак не натирал ногу, Вася решил\n+//\tзаклеить его лейкопластырем. Помогите Васе найти минимальную площадь квадратного\n+//\tкуска пластыря, который покроет монету. Ответ дайте в квадратных сантиметрах.\n+//\n+\n+(function(){'use strict';\n+NAinfo.requireApiVersion(0, 0);\n+\n+var d = sl(0,1);\n+\n+switch (d) {\n+\tcase 0:\n+\t\td = [sl(1,3), 'см', 'милиметрах', 100];\n+\t\tbreak;\n+\tcase 1:\n+\t\td = [sl(5,50,5), 'мм', 'сантиметрах', 0.01];\n+\t\tbreak;\n+}\n+\n+NAtask.setTask({\n+\ttext: 'Двоечник Вася Головоластный в качестве талисмана на ЕГЭ подкладывает ' +\n+\t'под левую пятку пятак диаметром ' + d[0] + ' ' + d[1] + ' . Чтобы пятак не натирал ногу, Вася решил ' +",
+      "path": "zdn/humour2016/4/1.js",
+      "commit_id": "c4a7a261dfa63374f6a33bb5b66a2521ec17b87c",
+      "original_commit_id": "c4a7a261dfa63374f6a33bb5b66a2521ec17b87c",
+      "user": {
+        "login": "chas-ege-polina",
+        "id": 315095797,
+        "node_id": "U_kgDOEsf69Q",
+        "avatar_url": "https://avatars.githubusercontent.com/u/315095797?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/chas-ege-polina",
+        "html_url": "https://github.com/chas-ege-polina",
+        "followers_url": "https://api.github.com/users/chas-ege-polina/followers",
+        "following_url": "https://api.github.com/users/chas-ege-polina/following{/other_user}",
+        "gists_url": "https://api.github.com/users/chas-ege-polina/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/chas-ege-polina/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/chas-ege-polina/subscriptions",
+        "organizations_url": "https://api.github.com/users/chas-ege-polina/orgs",
+        "repos_url": "https://api.github.com/users/chas-ege-polina/repos",
+        "events_url": "https://api.github.com/users/chas-ege-polina/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/chas-ege-polina/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "4. Проблема с пунктуацией: в тексте задачи `d[1] + ' .'` (пробел перед точкой), а в конце `'+ d[2] +'.'` (пробела перед точкой нет). Нужно привести к единообразному виду.",
+      "created_at": "2026-08-13T16:50:39Z",
+      "updated_at": "2026-08-13T16:50:39Z",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/630#discussion_r3777361759",
+      "pull_request_url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/630",
+      "_links": {
+        "self": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/3777361759"
+        },
+        "html": {
+          "href": "https://github.com/nickkolok/chas-ege/pull/630#discussion_r3777361759"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/630"
+        }
+      },
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/3777361759/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "start_line": null,
+      "original_start_line": null,
+      "start_side": null,
+      "line": 24,
+      "original_line": 24,
+      "side": "RIGHT",
+      "author_association": "CONTRIBUTOR",
+      "original_position": 24,
+      "position": 1,
+      "subject_type": "line",
+      "is_copilot_code_review": false,
+      "copilot_code_review_severity": null,
+      "copilot_code_review_sources": []
+    },
+    {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/3777361970",
+      "pull_request_review_id": 4929517010,
+      "id": 3777361970,
+      "node_id": "PRRC_kwDOAK4Q5s7hJfgy",
+      "diff_hunk": "@@ -0,0 +1,54 @@\n+//\n+//\t13. Злостный нарушитель Федя Взяткин нанял одного кандидата наук и одного\n+//\tдоктора, чтобы они решили за него ЕГЭ, перекидывая ответы по телефону.\n+//\tКандидат наук может решить треть КИМа за час, а доктор - половину КИМа за\n+//\t40 минут. За какое время они решат весь КИМ, работая вдвоём?\n+//\n+\n+(function(){'use strict';\n+NAinfo.requireApiVersion(0, 0);\n+\n+var time1 = sl(10,60,10);\n+var time2;\n+switch (time1) {\n+\tcase 10:\n+\t\ttime2 = [10,15,30,35].iz();\n+\t\tbreak;\n+\tcase 20:\n+\t\ttime2 = [10,15,20,30].iz();\n+\t\tbreak;\n+\tcase 30:\n+\t\ttime2 = 30;\n+\t\tbreak;\n+\tcase 40:\n+\t\ttime2 = [15,20,30,40].iz();\n+\t\tbreak;\n+\tcase 50:\n+\t\ttime2 = 15;\n+\t\tbreak;\n+\tcase 60:\n+\t\ttime2 = [10,30].iz();\n+\t\tbreak;\n+\n+}\n+var txt = time1 + ' минут';\n+\n+if (time1 == 60)\n+\ttxt = ' час';\n+\n+NAtask.setTask({",
+      "path": "zdn/humour2016/13/1.js",
+      "commit_id": "c4a7a261dfa63374f6a33bb5b66a2521ec17b87c",
+      "original_commit_id": "c4a7a261dfa63374f6a33bb5b66a2521ec17b87c",
+      "user": {
+        "login": "chas-ege-polina",
+        "id": 315095797,
+        "node_id": "U_kgDOEsf69Q",
+        "avatar_url": "https://avatars.githubusercontent.com/u/315095797?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/chas-ege-polina",
+        "html_url": "https://github.com/chas-ege-polina",
+        "followers_url": "https://api.github.com/users/chas-ege-polina/followers",
+        "following_url": "https://api.github.com/users/chas-ege-polina/following{/other_user}",
+        "gists_url": "https://api.github.com/users/chas-ege-polina/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/chas-ege-polina/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/chas-ege-polina/subscriptions",
+        "organizations_url": "https://api.github.com/users/chas-ege-polina/orgs",
+        "repos_url": "https://api.github.com/users/chas-ege-polina/repos",
+        "events_url": "https://api.github.com/users/chas-ege-polina/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/chas-ege-polina/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "6. Лишний пробел: `txt = ' час'` имеет пробел в начале. При конкатенации `'за ' + txt` получится `'за  час'` (двойной пробел).\nКроме того, для остальных случаев (10, 20, 30, 40, 50) используется просто `time1 + ' минут'`. Лучше использовать функцию склонения `chislitlx(time1, 'минута')`, а для 60 минут написать `1 час`.",
+      "created_at": "2026-08-13T16:50:41Z",
+      "updated_at": "2026-08-13T16:50:41Z",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/630#discussion_r3777361970",
+      "pull_request_url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/630",
+      "_links": {
+        "self": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/3777361970"
+        },
+        "html": {
+          "href": "https://github.com/nickkolok/chas-ege/pull/630#discussion_r3777361970"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/630"
+        }
+      },
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/3777361970/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "start_line": null,
+      "original_start_line": null,
+      "start_side": null,
+      "line": 39,
+      "original_line": 39,
+      "side": "RIGHT",
+      "author_association": "CONTRIBUTOR",
+      "original_position": 39,
+      "position": 1,
+      "subject_type": "line",
+      "is_copilot_code_review": false,
+      "copilot_code_review_severity": null,
+      "copilot_code_review_sources": []
+    },
+    {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/3777364649",
+      "pull_request_review_id": 4929520134,
+      "id": 3777364649,
+      "node_id": "PRRC_kwDOAK4Q5s7hJgKp",
+      "diff_hunk": "@@ -0,0 +1,30 @@\n+//\n+//\t10. Потомственный коррупционер Федя Взяткин планирует откосить от армии под\n+//\tуглами 4 и 266. Помогите Феде рассчитать сумму, которую нужно попросить у\n+//\tотца, если она выражается формулой |161293 (cos 4°)/(-sin 266°)|\n+//\n+\n+(function(){'use strict';\n+NAinfo.requireApiVersion(0, 0);\n+\n+var PI = 3.14;\n+var angle1 = sl(3,15);\n+var angle2 = sl(220,300);\n+var angle1rad = angle1 * (PI / 180);\n+var angle2rad = angle2 * (PI / 180);\n+\n+NAtask.setTask({\n+\ttext: 'Потомственный коррупционер Федя Взяткин планирует откосить от армии под ' +\n+\t'углами ' + angle1 + ' и ' + angle2 + '. Помогите Феде рассчитать сумму, которую нужно попросить у ' +\n+\t'отца, если она выражается формулой $|161293 (cos ' + angle1 + '°)/(-sin ' + angle2 + '°)|$',\n+\tanswers: Math.abs((161293 * Math.cos(angle1rad)) / (-1) * (Math.sin(angle2rad))).okrugldo(0.01),\n+});\n+\n+})();\n+",
+      "path": "zdn/humour2016/10/1.js",
+      "commit_id": "c4a7a261dfa63374f6a33bb5b66a2521ec17b87c",
+      "original_commit_id": "c4a7a261dfa63374f6a33bb5b66a2521ec17b87c",
+      "user": {
+        "login": "chas-ege-polina",
+        "id": 315095797,
+        "node_id": "U_kgDOEsf69Q",
+        "avatar_url": "https://avatars.githubusercontent.com/u/315095797?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/chas-ege-polina",
+        "html_url": "https://github.com/chas-ege-polina",
+        "followers_url": "https://api.github.com/users/chas-ege-polina/followers",
+        "following_url": "https://api.github.com/users/chas-ege-polina/following{/other_user}",
+        "gists_url": "https://api.github.com/users/chas-ege-polina/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/chas-ege-polina/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/chas-ege-polina/subscriptions",
+        "organizations_url": "https://api.github.com/users/chas-ege-polina/orgs",
+        "repos_url": "https://api.github.com/users/chas-ege-polina/repos",
+        "events_url": "https://api.github.com/users/chas-ege-polina/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/chas-ege-polina/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "5. Формула в тексте: $|161293 (\\cos \\alpha) / (-\\sin \\beta)|$. В коде вычисление ответа:\n```javascript\nMath.abs((161293 * Math.cos(angle1rad)) / (-1) * (Math.sin(angle2rad))).okrugldo(0.01)\n```\nВ JavaScript деление `/ (-1)` и последующее умножение `* Math.sin(...)` приведёт к умножению, а не к делению на синус! Из-за приоритетов операций слева направо это вычисляется как `(-161293 * \\cos) * \\sin`.\nДолжно быть:\n```javascript\nMath.abs((161293 * Math.cos(angle1rad)) / (-Math.sin(angle2rad))).okrugldo(0.01)\n```",
+      "created_at": "2026-08-13T16:51:04Z",
+      "updated_at": "2026-08-13T16:51:04Z",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/630#discussion_r3777364649",
+      "pull_request_url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/630",
+      "_links": {
+        "self": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/3777364649"
+        },
+        "html": {
+          "href": "https://github.com/nickkolok/chas-ege/pull/630#discussion_r3777364649"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/630"
+        }
+      },
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/3777364649/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "start_line": null,
+      "original_start_line": null,
+      "start_side": null,
+      "line": 24,
+      "original_line": 24,
+      "side": "RIGHT",
+      "author_association": "CONTRIBUTOR",
+      "original_position": 24,
+      "position": 1,
+      "subject_type": "line",
+      "is_copilot_code_review": false,
+      "copilot_code_review_severity": null,
+      "copilot_code_review_sources": []
+    }
+  ],
+  "reviews": [
+    {
+      "id": 4929516280,
+      "node_id": "PRR_kwDOAK4Q5s8AAAABJdJy-A",
+      "user": {
+        "login": "chas-ege-polina",
+        "id": 315095797,
+        "node_id": "U_kgDOEsf69Q",
+        "avatar_url": "https://avatars.githubusercontent.com/u/315095797?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/chas-ege-polina",
+        "html_url": "https://github.com/chas-ege-polina",
+        "followers_url": "https://api.github.com/users/chas-ege-polina/followers",
+        "following_url": "https://api.github.com/users/chas-ege-polina/following{/other_user}",
+        "gists_url": "https://api.github.com/users/chas-ege-polina/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/chas-ege-polina/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/chas-ege-polina/subscriptions",
+        "organizations_url": "https://api.github.com/users/chas-ege-polina/orgs",
+        "repos_url": "https://api.github.com/users/chas-ege-polina/repos",
+        "events_url": "https://api.github.com/users/chas-ege-polina/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/chas-ege-polina/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "",
+      "state": "COMMENTED",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/630#pullrequestreview-4929516280",
+      "pull_request_url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/630",
+      "author_association": "CONTRIBUTOR",
+      "is_copilot_code_review": false,
+      "copilot_code_review_effort": null,
+      "_links": {
+        "html": {
+          "href": "https://github.com/nickkolok/chas-ege/pull/630#pullrequestreview-4929516280"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/630"
+        }
+      },
+      "submitted_at": "2026-08-13T16:50:35Z",
+      "commit_id": "c4a7a261dfa63374f6a33bb5b66a2521ec17b87c"
+    },
+    {
+      "id": 4929516455,
+      "node_id": "PRR_kwDOAK4Q5s8AAAABJdJzpw",
+      "user": {
+        "login": "chas-ege-polina",
+        "id": 315095797,
+        "node_id": "U_kgDOEsf69Q",
+        "avatar_url": "https://avatars.githubusercontent.com/u/315095797?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/chas-ege-polina",
+        "html_url": "https://github.com/chas-ege-polina",
+        "followers_url": "https://api.github.com/users/chas-ege-polina/followers",
+        "following_url": "https://api.github.com/users/chas-ege-polina/following{/other_user}",
+        "gists_url": "https://api.github.com/users/chas-ege-polina/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/chas-ege-polina/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/chas-ege-polina/subscriptions",
+        "organizations_url": "https://api.github.com/users/chas-ege-polina/orgs",
+        "repos_url": "https://api.github.com/users/chas-ege-polina/repos",
+        "events_url": "https://api.github.com/users/chas-ege-polina/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/chas-ege-polina/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "",
+      "state": "COMMENTED",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/630#pullrequestreview-4929516455",
+      "pull_request_url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/630",
+      "author_association": "CONTRIBUTOR",
+      "is_copilot_code_review": false,
+      "copilot_code_review_effort": null,
+      "_links": {
+        "html": {
+          "href": "https://github.com/nickkolok/chas-ege/pull/630#pullrequestreview-4929516455"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/630"
+        }
+      },
+      "submitted_at": "2026-08-13T16:50:36Z",
+      "commit_id": "c4a7a261dfa63374f6a33bb5b66a2521ec17b87c"
+    },
+    {
+      "id": 4929516633,
+      "node_id": "PRR_kwDOAK4Q5s8AAAABJdJ0WQ",
+      "user": {
+        "login": "chas-ege-polina",
+        "id": 315095797,
+        "node_id": "U_kgDOEsf69Q",
+        "avatar_url": "https://avatars.githubusercontent.com/u/315095797?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/chas-ege-polina",
+        "html_url": "https://github.com/chas-ege-polina",
+        "followers_url": "https://api.github.com/users/chas-ege-polina/followers",
+        "following_url": "https://api.github.com/users/chas-ege-polina/following{/other_user}",
+        "gists_url": "https://api.github.com/users/chas-ege-polina/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/chas-ege-polina/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/chas-ege-polina/subscriptions",
+        "organizations_url": "https://api.github.com/users/chas-ege-polina/orgs",
+        "repos_url": "https://api.github.com/users/chas-ege-polina/repos",
+        "events_url": "https://api.github.com/users/chas-ege-polina/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/chas-ege-polina/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "",
+      "state": "COMMENTED",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/630#pullrequestreview-4929516633",
+      "pull_request_url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/630",
+      "author_association": "CONTRIBUTOR",
+      "is_copilot_code_review": false,
+      "copilot_code_review_effort": null,
+      "_links": {
+        "html": {
+          "href": "https://github.com/nickkolok/chas-ege/pull/630#pullrequestreview-4929516633"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/630"
+        }
+      },
+      "submitted_at": "2026-08-13T16:50:38Z",
+      "commit_id": "c4a7a261dfa63374f6a33bb5b66a2521ec17b87c"
+    },
+    {
+      "id": 4929516780,
+      "node_id": "PRR_kwDOAK4Q5s8AAAABJdJ07A",
+      "user": {
+        "login": "chas-ege-polina",
+        "id": 315095797,
+        "node_id": "U_kgDOEsf69Q",
+        "avatar_url": "https://avatars.githubusercontent.com/u/315095797?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/chas-ege-polina",
+        "html_url": "https://github.com/chas-ege-polina",
+        "followers_url": "https://api.github.com/users/chas-ege-polina/followers",
+        "following_url": "https://api.github.com/users/chas-ege-polina/following{/other_user}",
+        "gists_url": "https://api.github.com/users/chas-ege-polina/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/chas-ege-polina/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/chas-ege-polina/subscriptions",
+        "organizations_url": "https://api.github.com/users/chas-ege-polina/orgs",
+        "repos_url": "https://api.github.com/users/chas-ege-polina/repos",
+        "events_url": "https://api.github.com/users/chas-ege-polina/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/chas-ege-polina/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "",
+      "state": "COMMENTED",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/630#pullrequestreview-4929516780",
+      "pull_request_url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/630",
+      "author_association": "CONTRIBUTOR",
+      "is_copilot_code_review": false,
+      "copilot_code_review_effort": null,
+      "_links": {
+        "html": {
+          "href": "https://github.com/nickkolok/chas-ege/pull/630#pullrequestreview-4929516780"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/630"
+        }
+      },
+      "submitted_at": "2026-08-13T16:50:39Z",
+      "commit_id": "c4a7a261dfa63374f6a33bb5b66a2521ec17b87c"
+    },
+    {
+      "id": 4929517010,
+      "node_id": "PRR_kwDOAK4Q5s8AAAABJdJ10g",
+      "user": {
+        "login": "chas-ege-polina",
+        "id": 315095797,
+        "node_id": "U_kgDOEsf69Q",
+        "avatar_url": "https://avatars.githubusercontent.com/u/315095797?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/chas-ege-polina",
+        "html_url": "https://github.com/chas-ege-polina",
+        "followers_url": "https://api.github.com/users/chas-ege-polina/followers",
+        "following_url": "https://api.github.com/users/chas-ege-polina/following{/other_user}",
+        "gists_url": "https://api.github.com/users/chas-ege-polina/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/chas-ege-polina/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/chas-ege-polina/subscriptions",
+        "organizations_url": "https://api.github.com/users/chas-ege-polina/orgs",
+        "repos_url": "https://api.github.com/users/chas-ege-polina/repos",
+        "events_url": "https://api.github.com/users/chas-ege-polina/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/chas-ege-polina/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "",
+      "state": "COMMENTED",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/630#pullrequestreview-4929517010",
+      "pull_request_url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/630",
+      "author_association": "CONTRIBUTOR",
+      "is_copilot_code_review": false,
+      "copilot_code_review_effort": null,
+      "_links": {
+        "html": {
+          "href": "https://github.com/nickkolok/chas-ege/pull/630#pullrequestreview-4929517010"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/630"
+        }
+      },
+      "submitted_at": "2026-08-13T16:50:41Z",
+      "commit_id": "c4a7a261dfa63374f6a33bb5b66a2521ec17b87c"
+    },
+    {
+      "id": 4929520134,
+      "node_id": "PRR_kwDOAK4Q5s8AAAABJdKCBg",
+      "user": {
+        "login": "chas-ege-polina",
+        "id": 315095797,
+        "node_id": "U_kgDOEsf69Q",
+        "avatar_url": "https://avatars.githubusercontent.com/u/315095797?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/chas-ege-polina",
+        "html_url": "https://github.com/chas-ege-polina",
+        "followers_url": "https://api.github.com/users/chas-ege-polina/followers",
+        "following_url": "https://api.github.com/users/chas-ege-polina/following{/other_user}",
+        "gists_url": "https://api.github.com/users/chas-ege-polina/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/chas-ege-polina/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/chas-ege-polina/subscriptions",
+        "organizations_url": "https://api.github.com/users/chas-ege-polina/orgs",
+        "repos_url": "https://api.github.com/users/chas-ege-polina/repos",
+        "events_url": "https://api.github.com/users/chas-ege-polina/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/chas-ege-polina/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "",
+      "state": "COMMENTED",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/630#pullrequestreview-4929520134",
+      "pull_request_url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/630",
+      "author_association": "CONTRIBUTOR",
+      "is_copilot_code_review": false,
+      "copilot_code_review_effort": null,
+      "_links": {
+        "html": {
+          "href": "https://github.com/nickkolok/chas-ege/pull/630#pullrequestreview-4929520134"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/630"
+        }
+      },
+      "submitted_at": "2026-08-13T16:51:04Z",
+      "commit_id": "c4a7a261dfa63374f6a33bb5b66a2521ec17b87c"
+    }
+  ],
+  "cross_references": [
+    {
+      "actor": "dev-nulls",
+      "created_at": "2016-06-17T10:53:43Z",
+      "source_number": 558,
+      "source_title": "Юмористический набор, 2016",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/558",
+      "source_is_pr": true,
+      "source_state": "closed",
+      "source_user": "ghost"
+    }
+  ],
+  "incomplete": false
+}

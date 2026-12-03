@@ -1,0 +1,111 @@
+{
+  "pr_number": 3485,
+  "comments": [
+    {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/6171271587",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/3485#issuecomment-6171271587",
+      "issue_url": "https://api.github.com/repos/nickkolok/chas-ege/issues/3485",
+      "id": 6171271587,
+      "node_id": "IC_kwDOAK4Q5s8AAAABb9Yhow",
+      "user": {
+        "login": "golden333gitgirl",
+        "id": 315950920,
+        "node_id": "U_kgDOEtUHSA",
+        "avatar_url": "https://avatars.githubusercontent.com/u/315950920?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/golden333gitgirl",
+        "html_url": "https://github.com/golden333gitgirl",
+        "followers_url": "https://api.github.com/users/golden333gitgirl/followers",
+        "following_url": "https://api.github.com/users/golden333gitgirl/following{/other_user}",
+        "gists_url": "https://api.github.com/users/golden333gitgirl/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/golden333gitgirl/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/golden333gitgirl/subscriptions",
+        "organizations_url": "https://api.github.com/users/golden333gitgirl/orgs",
+        "repos_url": "https://api.github.com/users/golden333gitgirl/repos",
+        "events_url": "https://api.github.com/users/golden333gitgirl/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/golden333gitgirl/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "created_at": "2026-10-14T14:55:39Z",
+      "updated_at": "2026-10-14T14:55:39Z",
+      "body": "E2E обновлён под поведение раунда 2 (см. PR #3483, коммит de952517): генерация двух вариантов с фиксированным сидом и нумерацией; проверки «свой филворд на вариант», «в задании нет перечисления чисел», «в zip лежат fillword-variant-N.tex и нет отдельного fillword.tex», «внешней ссылки на .tex нет», «⟳ пересобирает ровно один вариант», «обманки best-effort». Артефакты пересозданы: пример tex теперь двухстраничный (сетка ученика + ключ учителя), pdflatex — без ошибок.\n",
+      "author_association": "CONTRIBUTOR",
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/6171271587/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "performed_via_github_app": null,
+      "minimized": null
+    },
+    {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/6300849195",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/3485#issuecomment-6300849195",
+      "issue_url": "https://api.github.com/repos/nickkolok/chas-ege/issues/3485",
+      "id": 6300849195,
+      "node_id": "IC_kwDOAK4Q5s8AAAABd49UKw",
+      "user": {
+        "login": "golden333gitgirl",
+        "id": 315950920,
+        "node_id": "U_kgDOEtUHSA",
+        "avatar_url": "https://avatars.githubusercontent.com/u/315950920?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/golden333gitgirl",
+        "html_url": "https://github.com/golden333gitgirl",
+        "followers_url": "https://api.github.com/users/golden333gitgirl/followers",
+        "following_url": "https://api.github.com/users/golden333gitgirl/following{/other_user}",
+        "gists_url": "https://api.github.com/users/golden333gitgirl/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/golden333gitgirl/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/golden333gitgirl/subscriptions",
+        "organizations_url": "https://api.github.com/users/golden333gitgirl/orgs",
+        "repos_url": "https://api.github.com/users/golden333gitgirl/repos",
+        "events_url": "https://api.github.com/users/golden333gitgirl/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/golden333gitgirl/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "created_at": "2026-10-20T20:32:42Z",
+      "updated_at": "2026-10-20T20:32:42Z",
+      "body": "E2e переведён на набор `zdn/mat2014` (коммит 4641dcd7): он самодостаточен — в отличие от `matege2024b`, задачи которого являются симлинками в другие наборы (mat2014, matege2023p, …), из-за чего для прогонов приходилось держать половину `zdn`. Теперь dev-окружению нужен один маленький набор, и это же позволило работать в sparse-checkout с исключённым `zdn/`. Артефакты пересозданы под новый tex-генератор (именованная константа клетки, автоподгон, DRY-макросы).\n",
+      "author_association": "CONTRIBUTOR",
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/6300849195/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "performed_via_github_app": null,
+      "minimized": null
+    }
+  ],
+  "reviews": [],
+  "cross_references": [
+    {
+      "actor": "golden333gitgirl",
+      "created_at": "2026-10-11T20:34:58Z",
+      "source_number": 3483,
+      "source_title": "[sh] Филворд при создании теста на печать: HTML + самодостаточный LaTeX в архиве",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/3483",
+      "source_is_pr": true,
+      "source_state": "open",
+      "source_user": "golden333gitgirl"
+    }
+  ],
+  "incomplete": false
+}

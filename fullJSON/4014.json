@@ -1,0 +1,18 @@
+{
+  "pr_number": 4014,
+  "comments": [],
+  "reviews": [],
+  "cross_references": [
+    {
+      "actor": "nickkolok",
+      "created_at": "2026-12-02T22:44:34Z",
+      "source_number": 3458,
+      "source_title": "[zdn][new] 14211102: шаблон задачи 21 (marks_multiply)",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/3458",
+      "source_is_pr": true,
+      "source_state": "closed",
+      "source_user": "chas-ege-selena"
+    }
+  ],
+  "incomplete": false
+}

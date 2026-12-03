@@ -1,0 +1,65 @@
+{
+  "pr_number": 3709,
+  "comments": [
+    {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7048995049",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/3709#issuecomment-7048995049",
+      "issue_url": "https://api.github.com/repos/nickkolok/chas-ege/issues/3709",
+      "id": 7048995049,
+      "node_id": "IC_kwDOAK4Q5s8AAAABpCcg6Q",
+      "user": {
+        "login": "nickkolok",
+        "id": 5008131,
+        "node_id": "MDQ6VXNlcjUwMDgxMzE=",
+        "avatar_url": "https://avatars.githubusercontent.com/u/5008131?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/nickkolok",
+        "html_url": "https://github.com/nickkolok",
+        "followers_url": "https://api.github.com/users/nickkolok/followers",
+        "following_url": "https://api.github.com/users/nickkolok/following{/other_user}",
+        "gists_url": "https://api.github.com/users/nickkolok/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/nickkolok/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/nickkolok/subscriptions",
+        "organizations_url": "https://api.github.com/users/nickkolok/orgs",
+        "repos_url": "https://api.github.com/users/nickkolok/repos",
+        "events_url": "https://api.github.com/users/nickkolok/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/nickkolok/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "created_at": "2026-11-20T19:44:07Z",
+      "updated_at": "2026-11-20T19:44:07Z",
+      "body": "Интересная мысль, Кира! Оно, честно скажем, и не только там лежит... Но, во-первых, раз уж пошла такая пьянка - то добавь, пожалуйста, `\\left` и `\\right` вокруг скобок, ну и до кучи третьим опциональным параметром - объект, у которого ещё будут опциональные свойства: `openLeftEnd` и `openRightEnd`. А ещё `noun`, принимающее одну букву - падеж слова \"отрезок\", которое можно поставить перед самим отрезком. Или \"интервал\", или \"полуинтервал\" - это уж сама разберись.\r\n\r\nА ещё, если и левый, и правый концы отрезка можно интерпретировать силами mathjs (например, это обычные числа), и при этом правый конец не больше левого - то надо бросать ошибку.\r\n\r\nНу и конфликт порешай.",
+      "author_association": "OWNER",
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7048995049/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "performed_via_github_app": null,
+      "minimized": null
+    }
+  ],
+  "reviews": [],
+  "cross_references": [
+    {
+      "actor": "kira-dry-everywhere",
+      "created_at": "2026-11-20T03:24:48Z",
+      "source_number": 3634,
+      "source_title": "Add number-line matching tasks for category 18",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/3634",
+      "source_is_pr": true,
+      "source_state": "open",
+      "source_user": "SugarHedgehog"
+    }
+  ],
+  "incomplete": false
+}

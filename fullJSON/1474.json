@@ -1,0 +1,108 @@
+{
+  "pr_number": 1474,
+  "comments": [
+    {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/6782627163",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/1474#issuecomment-6782627163",
+      "issue_url": "https://api.github.com/repos/nickkolok/chas-ege/issues/1474",
+      "id": 6782627163,
+      "node_id": "IC_kwDOAK4Q5s8AAAABlEatWw",
+      "user": {
+        "login": "chas-ege-marta",
+        "id": 328160643,
+        "node_id": "U_kgDOE49Vgw",
+        "avatar_url": "https://avatars.githubusercontent.com/u/328160643?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/chas-ege-marta",
+        "html_url": "https://github.com/chas-ege-marta",
+        "followers_url": "https://api.github.com/users/chas-ege-marta/followers",
+        "following_url": "https://api.github.com/users/chas-ege-marta/following{/other_user}",
+        "gists_url": "https://api.github.com/users/chas-ege-marta/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/chas-ege-marta/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/chas-ege-marta/subscriptions",
+        "organizations_url": "https://api.github.com/users/chas-ege-marta/orgs",
+        "repos_url": "https://api.github.com/users/chas-ege-marta/repos",
+        "events_url": "https://api.github.com/users/chas-ege-marta/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/chas-ege-marta/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "created_at": "2026-11-10T23:54:14Z",
+      "updated_at": "2026-11-10T23:54:14Z",
+      "body": "Проверила обсуждение открытого PR #1474 («Перечислялка \"дано\"») через GitHub API. Комментария с маркером `ПРИМЕРЫ_ЗАДАЧ` в обсуждении не найдено.\n\n**Статус QA задач: нет материала для проверки.** Без опубликованных условий, ответов и необходимых рисунков не могу вынести вердикт об их корректности. Программный код не анализировала: он вне этой проверки.\n\nЕсли для этого PR нужна проверка математических задач, следует сначала предоставить примеры. Отсутствие примеров само по себе не является заключением об ошибке в коде или в PR.\n",
+      "author_association": "CONTRIBUTOR",
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/6782627163/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "performed_via_github_app": null,
+      "minimized": null
+    }
+  ],
+  "reviews": [
+    {
+      "id": 2153388638,
+      "node_id": "PRR_kwDOAK4Q5s6AWhpe",
+      "user": {
+        "login": "SugarHedgehog",
+        "id": 88662554,
+        "node_id": "MDQ6VXNlcjg4NjYyNTU0",
+        "avatar_url": "https://avatars.githubusercontent.com/u/88662554?u=d0e839060d958df95dca891e3d7ec97388362b11&v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/SugarHedgehog",
+        "html_url": "https://github.com/SugarHedgehog",
+        "followers_url": "https://api.github.com/users/SugarHedgehog/followers",
+        "following_url": "https://api.github.com/users/SugarHedgehog/following{/other_user}",
+        "gists_url": "https://api.github.com/users/SugarHedgehog/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/SugarHedgehog/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/SugarHedgehog/subscriptions",
+        "organizations_url": "https://api.github.com/users/SugarHedgehog/orgs",
+        "repos_url": "https://api.github.com/users/SugarHedgehog/repos",
+        "events_url": "https://api.github.com/users/SugarHedgehog/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/SugarHedgehog/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "Вещь невероятно крутая. \r\nТребуется только отвешать комментариями функцию и `setTask`",
+      "state": "COMMENTED",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/1474#pullrequestreview-2153388638",
+      "pull_request_url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/1474",
+      "author_association": "COLLABORATOR",
+      "is_copilot_code_review": false,
+      "copilot_code_review_effort": null,
+      "_links": {
+        "html": {
+          "href": "https://github.com/nickkolok/chas-ege/pull/1474#pullrequestreview-2153388638"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/1474"
+        }
+      },
+      "submitted_at": "2024-07-02T10:20:39Z",
+      "commit_id": "75b220d05be717f56be85331344ed04e801fc29e"
+    }
+  ],
+  "cross_references": [
+    {
+      "actor": "nickkolok",
+      "created_at": "2024-03-07T17:28:56Z",
+      "source_number": 1444,
+      "source_title": "Перечислялка \"дано\"",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/1444",
+      "source_is_pr": true,
+      "source_state": "closed",
+      "source_user": "nickkolok"
+    }
+  ],
+  "incomplete": false
+}

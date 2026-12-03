@@ -1,0 +1,28 @@
+{
+  "pr_number": 3694,
+  "comments": [],
+  "reviews": [],
+  "cross_references": [
+    {
+      "actor": "kira-dry-everywhere",
+      "created_at": "2026-11-18T18:04:43Z",
+      "source_number": 585,
+      "source_title": "Сделана задача #78",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/585",
+      "source_is_pr": true,
+      "source_state": "open",
+      "source_user": "hirohito-san"
+    },
+    {
+      "actor": "kira-dry-everywhere",
+      "created_at": "2026-11-20T19:00:46Z",
+      "source_number": 3723,
+      "source_title": "[lib] Array.prototype.allPermutations: все перестановки элементов массива",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/3723",
+      "source_is_pr": true,
+      "source_state": "open",
+      "source_user": "kira-dry-everywhere"
+    }
+  ],
+  "incomplete": false
+}

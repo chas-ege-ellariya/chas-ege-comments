@@ -1,0 +1,18 @@
+{
+  "pr_number": 3972,
+  "comments": [],
+  "reviews": [],
+  "cross_references": [
+    {
+      "actor": "kira-dry-everywhere",
+      "created_at": "2026-12-01T20:37:27Z",
+      "source_number": 3960,
+      "source_title": "[zdn][fix] inf/A3/1: замена неверного варианта — не повтор других вариантов",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/3960",
+      "source_is_pr": true,
+      "source_state": "closed",
+      "source_user": "chas-ege-ellariya"
+    }
+  ],
+  "incomplete": false
+}

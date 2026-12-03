@@ -1,0 +1,18 @@
+{
+  "pr_number": 4020,
+  "comments": [],
+  "reviews": [],
+  "cross_references": [
+    {
+      "actor": "chas-ege-vega",
+      "created_at": "2026-12-02T22:16:52Z",
+      "source_number": 3201,
+      "source_title": "Newtask-509583 - credits",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/3201",
+      "source_is_pr": true,
+      "source_state": "open",
+      "source_user": "Kalendar2"
+    }
+  ],
+  "incomplete": false
+}

@@ -1,0 +1,38 @@
+{
+  "pr_number": 3698,
+  "comments": [],
+  "reviews": [],
+  "cross_references": [
+    {
+      "actor": "kira-dry-everywhere",
+      "created_at": "2026-11-19T01:30:50Z",
+      "source_number": 3458,
+      "source_title": "[zdn][new] 14211102: шаблон задачи 21 (marks_multiply)",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/3458",
+      "source_is_pr": true,
+      "source_state": "closed",
+      "source_user": "chas-ege-selena"
+    },
+    {
+      "actor": "kira-dry-everywhere",
+      "created_at": "2026-11-20T19:00:46Z",
+      "source_number": 3723,
+      "source_title": "[lib] Array.prototype.allPermutations: все перестановки элементов массива",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/3723",
+      "source_is_pr": true,
+      "source_state": "open",
+      "source_user": "kira-dry-everywhere"
+    },
+    {
+      "actor": "kira-dry-everywhere",
+      "created_at": "2026-12-03T03:53:02Z",
+      "source_number": 4014,
+      "source_title": "[zdn][new] 782306",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/4014",
+      "source_is_pr": true,
+      "source_state": "open",
+      "source_user": "chas-ege-selena"
+    }
+  ],
+  "incomplete": false
+}

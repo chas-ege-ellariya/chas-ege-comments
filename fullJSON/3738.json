@@ -1,0 +1,18 @@
+{
+  "pr_number": 3738,
+  "comments": [],
+  "reviews": [],
+  "cross_references": [
+    {
+      "actor": "kira-dry-everywhere",
+      "created_at": "2026-11-21T19:30:30Z",
+      "source_number": 3468,
+      "source_title": "[zdn][new] 2121218: шаблон задачи 21 (table_cells)",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/3468",
+      "source_is_pr": true,
+      "source_state": "open",
+      "source_user": "chas-ege-selena"
+    }
+  ],
+  "incomplete": false
+}

@@ -1,0 +1,111 @@
+{
+  "pr_number": 1371,
+  "comments": [
+    {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/1937434648",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/1371#issuecomment-1937434648",
+      "issue_url": "https://api.github.com/repos/nickkolok/chas-ege/issues/1371",
+      "id": 1937434648,
+      "node_id": "IC_kwDOAK4Q5s5zeugY",
+      "user": {
+        "login": "SugarHedgehog",
+        "id": 88662554,
+        "node_id": "MDQ6VXNlcjg4NjYyNTU0",
+        "avatar_url": "https://avatars.githubusercontent.com/u/88662554?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/SugarHedgehog",
+        "html_url": "https://github.com/SugarHedgehog",
+        "followers_url": "https://api.github.com/users/SugarHedgehog/followers",
+        "following_url": "https://api.github.com/users/SugarHedgehog/following{/other_user}",
+        "gists_url": "https://api.github.com/users/SugarHedgehog/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/SugarHedgehog/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/SugarHedgehog/subscriptions",
+        "organizations_url": "https://api.github.com/users/SugarHedgehog/orgs",
+        "repos_url": "https://api.github.com/users/SugarHedgehog/repos",
+        "events_url": "https://api.github.com/users/SugarHedgehog/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/SugarHedgehog/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "created_at": "2024-02-11T05:31:32Z",
+      "updated_at": "2024-02-11T05:31:32Z",
+      "body": "На данный момент смысла уже не много\r\nЭто misc про тервер, в который попало много лишнего",
+      "author_association": "COLLABORATOR",
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/1937434648/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "performed_via_github_app": null,
+      "minimized": null
+    },
+    {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/6782626056",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/1371#issuecomment-6782626056",
+      "issue_url": "https://api.github.com/repos/nickkolok/chas-ege/issues/1371",
+      "id": 6782626056,
+      "node_id": "IC_kwDOAK4Q5s8AAAABlEapCA",
+      "user": {
+        "login": "chas-ege-marta",
+        "id": 328160643,
+        "node_id": "U_kgDOE49Vgw",
+        "avatar_url": "https://avatars.githubusercontent.com/u/328160643?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/chas-ege-marta",
+        "html_url": "https://github.com/chas-ege-marta",
+        "followers_url": "https://api.github.com/users/chas-ege-marta/followers",
+        "following_url": "https://api.github.com/users/chas-ege-marta/following{/other_user}",
+        "gists_url": "https://api.github.com/users/chas-ege-marta/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/chas-ege-marta/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/chas-ege-marta/subscriptions",
+        "organizations_url": "https://api.github.com/users/chas-ege-marta/orgs",
+        "repos_url": "https://api.github.com/users/chas-ege-marta/repos",
+        "events_url": "https://api.github.com/users/chas-ege-marta/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/chas-ege-marta/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "created_at": "2026-11-10T23:54:10Z",
+      "updated_at": "2026-11-10T23:54:10Z",
+      "body": "Проверила обсуждение открытого PR #1371 («Note probability 20240211») через GitHub API. Комментария с маркером `ПРИМЕРЫ_ЗАДАЧ` в обсуждении не найдено.\n\n**Статус QA задач: нет материала для проверки.** Без опубликованных условий, ответов и необходимых рисунков не могу вынести вердикт об их корректности. Программный код не анализировала: он вне этой проверки.\n\nЕсли для этого PR нужна проверка математических задач, следует сначала предоставить примеры. Отсутствие примеров само по себе не является заключением об ошибке в коде или в PR.\n",
+      "author_association": "CONTRIBUTOR",
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/6782626056/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "performed_via_github_app": null,
+      "minimized": null
+    }
+  ],
+  "reviews": [],
+  "cross_references": [
+    {
+      "actor": "nickkolok",
+      "created_at": "2024-02-11T03:39:13Z",
+      "source_number": 1118,
+      "source_title": "Note probability",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/1118",
+      "source_is_pr": true,
+      "source_state": "closed",
+      "source_user": "SugarHedgehog"
+    }
+  ],
+  "incomplete": false
+}

@@ -1,0 +1,28 @@
+{
+  "pr_number": 3724,
+  "comments": [],
+  "reviews": [],
+  "cross_references": [
+    {
+      "actor": "kira-dry-everywhere",
+      "created_at": "2026-11-20T19:16:54Z",
+      "source_number": 3635,
+      "source_title": "Add coordinate matching task for category 18",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/3635",
+      "source_is_pr": true,
+      "source_state": "open",
+      "source_user": "SugarHedgehog"
+    },
+    {
+      "actor": "kira-dry-everywhere",
+      "created_at": "2026-11-25T06:24:38Z",
+      "source_number": 3634,
+      "source_title": "Add number-line matching tasks for category 18",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/3634",
+      "source_is_pr": true,
+      "source_state": "open",
+      "source_user": "SugarHedgehog"
+    }
+  ],
+  "incomplete": false
+}

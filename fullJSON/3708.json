@@ -1,0 +1,18 @@
+{
+  "pr_number": 3708,
+  "comments": [],
+  "reviews": [],
+  "cross_references": [
+    {
+      "actor": "kira-dry-everywhere",
+      "created_at": "2026-11-20T03:16:55Z",
+      "source_number": 3636,
+      "source_title": "Add inequality set tasks for category 18",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/3636",
+      "source_is_pr": true,
+      "source_state": "closed",
+      "source_user": "SugarHedgehog"
+    }
+  ],
+  "incomplete": false
+}

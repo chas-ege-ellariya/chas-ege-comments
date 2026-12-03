@@ -1,0 +1,28 @@
+{
+  "pr_number": 3692,
+  "comments": [],
+  "reviews": [],
+  "cross_references": [
+    {
+      "actor": "kira-dry-everywhere",
+      "created_at": "2026-11-18T02:36:55Z",
+      "source_number": 3095,
+      "source_title": "[zdn][new] 26777",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/3095",
+      "source_is_pr": true,
+      "source_state": "open",
+      "source_user": "Kalendar2"
+    },
+    {
+      "actor": "kira-dry-everywhere",
+      "created_at": "2026-11-22T18:18:18Z",
+      "source_number": 3096,
+      "source_title": "[zdn][new] 26775",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/3096",
+      "source_is_pr": true,
+      "source_state": "open",
+      "source_user": "Kalendar2"
+    }
+  ],
+  "incomplete": false
+}

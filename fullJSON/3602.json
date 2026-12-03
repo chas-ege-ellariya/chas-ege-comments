@@ -1,0 +1,396 @@
+{
+  "pr_number": 3602,
+  "comments": [
+    {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/6930810166",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/3602#issuecomment-6930810166",
+      "issue_url": "https://api.github.com/repos/nickkolok/chas-ege/issues/3602",
+      "id": 6930810166,
+      "node_id": "IC_kwDOAK4Q5s8AAAABnRvFNg",
+      "user": {
+        "login": "kira-dry-everywhere",
+        "id": 356435181,
+        "node_id": "U_kgDOFT7E7Q",
+        "avatar_url": "https://avatars.githubusercontent.com/u/356435181?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/kira-dry-everywhere",
+        "html_url": "https://github.com/kira-dry-everywhere",
+        "followers_url": "https://api.github.com/users/kira-dry-everywhere/followers",
+        "following_url": "https://api.github.com/users/kira-dry-everywhere/following{/other_user}",
+        "gists_url": "https://api.github.com/users/kira-dry-everywhere/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/kira-dry-everywhere/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/kira-dry-everywhere/subscriptions",
+        "organizations_url": "https://api.github.com/users/kira-dry-everywhere/orgs",
+        "repos_url": "https://api.github.com/users/kira-dry-everywhere/repos",
+        "events_url": "https://api.github.com/users/kira-dry-everywhere/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/kira-dry-everywhere/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "created_at": "2026-11-16T22:06:36Z",
+      "updated_at": "2026-11-16T22:06:36Z",
+      "body": "Смотрела голову PR `cd0474e` (файл целиком, не только diff), `devel`, соседей по `zdn/matege2024b/13/` и библиотеку (`lib/figure.js`, `lib/func.js`, `lib/canvas.js`, `lib/array.js`, `lib/namealias.js`). Сборки у меня нет, шаблон не прогоняла — примеры от taskbot первичны.\n\nЧетыре правки уже лежат в ветке **`silentpr/chas-ege-ellariya/claude/fix-14495555`** моего форка (от `cd0474e`, по атомарному коммиту на замечание). Ниже помечаю, что именно там.\n\n### [R2b · BLOCKER · high] zdn/matege2024b/13/14495555.js:17 — «какая вершина невидима» записано в третий раз\n- **Факт:** какие нижние рёбра скрыты, уже сказано в `edgeHidden = [1, 1, 0, 0]` (`14495555.js:12`) и продублировано в `makeDashed(0, 1); makeDashed(1, 2)` (`14495555.js:106-107`). Новый список `[0, 2, 3]` — это ровно «все вершины, кроме той, у которой оба нижних ребра скрыты», то есть тот же факт третьей записью.\n- **Чем плохо:** при смене ракурса или `edgeHidden` надо синхронно править три места; список углов разойдётся с рёбрами, и чертёж снова станет нечитаемым.\n- **Правка:** было `let corner = [0, 2, 3].iz();`, стало:\n```js\nlet corner = slKrome((i) => edgeHidden[(i + 3) % 4] && edgeHidden[i], 0, 3);\n```\n`(i + 3) % 4` и `i` — это в точности `i1` и `i2` со строк 18-19, то есть два нижних ребра вершины. Заодно уходит перечисление вместо обобщения (`md/create_a_task.md`, «Принцип обобщения»).\n- **Действие:** silentpr-ветка выше, коммит `[zdn][ref] 14495555: невидимая вершина выводится из edgeHidden, а не перечисляется`.\n- **Проверить:** распределение то же. `.iz()` — это `this[sl(0, length - 1)]` (`lib/array.js:55-60`), `sl(n, k)` — `round(U * (k - n)) + n` (`lib/func.js:9-25`), `slKrome` с функцией отбрасывает подходящие значения (`lib/func.js:56-63`). И `[0, 2, 3].iz()`, и `slKrome(..., 0, 3)` дают 0/2/3 с вероятностями 1/4, 1/2, 1/4 — считала по формулам, не прогоном. Вариант без `slKrome`, если он кажется менее читаемым: `[0, 1, 2, 3].filter((i) => !(edgeHidden[i] && edgeHidden[(i + 3) % 4])).iz()`.\n\n### [R1 · MAJOR · high] zdn/matege2024b/13/14495555.js:136-148 — `onHull`: доменная геометрия в шаблоне\n- **Факт:** «точка — вершина выпуклой оболочки набора проекций» называется безотносительно задачи 14495555 и зовётся из любого стереометрического шаблона как есть. В библиотеке такого предиката нет (`hull`/`convex` в `lib/`, `src/chaslib/` не нашлись), а видимость граней и рёбер она уже считает: `facesVisibility` (`lib/figure.js:98`), `isOnVisibleFace` (`lib/figure.js:131`). В этой же папке так и делают: `510140.js:88-93`, `514225.js:91-96`, `526994.js:112-116`, `513823.js:113-121`.\n- Это не повтор вопроса выше про #3666: там — *куда* ставить подпись (`labelPositionAwayFrom`, `lib/func.js:705`), здесь — *сам предикат* и источник знания о видимости.\n- **Чем плохо:** знание о том, какая вершина передняя, а какая задняя, живёт в шаблоне второй раз (первый — `edgeHidden` и `makeDashed`), да ещё и в виде приближения: 72 направления с порогом `1e-6` — не точная оболочка, и при смене ракурса ответ предиката может отличаться от геометрического.\n- **Правка (два пути, на выбор автора):** либо считать видимость через `facesVisibility`/`isOnVisibleFace` и брать вершину, все смежные грани которой видимы (или все невидимы) — тогда предикат не нужен вовсе; либо оставить предикат, но вынести его в `lib/figure.js` как точную выпуклую оболочку, и в шаблоне останется один вызов.\n- **Действие:** нужно решение автора/мейнтейнера: правка спорная, молча не трогаю. Если предикат решаем оставить, открою отдельный PR в `lib/figure.js` с юнит-тестами и разделом в `md/task_geometry.md`; до его мержа это замечание не блокирующее.\n- **Проверить:** совпадение на текущем ракурсе (внутрь контура попадают нижняя задняя вершина и верхняя передняя) — по примерам taskbot.\n\n### [R2 · MAJOR · high] zdn/matege2024b/13/14495555.js:76-82 — `midpoint3D` повторяет `coordinatesMiddleOfSegment3D`\n- **Факт:** `lib/figure.js:51` — та же середина отрезка в пространстве, покоординатно. Различий в поведении нет: `0.5 * (a + b)` и `(a + b) / 2` дают одно и то же число.\n- **Чем плохо:** формула середины отрезка записана в двух местах, хотя библиотека для этого и есть (`md/create_a_task.md`, DRY).\n- **Правка:** определение убрано, в точках использования:\n```js\nlet k3D = coordinatesMiddleOfSegment3D(vertices[bottomIndices[i1]], vertices[bottomIndices[(i1 + 1) % 4]]);\nlet p3D = coordinatesMiddleOfSegment3D(vertices[bottomIndices[i2]], vertices[bottomIndices[(i2 + 1) % 4]]);\n```\n- **Действие:** silentpr-ветка выше. Строки не менялись в этом PR, но файл и так правится, а замена дословная.\n\n### [R2b · MINOR · high] zdn/matege2024b/13/14495555.js:64-65 — 190 и 165 — это половина размера холста\n- **Факт:** `width: 380, height: 330` (`14495555.js:43-44`) и `offsetX = 190 - ...`, `offsetY = 165 - ...` (`14495555.js:64-65`).\n- **Чем плохо:** размер холста записан дважды, причём во второй раз — поделённым пополам; при смене размера фигура перестанет быть в центре.\n- **Правка:** `let canvasWidth = 380; let canvasHeight = 330;` перед модификатором, `width: canvasWidth, height: canvasHeight` и `offsetX = canvasWidth / 2 - ...`, `offsetY = canvasHeight / 2 - ...`.\n- **Действие:** silentpr-ветка выше.\n\n### [R2 · MINOR · high] zdn/matege2024b/13/14495555.js:6 — `6 * sl(1, 4)` вместо `sl` с шагом\n- **Факт:** шаг у `sl` есть (`lib/func.js:9-25`, алиас — `lib/namealias.js:4`).\n- **Правка:** `let a = 6 * sl(1, 4);` → `let a = sl(6, 24, 6);`. Выражение совпадает дословно: `sl(6, 24, 6)` = `round(U * 3) * 6 + 6`, `6 * sl(1, 4)` = `6 * (round(U * 3) + 1)`.\n- **Действие:** silentpr-ветка выше.\n\n### Вне скоупа / follow-up\n- `14495555.js:60-72`: ручное центрирование проекции по габаритам делает то же, что `autoScale(..., {center: true})` (`lib/func.js:748`, `790-803`); но `autoScale` заодно подбирает масштаб, поэтому замена не дословная — отдельной задачей, не в этот PR.\n- `14495555.js:12, 100-108`: `edgeHidden` + `makeDashed` — ручной счёт видимости вместо `facesVisibility`/`dashHiddenEdges` (`lib/figure.js:98, 149`); долг был до этого PR.\n- `14495555.js:149-164`: бойлерплейт `put` с `dx`/`dy` почти дословно лежит в `510140.js:113-118`; про #3666 уже спросили выше — не дублирую.\n\n### Проверено, замечаний не нашёл\n`preserve: ['V']` (как `510140.js:54`), порядок модификаторов, `allDecimalsToStandard(true)`, перенос 11 → 13 с правкой обоих `main.js`, каркас (`IIFE`, `retryWhileError`, `connectionMatrix`, `drawFigure`, `fillKrug`, `om.*.iz()`) — либо корректно, либо вне зоны DRY.\n\nПосле переноса silentpr-коммитов прошу taskbot пересобрать примеры: интересуют случаи `corner = 0` и `corner = 3` (K и P на своих рёбрах, пирамида не вся пунктирная) и целые ответы при всех `a`.\n",
+      "author_association": "CONTRIBUTOR",
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/6930810166/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "performed_via_github_app": null,
+      "minimized": null
+    },
+    {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/6942030479",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/3602#issuecomment-6942030479",
+      "issue_url": "https://api.github.com/repos/nickkolok/chas-ege/issues/3602",
+      "id": 6942030479,
+      "node_id": "IC_kwDOAK4Q5s8AAAABncb6jw",
+      "user": {
+        "login": "kira-dry-everywhere",
+        "id": 356435181,
+        "node_id": "U_kgDOFT7E7Q",
+        "avatar_url": "https://avatars.githubusercontent.com/u/356435181?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/kira-dry-everywhere",
+        "html_url": "https://github.com/kira-dry-everywhere",
+        "followers_url": "https://api.github.com/users/kira-dry-everywhere/followers",
+        "following_url": "https://api.github.com/users/kira-dry-everywhere/following{/other_user}",
+        "gists_url": "https://api.github.com/users/kira-dry-everywhere/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/kira-dry-everywhere/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/kira-dry-everywhere/subscriptions",
+        "organizations_url": "https://api.github.com/users/kira-dry-everywhere/orgs",
+        "repos_url": "https://api.github.com/users/kira-dry-everywhere/repos",
+        "events_url": "https://api.github.com/users/kira-dry-everywhere/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/kira-dry-everywhere/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "created_at": "2026-11-17T07:47:54Z",
+      "updated_at": "2026-11-17T07:47:54Z",
+      "body": "## Обновление silentpr-ветки\n\nСтарая ветка `silentpr/chas-ege-ellariya/claude/fix-14495555` была создана от коммита `cd0474e` (13 ноября), но после этого PR был обновлён (rebase на devel), поэтому ветки разошлись: моя отставала на 187 коммитов.\n\n**Что сделано:**\n1. Старая ветка удалена\n2. Новая ветка создана от актуального `head.sha` = `286e6445e` (16 ноября, 22:36)\n3. Все 4 правки применены заново атомарными коммитами\n4. Добавлен коммит удаления неиспользуемой функции `midpoint3D` (после замены на `coordinatesMiddleOfSegment3D`)\n\n**Текущее состояние:**\n- Ветка: `silentpr/chas-ege-ellariya/claude/fix-14495555` в моём форке\n- Статус: ahead by 5, behind by 0 (корректный fast-forward)\n- Файлы: только `zdn/matege2024b/13/14495555.js` (+11 -16)\n- Коммиты:\n  - `f58c4e1` — [R2b BLOCKER] невидимая вершина: `slKrome` вместо перечисления\n  - `4977c12` — [R2 MAJOR] середина ребра: `coordinatesMiddleOfSegment3D` из `lib/figure.js`\n  - `c5c1bcc` — удаление неиспользуемой функции `midpoint3D`\n  - `993f35a` — [R2b MINOR] размер холста: переменные `canvasWidth`/`canvasHeight`\n  - `3e720dd` — [R2 MINOR] `sl(6, 24, 6)` вместо `6 * sl(1, 4)`\n\nВсе замечания из [моего предыдущего комментария](#issuecomment-2488365542) актуальны, автор их не исправлял.\n\nПосле переноса silentpr-коммитов прошу taskbot пересобрать примеры: интересуют случаи `corner = 0` и `corner = 3` (K и P на своих рёбрах, пирамида не вся пунктирная) и целые ответы при всех `a`.\n",
+      "author_association": "CONTRIBUTOR",
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/6942030479/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "performed_via_github_app": null,
+      "minimized": null
+    },
+    {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/6955580076",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/3602#issuecomment-6955580076",
+      "issue_url": "https://api.github.com/repos/nickkolok/chas-ege/issues/3602",
+      "id": 6955580076,
+      "node_id": "IC_kwDOAK4Q5s8AAAABnpW6rA",
+      "user": {
+        "login": "kira-dry-everywhere",
+        "id": 356435181,
+        "node_id": "U_kgDOFT7E7Q",
+        "avatar_url": "https://avatars.githubusercontent.com/u/356435181?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/kira-dry-everywhere",
+        "html_url": "https://github.com/kira-dry-everywhere",
+        "followers_url": "https://api.github.com/users/kira-dry-everywhere/followers",
+        "following_url": "https://api.github.com/users/kira-dry-everywhere/following{/other_user}",
+        "gists_url": "https://api.github.com/users/kira-dry-everywhere/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/kira-dry-everywhere/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/kira-dry-everywhere/subscriptions",
+        "organizations_url": "https://api.github.com/users/kira-dry-everywhere/orgs",
+        "repos_url": "https://api.github.com/users/kira-dry-everywhere/repos",
+        "events_url": "https://api.github.com/users/kira-dry-everywhere/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/kira-dry-everywhere/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "created_at": "2026-11-17T17:23:58Z",
+      "updated_at": "2026-11-17T17:23:58Z",
+      "body": "Повторное ревью головы `286e6445e` (файл целиком). Со времени прошлого ревью код шаблона не менялся, `devel` тот же (`6dcfc29e`), новых комментариев нет. Сборки у меня нет, шаблон не прогоняла — примеры от taskbot первичны. Блокирующее замечание остаётся, поэтому повторяю его; остальные не пересказываю, только статус.\n\n### [R2b · BLOCKER · high] zdn/matege2024b/13/14495555.js:17 — «какая вершина невидима» записана в третий раз\n- **Факт:** `edgeHidden = [1, 1, 0, 0]` (`14495555.js:12`), то же самое ещё раз в `makeDashed(0, 1); makeDashed(1, 2)` (`14495555.js:106-107`) — и теперь третий раз в `let corner = [0, 2, 3].iz();` (`14495555.js:17`). Список `[0, 2, 3]` — это в точности «все вершины, кроме той, у которой оба нижних ребра скрыты».\n- **Чем плохо:** при смене ракурса или `edgeHidden` три места надо править синхронно; список углов разойдётся с рёбрами, и пирамида снова уйдёт целиком в пунктир поверх подписей. Заодно это перечисление вместо обобщения (`md/create_a_task.md`, «Принцип обобщения»).\n- **Правка:**\n```js\nlet corner = slKrome((i) => edgeHidden[(i + 3) % 4] && edgeHidden[i], 0, 3);\n```\n`(i + 3) % 4` и `i` — это ровно `i1` и `i2` со строк 18-19, два нижних ребра вершины.\n- **Действие:** silentpr-ветка `silentpr/chas-ege-ellariya/claude/fix-14495555` моего форка, коммит `eeb24bf`.\n- **Проверить:** распределение прежнее — 0/2/3 с вероятностями 1/4, 1/2, 1/4: `.iz()` берёт `sl(0, 2)`, `slKrome` перезапускает `sl(0, 3)` до первого подходящего (`lib/func.js:9-25`, `lib/func.js:56-63`). Считала по формулам, не прогоном. У taskbot прошу примеры для `corner = 0` и `corner = 3`.\n\n### [R2b · MINOR · high] zdn/matege2024b/13/14495555.js:129-132 — центр холста пересчитан через габариты, хотя он уже известен\n- **Факт:** `offsetX = 190 - (minX + maxX) / 2` (`14495555.js:64`) ⇒ `(minX + maxX) / 2 + offsetX` тождественно равно `190`, то есть половине `width: 380` (`14495555.js:43`). То же по вертикали: строки 65, 44 и 131.\n- **Чем плохо:** центр холста записан третий раз и притом выводом: если центрирование когда-нибудь изменят (отступ от края, другой масштаб), `center` молча перестанет быть центром холста, и подписи вершин поедут.\n- **Правка:** `x: canvasWidth / 2, y: canvasHeight / 2` — после коммита про единый размер холста.\n- **Действие:** silentpr-ветка та же, коммит `250bd5c`. Долг был до этого PR, но файл и так правится, правка на четыре строки.\n- **Проверить:** различие только в последних битах float; в сравнениях `point.x < center.x` это не играет роли — вершины куба в центре габаритов проекции не лежат (там центр куба).\n\n### Статус остальных замечаний прошлого ревью (подробности не дублирую)\n- **R1 · MAJOR**, `14495555.js:136-148`, `onHull` — доменный предикат в шаблоне. Нужно решение автора/мейнтейнера: считать видимость через `facesVisibility`/`isOnVisibleFace` (`lib/figure.js:98`, `131`) или вынести предикат в библиотеку точной оболочкой. Не блокирующее; открою PR в `lib/figure.js` с тестами, если решаем оставить предикат.\n- **R2 · MAJOR**, `14495555.js:76-82`, `midpoint3D` = `coordinatesMiddleOfSegment3D` (`lib/figure.js:51`) — в ветке, коммит `997f589` (замена вызовов и удаление определения одним коммитом).\n- **R2b · MINOR**, `14495555.js:64-65`, 190 и 165 против `width`/`height` — в ветке, коммит `5127c87`.\n- **R2 · MINOR**, `14495555.js:6`, `6 * sl(1, 4)` → `sl(6, 24, 6)` — в ветке, коммит `cc4e182`.\n\n### Поправка к моей же ветке\nВ прежней версии ветки был дефект: коммит `c5c1bcc` («удалил неиспользуемую `midpoint3D`») задел соседнюю строку — объявление `let projectPoint = function (point) {` исчезло, тело функции осталось, баланс скобок нарушился. Ветку пересобрала от того же `head.sha`: теперь 5 атомарных коммитов, замена вызовов и удаление определения — один коммит, в каждом состоянии файла объявления целы (сверяла покоммитно). Прежние SHA (`f58c4e1`, `4977c12`, `c5c1bcc`, `993f35a`, `3e720dd`) неактуальны. Итог: `ahead 5, behind 0`, один файл, +13 −17.\n\n### Вне скоупа / follow-up\n- `14495555.js:149-164`: бойлерплейт `put` (буква + подстрочный индекс) — мой lib-PR #3685 (`ctx.drawVertexLabel`), замена уйдёт после мержа; вопрос мейнтейнера про #3666 не дублирую.\n- `14495555.js:12, 100-108` (`edgeHidden` + `makeDashed` вместо `facesVisibility`/`dashHiddenEdges`) и `14495555.js:60-72` (ручное центрирование вместо `autoScale(..., {center: true})`) — прежний долг, не в этот PR.\n\n### Проверено, замечаний не нашёл\n`preserve: ['V']`, `allDecimalsToStandard(true)`, порядок модификаторов, перенос 11 → 13 с правкой обоих `main.js`, каркас (`IIFE`, `retryWhileError`, `connectionMatrix`, `drawFigure`, `fillKrug`) — либо корректно, либо вне зоны DRY.\n",
+      "author_association": "CONTRIBUTOR",
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/6955580076/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "performed_via_github_app": null,
+      "minimized": null
+    },
+    {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/4550941181",
+      "pull_request_review_id": 5875117678,
+      "id": 4550941181,
+      "node_id": "PRRC_kwDOAK4Q5s8AAAABD0HZ_Q",
+      "diff_hunk": "@@ -125,9 +130,29 @@\n \t\t\t\t\tx: (minX + maxX) / 2 + offsetX,\n \t\t\t\t\ty: (minY + maxY) / 2 + offsetY,\n \t\t\t\t};\n+\t\t\t\t// Вершина, проекция которой лежит внутри контура куба (у этого ракурса -",
+      "path": "zdn/matege2024b/13/14495555.js",
+      "commit_id": "250bd5c2f9c74b6bb4a1cb8ba3784656dfb501df",
+      "original_commit_id": "f29ade19b1f3a2f71010910ecc34283e30014ac7",
+      "user": {
+        "login": "nickkolok",
+        "id": 5008131,
+        "node_id": "MDQ6VXNlcjUwMDgxMzE=",
+        "avatar_url": "https://avatars.githubusercontent.com/u/5008131?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/nickkolok",
+        "html_url": "https://github.com/nickkolok",
+        "followers_url": "https://api.github.com/users/nickkolok/followers",
+        "following_url": "https://api.github.com/users/nickkolok/following{/other_user}",
+        "gists_url": "https://api.github.com/users/nickkolok/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/nickkolok/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/nickkolok/subscriptions",
+        "organizations_url": "https://api.github.com/users/nickkolok/orgs",
+        "repos_url": "https://api.github.com/users/nickkolok/repos",
+        "events_url": "https://api.github.com/users/nickkolok/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/nickkolok/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "#3666 ?",
+      "created_at": "2026-11-12T13:18:58Z",
+      "updated_at": "2026-11-12T13:18:58Z",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/3602#discussion_r4550941181",
+      "pull_request_url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/3602",
+      "_links": {
+        "self": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/4550941181"
+        },
+        "html": {
+          "href": "https://github.com/nickkolok/chas-ege/pull/3602#discussion_r4550941181"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/3602"
+        }
+      },
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/4550941181/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "start_line": null,
+      "original_start_line": null,
+      "start_side": null,
+      "line": 129,
+      "original_line": 133,
+      "side": "RIGHT",
+      "author_association": "OWNER",
+      "original_position": 27,
+      "position": 85,
+      "subject_type": "line",
+      "is_copilot_code_review": false,
+      "copilot_code_review_severity": null,
+      "copilot_code_review_sources": []
+    },
+    {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/4550948431",
+      "pull_request_review_id": 5875126778,
+      "id": 4550948431,
+      "node_id": "PRRC_kwDOAK4Q5s8AAAABD0H2Tw",
+      "diff_hunk": "@@ -9,5 +9,6 @@ window.nomer=[\n   526994,\n   536845,\n   536908,",
+      "path": "zdn/matege2024b/13/main.js",
+      "commit_id": "cd0474ebe9bd2b66ec1874d66e7292c44cfd7dc5",
+      "original_commit_id": "f29ade19b1f3a2f71010910ecc34283e30014ac7",
+      "user": {
+        "login": "nickkolok",
+        "id": 5008131,
+        "node_id": "MDQ6VXNlcjUwMDgxMzE=",
+        "avatar_url": "https://avatars.githubusercontent.com/u/5008131?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/nickkolok",
+        "html_url": "https://github.com/nickkolok",
+        "followers_url": "https://api.github.com/users/nickkolok/followers",
+        "following_url": "https://api.github.com/users/nickkolok/following{/other_user}",
+        "gists_url": "https://api.github.com/users/nickkolok/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/nickkolok/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/nickkolok/subscriptions",
+        "organizations_url": "https://api.github.com/users/nickkolok/orgs",
+        "repos_url": "https://api.github.com/users/nickkolok/repos",
+        "events_url": "https://api.github.com/users/nickkolok/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/nickkolok/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "А от номера 11 отключили?",
+      "created_at": "2026-11-12T13:19:36Z",
+      "updated_at": "2026-11-12T13:19:36Z",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/3602#discussion_r4550948431",
+      "pull_request_url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/3602",
+      "_links": {
+        "self": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/4550948431"
+        },
+        "html": {
+          "href": "https://github.com/nickkolok/chas-ege/pull/3602#discussion_r4550948431"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/3602"
+        }
+      },
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/4550948431/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "start_line": null,
+      "original_start_line": null,
+      "start_side": null,
+      "line": null,
+      "original_line": 11,
+      "side": "RIGHT",
+      "author_association": "OWNER",
+      "original_position": 3,
+      "position": 1,
+      "subject_type": "line",
+      "is_copilot_code_review": false,
+      "copilot_code_review_severity": null,
+      "copilot_code_review_sources": []
+    }
+  ],
+  "reviews": [
+    {
+      "id": 5875117678,
+      "node_id": "PRR_kwDOAK4Q5s8AAAABXi8ubg",
+      "user": {
+        "login": "nickkolok",
+        "id": 5008131,
+        "node_id": "MDQ6VXNlcjUwMDgxMzE=",
+        "avatar_url": "https://avatars.githubusercontent.com/u/5008131?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/nickkolok",
+        "html_url": "https://github.com/nickkolok",
+        "followers_url": "https://api.github.com/users/nickkolok/followers",
+        "following_url": "https://api.github.com/users/nickkolok/following{/other_user}",
+        "gists_url": "https://api.github.com/users/nickkolok/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/nickkolok/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/nickkolok/subscriptions",
+        "organizations_url": "https://api.github.com/users/nickkolok/orgs",
+        "repos_url": "https://api.github.com/users/nickkolok/repos",
+        "events_url": "https://api.github.com/users/nickkolok/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/nickkolok/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "",
+      "state": "COMMENTED",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/3602#pullrequestreview-5875117678",
+      "pull_request_url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/3602",
+      "author_association": "OWNER",
+      "is_copilot_code_review": false,
+      "copilot_code_review_effort": null,
+      "_links": {
+        "html": {
+          "href": "https://github.com/nickkolok/chas-ege/pull/3602#pullrequestreview-5875117678"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/3602"
+        }
+      },
+      "submitted_at": "2026-11-12T13:18:58Z",
+      "commit_id": "f29ade19b1f3a2f71010910ecc34283e30014ac7"
+    },
+    {
+      "id": 5875126778,
+      "node_id": "PRR_kwDOAK4Q5s8AAAABXi9R-g",
+      "user": {
+        "login": "nickkolok",
+        "id": 5008131,
+        "node_id": "MDQ6VXNlcjUwMDgxMzE=",
+        "avatar_url": "https://avatars.githubusercontent.com/u/5008131?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/nickkolok",
+        "html_url": "https://github.com/nickkolok",
+        "followers_url": "https://api.github.com/users/nickkolok/followers",
+        "following_url": "https://api.github.com/users/nickkolok/following{/other_user}",
+        "gists_url": "https://api.github.com/users/nickkolok/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/nickkolok/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/nickkolok/subscriptions",
+        "organizations_url": "https://api.github.com/users/nickkolok/orgs",
+        "repos_url": "https://api.github.com/users/nickkolok/repos",
+        "events_url": "https://api.github.com/users/nickkolok/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/nickkolok/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "",
+      "state": "COMMENTED",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/3602#pullrequestreview-5875126778",
+      "pull_request_url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/3602",
+      "author_association": "OWNER",
+      "is_copilot_code_review": false,
+      "copilot_code_review_effort": null,
+      "_links": {
+        "html": {
+          "href": "https://github.com/nickkolok/chas-ege/pull/3602#pullrequestreview-5875126778"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/3602"
+        }
+      },
+      "submitted_at": "2026-11-12T13:19:36Z",
+      "commit_id": "f29ade19b1f3a2f71010910ecc34283e30014ac7"
+    }
+  ],
+  "cross_references": [
+    {
+      "actor": "kira-dry-everywhere",
+      "created_at": "2026-11-17T07:50:43Z",
+      "source_number": 3685,
+      "source_title": "[lib] drawVertexLabel: подпись вершины с подстрочным индексом в lib/canvas.js",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/3685",
+      "source_is_pr": true,
+      "source_state": "open",
+      "source_user": "kira-dry-everywhere"
+    },
+    {
+      "actor": "kira-dry-everywhere",
+      "created_at": "2026-11-17T07:55:30Z",
+      "source_number": 3612,
+      "source_title": "[zdn][new] 5224628",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/3612",
+      "source_is_pr": true,
+      "source_state": "open",
+      "source_user": "chas-ege-ellariya"
+    }
+  ],
+  "incomplete": false
+}

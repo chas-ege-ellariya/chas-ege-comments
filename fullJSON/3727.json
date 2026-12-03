@@ -1,0 +1,38 @@
+{
+  "pr_number": 3727,
+  "comments": [],
+  "reviews": [],
+  "cross_references": [
+    {
+      "actor": "kira-dry-everywhere",
+      "created_at": "2026-11-20T20:47:20Z",
+      "source_number": 1869,
+      "source_title": "[zdn] [new] - 356159",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/1869",
+      "source_is_pr": true,
+      "source_state": "open",
+      "source_user": "SugarHedgehog"
+    },
+    {
+      "actor": "kira-dry-everywhere",
+      "created_at": "2026-11-25T06:59:22Z",
+      "source_number": 3804,
+      "source_title": "[lib] signVertices: awayFrom — подписи вершин наружу от центра фигуры",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/3804",
+      "source_is_pr": true,
+      "source_state": "closed",
+      "source_user": "kira-dry-everywhere"
+    },
+    {
+      "actor": "kira-dry-everywhere",
+      "created_at": "2026-11-25T07:00:22Z",
+      "source_number": 2384,
+      "source_title": "fix #2383",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/2384",
+      "source_is_pr": true,
+      "source_state": "open",
+      "source_user": "SugarHedgehog"
+    }
+  ],
+  "incomplete": false
+}

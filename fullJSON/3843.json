@@ -1,0 +1,28 @@
+{
+  "pr_number": 3843,
+  "comments": [],
+  "reviews": [],
+  "cross_references": [
+    {
+      "actor": "kira-dry-everywhere",
+      "created_at": "2026-11-28T07:14:31Z",
+      "source_number": 2267,
+      "source_title": "[zdn] [new] - ЕГЭ База - 12 - 199-206 #2251",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/2267",
+      "source_is_pr": true,
+      "source_state": "open",
+      "source_user": "SugarHedgehog"
+    },
+    {
+      "actor": "kira-dry-everywhere",
+      "created_at": "2026-12-02T00:18:50Z",
+      "source_number": 1055,
+      "source_title": "Newtask 27052",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/1055",
+      "source_is_pr": true,
+      "source_state": "open",
+      "source_user": "SugarHedgehog"
+    }
+  ],
+  "incomplete": false
+}

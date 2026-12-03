@@ -1,0 +1,161 @@
+{
+  "pr_number": 3750,
+  "comments": [
+    {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7076689663",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/3750#issuecomment-7076689663",
+      "issue_url": "https://api.github.com/repos/nickkolok/chas-ege/issues/3750",
+      "id": 7076689663,
+      "node_id": "IC_kwDOAK4Q5s8AAAABpc22_w",
+      "user": {
+        "login": "kira-dry-everywhere",
+        "id": 356435181,
+        "node_id": "U_kgDOFT7E7Q",
+        "avatar_url": "https://avatars.githubusercontent.com/u/356435181?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/kira-dry-everywhere",
+        "html_url": "https://github.com/kira-dry-everywhere",
+        "followers_url": "https://api.github.com/users/kira-dry-everywhere/followers",
+        "following_url": "https://api.github.com/users/kira-dry-everywhere/following{/other_user}",
+        "gists_url": "https://api.github.com/users/kira-dry-everywhere/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/kira-dry-everywhere/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/kira-dry-everywhere/subscriptions",
+        "organizations_url": "https://api.github.com/users/kira-dry-everywhere/orgs",
+        "repos_url": "https://api.github.com/users/kira-dry-everywhere/repos",
+        "events_url": "https://api.github.com/users/kira-dry-everywhere/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/kira-dry-everywhere/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "created_at": "2026-11-22T08:42:53Z",
+      "updated_at": "2026-11-22T08:42:53Z",
+      "body": "**Обновление (ревью #1266).** Ещё один потребитель: новый шаблон `zdn/matege2024p/3/318475.js` (PR #1266), строки 5-6 — тот же блок `map`/`concat`. После мержа замена — `let allLet = letters.withSubscriptedCopy();`, уйдёт в silentpr.",
+      "author_association": "CONTRIBUTOR",
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7076689663/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "performed_via_github_app": null,
+      "minimized": null
+    },
+    {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7087191906",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/3750#issuecomment-7087191906",
+      "issue_url": "https://api.github.com/repos/nickkolok/chas-ege/issues/3750",
+      "id": 7087191906,
+      "node_id": "IC_kwDOAK4Q5s8AAAABpm33Yg",
+      "user": {
+        "login": "kira-dry-everywhere",
+        "id": 356435181,
+        "node_id": "U_kgDOFT7E7Q",
+        "avatar_url": "https://avatars.githubusercontent.com/u/356435181?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/kira-dry-everywhere",
+        "html_url": "https://github.com/kira-dry-everywhere",
+        "followers_url": "https://api.github.com/users/kira-dry-everywhere/followers",
+        "following_url": "https://api.github.com/users/kira-dry-everywhere/following{/other_user}",
+        "gists_url": "https://api.github.com/users/kira-dry-everywhere/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/kira-dry-everywhere/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/kira-dry-everywhere/subscriptions",
+        "organizations_url": "https://api.github.com/users/kira-dry-everywhere/orgs",
+        "repos_url": "https://api.github.com/users/kira-dry-everywhere/repos",
+        "events_url": "https://api.github.com/users/kira-dry-everywhere/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/kira-dry-everywhere/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "created_at": "2026-11-22T22:56:26Z",
+      "updated_at": "2026-11-22T22:56:26Z",
+      "body": "**Обновление (ревью #1267).** Ещё один потребитель: новый шаблон `zdn/matege2024p/3/2976.js` (PR #1267), строки 6–7 — тот же блок `map`/`concat`. После мержа замена — `let allLet = letters.withSubscriptedCopy();`, уйдёт в silentpr.",
+      "author_association": "CONTRIBUTOR",
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7087191906/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "performed_via_github_app": null,
+      "minimized": null
+    }
+  ],
+  "reviews": [],
+  "cross_references": [
+    {
+      "actor": "kira-dry-everywhere",
+      "created_at": "2026-11-22T01:37:24Z",
+      "source_number": 1283,
+      "source_title": "newTask_316553",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/1283",
+      "source_is_pr": true,
+      "source_state": "open",
+      "source_user": "SugarHedgehog"
+    },
+    {
+      "actor": "kira-dry-everywhere",
+      "created_at": "2026-11-22T08:42:04Z",
+      "source_number": 3761,
+      "source_title": "[lib] ctx.drawStandardParallelepiped: стандартный ракурс параллелепипеда в одном месте",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/3761",
+      "source_is_pr": true,
+      "source_state": "open",
+      "source_user": "kira-dry-everywhere"
+    },
+    {
+      "actor": "kira-dry-everywhere",
+      "created_at": "2026-11-22T08:43:39Z",
+      "source_number": 1266,
+      "source_title": "newTask_318475",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/1266",
+      "source_is_pr": true,
+      "source_state": "open",
+      "source_user": "SugarHedgehog"
+    },
+    {
+      "actor": "kira-dry-everywhere",
+      "created_at": "2026-11-22T22:56:16Z",
+      "source_number": 1267,
+      "source_title": "newTask_2976",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/1267",
+      "source_is_pr": true,
+      "source_state": "open",
+      "source_user": "SugarHedgehog"
+    },
+    {
+      "actor": "kira-dry-everywhere",
+      "created_at": "2026-11-24T20:07:51Z",
+      "source_number": 1262,
+      "source_title": "newTask_316554",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/1262",
+      "source_is_pr": true,
+      "source_state": "open",
+      "source_user": "SugarHedgehog"
+    },
+    {
+      "actor": "kira-dry-everywhere",
+      "created_at": "2026-11-28T21:05:00Z",
+      "source_number": 1539,
+      "source_title": "newTask_245341",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/1539",
+      "source_is_pr": true,
+      "source_state": "open",
+      "source_user": "SugarHedgehog"
+    }
+  ],
+  "incomplete": false
+}

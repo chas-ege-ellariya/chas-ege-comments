@@ -1,0 +1,54 @@
+{
+  "pr_number": 1042,
+  "comments": [
+    {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/1712191883",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/1042#issuecomment-1712191883",
+      "issue_url": "https://api.github.com/repos/nickkolok/chas-ege/issues/1042",
+      "id": 1712191883,
+      "node_id": "IC_kwDOAK4Q5s5mDfmL",
+      "user": {
+        "login": "nickkolok",
+        "id": 5008131,
+        "node_id": "MDQ6VXNlcjUwMDgxMzE=",
+        "avatar_url": "https://avatars.githubusercontent.com/u/5008131?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/nickkolok",
+        "html_url": "https://github.com/nickkolok",
+        "followers_url": "https://api.github.com/users/nickkolok/followers",
+        "following_url": "https://api.github.com/users/nickkolok/following{/other_user}",
+        "gists_url": "https://api.github.com/users/nickkolok/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/nickkolok/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/nickkolok/subscriptions",
+        "organizations_url": "https://api.github.com/users/nickkolok/orgs",
+        "repos_url": "https://api.github.com/users/nickkolok/repos",
+        "events_url": "https://api.github.com/users/nickkolok/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/nickkolok/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "created_at": "2023-09-08T20:33:45Z",
+      "updated_at": "2023-09-08T20:33:45Z",
+      "body": "Во-первых, возможно,имеет смысл ставить их не в линеечку, а квадратиком.\r\nВо-вторых, а не должна ли четвёрка идти в знаменатель? Точки не бьются :(\r\n![image](https://github.com/nickkolok/chas-ege/assets/5008131/115b04c1-e883-4b5c-9833-8283817aadf9)\r\n",
+      "author_association": "OWNER",
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/1712191883/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "performed_via_github_app": null,
+      "minimized": null
+    }
+  ],
+  "reviews": [],
+  "cross_references": [],
+  "incomplete": false
+}

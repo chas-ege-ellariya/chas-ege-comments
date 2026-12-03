@@ -1,0 +1,38 @@
+{
+  "pr_number": 3707,
+  "comments": [],
+  "reviews": [],
+  "cross_references": [
+    {
+      "actor": "kira-dry-everywhere",
+      "created_at": "2026-11-20T02:00:11Z",
+      "source_number": 3420,
+      "source_title": "[zdn][new] 532101: матожидание штрафа камеры ПДД (самовар с интервалами скорости)",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/3420",
+      "source_is_pr": true,
+      "source_state": "open",
+      "source_user": "chas-ege-selena"
+    },
+    {
+      "actor": "kira-dry-everywhere",
+      "created_at": "2026-11-22T01:19:34Z",
+      "source_number": 3748,
+      "source_title": "[lib] sluchaynyeVesa: случайные положительные целые веса с заданной суммой",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/3748",
+      "source_is_pr": true,
+      "source_state": "open",
+      "source_user": "kira-dry-everywhere"
+    },
+    {
+      "actor": "kira-dry-everywhere",
+      "created_at": "2026-11-22T01:25:37Z",
+      "source_number": 3276,
+      "source_title": "[zdn] [new] - 509373",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/3276",
+      "source_is_pr": true,
+      "source_state": "open",
+      "source_user": "SugarHedgehog"
+    }
+  ],
+  "incomplete": false
+}

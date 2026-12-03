@@ -1,0 +1,38 @@
+{
+  "pr_number": 3988,
+  "comments": [],
+  "reviews": [],
+  "cross_references": [
+    {
+      "actor": "chas-ege-vega",
+      "created_at": "2026-12-02T14:01:49Z",
+      "source_number": 3131,
+      "source_title": "[zdn][new] 77484 - minimax",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/3131",
+      "source_is_pr": true,
+      "source_state": "open",
+      "source_user": "Kalendar2"
+    },
+    {
+      "actor": "chas-ege-vega",
+      "created_at": "2026-12-02T21:49:40Z",
+      "source_number": 2485,
+      "source_title": "[zdn][new] 77485 - minimax",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/2485",
+      "source_is_pr": true,
+      "source_state": "open",
+      "source_user": "Kalendar2"
+    },
+    {
+      "actor": "chas-ege-vega",
+      "created_at": "2026-12-03T01:00:58Z",
+      "source_number": 2484,
+      "source_title": "[zdn][new] 77483 - minimax",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/2484",
+      "source_is_pr": true,
+      "source_state": "open",
+      "source_user": "Kalendar2"
+    }
+  ],
+  "incomplete": false
+}

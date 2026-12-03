@@ -1,0 +1,38 @@
+{
+  "pr_number": 3971,
+  "comments": [],
+  "reviews": [],
+  "cross_references": [
+    {
+      "actor": "kira-dry-everywhere",
+      "created_at": "2026-12-01T19:47:26Z",
+      "source_number": 3452,
+      "source_title": "[zdn][new] 105151: шаблон задачи 21 (entrance)",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/3452",
+      "source_is_pr": true,
+      "source_state": "closed",
+      "source_user": "chas-ege-selena"
+    },
+    {
+      "actor": "kira-dry-everywhere",
+      "created_at": "2026-12-02T10:16:15Z",
+      "source_number": 3919,
+      "source_title": "[zdn][new] 226101",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/3919",
+      "source_is_pr": true,
+      "source_state": "closed",
+      "source_user": "chas-ege-selena"
+    },
+    {
+      "actor": "kira-dry-everywhere",
+      "created_at": "2026-12-02T10:57:03Z",
+      "source_number": 3930,
+      "source_title": "[zdn][new] 226681",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/3930",
+      "source_is_pr": true,
+      "source_state": "closed",
+      "source_user": "chas-ege-selena"
+    }
+  ],
+  "incomplete": false
+}
