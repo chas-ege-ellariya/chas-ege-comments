@@ -995,8 +995,8 @@
         "site_admin": false
       },
       "created_at": "2026-12-02T01:04:54Z",
-      "updated_at": "2026-12-03T14:19:20Z",
-      "body": "<details>\n<summary>ПРИМЕРЫ_ЗАДАЧ `zdn/mat2014/B2/45.js` 6b9ba6d68e23f91ec9765aa902b16c1df3c855f6 сборка fe06f27ca5f73944b54b996ec7645c84f603e376</summary>\n\n## Пример 1\n\nТекст задания:\n\nНайти значение выражения $\\sin (  \\arccos  \\frac{3}{5} )$\n\nОтвет:\n\n0,96\n\n---\n\n## Пример 2\n\nТекст задания:\n\nНайти значение выражения $\\sin (  \\arccos  \\frac{3}{5} )$\n\nОтвет:\n\n0,96\n\n---\n\n## Пример 3\n\nТекст задания:\n\nНайти значение выражения $\\sin (  \\arccos  \\frac{3}{5} )$\n\nОтвет:\n\n0,96\n\n---\n\n## Пример 4\n\nТекст задания:\n\nНайти значение выражения $\\sin (  \\arccos  \\frac{3}{5} )$\n\nОтвет:\n\n0,96\n\n---\n\n## Пример 5\n\nТекст задания:\n\nНайти значение выражения $\\sin (  \\arccos  \\frac{3}{5} )$\n\nОтвет:\n\n0,96\n\n</details>",
+      "updated_at": "2026-12-03T23:45:59Z",
+      "body": "<details>\n<summary>ПРИМЕРЫ_ЗАДАЧ `zdn/mat2014/B2/45.js` 6b9ba6d68e23f91ec9765aa902b16c1df3c855f6 сборка d1e2d29215558f08a8fe487ab0fbd5c3d3ce803f</summary>\n\n## Пример 1\n\nТекст задания:\n\nНайти значение выражения $\\sin (  \\arccos  \\frac{3}{5} )$\n\nОтвет:\n\n0,96\n\n---\n\n## Пример 2\n\nТекст задания:\n\nНайти значение выражения $\\sin (  \\arccos  \\frac{3}{5} )$\n\nОтвет:\n\n0,96\n\n---\n\n## Пример 3\n\nТекст задания:\n\nНайти значение выражения $\\sin (  \\arccos  \\frac{3}{5} )$\n\nОтвет:\n\n0,96\n\n---\n\n## Пример 4\n\nТекст задания:\n\nНайти значение выражения $\\sin (  \\arccos  \\frac{3}{5} )$\n\nОтвет:\n\n0,96\n\n---\n\n## Пример 5\n\nТекст задания:\n\nНайти значение выражения $\\sin (  \\arccos  \\frac{3}{5} )$\n\nОтвет:\n\n0,96\n\n</details>",
       "author_association": "COLLABORATOR",
       "reactions": {
         "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7331291440/reactions",

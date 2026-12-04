@@ -1,0 +1,18 @@
+{
+  "pr_number": 4033,
+  "comments": [],
+  "reviews": [],
+  "cross_references": [
+    {
+      "actor": "kira-dry-everywhere",
+      "created_at": "2026-12-03T20:10:32Z",
+      "source_number": 3537,
+      "source_title": "Add task 243800 to category 3",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/3537",
+      "source_is_pr": true,
+      "source_state": "open",
+      "source_user": "SugarHedgehog"
+    }
+  ],
+  "incomplete": false
+}
