@@ -12,6 +12,16 @@
       "source_is_pr": true,
       "source_state": "closed",
       "source_user": "chas-ege-ellariya"
+    },
+    {
+      "actor": "chas-ege-ellariya",
+      "created_at": "2026-12-03T18:56:27Z",
+      "source_number": 4032,
+      "source_title": "[md] review_batch: «Подготовка» — что делает review-batch.js, ручной путь — ссылками; без повтора про базу без REST",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/4032",
+      "source_is_pr": true,
+      "source_state": "open",
+      "source_user": "chas-ege-ellariya"
     }
   ],
   "incomplete": false
