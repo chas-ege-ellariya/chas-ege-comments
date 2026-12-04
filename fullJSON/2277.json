@@ -1472,6 +1472,52 @@
       },
       "performed_via_github_app": null,
       "minimized": null
+    },
+    {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7379224419",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/2277#issuecomment-7379224419",
+      "issue_url": "https://api.github.com/repos/nickkolok/chas-ege/issues/2277",
+      "id": 7379224419,
+      "node_id": "IC_kwDOAK4Q5s8AAAABt9YHYw",
+      "user": {
+        "login": "chas-ege-taskbot",
+        "id": 318619693,
+        "node_id": "U_kgDOEv3ALQ",
+        "avatar_url": "https://avatars.githubusercontent.com/u/318619693?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/chas-ege-taskbot",
+        "html_url": "https://github.com/chas-ege-taskbot",
+        "followers_url": "https://api.github.com/users/chas-ege-taskbot/followers",
+        "following_url": "https://api.github.com/users/chas-ege-taskbot/following{/other_user}",
+        "gists_url": "https://api.github.com/users/chas-ege-taskbot/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/chas-ege-taskbot/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/chas-ege-taskbot/subscriptions",
+        "organizations_url": "https://api.github.com/users/chas-ege-taskbot/orgs",
+        "repos_url": "https://api.github.com/users/chas-ege-taskbot/repos",
+        "events_url": "https://api.github.com/users/chas-ege-taskbot/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/chas-ege-taskbot/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "created_at": "2026-12-03T13:02:29Z",
+      "updated_at": "2026-12-03T13:02:29Z",
+      "body": "<details>\n<summary>ПРИМЕРЫ_ЗАДАЧ `zdn/matege2024b/12/11001.js` 47ea6a2b33a55e7dc492ae38500fd8d94ad66eff сборка fe06f27ca5f73944b54b996ec7645c84f603e376</summary>\n\n## Пример 1\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/ddd8c2e9-367e-4e69-bde1-46c74d613b40)\n\n\nВ прямоугольном треугольнике наибольший из катетов равен $81{,}6$. Гипотенуза равна $88{,}4$. Найдите наименьшую среднюю линию этого треугольника.\n\nОтвет:\n\n17\n\n---\n\n## Пример 2\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/9f666597-85f2-4d4e-a3b7-b98343021204)\n\n\nВ прямоугольном треугольнике наибольший из катетов равен $114$. Гипотенуза равна $129{,}2$. Найдите наименьшую среднюю линию этого треугольника.\n\nОтвет:\n\n30,4\n\n---\n\n## Пример 3\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/6005ff5c-e6a5-4b63-80bf-4f38eb6723b9)\n\n\nВ прямоугольном треугольнике наибольший из катетов равен $91{,}2$. Гипотенуза равна $98{,}8$. Найдите наименьшую среднюю линию этого треугольника.\n\nОтвет:\n\n19\n\n---\n\n## Пример 4\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/f27b0440-5f0c-4508-9c9f-a007cd7cb192)\n\n\nВ прямоугольном треугольнике наибольший из катетов равен $22{,}4$. Гипотенуза равна $28$. Найдите наименьшую среднюю линию этого треугольника.\n\nОтвет:\n\n8,4\n\n---\n\n## Пример 5\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/f805357d-872a-4410-a166-aaf2fd46ae86)\n\n\nВ прямоугольном треугольнике наибольший из катетов равен $232{,}8$. Гипотенуза равна $242{,}5$. Найдите наименьшую среднюю линию этого треугольника.\n\nОтвет:\n\n33,95\n\n</details>",
+      "author_association": "COLLABORATOR",
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7379224419/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "performed_via_github_app": null,
+      "minimized": null
     }
   ],
   "reviews": [

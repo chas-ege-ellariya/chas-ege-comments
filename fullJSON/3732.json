@@ -1840,6 +1840,52 @@
       },
       "performed_via_github_app": null,
       "minimized": null
+    },
+    {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7383534454",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/3732#issuecomment-7383534454",
+      "issue_url": "https://api.github.com/repos/nickkolok/chas-ege/issues/3732",
+      "id": 7383534454,
+      "node_id": "IC_kwDOAK4Q5s8AAAABuBfLdg",
+      "user": {
+        "login": "chas-ege-taskbot",
+        "id": 318619693,
+        "node_id": "U_kgDOEv3ALQ",
+        "avatar_url": "https://avatars.githubusercontent.com/u/318619693?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/chas-ege-taskbot",
+        "html_url": "https://github.com/chas-ege-taskbot",
+        "followers_url": "https://api.github.com/users/chas-ege-taskbot/followers",
+        "following_url": "https://api.github.com/users/chas-ege-taskbot/following{/other_user}",
+        "gists_url": "https://api.github.com/users/chas-ege-taskbot/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/chas-ege-taskbot/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/chas-ege-taskbot/subscriptions",
+        "organizations_url": "https://api.github.com/users/chas-ege-taskbot/orgs",
+        "repos_url": "https://api.github.com/users/chas-ege-taskbot/repos",
+        "events_url": "https://api.github.com/users/chas-ege-taskbot/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/chas-ege-taskbot/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "created_at": "2026-12-03T15:40:13Z",
+      "updated_at": "2026-12-03T15:40:13Z",
+      "body": "<details>\n<summary>ПРИМЕРЫ_ЗАДАЧ `zdn/matege2024b/4/509729.js` 4a6667625e6b8ae1f8fe1cc0cdee8a48dc1724b5 сборка fe06f27ca5f73944b54b996ec7645c84f603e376</summary>\n\n## Пример 1 [CelToFar]\n\nТекст задания:\n\nЧтобы перевести температуру из шкалы Цельсия в шкалу Фаренгейта, пользуются формулой $t_F =1{,}8t_C +32$, где $t_C$ – градусы Цельсия, $t_F$ – градусы Фаренгейта. Скольким градусам по шкале Фаренгейта соответствует $92$ градуса по шкале Цельсия?\n\nОтвет:\n\n197,6\n\n---\n\n## Пример 2 [CelToFar]\n\nТекст задания:\n\nЧтобы перевести температуру из шкалы Цельсия в шкалу Фаренгейта, пользуются формулой $t_F =1{,}8t_C +32$, где $t_C$ – градусы Цельсия, $t_F$ – градусы Фаренгейта. Скольким градусам по шкале Фаренгейта соответствует $45$ градусов по шкале Цельсия?\n\nОтвет:\n\n113\n\n---\n\n## Пример 3 [CelToFar]\n\nТекст задания:\n\nЧтобы перевести температуру из шкалы Цельсия в шкалу Фаренгейта, пользуются формулой $t_F =1{,}8t_C +32$, где $t_C$ – градусы Цельсия, $t_F$ – градусы Фаренгейта. Скольким градусам по шкале Фаренгейта соответствует $33$ градуса по шкале Цельсия?\n\nОтвет:\n\n91,4\n\n---\n\n## Пример 4 [CelToFar]\n\nТекст задания:\n\nЧтобы перевести температуру из шкалы Цельсия в шкалу Фаренгейта, пользуются формулой $t_F =1{,}8t_C +32$, где $t_C$ – градусы Цельсия, $t_F$ – градусы Фаренгейта. Скольким градусам по шкале Фаренгейта соответствует $38$ градусов по шкале Цельсия?\n\nОтвет:\n\n100,4\n\n---\n\n## Пример 5 [CelToFar]\n\nТекст задания:\n\nЧтобы перевести температуру из шкалы Цельсия в шкалу Фаренгейта, пользуются формулой $t_F =1{,}8t_C +32$, где $t_C$ – градусы Цельсия, $t_F$ – градусы Фаренгейта. Скольким градусам по шкале Фаренгейта соответствует $30$ градусов по шкале Цельсия?\n\nОтвет:\n\n86\n\n---\n\n## Пример 6 [FarToCel]\n\nТекст задания:\n\nЧтобы перевести температуру из шкалы Фаренгейта в шкалу Цельсия, пользуются формулой $t_C =\\frac{5}{9}(t_F -32)$, где $t_C$ – градусы Цельсия, $t_F$ – градусы Фаренгейта. Скольким градусам по шкале Цельсия соответствует $93{,}2$ градуса по шкале Фаренгейта?\n\nОтвет:\n\n34\n\n---\n\n## Пример 7 [FarToCel]\n\nТекст задания:\n\nЧтобы перевести температуру из шкалы Фаренгейта в шкалу Цельсия, пользуются формулой $t_C =\\frac{5}{9}(t_F -32)$, где $t_C$ – градусы Цельсия, $t_F$ – градусы Фаренгейта. Скольким градусам по шкале Цельсия соответствует $194$ градуса по шкале Фаренгейта?\n\nОтвет:\n\n90\n\n---\n\n## Пример 8 [FarToCel]\n\nТекст задания:\n\nЧтобы перевести температуру из шкалы Фаренгейта в шкалу Цельсия, пользуются формулой $t_C =\\frac{5}{9}(t_F -32)$, где $t_C$ – градусы Цельсия, $t_F$ – градусы Фаренгейта. Скольким градусам по шкале Цельсия соответствует $80{,}6$ градуса по шкале Фаренгейта?\n\nОтвет:\n\n27\n\n---\n\n## Пример 9 [FarToCel]\n\nТекст задания:\n\nЧтобы перевести температуру из шкалы Фаренгейта в шкалу Цельсия, пользуются формулой $t_C =\\frac{5}{9}(t_F -32)$, где $t_C$ – градусы Цельсия, $t_F$ – градусы Фаренгейта. Скольким градусам по шкале Цельсия соответствует $78{,}8$ градуса по шкале Фаренгейта?\n\nОтвет:\n\n26\n\n---\n\n## Пример 10 [FarToCel]\n\nТекст задания:\n\nЧтобы перевести температуру из шкалы Фаренгейта в шкалу Цельсия, пользуются формулой $t_C =\\frac{5}{9}(t_F -32)$, где $t_C$ – градусы Цельсия, $t_F$ – градусы Фаренгейта. Скольким градусам по шкале Цельсия соответствует $107{,}6$ градуса по шкале Фаренгейта?\n\nОтвет:\n\n42\n\n</details>\n\n---\n\n<details>\n<summary>ПРИМЕРЫ_ЗАДАЧ `zdn/matoge2024/7/311392.js` 4a6667625e6b8ae1f8fe1cc0cdee8a48dc1724b5 сборка fe06f27ca5f73944b54b996ec7645c84f603e376</summary>\n\n## Пример 1 [hideNumbers]\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/86c37d32-6a2d-4873-abb0-883c6b411bb8)\n\n\nОдно из чисел  отмечено на прямой точкой $A$. Какое это число?\n\n1) $\\frac{105}{74}$\n\n2) $\\frac{101}{74}$\n\n3) $\\frac{87}{74}$\n\n4) $\\frac{439}{74}$\n\nОтвет:\n\n4\n\n---\n\n## Пример 2 [hideNumbers]\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/f98332c7-6796-485a-8035-554da1e4be37)\n\n\nОдно из чисел  отмечено на прямой точкой $A$. Какое это число?\n\n1) $\\frac{91}{82}$\n\n2) $\\frac{109}{82}$\n\n3) $\\frac{591}{82}$\n\n4) $\\frac{103}{82}$\n\nОтвет:\n\n3\n\n---\n\n## Пример 3 [hideNumbers]\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/5db5dc52-e686-43a2-b387-07c44f154665)\n\n\nОдно из чисел  отмечено на прямой точкой $A$. Какое это число?\n\n1) $\\frac{526}{67}$\n\n2) $\\frac{83}{67}$\n\n3) $\\frac{147}{67}$\n\n4) $\\frac{85}{67}$\n\nОтвет:\n\n1\n\n---\n\n## Пример 4 [hideNumbers]\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/c1e74df3-8c2b-4ca0-aee8-74f40723f8f8)\n\n\nОдно из чисел  отмечено на прямой точкой $A$. Какое это число?\n\n1) $\\frac{146}{25}$\n\n2) $\\frac{83}{25}$\n\n3) $\\frac{42}{25}$\n\n4) $\\frac{93}{25}$\n\nОтвет:\n\n1\n\n---\n\n## Пример 5 [hideNumbers]\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/df7042da-4d2f-4b0b-8fde-768dd336b75b)\n\n\nОдно из чисел  отмечено на прямой точкой $A$. Какое это число?\n\n1) $\\frac{303}{44}$\n\n2) $\\frac{47}{44}$\n\n3) $\\frac{147}{44}$\n\n4) $\\frac{63}{44}$\n\nОтвет:\n\n1\n\n---\n\n## Пример 6 [showNumbers]\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/20773728-2337-4906-a4cb-9fecebf4a142)\n\n\nОдно из чисел $\\frac{663}{82}, \\frac{125}{82}, \\frac{145}{82}, \\frac{117}{82}$ отмечено на прямой точкой $A$. Какое это число?\n\n1) $\\frac{117}{82}$\n\n2) $\\frac{125}{82}$\n\n3) $\\frac{663}{82}$\n\n4) $\\frac{145}{82}$\n\nОтвет:\n\n3\n\n---\n\n## Пример 7 [showNumbers]\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/bcf40e24-51e6-413c-9060-dabf77f4d718)\n\n\nОдно из чисел $\\frac{80}{63}, \\frac{113}{63}, \\frac{130}{63}, \\frac{122}{63}$ отмечено на прямой точкой $A$. Какое это число?\n\n1) $\\frac{122}{63}$\n\n2) $\\frac{113}{63}$\n\n3) $\\frac{80}{63}$\n\n4) $\\frac{130}{63}$\n\nОтвет:\n\n3\n\n---\n\n## Пример 8 [showNumbers]\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/40960333-7759-45fd-a5c1-30753ba37c4b)\n\n\nОдно из чисел $\\frac{87}{14}, \\frac{47}{14}, \\frac{107}{14}, \\frac{97}{14}$ отмечено на прямой точкой $A$. Какое это число?\n\n1) $\\frac{87}{14}$\n\n2) $\\frac{97}{14}$\n\n3) $\\frac{47}{14}$\n\n4) $\\frac{107}{14}$\n\nОтвет:\n\n1\n\n---\n\n## Пример 9 [showNumbers]\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/4a7f8381-cc50-4fb2-8cdc-db3a74ea442b)\n\n\nОдно из чисел $\\frac{151}{65}, \\frac{83}{65}, \\frac{99}{65}, \\frac{81}{65}$ отмечено на прямой точкой $A$. Какое это число?\n\n1) $\\frac{81}{65}$\n\n2) $\\frac{83}{65}$\n\n3) $\\frac{151}{65}$\n\n4) $\\frac{99}{65}$\n\nОтвет:\n\n3\n\n---\n\n## Пример 10 [showNumbers]\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/9fff7084-80f9-425c-b302-7700fad14264)\n\n\nОдно из чисел $\\frac{254}{39}, \\frac{109}{39}, \\frac{94}{39}, \\frac{142}{39}$ отмечено на прямой точкой $A$. Какое это число?\n\n1) $\\frac{254}{39}$\n\n2) $\\frac{142}{39}$\n\n3) $\\frac{94}{39}$\n\n4) $\\frac{109}{39}$\n\nОтвет:\n\n1\n\n</details>",
+      "author_association": "COLLABORATOR",
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7383534454/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "performed_via_github_app": null,
+      "minimized": null
     }
   ],
   "reviews": [],
@@ -1861,7 +1907,7 @@
       "source_title": "Update task 509729 in category 4",
       "source_url": "https://github.com/nickkolok/chas-ege/pull/3554",
       "source_is_pr": true,
-      "source_state": "open",
+      "source_state": "closed",
       "source_user": "SugarHedgehog"
     }
   ],
