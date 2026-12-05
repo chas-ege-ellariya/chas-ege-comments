@@ -1244,7 +1244,18 @@
       "minimized": null
     }
   ],
-  "reviews": null,
-  "cross_references": null,
-  "incomplete": true
+  "reviews": [],
+  "cross_references": [
+    {
+      "actor": "chas-ege-marta",
+      "created_at": "2026-12-01T15:31:02Z",
+      "source_number": 1537,
+      "source_title": "newTask_27074",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/1537",
+      "source_is_pr": true,
+      "source_state": "open",
+      "source_user": "SugarHedgehog"
+    }
+  ],
+  "incomplete": false
 }
