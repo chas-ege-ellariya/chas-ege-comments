@@ -1087,8 +1087,8 @@
         "site_admin": false
       },
       "created_at": "2026-11-30T11:27:23Z",
-      "updated_at": "2026-12-04T00:07:33Z",
-      "body": "<details>\n<summary>ПРИМЕРЫ_ЗАДАЧ `zdn/matoge2024/9/1115560.js` 688da4c2d330fc480afc5a6fc05c6761b69ade6f сборка d1e2d29215558f08a8fe487ab0fbd5c3d3ce803f</summary>\n\n## Пример 1\n\nТекст задания:\n\nНайдите корень уравнения \n```math\n-23+\\frac{-14x+28}{20}=\\frac{11x}{10}\n```\n\n\nОтвет:\n\n-12\n\n---\n\n## Пример 2\n\nТекст задания:\n\nНайдите корень уравнения \n```math\n\\frac{13x}{-15}=\\frac{-11x+11}{5}+4\n```\n\n\nОтвет:\n\n4,65\n\n---\n\n## Пример 3\n\nТекст задания:\n\nНайдите корень уравнения \n```math\n\\frac{-4x}{20}=\\frac{4x+7}{-26}-28\n```\n\n\nОтвет:\n\n612,5\n\n---\n\n## Пример 4\n\nТекст задания:\n\nНайдите корень уравнения \n```math\n28+\\frac{-8x-3}{-2}=\\frac{26x}{19}\n```\n\n\nОтвет:\n\n-11,21\n\n---\n\n## Пример 5\n\nТекст задания:\n\nНайдите корень уравнения \n```math\n\\frac{11x}{3}=17+\\frac{-23x+27}{-4}\n```\n\n\nОтвет:\n\n-4,92\n\n</details>",
+      "updated_at": "2026-12-06T12:47:32Z",
+      "body": "<details>\n<summary>ПРИМЕРЫ_ЗАДАЧ `zdn/matoge2024/9/1115560.js` 688da4c2d330fc480afc5a6fc05c6761b69ade6f сборка bfa2d090930c9a6c742432f9fb39d75686d6ae4e</summary>\n\n## Пример 1\n\nТекст задания:\n\nНайдите корень уравнения \n```math\n\\frac{-6x}{15}=\\frac{10x-5}{-26}-18\n```\n\n\nОтвет:\n\n1157,5\n\n---\n\n## Пример 2\n\nТекст задания:\n\nНайдите корень уравнения \n```math\n\\frac{-16x+30}{12}+2=\\frac{-30x}{10}\n```\n\n\nОтвет:\n\n-2,7\n\n---\n\n## Пример 3\n\nТекст задания:\n\nНайдите корень уравнения \n```math\n25+\\frac{23x+5}{-9}=\\frac{18x}{-14}\n```\n\n\nОтвет:\n\n19,25\n\n---\n\n## Пример 4\n\nТекст задания:\n\nНайдите корень уравнения \n```math\n\\frac{7x}{3}=\\frac{-5x+7}{-2}+24\n```\n\n\nОтвет:\n\n-123\n\n---\n\n## Пример 5\n\nТекст задания:\n\nНайдите корень уравнения \n```math\n\\frac{-2x-27}{11}-17=\\frac{3x}{-22}\n```\n\n\nОтвет:\n\n-428\n\n</details>",
       "author_association": "COLLABORATOR",
       "reactions": {
         "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7277049705/reactions",
