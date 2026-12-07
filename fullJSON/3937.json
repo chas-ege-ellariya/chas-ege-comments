@@ -738,7 +738,7 @@
       "minimized": null
     }
   ],
-  "reviews": [],
+  "reviews": null,
   "cross_references": [
     {
       "actor": "nickkolok",
@@ -761,5 +761,5 @@
       "source_user": "chas-ege-selena"
     }
   ],
-  "incomplete": false
+  "incomplete": true
 }
