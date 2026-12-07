@@ -2808,7 +2808,7 @@
       "minimized": null
     }
   ],
-  "reviews": null,
+  "reviews": [],
   "cross_references": [
     {
       "actor": "kira-dry-everywhere",
@@ -2841,5 +2841,5 @@
       "source_user": "chas-ege-selena"
     }
   ],
-  "incomplete": true
+  "incomplete": false
 }

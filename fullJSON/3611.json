@@ -1750,7 +1750,7 @@
       "minimized": null
     }
   ],
-  "reviews": null,
+  "reviews": [],
   "cross_references": [],
-  "incomplete": true
+  "incomplete": false
 }
