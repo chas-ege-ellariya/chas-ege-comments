@@ -979,6 +979,26 @@
       "source_is_pr": true,
       "source_state": "open",
       "source_user": "chas-ege-ellariya"
+    },
+    {
+      "actor": "chas-ege-ellariya",
+      "created_at": "2026-12-08T23:01:04Z",
+      "source_number": 4036,
+      "source_title": "[script] consumers-diff: переименованные метки preference — в подробностях «изменился»",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/4036",
+      "source_is_pr": true,
+      "source_state": "open",
+      "source_user": "chas-ege-ellariya"
+    },
+    {
+      "actor": "chas-ege-ellariya",
+      "created_at": "2026-12-08T23:02:39Z",
+      "source_number": 4037,
+      "source_title": "[md] how_to_review_PR, «байт в байт»: правка только шаблона — два коммита на одной сборке",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/4037",
+      "source_is_pr": true,
+      "source_state": "open",
+      "source_user": "chas-ege-ellariya"
     }
   ],
   "incomplete": false
