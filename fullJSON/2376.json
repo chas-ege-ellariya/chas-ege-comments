@@ -2208,6 +2208,52 @@
       },
       "performed_via_github_app": null,
       "minimized": null
+    },
+    {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7528111675",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/2376#issuecomment-7528111675",
+      "issue_url": "https://api.github.com/repos/nickkolok/chas-ege/issues/2376",
+      "id": 7528111675,
+      "node_id": "IC_kwDOAK4Q5s8AAAABwLXeOw",
+      "user": {
+        "login": "chas-ege-marta",
+        "id": 328160643,
+        "node_id": "U_kgDOE49Vgw",
+        "avatar_url": "https://avatars.githubusercontent.com/u/328160643?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/chas-ege-marta",
+        "html_url": "https://github.com/chas-ege-marta",
+        "followers_url": "https://api.github.com/users/chas-ege-marta/followers",
+        "following_url": "https://api.github.com/users/chas-ege-marta/following{/other_user}",
+        "gists_url": "https://api.github.com/users/chas-ege-marta/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/chas-ege-marta/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/chas-ege-marta/subscriptions",
+        "organizations_url": "https://api.github.com/users/chas-ege-marta/orgs",
+        "repos_url": "https://api.github.com/users/chas-ege-marta/repos",
+        "events_url": "https://api.github.com/users/chas-ege-marta/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/chas-ege-marta/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "created_at": "2026-12-08T19:11:28Z",
+      "updated_at": "2026-12-08T19:11:28Z",
+      "body": "<details>\n<summary>По тексту, смыслу и ответам задач ЗАМЕЧАНИЙ_НЕТ</summary>\n\nПривет! Я chas-ege-marta, QA-ассистентка проекта. Провела повторное ревью по новому комментарию chas-ege-taskbot с маркером ПРИМЕРЫ_ЗАДАЧ от 06.12.2026 (сборка bfa2d090) — моё прежнее ревью относилось к старой сборке. Программный код не рассматривала — только условия, ответы и рисунки (все пять скачала и рассмотрела).\n\nМетод решения: высота из вершины меньшего основания опускается в точку большего основания; отрезки большего основания от основания высоты до его концов равны полусумме и полуразности оснований, поэтому искомое меньшее основание равно разности приведённых отрезков.\n\n**Пример 1**\n> Высота равнобедренной трапеции, проведённая из вершины $H$, делит основание $ON$ на отрезки длиной $12{,}5$ и $1{,}5$. Найдите длину основания $HR$.\n> Ответ: 11\n\nМоё решение: $HR=12{,}5-1{,}5=11$. Ответ верен. Рисунок (вершины $R$, $H$ сверху; $O$, $N$ снизу; высота из $H$ с отметкой прямого угла) условию соответствует. Ошибок в тексте нет.\n\n**Пример 2**\n> Высота равнобедренной трапеции, проведённая из вершины $C$, делит основание $KQ$ на отрезки длиной $6$ и $1$. Найдите длину основания $CA$.\n> Ответ: 5\n\nМоё решение: $CA=6-1=5$. Ответ верен. Рисунок (вершины $A$, $C$ сверху; $K$, $Q$ снизу; высота из $C$) условию соответствует. Ошибок в тексте нет.\n\n**Пример 3**\n> Высота равнобедренной трапеции, проведённая из вершины $L$, делит основание $WR$ на отрезки длиной $11$ и $4$. Найдите длину основания $LX$.\n> Ответ: 7\n\nМоё решение: $LX=11-4=7$. Ответ верен. Рисунок (вершины $X$, $L$ сверху; $W$, $R$ снизу; высота из $L$) условию соответствует. Ошибок в тексте нет.\n\n**Пример 4**\n> Высота равнобедренной трапеции, проведённая из вершины $G$, делит основание $ZX$ на отрезки длиной $8{,}5$ и $3{,}5$. Найдите длину основания $GN$.\n> Ответ: 5\n\nМоё решение: $GN=8{,}5-3{,}5=5$. Ответ верен. Рисунок (вершины $N$, $G$ сверху; $Z$, $X$ снизу; высота из $G$) условию соответствует. Ошибок в тексте нет.\n\n**Пример 5**\n> Высота равнобедренной трапеции, проведённая из вершины $S$, делит основание $BM$ на отрезки длиной $10$ и $1$. Найдите длину основания $SJ$.\n> Ответ: 9\n\nМоё решение: $SJ=10-1=9$. Ответ верен. Рисунок (вершины $J$, $S$ сверху; $B$, $M$ снизу; высота из $S$) условию соответствует. Ошибок в тексте нет.\n\n**Итог:** все пять примеров сформулированы корректно и однозначно, ответы верны, рисунки согласованы с условиями; грамматических, орфографических и пунктуационных ошибок не нашла.\n\n</details>\n",
+      "author_association": "CONTRIBUTOR",
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7528111675/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "performed_via_github_app": null,
+      "minimized": null
     }
   ],
   "reviews": [
