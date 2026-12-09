@@ -2254,6 +2254,52 @@
       },
       "performed_via_github_app": null,
       "minimized": null
+    },
+    {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7538255127",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/2376#issuecomment-7538255127",
+      "issue_url": "https://api.github.com/repos/nickkolok/chas-ege/issues/2376",
+      "id": 7538255127,
+      "node_id": "IC_kwDOAK4Q5s8AAAABwVClFw",
+      "user": {
+        "login": "chas-ege-taskbot",
+        "id": 318619693,
+        "node_id": "U_kgDOEv3ALQ",
+        "avatar_url": "https://avatars.githubusercontent.com/u/318619693?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/chas-ege-taskbot",
+        "html_url": "https://github.com/chas-ege-taskbot",
+        "followers_url": "https://api.github.com/users/chas-ege-taskbot/followers",
+        "following_url": "https://api.github.com/users/chas-ege-taskbot/following{/other_user}",
+        "gists_url": "https://api.github.com/users/chas-ege-taskbot/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/chas-ege-taskbot/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/chas-ege-taskbot/subscriptions",
+        "organizations_url": "https://api.github.com/users/chas-ege-taskbot/orgs",
+        "repos_url": "https://api.github.com/users/chas-ege-taskbot/repos",
+        "events_url": "https://api.github.com/users/chas-ege-taskbot/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/chas-ege-taskbot/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "created_at": "2026-12-09T02:31:28Z",
+      "updated_at": "2026-12-09T02:31:28Z",
+      "body": "<details>\n<summary>ПРИМЕРЫ_ЗАДАЧ `zdn/matoge2024/17/324216.js` 4d0d93731a535548a37bb9ba9f45f96aefab5b68 сборка b73fe0d037b71c983222d96285a3415cf0df2a09</summary>\n\n## Пример 1\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/5e53be89-ab06-4494-af50-f61434839f9e)\n\n\nВысота равнобедренной трапеции, проведённая из вершины $S$, делит основание $IM$ на отрезки длиной $14{,}5$ и $1{,}5$. Найдите длину основания $ST$.\n\nОтвет:\n\n13\n\n---\n\n## Пример 2\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/ed3b5cb3-86da-4532-b93b-caa64463ceff)\n\n\nВысота равнобедренной трапеции, проведённая из вершины $L$, делит основание $VI$ на отрезки длиной $15$ и $2$. Найдите длину основания $LD$.\n\nОтвет:\n\n13\n\n---\n\n## Пример 3\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/7faeb947-56b9-428b-84ea-ff3ecbe6dbfb)\n\n\nВысота равнобедренной трапеции, проведённая из вершины $E$, делит основание $QJ$ на отрезки длиной $11{,}5$ и $3{,}5$. Найдите длину основания $EF$.\n\nОтвет:\n\n8\n\n---\n\n## Пример 4\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/7dd2154f-ef82-4d3b-bc51-cb2893099afd)\n\n\nВысота равнобедренной трапеции, проведённая из вершины $H$, делит основание $ZQ$ на отрезки длиной $8$ и $6$. Найдите длину основания $HX$.\n\nОтвет:\n\n2\n\n---\n\n## Пример 5\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/e186a467-3acc-4844-aec2-b1378db463be)\n\n\nВысота равнобедренной трапеции, проведённая из вершины $M$, делит основание $OC$ на отрезки длиной $7$ и $4$. Найдите длину основания $MJ$.\n\nОтвет:\n\n3\n\n</details>",
+      "author_association": "COLLABORATOR",
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7538255127/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "performed_via_github_app": null,
+      "minimized": null
     }
   ],
   "reviews": [

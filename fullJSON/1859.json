@@ -1455,8 +1455,8 @@
         "site_admin": false
       },
       "created_at": "2026-12-03T13:57:01Z",
-      "updated_at": "2026-12-06T12:46:26Z",
-      "body": "<details>\n<summary>ПРИМЕРЫ_ЗАДАЧ `zdn/matoge2024/15/348758.js` f0f9cacd23e328bcc2513b8c06b8a2e833084867 сборка bfa2d090930c9a6c742432f9fb39d75686d6ae4e</summary>\n\n## Пример 1\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/b30a891e-5d20-43da-a23c-41ae82fe51b6)\n\n\nОдин из острых углов прямоугольного треугольника равен $53^{\\circ}$. Найдите его другой острый угол. Ответ дайте в градусах.\n\nОтвет:\n\n37\n\n---\n\n## Пример 2\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/7df22f98-f9a3-4c93-a50b-e52fa0ca256c)\n\n\nОдин из острых углов прямоугольного треугольника равен $37^{\\circ}$. Найдите его другой острый угол. Ответ дайте в градусах.\n\nОтвет:\n\n53\n\n---\n\n## Пример 3\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/9bffc799-428a-45b7-a122-166c7da74523)\n\n\nОдин из острых углов прямоугольного треугольника равен $45^{\\circ}$. Найдите его другой острый угол. Ответ дайте в градусах.\n\nОтвет:\n\n45\n\n---\n\n## Пример 4\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/57e5bd3b-b800-4ded-9af0-c7008fa0e077)\n\n\nОдин из острых углов прямоугольного треугольника равен $31^{\\circ}$. Найдите его другой острый угол. Ответ дайте в градусах.\n\nОтвет:\n\n59\n\n---\n\n## Пример 5\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/2e0ab1a5-0d56-4a40-8fcc-d15a13ebe18d)\n\n\nОдин из острых углов прямоугольного треугольника равен $45^{\\circ}$. Найдите его другой острый угол. Ответ дайте в градусах.\n\nОтвет:\n\n45\n\n</details>",
+      "updated_at": "2026-12-09T06:53:33Z",
+      "body": "<details>\n<summary>ПРИМЕРЫ_ЗАДАЧ `zdn/matoge2024/15/348758.js` f0f9cacd23e328bcc2513b8c06b8a2e833084867 сборка b73fe0d037b71c983222d96285a3415cf0df2a09</summary>\n\n## Пример 1\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/c218cecd-6b82-428b-a58a-e8189ee6a8fe)\n\n\nОдин из острых углов прямоугольного треугольника равен $45^{\\circ}$. Найдите его другой острый угол. Ответ дайте в градусах.\n\nОтвет:\n\n45\n\n---\n\n## Пример 2\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/8224faae-2032-4364-aea1-c3c12b404b6d)\n\n\nОдин из острых углов прямоугольного треугольника равен $49^{\\circ}$. Найдите его другой острый угол. Ответ дайте в градусах.\n\nОтвет:\n\n41\n\n---\n\n## Пример 3\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/1288a23c-49c9-4134-ab66-3efe16c576d8)\n\n\nОдин из острых углов прямоугольного треугольника равен $48^{\\circ}$. Найдите его другой острый угол. Ответ дайте в градусах.\n\nОтвет:\n\n42\n\n---\n\n## Пример 4\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/9ab9d20b-1c28-4a0a-ba7c-18fafd1a997a)\n\n\nОдин из острых углов прямоугольного треугольника равен $73^{\\circ}$. Найдите его другой острый угол. Ответ дайте в градусах.\n\nОтвет:\n\n17\n\n---\n\n## Пример 5\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/46fa9494-a84e-4883-86e0-0869f62b18ab)\n\n\nОдин из острых углов прямоугольного треугольника равен $32^{\\circ}$. Найдите его другой острый угол. Ответ дайте в градусах.\n\nОтвет:\n\n58\n\n</details>",
       "author_association": "COLLABORATOR",
       "reactions": {
         "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7380646815/reactions",
@@ -1606,7 +1606,7 @@
       "start_line": null,
       "original_start_line": null,
       "start_side": null,
-      "line": 40,
+      "line": 38,
       "original_line": 43,
       "side": "RIGHT",
       "author_association": "NONE",

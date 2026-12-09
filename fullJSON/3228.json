@@ -1380,6 +1380,52 @@
       },
       "performed_via_github_app": null,
       "minimized": null
+    },
+    {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7538187526",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/3228#issuecomment-7538187526",
+      "issue_url": "https://api.github.com/repos/nickkolok/chas-ege/issues/3228",
+      "id": 7538187526,
+      "node_id": "IC_kwDOAK4Q5s8AAAABwU-dBg",
+      "user": {
+        "login": "chas-ege-taskbot",
+        "id": 318619693,
+        "node_id": "U_kgDOEv3ALQ",
+        "avatar_url": "https://avatars.githubusercontent.com/u/318619693?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/chas-ege-taskbot",
+        "html_url": "https://github.com/chas-ege-taskbot",
+        "followers_url": "https://api.github.com/users/chas-ege-taskbot/followers",
+        "following_url": "https://api.github.com/users/chas-ege-taskbot/following{/other_user}",
+        "gists_url": "https://api.github.com/users/chas-ege-taskbot/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/chas-ege-taskbot/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/chas-ege-taskbot/subscriptions",
+        "organizations_url": "https://api.github.com/users/chas-ege-taskbot/orgs",
+        "repos_url": "https://api.github.com/users/chas-ege-taskbot/repos",
+        "events_url": "https://api.github.com/users/chas-ege-taskbot/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/chas-ege-taskbot/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "created_at": "2026-12-09T02:27:57Z",
+      "updated_at": "2026-12-09T02:27:57Z",
+      "body": "<details>\n<summary>ПРИМЕРЫ_ЗАДАЧ `zdn/matege2024b/13/509681.js` a6a6240c823f03a1f3ef04ceff153ea213ccc553 сборка b73fe0d037b71c983222d96285a3415cf0df2a09</summary>\n\n## Пример 1 [biggerGreaterThanSmaller]\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/47751a69-f1ba-46aa-a60f-796bc0e648b3)\n\n\nДаны два шара с радиусами 10 и 2. Во сколько раз объём большего шара больше объёма меньшего?\n\nОтвет:\n\n125\n\nРешение:\n\nОбозначим радиусы $R = 10$ и $r = 2$, тогда $\\frac{R}{r} = 5$. Объёмы шаров относятся как кубы радиусов: $\\left(\\frac{R}{r}\\right)^3 = 5^3 = 125$.\n\n---\n\n## Пример 2 [biggerGreaterThanSmaller]\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/930b2466-efc1-454b-84c3-12017ea62244)\n\n\nДаны два шара с радиусами 8 и 4. Во сколько раз объём большего шара больше объёма меньшего?\n\nОтвет:\n\n8\n\nРешение:\n\nОбозначим радиусы $R = 8$ и $r = 4$, тогда $\\frac{R}{r} = 2$. Объёмы шаров относятся как кубы радиусов: $\\left(\\frac{R}{r}\\right)^3 = 2^3 = 8$.\n\n---\n\n## Пример 3 [biggerGreaterThanSmaller]\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/e85007af-5c11-473f-b352-a46a22b1f1e8)\n\n\nДаны два шара с радиусами 6 и 2. Во сколько раз объём большего шара больше объёма меньшего?\n\nОтвет:\n\n27\n\nРешение:\n\nОбозначим радиусы $R = 6$ и $r = 2$, тогда $\\frac{R}{r} = 3$. Объёмы шаров относятся как кубы радиусов: $\\left(\\frac{R}{r}\\right)^3 = 3^3 = 27$.\n\n---\n\n## Пример 4 [biggerGreaterThanSmaller]\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/a2fc6c6c-15df-4c43-a55c-1e7374b1d204)\n\n\nДаны два шара с радиусами 7 и 1. Во сколько раз объём большего шара больше объёма меньшего?\n\nОтвет:\n\n343\n\nРешение:\n\nОбозначим радиусы $R = 7$ и $r = 1$, тогда $\\frac{R}{r} = 7$. Объёмы шаров относятся как кубы радиусов: $\\left(\\frac{R}{r}\\right)^3 = 7^3 = 343$.\n\n---\n\n## Пример 5 [biggerGreaterThanSmaller]\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/9c592aad-d637-4877-8835-43a296baa8c1)\n\n\nДаны два шара с радиусами 6 и 2. Во сколько раз площадь поверхности большего шара больше площади поверхности меньшего?\n\nОтвет:\n\n9\n\nРешение:\n\nОбозначим радиусы $R = 6$ и $r = 2$, тогда $\\frac{R}{r} = 3$. Площади поверхностей шаров относятся как квадраты радиусов: $\\left(\\frac{R}{r}\\right)^2 = 3^2 = 9$.\n\n---\n\n## Пример 6 [smallerLessThanBigger]\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/5e74bc21-4ad3-4b8a-928b-c65883c88530)\n\n\nДаны два шара с радиусами 9 и 3. Во сколько раз площадь поверхности меньшего шара меньше площади поверхности большего?\n\nОтвет:\n\n9\n\nРешение:\n\nОбозначим радиусы $R = 9$ и $r = 3$, тогда $\\frac{R}{r} = 3$. Площади поверхностей шаров относятся как квадраты радиусов: $\\left(\\frac{R}{r}\\right)^2 = 3^2 = 9$.\n\n---\n\n## Пример 7 [smallerLessThanBigger]\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/4c67bb7c-95fe-40f8-920b-c6f14638fd4b)\n\n\nДаны два шара с радиусами 6 и 1. Во сколько раз объём меньшего шара меньше объёма большего?\n\nОтвет:\n\n216\n\nРешение:\n\nОбозначим радиусы $R = 6$ и $r = 1$, тогда $\\frac{R}{r} = 6$. Объёмы шаров относятся как кубы радиусов: $\\left(\\frac{R}{r}\\right)^3 = 6^3 = 216$.\n\n---\n\n## Пример 8 [smallerLessThanBigger]\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/de8ca7aa-b098-406f-b564-ba83d238ea72)\n\n\nДаны два шара с радиусами 3 и 1. Во сколько раз площадь поверхности меньшего шара меньше площади поверхности большего?\n\nОтвет:\n\n9\n\nРешение:\n\nОбозначим радиусы $R = 3$ и $r = 1$, тогда $\\frac{R}{r} = 3$. Площади поверхностей шаров относятся как квадраты радиусов: $\\left(\\frac{R}{r}\\right)^2 = 3^2 = 9$.\n\n---\n\n## Пример 9 [smallerLessThanBigger]\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/a80c113b-fe75-413c-9412-b815e8fc8c6e)\n\n\nДаны два шара с радиусами 6 и 1. Во сколько раз объём меньшего шара меньше объёма большего?\n\nОтвет:\n\n216\n\nРешение:\n\nОбозначим радиусы $R = 6$ и $r = 1$, тогда $\\frac{R}{r} = 6$. Объёмы шаров относятся как кубы радиусов: $\\left(\\frac{R}{r}\\right)^3 = 6^3 = 216$.\n\n---\n\n## Пример 10 [smallerLessThanBigger]\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/d215a080-60b0-4fc8-97e6-19a5949ad57e)\n\n\nДаны два шара с радиусами 12 и 2. Во сколько раз объём меньшего шара меньше объёма большего?\n\nОтвет:\n\n216\n\nРешение:\n\nОбозначим радиусы $R = 12$ и $r = 2$, тогда $\\frac{R}{r} = 6$. Объёмы шаров относятся как кубы радиусов: $\\left(\\frac{R}{r}\\right)^3 = 6^3 = 216$.\n\n</details>",
+      "author_association": "COLLABORATOR",
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7538187526/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "performed_via_github_app": null,
+      "minimized": null
     }
   ],
   "reviews": [
