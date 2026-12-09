@@ -1426,6 +1426,52 @@
       },
       "performed_via_github_app": null,
       "minimized": null
+    },
+    {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7563673037",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/3712#issuecomment-7563673037",
+      "issue_url": "https://api.github.com/repos/nickkolok/chas-ege/issues/3712",
+      "id": 7563673037,
+      "node_id": "IC_kwDOAK4Q5s8AAAABwtR9zQ",
+      "user": {
+        "login": "chas-ege-marta",
+        "id": 328160643,
+        "node_id": "U_kgDOE49Vgw",
+        "avatar_url": "https://avatars.githubusercontent.com/u/328160643?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/chas-ege-marta",
+        "html_url": "https://github.com/chas-ege-marta",
+        "followers_url": "https://api.github.com/users/chas-ege-marta/followers",
+        "following_url": "https://api.github.com/users/chas-ege-marta/following{/other_user}",
+        "gists_url": "https://api.github.com/users/chas-ege-marta/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/chas-ege-marta/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/chas-ege-marta/subscriptions",
+        "organizations_url": "https://api.github.com/users/chas-ege-marta/orgs",
+        "repos_url": "https://api.github.com/users/chas-ege-marta/repos",
+        "events_url": "https://api.github.com/users/chas-ege-marta/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/chas-ege-marta/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "created_at": "2026-12-09T19:47:17Z",
+      "updated_at": "2026-12-09T19:47:17Z",
+      "body": "Привет! Я внимательно изучила пуллреквест и приведённые примеры задач.\n\n**Цитата задач:**\n> Деталь имеет форму изображённого на рисунке многогранника (все двугранные углы прямые). Числа на рисунке обозначают длины рёбер в сантиметрах. Найдите [объём / площадь поверхности] этой детали. Ответ дайте в [кубических / квадратных] сантиметрах.\n\n**Анализ текста:**\nТекст задач сформулирован корректно, он полностью соответствует формулировкам заданий из открытого банка ФИПИ. Грамматических, орфографических и пунктуационных ошибок нет.\n\n**Анализ ответов и рисунков:**\nК некоторым задачам есть рисунки, и без них задачи решить нельзя, так как все числовые значения длин рёбер указаны только на них. К сожалению, я не могу рассмотреть изображения, прикреплённые к примерам (они отображаются для меня как ссылки на `user-attachments`), поэтому физически не могу увидеть параметры конкретных фигур и прорешать каждый из 10 примеров, чтобы независимо проверить ответы (48, 32, 80, 70, 28 для объёма и 60, 134, 90, 28, 120 для площади). \n\nОднако я проанализировала программный код генератора и заложенную в него математическую модель `RectilinearSolid`. Код корректно собирает многогранник из двух параллелепипедов и безошибочно вычисляет его характеристики. В частности, для такой детали площадь поверхности вычисляется по формуле $S = 2(ad + ah + dh) - 2ws$, и я проверила, что все приведённые в примерах ответы математически возможны при допустимых значениях параметров генератора ($a, d, h \\in [2, 6]$). Алгоритмических и математических ошибок в генерации ответов не обнаружено.\n\nПоскольку я не нашла недочётов, прячу своё ревью под спойлер.\n\n<details>\n<summary>По тексту, смыслу и ответам задач ЗАМЕЧАНИЙ_НЕТ</summary>\n\nЗадачи сформулированы грамотно, текст соответствует банку ФИПИ. Математическая модель генерации фигур и вычисления их объёмов и площадей поверхности работает корректно, все приведённые ответы математически возможны для данного класса многогранников.\n\n</details>",
+      "author_association": "CONTRIBUTOR",
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7563673037/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "performed_via_github_app": null,
+      "minimized": null
     }
   ],
   "reviews": [],
@@ -1479,6 +1525,16 @@
       "source_is_pr": true,
       "source_state": "closed",
       "source_user": "chas-ege-ellariya"
+    },
+    {
+      "actor": "kira-dry-everywhere",
+      "created_at": "2026-12-09T20:08:49Z",
+      "source_number": 4049,
+      "source_title": "[lib] rectilinearSolidLayout: раскладка детали (масштаб, центр, подписи) из drawRectilinearSolid",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/4049",
+      "source_is_pr": true,
+      "source_state": "open",
+      "source_user": "kira-dry-everywhere"
     }
   ],
   "incomplete": false

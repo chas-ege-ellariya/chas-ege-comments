@@ -1617,6 +1617,16 @@
       "source_is_pr": true,
       "source_state": "closed",
       "source_user": "chas-ege-ellariya"
+    },
+    {
+      "actor": "kira-dry-everywhere",
+      "created_at": "2026-12-09T20:08:49Z",
+      "source_number": 4049,
+      "source_title": "[lib] rectilinearSolidLayout: раскладка детали (масштаб, центр, подписи) из drawRectilinearSolid",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/4049",
+      "source_is_pr": true,
+      "source_state": "open",
+      "source_user": "kira-dry-everywhere"
     }
   ],
   "incomplete": false
