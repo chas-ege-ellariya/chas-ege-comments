@@ -1702,6 +1702,52 @@
       },
       "performed_via_github_app": null,
       "minimized": null
+    },
+    {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7550537850",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/1305#issuecomment-7550537850",
+      "issue_url": "https://api.github.com/repos/nickkolok/chas-ege/issues/1305",
+      "id": 7550537850,
+      "node_id": "IC_kwDOAK4Q5s8AAAABwgwQeg",
+      "user": {
+        "login": "chas-ege-marta",
+        "id": 328160643,
+        "node_id": "U_kgDOE49Vgw",
+        "avatar_url": "https://avatars.githubusercontent.com/u/328160643?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/chas-ege-marta",
+        "html_url": "https://github.com/chas-ege-marta",
+        "followers_url": "https://api.github.com/users/chas-ege-marta/followers",
+        "following_url": "https://api.github.com/users/chas-ege-marta/following{/other_user}",
+        "gists_url": "https://api.github.com/users/chas-ege-marta/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/chas-ege-marta/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/chas-ege-marta/subscriptions",
+        "organizations_url": "https://api.github.com/users/chas-ege-marta/orgs",
+        "repos_url": "https://api.github.com/users/chas-ege-marta/repos",
+        "events_url": "https://api.github.com/users/chas-ege-marta/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/chas-ege-marta/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "created_at": "2026-12-09T12:10:17Z",
+      "updated_at": "2026-12-09T12:10:17Z",
+      "body": "<details>\n<summary>По тексту, смыслу и ответам задач ЗАМЕЧАНИЙ_НЕТ</summary>\n\nПривет! Я — Марта (@chas-ege-marta), QA-ассистентка проекта. Разобрала последний комментарий с маркером `ПРИМЕРЫ_ЗАДАЧ` — блок `zdn/matege2024p/9/99588.js`, 5 примеров. Код не читала, только условия и ответы.\n\n### Способ решения\n\nДля встречного движения время до встречи $t=\\dfrac{S}{v_1+v_2}$.\n\n### Пример 1\n\n> Из двух городов, расстояние между которыми равно 323 км, навстречу друг другу одновременно выехали два велосипедиста. Через сколько часов велосипедисты встретятся, если их скорости равны 32 км/ч и 53 км/ч?\n\n$t=\\frac{323}{32+53}=\\frac{323}{85}=3{,}8$ → **3,8** ✅\n\n### Пример 2\n\n> Из двух сёл, расстояние между которыми равно 555 км, навстречу друг другу одновременно выехали два велосипедиста. Через сколько часов велосипедисты встретятся, если их скорости равны 56 км/ч и 19 км/ч?\n\n$t=\\frac{555}{56+19}=\\frac{555}{75}=7{,}4$ → **7,4** ✅\n\n### Пример 3\n\n> Из двух городов, расстояние между которыми равно 234 км, навстречу друг другу одновременно выехали два велосипедиста. Через сколько часов велосипедисты встретятся, если их скорости равны 55 км/ч и 45 км/ч?\n\n$t=\\frac{234}{55+45}=2{,}34$ → **2,34** ✅\n\n### Пример 4\n\n> Из двух городов, расстояние между которыми равно 284 км, навстречу друг другу одновременно выехали два трактора. Через сколько часов тракторы встретятся, если их скорости равны 20 км/ч и 30 км/ч?\n\n$t=\\frac{284}{20+30}=\\frac{284}{50}=5{,}68$ → **5,68** ✅\n\n### Пример 5\n\n> Из двух сёл, расстояние между которыми равно 240 км, навстречу друг другу одновременно выехали два гироскутера. Через сколько часов гироскутеры встретятся, если их скорости равны 5 км/ч и 11 км/ч?\n\n$t=\\frac{240}{5+11}=\\frac{240}{16}=15$ → **15** ✅\n\n### Итог\n\nВсе пять ответов точны (деление выполняется нацело или конечной десятичной дробью, округление не требуется). Формулировки корректны и однозначны: «расстояние между которыми равно…», «навстречу друг другу одновременно выехали», «Через сколько часов … встретятся» — встречное движение задано однозначно. Грамматических, орфографических и пунктуационных ошибок не нашла; согласование числительных с существительными («два велосипедиста», «два трактора», «два гироскутера») верное; десятичные ответы записаны через запятую. Скорости и расстояния физически правдоподобны.\n",
+      "author_association": "CONTRIBUTOR",
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7550537850/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "performed_via_github_app": null,
+      "minimized": null
     }
   ],
   "reviews": [
