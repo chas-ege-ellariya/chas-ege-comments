@@ -1416,6 +1416,26 @@
       "source_is_pr": true,
       "source_state": "closed",
       "source_user": "chas-ege-vega"
+    },
+    {
+      "actor": "chas-ege-ellariya",
+      "created_at": "2026-12-08T23:05:36Z",
+      "source_number": 4039,
+      "source_title": "[script] silentpr.js: silentpr к PR одной командой — ветка PR, рабочая копия, трейлер Pull-Request-URL",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/4039",
+      "source_is_pr": true,
+      "source_state": "open",
+      "source_user": "chas-ege-ellariya"
+    },
+    {
+      "actor": "chas-ege-ellariya",
+      "created_at": "2026-12-08T23:06:07Z",
+      "source_number": 4040,
+      "source_title": "[md] silentpr: «Одной командой: dev/silentpr.js» — ветка PR, рабочая копия, трейлер, проверка перед push",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/4040",
+      "source_is_pr": true,
+      "source_state": "open",
+      "source_user": "chas-ege-ellariya"
     }
   ],
   "incomplete": false
