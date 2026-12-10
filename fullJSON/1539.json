@@ -1363,8 +1363,8 @@
         "site_admin": false
       },
       "created_at": "2026-12-02T00:12:20Z",
-      "updated_at": "2026-12-09T13:46:22Z",
-      "body": "<details>\n<summary>ПРИМЕРЫ_ЗАДАЧ `zdn/matege2024p/3/245341.js` 85084c24116af76ab3b8367b87065b8438fe0162 сборка df82f2ab6ef00aecd14dbc265f99377e4e70ff88</summary>\n\nЗАДАЧА_НЕ_ГЕНЕРИРУЕТСЯ\n\n</details>",
+      "updated_at": "2026-12-10T03:35:36Z",
+      "body": "<details>\n<summary>ПРИМЕРЫ_ЗАДАЧ `zdn/matege2024p/3/245341.js` 85084c24116af76ab3b8367b87065b8438fe0162 сборка 89429f6cea668c3afcac9dfa5c7841f5f1eb5f08</summary>\n\nЗАДАЧА_НЕ_ГЕНЕРИРУЕТСЯ\n\n</details>",
       "author_association": "COLLABORATOR",
       "reactions": {
         "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7330267521/reactions",
