@@ -1317,8 +1317,8 @@
         "site_admin": false
       },
       "created_at": "2026-12-06T11:21:35Z",
-      "updated_at": "2026-12-10T04:14:13Z",
-      "body": "<details>\n<summary>ПРИМЕРЫ_ЗАДАЧ `zdn/matege2024b/11/511720.js` 2355edd43763bec442813ea2c551fe22a771f651 сборка 89429f6cea668c3afcac9dfa5c7841f5f1eb5f08</summary>\n\n## Пример 1 [объём]\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/fae4908c-4aa2-4674-971f-eb44c3afa05e)\n\n\nДеталь имеет форму изображённого на рисунке многогранника (все двугранные углы прямые). Числа на рисунке обозначают длины рёбер в сантиметрах. Найдите объём этой детали. Ответ дайте в кубических сантиметрах.\n\nОтвет:\n\n20\n\n---\n\n## Пример 2 [объём]\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/37353bd8-87a5-4dab-8c20-5273f4b3b6aa)\n\n\nДеталь имеет форму изображённого на рисунке многогранника (все двугранные углы прямые). Числа на рисунке обозначают длины рёбер в сантиметрах. Найдите объём этой детали. Ответ дайте в кубических сантиметрах.\n\nОтвет:\n\n30\n\n---\n\n## Пример 3 [объём]\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/da5be63f-ba9a-4770-a966-f2dec5ef9b7e)\n\n\nДеталь имеет форму изображённого на рисунке многогранника (все двугранные углы прямые). Числа на рисунке обозначают длины рёбер в сантиметрах. Найдите объём этой детали. Ответ дайте в кубических сантиметрах.\n\nОтвет:\n\n72\n\n---\n\n## Пример 4 [объём]\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/1d32d6d2-25e3-4c4a-a9f7-e693b270b4f7)\n\n\nДеталь имеет форму изображённого на рисунке многогранника (все двугранные углы прямые). Числа на рисунке обозначают длины рёбер в сантиметрах. Найдите объём этой детали. Ответ дайте в кубических сантиметрах.\n\nОтвет:\n\n60\n\n---\n\n## Пример 5 [объём]\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/ad7b2024-b71f-4324-98b2-d341179a247d)\n\n\nДеталь имеет форму изображённого на рисунке многогранника (все двугранные углы прямые). Числа на рисунке обозначают длины рёбер в сантиметрах. Найдите объём этой детали. Ответ дайте в кубических сантиметрах.\n\nОтвет:\n\n16\n\n---\n\n## Пример 6 [площадь поверхности]\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/73bfb9d6-c69d-49d7-9e63-0403e6251672)\n\n\nДеталь имеет форму изображённого на рисунке многогранника (все двугранные углы прямые). Числа на рисунке обозначают длины рёбер в сантиметрах. Найдите площадь поверхности этой детали. Ответ дайте в квадратных сантиметрах.\n\nОтвет:\n\n48\n\n---\n\n## Пример 7 [площадь поверхности]\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/dba3b9d9-a450-45f6-9067-c259007f03b8)\n\n\nДеталь имеет форму изображённого на рисунке многогранника (все двугранные углы прямые). Числа на рисунке обозначают длины рёбер в сантиметрах. Найдите площадь поверхности этой детали. Ответ дайте в квадратных сантиметрах.\n\nОтвет:\n\n114\n\n---\n\n## Пример 8 [площадь поверхности]\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/77b74cc4-c416-4ba4-a0cf-72f3abbc885a)\n\n\nДеталь имеет форму изображённого на рисунке многогранника (все двугранные углы прямые). Числа на рисунке обозначают длины рёбер в сантиметрах. Найдите площадь поверхности этой детали. Ответ дайте в квадратных сантиметрах.\n\nОтвет:\n\n100\n\n---\n\n## Пример 9 [площадь поверхности]\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/88c5026d-1760-4905-817f-01e9f9827ec9)\n\n\nДеталь имеет форму изображённого на рисунке многогранника (все двугранные углы прямые). Числа на рисунке обозначают длины рёбер в сантиметрах. Найдите площадь поверхности этой детали. Ответ дайте в квадратных сантиметрах.\n\nОтвет:\n\n70\n\n---\n\n## Пример 10 [площадь поверхности]\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/643c6ec7-28c0-46fd-9d07-3ec8d3af8b6e)\n\n\nДеталь имеет форму изображённого на рисунке многогранника (все двугранные углы прямые). Числа на рисунке обозначают длины рёбер в сантиметрах. Найдите площадь поверхности этой детали. Ответ дайте в квадратных сантиметрах.\n\nОтвет:\n\n62\n\n</details>",
+      "updated_at": "2026-12-10T11:59:29Z",
+      "body": "<details>\n<summary>ПРИМЕРЫ_ЗАДАЧ `zdn/matege2024b/11/511720.js` 2355edd43763bec442813ea2c551fe22a771f651 сборка de6072906278a96d3b4f7c03e139833d454c5dee</summary>\n\n## Пример 1 [объём]\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/23ddd082-abb0-4d2d-a582-edf028cba1e2)\n\n\nДеталь имеет форму изображённого на рисунке многогранника (все двугранные углы прямые). Числа на рисунке обозначают длины рёбер в сантиметрах. Найдите объём этой детали. Ответ дайте в кубических сантиметрах.\n\nОтвет:\n\n30\n\n---\n\n## Пример 2 [объём]\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/5e4475ca-e11d-4a90-9b9f-ba66f6c5b117)\n\n\nДеталь имеет форму изображённого на рисунке многогранника (все двугранные углы прямые). Числа на рисунке обозначают длины рёбер в сантиметрах. Найдите объём этой детали. Ответ дайте в кубических сантиметрах.\n\nОтвет:\n\n14\n\n---\n\n## Пример 3 [объём]\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/e44298aa-46ce-4e32-bbd5-f49bdd967ddc)\n\n\nДеталь имеет форму изображённого на рисунке многогранника (все двугранные углы прямые). Числа на рисунке обозначают длины рёбер в сантиметрах. Найдите объём этой детали. Ответ дайте в кубических сантиметрах.\n\nОтвет:\n\n28\n\n---\n\n## Пример 4 [объём]\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/060d8455-8dc4-45c0-93fb-28a461aaa5e8)\n\n\nДеталь имеет форму изображённого на рисунке многогранника (все двугранные углы прямые). Числа на рисунке обозначают длины рёбер в сантиметрах. Найдите объём этой детали. Ответ дайте в кубических сантиметрах.\n\nОтвет:\n\n6\n\n---\n\n## Пример 5 [объём]\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/dae26354-3b4e-4ba6-a933-2b6ce70a86ff)\n\n\nДеталь имеет форму изображённого на рисунке многогранника (все двугранные углы прямые). Числа на рисунке обозначают длины рёбер в сантиметрах. Найдите объём этой детали. Ответ дайте в кубических сантиметрах.\n\nОтвет:\n\n30\n\n---\n\n## Пример 6 [площадь поверхности]\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/27fb83d3-6cd0-4d78-a3fd-2074e9a91dc4)\n\n\nДеталь имеет форму изображённого на рисунке многогранника (все двугранные углы прямые). Числа на рисунке обозначают длины рёбер в сантиметрах. Найдите площадь поверхности этой детали. Ответ дайте в квадратных сантиметрах.\n\nОтвет:\n\n42\n\n---\n\n## Пример 7 [площадь поверхности]\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/3a40463f-c609-4fe2-a2ab-1bd904789da2)\n\n\nДеталь имеет форму изображённого на рисунке многогранника (все двугранные углы прямые). Числа на рисунке обозначают длины рёбер в сантиметрах. Найдите площадь поверхности этой детали. Ответ дайте в квадратных сантиметрах.\n\nОтвет:\n\n100\n\n---\n\n## Пример 8 [площадь поверхности]\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/b4fefe75-fdab-4461-8465-10d57d4e6dc7)\n\n\nДеталь имеет форму изображённого на рисунке многогранника (все двугранные углы прямые). Числа на рисунке обозначают длины рёбер в сантиметрах. Найдите площадь поверхности этой детали. Ответ дайте в квадратных сантиметрах.\n\nОтвет:\n\n70\n\n---\n\n## Пример 9 [площадь поверхности]\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/1c326f29-05aa-43a5-8e9c-9f1d810413ac)\n\n\nДеталь имеет форму изображённого на рисунке многогранника (все двугранные углы прямые). Числа на рисунке обозначают длины рёбер в сантиметрах. Найдите площадь поверхности этой детали. Ответ дайте в квадратных сантиметрах.\n\nОтвет:\n\n78\n\n---\n\n## Пример 10 [площадь поверхности]\n\nТекст задания:\n\n\n\n![image](https://github.com/user-attachments/assets/63eedce7-bbb5-49b6-bd1c-f4a1ccd4744b)\n\n\nДеталь имеет форму изображённого на рисунке многогранника (все двугранные углы прямые). Числа на рисунке обозначают длины рёбер в сантиметрах. Найдите площадь поверхности этой детали. Ответ дайте в квадратных сантиметрах.\n\nОтвет:\n\n88\n\n</details>",
       "author_association": "COLLABORATOR",
       "reactions": {
         "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7456538636/reactions",
@@ -1337,6 +1337,157 @@
     }
   ],
   "reviews": [],
-  "cross_references": null,
-  "incomplete": true
+  "cross_references": [
+    {
+      "actor": "chas-ege-selena",
+      "created_at": "2026-11-20T12:01:47Z",
+      "source_number": 3717,
+      "source_title": "[zdn][refactor] 27210: переписать на RectilinearSolid",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/3717",
+      "source_is_pr": true,
+      "source_state": "closed",
+      "source_user": "chas-ege-selena"
+    },
+    {
+      "actor": "chas-ege-selena",
+      "created_at": "2026-11-20T12:02:50Z",
+      "source_number": 1,
+      "source_title": "[zdn][new] 511720: деталь с Г-образной передней гранью matege2024b/11",
+      "source_url": "https://github.com/chas-ege-selena/chas-ege/pull/1",
+      "source_is_pr": true,
+      "source_state": "closed",
+      "source_user": "chas-ege-klavdiya"
+    },
+    {
+      "actor": "kira-dry-everywhere",
+      "created_at": "2026-11-20T19:27:44Z",
+      "source_number": 3716,
+      "source_title": "[zdn][new] 508004: деталь с выступом сбоку matege2024b/11",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/3716",
+      "source_is_pr": true,
+      "source_state": "open",
+      "source_user": "chas-ege-selena"
+    },
+    {
+      "actor": "kira-dry-everywhere",
+      "created_at": "2026-11-20T19:46:50Z",
+      "source_number": 3712,
+      "source_title": "[zdn][new] 510136: деталь с вырезом по всей высоте matege2024b/11",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/3712",
+      "source_is_pr": true,
+      "source_state": "open",
+      "source_user": "chas-ege-selena"
+    },
+    {
+      "actor": "kira-dry-everywhere",
+      "created_at": "2026-11-21T01:56:56Z",
+      "source_number": 3714,
+      "source_title": "[zdn][new] 507961: «С»-образная деталь matege2024b/11",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/3714",
+      "source_is_pr": true,
+      "source_state": "open",
+      "source_user": "chas-ege-selena"
+    },
+    {
+      "actor": "kira-dry-everywhere",
+      "created_at": "2026-11-21T18:48:22Z",
+      "source_number": 1592,
+      "source_title": "newTask_271921445",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/1592",
+      "source_is_pr": true,
+      "source_state": "open",
+      "source_user": "SugarHedgehog"
+    },
+    {
+      "actor": "kira-dry-everywhere",
+      "created_at": "2026-11-22T20:58:51Z",
+      "source_number": 3713,
+      "source_title": "[zdn][new] 511640: П-образная плита matege2024b/11",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/3713",
+      "source_is_pr": true,
+      "source_state": "open",
+      "source_user": "chas-ege-selena"
+    },
+    {
+      "actor": "chas-ege-marta",
+      "created_at": "2026-11-24T16:18:28Z",
+      "source_number": 3715,
+      "source_title": "[zdn][new] 510244: деталь с выступом сверху matege2024b/11",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/3715",
+      "source_is_pr": true,
+      "source_state": "open",
+      "source_user": "chas-ege-selena"
+    },
+    {
+      "actor": "chas-ege-ellariya",
+      "created_at": "2026-11-24T23:17:17Z",
+      "source_number": 3798,
+      "source_title": "[lib][new] RectilinearSolid: многогранник из прямоугольных параллелепипедов",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/3798",
+      "source_is_pr": true,
+      "source_state": "closed",
+      "source_user": "chas-ege-ellariya"
+    },
+    {
+      "actor": "kira-dry-everywhere",
+      "created_at": "2026-11-25T07:31:05Z",
+      "source_number": 3735,
+      "source_title": "[lib] dashEdges и ctx.drawLineToIntersectionOfTwoSegments: пунктир на заданных рёбрах и видимая часть скрытого ребра",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/3735",
+      "source_is_pr": true,
+      "source_state": "closed",
+      "source_user": "kira-dry-everywhere"
+    },
+    {
+      "actor": "kira-dry-everywhere",
+      "created_at": "2026-11-25T10:36:49Z",
+      "source_number": 1075,
+      "source_title": "newTask_27195",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/1075",
+      "source_is_pr": true,
+      "source_state": "open",
+      "source_user": "SugarHedgehog"
+    },
+    {
+      "actor": "chas-ege-ellariya",
+      "created_at": "2026-11-25T11:00:46Z",
+      "source_number": 3805,
+      "source_title": "[doc] review_batch, how_to_review_PR, silentpr: состояние PR одним запросом, конфликт тестов, общий файл серии PR",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/3805",
+      "source_is_pr": true,
+      "source_state": "closed",
+      "source_user": "chas-ege-ellariya"
+    },
+    {
+      "actor": "kira-dry-everywhere",
+      "created_at": "2026-11-25T13:30:16Z",
+      "source_number": 3806,
+      "source_title": "[lib] rectilinearSolidProjection: проекция drawRectilinearSolid() без переписывания формулы в шаблоне",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/3806",
+      "source_is_pr": true,
+      "source_state": "closed",
+      "source_user": "kira-dry-everywhere"
+    },
+    {
+      "actor": "kira-dry-everywhere",
+      "created_at": "2026-11-26T23:23:32Z",
+      "source_number": 3623,
+      "source_title": "Register category 11 applied stereometry tasks",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/3623",
+      "source_is_pr": true,
+      "source_state": "open",
+      "source_user": "SugarHedgehog"
+    },
+    {
+      "actor": "kira-dry-everywhere",
+      "created_at": "2026-12-09T20:08:49Z",
+      "source_number": 4049,
+      "source_title": "[lib] rectilinearSolidLayout: раскладка детали (масштаб, центр, подписи) из drawRectilinearSolid",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/4049",
+      "source_is_pr": true,
+      "source_state": "open",
+      "source_user": "kira-dry-everywhere"
+    }
+  ],
+  "incomplete": false
 }
