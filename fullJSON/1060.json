@@ -2714,7 +2714,7 @@
       "source_title": "[lib] lx_declareClarifiedPhrase: форма мн. числа уточнения заменяется, а не дописывается",
       "source_url": "https://github.com/nickkolok/chas-ege/pull/3966",
       "source_is_pr": true,
-      "source_state": "open",
+      "source_state": "closed",
       "source_user": "chas-ege-vega"
     }
   ],

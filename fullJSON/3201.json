@@ -1470,7 +1470,7 @@
       "source_title": "[script] silentpr.js: silentpr к PR одной командой — ветка PR, рабочая копия, трейлер Pull-Request-URL",
       "source_url": "https://github.com/nickkolok/chas-ege/pull/4039",
       "source_is_pr": true,
-      "source_state": "open",
+      "source_state": "closed",
       "source_user": "chas-ege-ellariya"
     },
     {
@@ -1480,7 +1480,7 @@
       "source_title": "[md] silentpr: «Одной командой: dev/silentpr.js» — ветка PR, рабочая копия, трейлер, проверка перед push",
       "source_url": "https://github.com/nickkolok/chas-ege/pull/4040",
       "source_is_pr": true,
-      "source_state": "open",
+      "source_state": "closed",
       "source_user": "chas-ege-ellariya"
     }
   ],
