@@ -2747,6 +2747,46 @@
       "source_is_pr": true,
       "source_state": "closed",
       "source_user": "chas-ege-vega"
+    },
+    {
+      "actor": "SugarHedgehog",
+      "created_at": "2026-12-11T17:27:28Z",
+      "source_number": 4127,
+      "source_title": "[zdn][reg] ЕГЭ-база: регистрация задания 11",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/4127",
+      "source_is_pr": true,
+      "source_state": "open",
+      "source_user": "SugarHedgehog"
+    },
+    {
+      "actor": "SugarHedgehog",
+      "created_at": "2026-12-11T17:27:30Z",
+      "source_number": 4128,
+      "source_title": "[zdn][new] 7206191",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/4128",
+      "source_is_pr": true,
+      "source_state": "open",
+      "source_user": "SugarHedgehog"
+    },
+    {
+      "actor": "SugarHedgehog",
+      "created_at": "2026-12-11T17:27:45Z",
+      "source_number": 4129,
+      "source_title": "[zdn][up] 528013",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/4129",
+      "source_is_pr": true,
+      "source_state": "closed",
+      "source_user": "SugarHedgehog"
+    },
+    {
+      "actor": "SugarHedgehog",
+      "created_at": "2026-12-11T17:28:22Z",
+      "source_number": 4130,
+      "source_title": "[zdn][up] 518403",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/4130",
+      "source_is_pr": true,
+      "source_state": "open",
+      "source_user": "SugarHedgehog"
     }
   ],
   "incomplete": false

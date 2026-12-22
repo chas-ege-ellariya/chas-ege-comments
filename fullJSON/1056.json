@@ -758,6 +758,37 @@
       "commit_id": "ed402bb5c4bb29dbc55a3243ecfdb0ae53b5305a"
     }
   ],
-  "cross_references": [],
+  "cross_references": [
+    {
+      "actor": "SugarHedgehog",
+      "created_at": "2026-12-11T17:26:08Z",
+      "source_number": 4123,
+      "source_title": "[zdn][clean] 27741, 644849: убрать неиспользуемые середины",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/4123",
+      "source_is_pr": true,
+      "source_state": "closed",
+      "source_user": "SugarHedgehog"
+    },
+    {
+      "actor": "SugarHedgehog",
+      "created_at": "2026-12-11T17:26:31Z",
+      "source_number": 4124,
+      "source_title": "[zdn][up] 27592: варьировать порядок букв в условии",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/4124",
+      "source_is_pr": true,
+      "source_state": "closed",
+      "source_user": "SugarHedgehog"
+    },
+    {
+      "actor": "SugarHedgehog",
+      "created_at": "2026-12-11T17:27:03Z",
+      "source_number": 4125,
+      "source_title": "[zdn][up] B10/3: добавить длину диагонали куба",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/4125",
+      "source_is_pr": true,
+      "source_state": "closed",
+      "source_user": "SugarHedgehog"
+    }
+  ],
   "incomplete": false
 }
