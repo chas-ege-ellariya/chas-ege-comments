@@ -1,6 +1,53 @@
 {
   "pr_number": 4232,
-  "comments": [],
+  "comments": [
+    {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7933551981",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/4232#issuecomment-7933551981",
+      "issue_url": "https://api.github.com/repos/nickkolok/chas-ege/issues/4232",
+      "id": 7933551981,
+      "node_id": "IC_kwDOAK4Q5s8AAAAB2OBlbQ",
+      "user": {
+        "login": "chas-ege-taskbot",
+        "id": 318619693,
+        "node_id": "U_kgDOEv3ALQ",
+        "avatar_url": "https://avatars.githubusercontent.com/u/318619693?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/chas-ege-taskbot",
+        "html_url": "https://github.com/chas-ege-taskbot",
+        "followers_url": "https://api.github.com/users/chas-ege-taskbot/followers",
+        "following_url": "https://api.github.com/users/chas-ege-taskbot/following{/other_user}",
+        "gists_url": "https://api.github.com/users/chas-ege-taskbot/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/chas-ege-taskbot/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/chas-ege-taskbot/subscriptions",
+        "organizations_url": "https://api.github.com/users/chas-ege-taskbot/orgs",
+        "repos_url": "https://api.github.com/users/chas-ege-taskbot/repos",
+        "events_url": "https://api.github.com/users/chas-ege-taskbot/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/chas-ege-taskbot/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "created_at": "2026-12-22T01:50:35Z",
+      "updated_at": "2026-12-22T01:50:35Z",
+      "body": "<details>\n<summary>ПРИМЕРЫ_ЗАДАЧ `zdn/matege2024p/10/523375.js` da70d51e8da8af541fca6bc1eb554eefaa4da42d сборка de3bb00896d5a5c80ee9d9fa31909d4b0ac3315f</summary>\n\n## Пример 1\n\nТекст задания:\n\nКорабль в 6:00 вышел по течению реки из пункта A в пункт B, расположенный в 187 км от A. Пробыв в пункте B 2 часа, корабль отправился назад и вернулся в пункт A в 22:00 того же дня. Определите собственную скорость корабля, если известно, что скорость течения реки равна 6 км/ч. Ответ дайте в км/ч.\n\nОтвет:\n\n28\n\n---\n\n## Пример 2\n\nТекст задания:\n\nКорабль в 6:00 вышел по течению реки из пункта A в пункт B, расположенный в 128 км от A. Пробыв в пункте B 5 часов, корабль отправился назад и вернулся в пункт A в 19:00 того же дня. Определите собственную скорость корабля, если известно, что скорость течения реки равна 12 км/ч. Ответ дайте в км/ч.\n\nОтвет:\n\n36\n\n---\n\n## Пример 3\n\nТекст задания:\n\nКорабль в 6:00 вышел по течению реки из пункта A в пункт B, расположенный в 168 км от A. Пробыв в пункте B 5 часов, корабль отправился назад и вернулся в пункт A в 21:00 того же дня. Определите собственную скорость корабля, если известно, что скорость течения реки равна 7 км/ч. Ответ дайте в км/ч.\n\nОтвет:\n\n35\n\n---\n\n## Пример 4\n\nТекст задания:\n\nКорабль в 4:00 вышел по течению реки из пункта A в пункт B, расположенный в 95 км от A. Пробыв в пункте B 4 часа, корабль отправился назад и вернулся в пункт A в 20:00 того же дня. Найдите собственную скорость корабля, если известно, что скорость течения реки равна 14 км/ч. Ответ дайте в км/ч.\n\nОтвет:\n\n24\n\n---\n\n## Пример 5\n\nТекст задания:\n\nКатер в 4:00 вышел по течению реки из пункта A в пункт B, расположенный в 84 км от A. Пробыв в пункте B 4 часа, катер отправился назад и вернулся в пункт A в 21:00 того же дня. Определите собственную скорость катера, если известно, что скорость течения реки равна 1 км/ч. Ответ дайте в км/ч.\n\nОтвет:\n\n13\n\n</details>",
+      "author_association": "COLLABORATOR",
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7933551981/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "performed_via_github_app": null,
+      "minimized": null
+    }
+  ],
   "reviews": [],
   "cross_references": [],
   "incomplete": false

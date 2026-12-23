@@ -1,6 +1,53 @@
 {
   "pr_number": 4222,
-  "comments": [],
+  "comments": [
+    {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7934348869",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/4222#issuecomment-7934348869",
+      "issue_url": "https://api.github.com/repos/nickkolok/chas-ege/issues/4222",
+      "id": 7934348869,
+      "node_id": "IC_kwDOAK4Q5s8AAAAB2OyORQ",
+      "user": {
+        "login": "chas-ege-taskbot",
+        "id": 318619693,
+        "node_id": "U_kgDOEv3ALQ",
+        "avatar_url": "https://avatars.githubusercontent.com/u/318619693?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/chas-ege-taskbot",
+        "html_url": "https://github.com/chas-ege-taskbot",
+        "followers_url": "https://api.github.com/users/chas-ege-taskbot/followers",
+        "following_url": "https://api.github.com/users/chas-ege-taskbot/following{/other_user}",
+        "gists_url": "https://api.github.com/users/chas-ege-taskbot/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/chas-ege-taskbot/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/chas-ege-taskbot/subscriptions",
+        "organizations_url": "https://api.github.com/users/chas-ege-taskbot/orgs",
+        "repos_url": "https://api.github.com/users/chas-ege-taskbot/repos",
+        "events_url": "https://api.github.com/users/chas-ege-taskbot/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/chas-ege-taskbot/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "created_at": "2026-12-22T02:25:56Z",
+      "updated_at": "2026-12-22T02:25:56Z",
+      "body": "<details>\n<summary>ПРИМЕРЫ_ЗАДАЧ `zdn/matege2024p/12/77460.js` c43a26b7e01dc70594be52420d7e3c179b931e87 сборка de3bb00896d5a5c80ee9d9fa31909d4b0ac3315f</summary>\n\n## Пример 1 [pow, maximum]\n\nТекст задания:\n\nНайдите наибольшее значение функции $y=-16- 21{,}5 ~ x+{ x}^{\\frac{3}{2}}$ на полуинтервале $\\left[4 ; 31\\right)$.\n\nОтвет:\n\n-94\n\nРешение:\n\nПроизводная функции: $y' = 0-21.5+\\frac{3}{2}\\cdot{ x}^{\\frac{3}{2}-1}$\n\n---\n\n## Пример 2 [pow, maximum]\n\nТекст задания:\n\nНайдите наибольшее значение функции $y=- 4{,}5 -17~ x+{ x}^{\\frac{3}{2}}$ на полуинтервале $\\left[9 ; 25\\right)$.\n\nОтвет:\n\n-130,5\n\nРешение:\n\nПроизводная функции: $y' = 0-17+\\frac{3}{2}\\cdot{ x}^{\\frac{3}{2}-1}$\n\n---\n\n## Пример 3 [pow, maximum]\n\nТекст задания:\n\nНайдите наибольшее значение функции $y= 12{,}5 ~ x- 1{,}5 -{ x}^{\\frac{3}{2}}$ на полуинтервале $\\left(2 ; 9\\right]$.\n\nОтвет:\n\n84\n\nРешение:\n\nПроизводная функции: $y' = 12.5-\\frac{3}{2}\\cdot{ x}^{\\frac{3}{2}-1}$\n\n---\n\n## Пример 4 [pow, maximum]\n\nТекст задания:\n\nНайдите наибольшее значение функции $y= 28{,}5 -6~ x+{ x}^{\\frac{3}{2}}$ на отрезке $\\left[6 ; 36\\right]$.\n\nОтвет:\n\n28,5\n\nРешение:\n\nПроизводная функции: $y' = 0-6+\\frac{3}{2}\\cdot{ x}^{\\frac{3}{2}-1}$\n\n---\n\n## Пример 5 [pow, maximum]\n\nТекст задания:\n\nНайдите наибольшее значение функции $y=4+ 4{,}5 ~ x-{ x}^{\\frac{3}{2}}$ на полуинтервале $\\left[3 ; 32\\right)$.\n\nОтвет:\n\n17,5\n\nРешение:\n\nПроизводная функции: $y' = 4.5-\\frac{3}{2}\\cdot{ x}^{\\frac{3}{2}-1}$\n\n---\n\n## Пример 6 [pow, minimum]\n\nТекст задания:\n\nНайдите наименьшее значение функции $y= 25{,}5 +25~ x-{ x}^{\\frac{3}{2}}$ на отрезке $\\left[1 ; 22\\right]$.\n\nОтвет:\n\n49,5\n\nРешение:\n\nПроизводная функции: $y' = 25-\\frac{3}{2}\\cdot{ x}^{\\frac{3}{2}-1}$\n\n---\n\n## Пример 7 [pow, minimum]\n\nТекст задания:\n\nНайдите наименьшее значение функции $y=-18-8~ x+{ x}^{\\frac{3}{2}}$ на полуинтервале $\\left(3 ; 16\\right]$.\n\nОтвет:\n\n-82\n\nРешение:\n\nПроизводная функции: $y' = 0-8+\\frac{3}{2}\\cdot{ x}^{\\frac{3}{2}-1}$\n\n---\n\n## Пример 8 [pow, minimum]\n\nТекст задания:\n\nНайдите наименьшее значение функции $y= 24{,}5 ~ x- 23{,}5 -{ x}^{\\frac{3}{2}}$ на полуинтервале $\\left[1 ; 10\\right)$.\n\nОтвет:\n\n0\n\nРешение:\n\nПроизводная функции: $y' = 24.5-\\frac{3}{2}\\cdot{ x}^{\\frac{3}{2}-1}$\n\n---\n\n## Пример 9 [pow, minimum]\n\nТекст задания:\n\nНайдите наименьшее значение функции $y= 3{,}5 + 26{,}5 ~ x-{ x}^{\\frac{3}{2}}$ на отрезке $\\left[9 ; 25\\right]$.\n\nОтвет:\n\n215\n\nРешение:\n\nПроизводная функции: $y' = 26.5-\\frac{3}{2}\\cdot{ x}^{\\frac{3}{2}-1}$\n\n---\n\n## Пример 10 [pow, minimum]\n\nТекст задания:\n\nНайдите наименьшее значение функции $y=18+21~ x-{ x}^{\\frac{3}{2}}$ на отрезке $\\left[9 ; 18\\right]$.\n\nОтвет:\n\n180\n\nРешение:\n\nПроизводная функции: $y' = 21-\\frac{3}{2}\\cdot{ x}^{\\frac{3}{2}-1}$\n\n---\n\n## Пример 11 [sqrt, maximum]\n\nТекст задания:\n\nНайдите наибольшее значение функции $y=23~ x+ 5{,}5 - x~\\sqrt{ x}$ на отрезке $\\left[11 ; 16\\right]$.\n\nОтвет:\n\n309,5\n\nРешение:\n\nПроизводная функции: $y' = 23-\\left(\\sqrt{ x}+ x\\cdot\\frac{1}{2\\cdot\\sqrt{ x}}\\right)$\n\n---\n\n## Пример 12 [sqrt, maximum]\n\nТекст задания:\n\nНайдите наибольшее значение функции $y= 1{,}5 ~ x- 29{,}5 - x~\\sqrt{ x}$ на полуинтервале $\\left[4 ; 18\\right)$.\n\nОтвет:\n\n-31,5\n\nРешение:\n\nПроизводная функции: $y' = 1.5-\\left(\\sqrt{ x}+ x\\cdot\\frac{1}{2\\cdot\\sqrt{ x}}\\right)$\n\n---\n\n## Пример 13 [sqrt, maximum]\n\nТекст задания:\n\nНайдите наибольшее значение функции $y=- 16{,}5 -28~ x+ x~\\sqrt{ x}$ на отрезке $\\left[4 ; 21\\right]$.\n\nОтвет:\n\n-120,5\n\nРешение:\n\nПроизводная функции: $y' = 0-28+\\sqrt{ x}+ x\\cdot\\frac{1}{2\\cdot\\sqrt{ x}}$\n\n---\n\n## Пример 14 [sqrt, maximum]\n\nТекст задания:\n\nНайдите наибольшее значение функции $y= 2{,}5 + 26{,}5 ~ x- x~\\sqrt{ x}$ на полуинтервале $\\left(3 ; 9\\right]$.\n\nОтвет:\n\n214\n\nРешение:\n\nПроизводная функции: $y' = 26.5-\\left(\\sqrt{ x}+ x\\cdot\\frac{1}{2\\cdot\\sqrt{ x}}\\right)$\n\n---\n\n## Пример 15 [sqrt, maximum]\n\nТекст задания:\n\nНайдите наибольшее значение функции $y= 4{,}5 ~ x- 27{,}5 - x~\\sqrt{ x}$ на полуинтервале $\\left(6 ; 28\\right]$.\n\nОтвет:\n\n-14\n\nРешение:\n\nПроизводная функции: $y' = 4.5-\\left(\\sqrt{ x}+ x\\cdot\\frac{1}{2\\cdot\\sqrt{ x}}\\right)$\n\n---\n\n## Пример 16 [sqrt, minimum]\n\nТекст задания:\n\nНайдите наименьшее значение функции $y= 22{,}5 + 21{,}5 ~ x- x~\\sqrt{ x}$ на отрезке $\\left[1 ; 21\\right]$.\n\nОтвет:\n\n43\n\nРешение:\n\nПроизводная функции: $y' = 21.5-\\left(\\sqrt{ x}+ x\\cdot\\frac{1}{2\\cdot\\sqrt{ x}}\\right)$\n\n---\n\n## Пример 17 [sqrt, minimum]\n\nТекст задания:\n\nНайдите наименьшее значение функции $y= x~\\sqrt{ x}-27- 7{,}5 ~ x$ на интервале $\\left(5 ; 28\\right)$.\n\nОтвет:\n\n-89,5\n\nРешение:\n\nПроизводная функции: $y' = \\sqrt{ x}+ x\\cdot\\frac{1}{2\\cdot\\sqrt{ x}}+0-7.5$\n\n---\n\n## Пример 18 [sqrt, minimum]\n\nТекст задания:\n\nНайдите наименьшее значение функции $y=-18-9~ x+ x~\\sqrt{ x}$ на отрезке $\\left[12 ; 16\\right]$.\n\nОтвет:\n\n-98\n\nРешение:\n\nПроизводная функции: $y' = 0-9+\\sqrt{ x}+ x\\cdot\\frac{1}{2\\cdot\\sqrt{ x}}$\n\n---\n\n## Пример 19 [sqrt, minimum]\n\nТекст задания:\n\nНайдите наименьшее значение функции $y= 11{,}5 + 7{,}5 ~ x- x~\\sqrt{ x}$ на отрезке $\\left[9 ; 34\\right]$.\n\nОтвет:\n\n52\n\nРешение:\n\nПроизводная функции: $y' = 7.5-\\left(\\sqrt{ x}+ x\\cdot\\frac{1}{2\\cdot\\sqrt{ x}}\\right)$\n\n---\n\n## Пример 20 [sqrt, minimum]\n\nТекст задания:\n\nНайдите наименьшее значение функции $y= 8{,}5 - 8{,}5 ~ x+ x~\\sqrt{ x}$ на отрезке $\\left[5 ; 16\\right]$.\n\nОтвет:\n\n-63,5\n\nРешение:\n\nПроизводная функции: $y' = 0-8.5+\\sqrt{ x}+ x\\cdot\\frac{1}{2\\cdot\\sqrt{ x}}$\n\n</details>",
+      "author_association": "COLLABORATOR",
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7934348869/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "performed_via_github_app": null,
+      "minimized": null
+    }
+  ],
   "reviews": [],
   "cross_references": [],
   "incomplete": false

@@ -1,6 +1,53 @@
 {
   "pr_number": 4233,
-  "comments": [],
+  "comments": [
+    {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7933439290",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/4233#issuecomment-7933439290",
+      "issue_url": "https://api.github.com/repos/nickkolok/chas-ege/issues/4233",
+      "id": 7933439290,
+      "node_id": "IC_kwDOAK4Q5s8AAAAB2N6tOg",
+      "user": {
+        "login": "chas-ege-taskbot",
+        "id": 318619693,
+        "node_id": "U_kgDOEv3ALQ",
+        "avatar_url": "https://avatars.githubusercontent.com/u/318619693?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/chas-ege-taskbot",
+        "html_url": "https://github.com/chas-ege-taskbot",
+        "followers_url": "https://api.github.com/users/chas-ege-taskbot/followers",
+        "following_url": "https://api.github.com/users/chas-ege-taskbot/following{/other_user}",
+        "gists_url": "https://api.github.com/users/chas-ege-taskbot/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/chas-ege-taskbot/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/chas-ege-taskbot/subscriptions",
+        "organizations_url": "https://api.github.com/users/chas-ege-taskbot/orgs",
+        "repos_url": "https://api.github.com/users/chas-ege-taskbot/repos",
+        "events_url": "https://api.github.com/users/chas-ege-taskbot/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/chas-ege-taskbot/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "created_at": "2026-12-22T01:45:35Z",
+      "updated_at": "2026-12-22T01:45:35Z",
+      "body": "<details>\n<summary>ПРИМЕРЫ_ЗАДАЧ `zdn/matege2024p/2/4504.js` 52cf055251e4779182b6eac9659827a89c702d97 сборка de3bb00896d5a5c80ee9d9fa31909d4b0ac3315f</summary>\n\n## Пример 1 [directAnswer]\n\nТекст задания:\n\nДлины векторов $\\vec{a}$ и $\\vec{b}$ равны $3$ и $10$, а угол между ними равен $60^\\circ$. Найдите скалярное произведение $\\vec{a}\\cdot\\vec{b}$.\n\nОтвет:\n\n15\n\n---\n\n## Пример 2 [directAnswer]\n\nТекст задания:\n\nДлины векторов $\\vec{a}$ и $\\vec{b}$ равны $3$ и $6$, а угол между ними равен $60^\\circ$. Найдите скалярное произведение $\\vec{a}\\cdot\\vec{b}$.\n\nОтвет:\n\n9\n\n---\n\n## Пример 3 [directAnswer]\n\nТекст задания:\n\nДлины векторов $\\vec{a}$ и $\\vec{b}$ равны $5$ и $1$, а угол между ними равен $60^\\circ$. Найдите скалярное произведение $\\vec{a}\\cdot\\vec{b}$.\n\nОтвет:\n\n2,5\n\n---\n\n## Пример 4 [directAnswer]\n\nТекст задания:\n\nДлины векторов $\\vec{a}$ и $\\vec{b}$ равны $7$ и $7$, а угол между ними равен $60^\\circ$. Найдите скалярное произведение $\\vec{a}\\cdot\\vec{b}$.\n\nОтвет:\n\n24,5\n\n---\n\n## Пример 5 [directAnswer]\n\nТекст задания:\n\nДлины векторов $\\vec{a}$ и $\\vec{b}$ равны $6$ и $5$, а угол между ними равен $60^\\circ$. Найдите скалярное произведение $\\vec{a}\\cdot\\vec{b}$.\n\nОтвет:\n\n15\n\n---\n\n## Пример 6 [scaledAnswer]\n\nТекст задания:\n\nДлины векторов $\\vec{a}$ и $\\vec{b}$ равны $2\\sqrt{2}$ и $\\sqrt{3}$, а угол между ними равен $135^\\circ$. Найдите скалярное произведение $\\vec{a}\\cdot\\vec{b}$. Ответ разделите на $\\sqrt{3}$.\n\nОтвет:\n\n-2\n\n---\n\n## Пример 7 [scaledAnswer]\n\nТекст задания:\n\nДлины векторов $\\vec{a}$ и $\\vec{b}$ равны $\\sqrt{5}$ и $2\\sqrt{3}$, а угол между ними равен $150^\\circ$. Найдите скалярное произведение $\\vec{a}\\cdot\\vec{b}$. Ответ умножьте на $\\sqrt{5}$.\n\nОтвет:\n\n-15\n\n---\n\n## Пример 8 [scaledAnswer]\n\nТекст задания:\n\nДлины векторов $\\vec{a}$ и $\\vec{b}$ равны $\\sqrt{10}$ и $2\\sqrt{2}$, а угол между ними равен $0^\\circ$. Найдите скалярное произведение $\\vec{a}\\cdot\\vec{b}$. Ответ умножьте на $\\sqrt{5}$.\n\nОтвет:\n\n20\n\n---\n\n## Пример 9 [scaledAnswer]\n\nТекст задания:\n\nДлины векторов $\\vec{a}$ и $\\vec{b}$ равны $2\\sqrt{2}$ и $2\\sqrt{3}$, а угол между ними равен $135^\\circ$. Найдите скалярное произведение $\\vec{a}\\cdot\\vec{b}$. Ответ умножьте на $\\sqrt{3}$.\n\nОтвет:\n\n-12\n\n---\n\n## Пример 10 [scaledAnswer]\n\nТекст задания:\n\nДлины векторов $\\vec{a}$ и $\\vec{b}$ равны $\\sqrt{2}$ и $\\sqrt{5}$, а угол между ними равен $135^\\circ$. Найдите скалярное произведение $\\vec{a}\\cdot\\vec{b}$. Ответ умножьте на $\\sqrt{5}$.\n\nОтвет:\n\n-5\n\n</details>",
+      "author_association": "COLLABORATOR",
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7933439290/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "performed_via_github_app": null,
+      "minimized": null
+    }
+  ],
   "reviews": [],
   "cross_references": [],
   "incomplete": false

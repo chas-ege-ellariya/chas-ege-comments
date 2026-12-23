@@ -1,6 +1,53 @@
 {
   "pr_number": 4246,
-  "comments": [],
+  "comments": [
+    {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7927726713",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/4246#issuecomment-7927726713",
+      "issue_url": "https://api.github.com/repos/nickkolok/chas-ege/issues/4246",
+      "id": 7927726713,
+      "node_id": "IC_kwDOAK4Q5s8AAAAB2IeCeQ",
+      "user": {
+        "login": "chas-ege-taskbot",
+        "id": 318619693,
+        "node_id": "U_kgDOEv3ALQ",
+        "avatar_url": "https://avatars.githubusercontent.com/u/318619693?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/chas-ege-taskbot",
+        "html_url": "https://github.com/chas-ege-taskbot",
+        "followers_url": "https://api.github.com/users/chas-ege-taskbot/followers",
+        "following_url": "https://api.github.com/users/chas-ege-taskbot/following{/other_user}",
+        "gists_url": "https://api.github.com/users/chas-ege-taskbot/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/chas-ege-taskbot/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/chas-ege-taskbot/subscriptions",
+        "organizations_url": "https://api.github.com/users/chas-ege-taskbot/orgs",
+        "repos_url": "https://api.github.com/users/chas-ege-taskbot/repos",
+        "events_url": "https://api.github.com/users/chas-ege-taskbot/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/chas-ege-taskbot/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "created_at": "2026-12-21T21:48:51Z",
+      "updated_at": "2026-12-21T21:48:51Z",
+      "body": "<details>\n<summary>ПРИМЕРЫ_ЗАДАЧ `zdn/matege2023p/4/508830.js` 2ec49742b74f436657fbcf9ede0e24f7f792b002 сборка de3bb00896d5a5c80ee9d9fa31909d4b0ac3315f</summary>\n\n## Пример 1 [eachShot]\n\nТекст задания:\n\nСтрелок в тире стреляет по мишени до тех пор, пока не поразит её. Известно, что он попадает в цель с вероятностью 0,43 при каждом отдельном выстреле. Какое наименьшее количество патронов нужно дать стрелку, чтобы он поразил цель с вероятностью не менее 0,52?\n\nОтвет:\n\n2\n\n---\n\n## Пример 2 [eachShot]\n\nТекст задания:\n\nСтрелок в тире стреляет по мишени до тех пор, пока не поразит её. Известно, что он попадает в цель с вероятностью 0,22 при каждом отдельном выстреле. Какое наименьшее количество патронов нужно дать стрелку, чтобы он поразил цель с вероятностью не менее 0,26?\n\nОтвет:\n\n2\n\n---\n\n## Пример 3 [eachShot]\n\nТекст задания:\n\nСтрелок в тире стреляет по мишени до тех пор, пока не поразит её. Известно, что он попадает в цель с вероятностью 0,67 при каждом отдельном выстреле. Какое наименьшее количество патронов нужно дать стрелку, чтобы он поразил цель с вероятностью не менее 0,87?\n\nОтвет:\n\n2\n\n---\n\n## Пример 4 [eachShot]\n\nТекст задания:\n\nСтрелок в тире стреляет по мишени до тех пор, пока не поразит её. Известно, что он попадает в цель с вероятностью 0,29 при каждом отдельном выстреле. Какое наименьшее количество патронов нужно дать стрелку, чтобы он поразил цель с вероятностью не менее 0,65?\n\nОтвет:\n\n4\n\n---\n\n## Пример 5 [eachShot]\n\nТекст задания:\n\nСтрелок в тире стреляет по мишени до тех пор, пока не поразит её. Известно, что он попадает в цель с вероятностью 0,46 при каждом отдельном выстреле. Какое наименьшее количество патронов нужно дать стрелку, чтобы он поразил цель с вероятностью не менее 0,58?\n\nОтвет:\n\n2\n\n---\n\n## Пример 6 [afterMisses]\n\nТекст задания:\n\nСтрелок в тире стреляет по мишени до тех пор, пока не поразит её. Вероятность попадания при первом выстреле и после любого числа промахов равна 0,76. Какое наименьшее количество патронов нужно дать стрелку, чтобы он поразил цель с вероятностью не менее 0,79?\n\nОтвет:\n\n2\n\n---\n\n## Пример 7 [afterMisses]\n\nТекст задания:\n\nСтрелок в тире стреляет по мишени до тех пор, пока не поразит её. Вероятность попадания при первом выстреле и после любого числа промахов равна 0,62. Какое наименьшее количество патронов нужно дать стрелку, чтобы он поразил цель с вероятностью не менее 0,88?\n\nОтвет:\n\n3\n\n---\n\n## Пример 8 [afterMisses]\n\nТекст задания:\n\nСтрелок в тире стреляет по мишени до тех пор, пока не поразит её. Вероятность попадания при первом выстреле и после любого числа промахов равна 0,4. Какое наименьшее количество патронов нужно дать стрелку, чтобы он поразил цель с вероятностью не менее 0,42?\n\nОтвет:\n\n2\n\n---\n\n## Пример 9 [afterMisses]\n\nТекст задания:\n\nСтрелок в тире стреляет по мишени до тех пор, пока не поразит её. Вероятность попадания при первом выстреле и после любого числа промахов равна 0,61. Какое наименьшее количество патронов нужно дать стрелку, чтобы он поразил цель с вероятностью не менее 0,65?\n\nОтвет:\n\n2\n\n---\n\n## Пример 10 [afterMisses]\n\nТекст задания:\n\nСтрелок в тире стреляет по мишени до тех пор, пока не поразит её. Вероятность попадания при первом выстреле и после любого числа промахов равна 0,43. Какое наименьшее количество патронов нужно дать стрелку, чтобы он поразил цель с вероятностью не менее 0,6?\n\nОтвет:\n\n2\n\n</details>",
+      "author_association": "COLLABORATOR",
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7927726713/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "performed_via_github_app": null,
+      "minimized": null
+    }
+  ],
   "reviews": [],
   "cross_references": [],
   "incomplete": false

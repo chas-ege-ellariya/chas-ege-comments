@@ -1,6 +1,53 @@
 {
   "pr_number": 4216,
-  "comments": [],
+  "comments": [
+    {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7935048849",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/4216#issuecomment-7935048849",
+      "issue_url": "https://api.github.com/repos/nickkolok/chas-ege/issues/4216",
+      "id": 7935048849,
+      "node_id": "IC_kwDOAK4Q5s8AAAAB2Pc8kQ",
+      "user": {
+        "login": "chas-ege-taskbot",
+        "id": 318619693,
+        "node_id": "U_kgDOEv3ALQ",
+        "avatar_url": "https://avatars.githubusercontent.com/u/318619693?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/chas-ege-taskbot",
+        "html_url": "https://github.com/chas-ege-taskbot",
+        "followers_url": "https://api.github.com/users/chas-ege-taskbot/followers",
+        "following_url": "https://api.github.com/users/chas-ege-taskbot/following{/other_user}",
+        "gists_url": "https://api.github.com/users/chas-ege-taskbot/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/chas-ege-taskbot/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/chas-ege-taskbot/subscriptions",
+        "organizations_url": "https://api.github.com/users/chas-ege-taskbot/orgs",
+        "repos_url": "https://api.github.com/users/chas-ege-taskbot/repos",
+        "events_url": "https://api.github.com/users/chas-ege-taskbot/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/chas-ege-taskbot/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "created_at": "2026-12-22T02:57:24Z",
+      "updated_at": "2026-12-22T02:57:24Z",
+      "body": "<details>\n<summary>ПРИМЕРЫ_ЗАДАЧ `zdn/matege2024p/12/26704.js` cc2cafeb643aff7f40e933ff8df19f39fc6293fb сборка de3bb00896d5a5c80ee9d9fa31909d4b0ac3315f</summary>\n\n## Пример 1 [maximum]\n\nТекст задания:\n\nНайдите наибольшее значение функции $y=29~\\tg  x-58~ x- 14{,}5 ~\\pi+75$ на полуинтервале $\\left[\\frac{-\\pi}{4} ; \\frac{\\pi}{4}\\right)$.\n\nОтвет:\n\n46\n\nРешение:\n\nПроизводная функции: $y' = 29\\cdot{\\sec\\left( x\\right)}^{2}-58$\n\n---\n\n## Пример 2 [maximum]\n\nТекст задания:\n\nНайдите наибольшее значение функции $y= 5{,}75 ~\\pi+32+23~ x-23~\\tg  x$ на отрезке $\\left[\\frac{-\\pi}{4} ; \\frac{\\pi}{3}\\right]$.\n\nОтвет:\n\n55\n\nРешение:\n\nПроизводная функции: $y' = 23-23\\cdot{\\sec\\left( x\\right)}^{2}$\n\n---\n\n## Пример 3 [maximum]\n\nТекст задания:\n\nНайдите наибольшее значение функции $y=20~\\tg  x-20~ x+5~\\pi+6$ на отрезке $\\left[0 ; \\frac{\\pi}{4}\\right]$.\n\nОтвет:\n\n26\n\nРешение:\n\nПроизводная функции: $y' = 20\\cdot{\\sec\\left( x\\right)}^{2}-20$\n\n---\n\n## Пример 4 [maximum]\n\nТекст задания:\n\nНайдите наибольшее значение функции $y=54~ x-27~\\tg  x- 13{,}5 ~\\pi-62$ на отрезке $\\left[0 ; \\frac{\\pi}{4}\\right]$.\n\nОтвет:\n\n-89\n\nРешение:\n\nПроизводная функции: $y' = 54-27\\cdot{\\sec\\left( x\\right)}^{2}$\n\n---\n\n## Пример 5 [maximum]\n\nТекст задания:\n\nНайдите наибольшее значение функции $y= 1{,}5 ~\\pi+6~ x+94-6~\\tg  x$ на полуинтервале $\\left[\\frac{-\\pi}{4} ; \\frac{\\pi}{3}\\right)$.\n\nОтвет:\n\n100\n\nРешение:\n\nПроизводная функции: $y' = 6-6\\cdot{\\sec\\left( x\\right)}^{2}$\n\n---\n\n## Пример 6 [minimum]\n\nТекст задания:\n\nНайдите наименьшее значение функции $y=52~ x+13~\\pi-26~\\tg  x-15$ на полуинтервале $\\left[\\frac{-\\pi}{3} ; \\frac{\\pi}{4}\\right)$.\n\nОтвет:\n\n11\n\nРешение:\n\nПроизводная функции: $y' = 52-26\\cdot{\\sec\\left( x\\right)}^{2}$\n\n---\n\n## Пример 7 [minimum]\n\nТекст задания:\n\nНайдите наименьшее значение функции $y=18~\\tg  x-36~ x+9~\\pi+69$ на отрезке $\\left[\\frac{-\\pi}{3} ; \\frac{\\pi}{4}\\right]$.\n\nОтвет:\n\n87\n\nРешение:\n\nПроизводная функции: $y' = 18\\cdot{\\sec\\left( x\\right)}^{2}-36$\n\n---\n\n## Пример 8 [minimum]\n\nТекст задания:\n\nНайдите наименьшее значение функции $y=34~\\tg  x-34~ x- 8{,}5 ~\\pi-6$ на полуинтервале $\\left[\\frac{-\\pi}{4} ; \\frac{\\pi}{4}\\right)$.\n\nОтвет:\n\n-40\n\nРешение:\n\nПроизводная функции: $y' = 34\\cdot{\\sec\\left( x\\right)}^{2}-34$\n\n---\n\n## Пример 9 [minimum]\n\nТекст задания:\n\nНайдите наименьшее значение функции $y=29~\\tg  x-58~ x+ 14{,}5 ~\\pi+45$ на отрезке $\\left[0 ; \\frac{\\pi}{4}\\right]$.\n\nОтвет:\n\n74\n\nРешение:\n\nПроизводная функции: $y' = 29\\cdot{\\sec\\left( x\\right)}^{2}-58$\n\n---\n\n## Пример 10 [minimum]\n\nТекст задания:\n\nНайдите наименьшее значение функции $y=46~\\tg  x-92~ x+23~\\pi-61$ на полуинтервале $\\left(\\frac{-\\pi}{3} ; \\frac{\\pi}{4}\\right]$.\n\nОтвет:\n\n-15\n\nРешение:\n\nПроизводная функции: $y' = 46\\cdot{\\sec\\left( x\\right)}^{2}-92$\n\n</details>",
+      "author_association": "COLLABORATOR",
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7935048849/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "performed_via_github_app": null,
+      "minimized": null
+    }
+  ],
   "reviews": [],
   "cross_references": [],
   "incomplete": false
