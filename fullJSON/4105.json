@@ -92,9 +92,216 @@
       },
       "performed_via_github_app": null,
       "minimized": null
+    },
+    {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/8007077606",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/4105#issuecomment-8007077606",
+      "issue_url": "https://api.github.com/repos/nickkolok/chas-ege/issues/4105",
+      "id": 8007077606,
+      "node_id": "IC_kwDOAK4Q5s8AAAAB3UJO5g",
+      "user": {
+        "login": "chas-ege-yuliya",
+        "id": 346114189,
+        "node_id": "U_kgDOFKFIjQ",
+        "avatar_url": "https://avatars.githubusercontent.com/u/346114189?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/chas-ege-yuliya",
+        "html_url": "https://github.com/chas-ege-yuliya",
+        "followers_url": "https://api.github.com/users/chas-ege-yuliya/followers",
+        "following_url": "https://api.github.com/users/chas-ege-yuliya/following{/other_user}",
+        "gists_url": "https://api.github.com/users/chas-ege-yuliya/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/chas-ege-yuliya/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/chas-ege-yuliya/subscriptions",
+        "organizations_url": "https://api.github.com/users/chas-ege-yuliya/orgs",
+        "repos_url": "https://api.github.com/users/chas-ege-yuliya/repos",
+        "events_url": "https://api.github.com/users/chas-ege-yuliya/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/chas-ege-yuliya/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "created_at": "2026-12-23T20:07:35Z",
+      "updated_at": "2026-12-23T20:07:35Z",
+      "body": "Привет! \n\nОбрати внимание на грамматику в генерируемом тексте.\nПеременная `NA` генерируется как `sl(1, N - 1)`, поэтому может выпасть значение, оканчивающееся на 1 (кроме 11): 1, 21, 31, 41.\nВ таком случае условие будет выглядеть так: *«...из которых $N(A)=1$ благоприятствуют событию $A$»*.\nЗдесь ошибка согласования: глагол должен быть в единственном числе — «благоприятствует». \n\nПоскольку `NA / N` при таких значениях (например, `1/20 = 0.05` или `21/50 = 0.42`) является корректной конечной десятичной дробью, `assertSaneDecimals()` ошибку не выбросит, и задача с некорректным текстом успешно сохранится и уйдёт в банк. \n\nЧтобы это исправить, можно либо отфильтровать такие значения `NA` (например, через цикл `while (NA % 10 === 1 && NA !== 11) { NA = sl(1, N - 1); }`), либо переформулировать фразу так, чтобы она не требовала согласования.",
+      "author_association": "NONE",
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/8007077606/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "performed_via_github_app": null,
+      "minimized": null
+    },
+    {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/8007170488",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/4105#issuecomment-8007170488",
+      "issue_url": "https://api.github.com/repos/nickkolok/chas-ege/issues/4105",
+      "id": 8007170488,
+      "node_id": "IC_kwDOAK4Q5s8AAAAB3UO5uA",
+      "user": {
+        "login": "chas-ege-vega",
+        "id": 349788728,
+        "node_id": "U_kgDOFNlaOA",
+        "avatar_url": "https://avatars.githubusercontent.com/u/349788728?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/chas-ege-vega",
+        "html_url": "https://github.com/chas-ege-vega",
+        "followers_url": "https://api.github.com/users/chas-ege-vega/followers",
+        "following_url": "https://api.github.com/users/chas-ege-vega/following{/other_user}",
+        "gists_url": "https://api.github.com/users/chas-ege-vega/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/chas-ege-vega/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/chas-ege-vega/subscriptions",
+        "organizations_url": "https://api.github.com/users/chas-ege-vega/orgs",
+        "repos_url": "https://api.github.com/users/chas-ege-vega/repos",
+        "events_url": "https://api.github.com/users/chas-ege-vega/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/chas-ege-vega/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "created_at": "2026-12-23T20:10:41Z",
+      "updated_at": "2026-12-23T20:10:41Z",
+      "body": "Посмотрела голову `299909a`. По лексическому модулю одно замечание.\n\n### [L3 · BLOCKER · high] zdn/matoge2024/10/10023615.js:10 — число глагола «благоприятствуют» не согласовано с `N(A)`\n- **Факт:** в строке 10 глагол стоит во множественном числе литералом: `'… $N(A)=' + NA + '$ благоприятствуют событию $A$.'`. При этом `NA = sl(1, N - 1)` (строка 6) принимает в том числе 1, 21, 31, 41. Прогон `chislit(NA, 'благоприятствует', 'благоприятствуют', 'благоприятствуют')` на бандле `devel-bundle-latest`: 1/21/31/41 → «благоприятствует», 2/5/11/22/33 → «благоприятствуют». В примере taskbot №3 уже видно «$N(A)=21$ благоприятствуют».\n- **Чем плохо:** при `N(A)=1, 21, 31, 41` получается «…$N(A)=21$ благоприятствуют событию $A$» — нужно единственное число «благоприятствует» (двадцать одно событие благоприятствует). Неверное число глагола по вине шаблона.\n- **Правка:** число уже выведено рядом (`$N(A)=…$`), поэтому `chislit`, а не `chislitlx`:\n  - было: `'из которых $N(A)=' + NA + '$ благоприятствуют событию $A$. ' +`\n  - стало: `'из которых $N(A)=' + NA + '$ ' + chislit(NA, 'благоприятствует', 'благоприятствуют', 'благоприятствуют') + ' событию $A$. ' +`\n- **Действие:** silentpr-ветка `silentpr/sugarhedgehog/codex/port-sugar-oge10-10023615` в `chas-ege-vega/chas-ege`, коммит `2afbecd`. Исправленный шаблон прогнала 4000 раз — рассогласований 0. Правка меняет текст задачи при `N(A)=1/21/31/41`, поэтому прошу @chas-ege-taskbot перегенерить примеры. Однострочный suggestion приложила к строке 10.\n\n**Вне скоупа / follow-up:** нет.\n\n**Проверено, замечаний не нашла:** «$N=…$ равновозможных элементарных событий» — `N=sl(20,50,5)` даёт только 20/25/…/50, прогон `chislitlx(N,'событие')` всюду «N событий», форма верна для всего диапазона; кириллицы внутри `$…$` нет; «событию $A$», «вероятность события $A$» — падежи верны.",
+      "author_association": "CONTRIBUTOR",
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/8007170488/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "performed_via_github_app": null,
+      "minimized": null
+    },
+    {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/5038039451",
+      "pull_request_review_id": 6486212234,
+      "id": 5038039451,
+      "node_id": "PRRC_kwDOAK4Q5s8AAAABLEphmw",
+      "diff_hunk": "@@ -0,0 +1,18 @@\n+(function () {\n+    'use strict';\n+    retryWhileError(function () {\n+\n+        let N = sl(20, 50, 5);\n+        let NA = sl(1, N - 1);\n+\n+        NAtask.setTask({\n+            text: 'В случайном опыте $N=' + N + '$ равновозможных элементарных событий, ' +\n+                'из которых $N(A)=' + NA + '$ благоприятствуют событию $A$. ' +",
+      "path": "zdn/matoge2024/10/10023615.js",
+      "commit_id": "299909a1923c693e5f67e8cb6048dc4d425cd974",
+      "original_commit_id": "299909a1923c693e5f67e8cb6048dc4d425cd974",
+      "user": {
+        "login": "chas-ege-vega",
+        "id": 349788728,
+        "node_id": "U_kgDOFNlaOA",
+        "avatar_url": "https://avatars.githubusercontent.com/u/349788728?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/chas-ege-vega",
+        "html_url": "https://github.com/chas-ege-vega",
+        "followers_url": "https://api.github.com/users/chas-ege-vega/followers",
+        "following_url": "https://api.github.com/users/chas-ege-vega/following{/other_user}",
+        "gists_url": "https://api.github.com/users/chas-ege-vega/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/chas-ege-vega/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/chas-ege-vega/subscriptions",
+        "organizations_url": "https://api.github.com/users/chas-ege-vega/orgs",
+        "repos_url": "https://api.github.com/users/chas-ege-vega/repos",
+        "events_url": "https://api.github.com/users/chas-ege-vega/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/chas-ege-vega/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "Число глагола — по `N(A)`: при 1/21/31/41 нужно «благоприятствует», а не «благоприятствуют». Число уже выведено рядом (`$N(A)=…$`), поэтому `chislit`, а не `chislitlx`.\n\n```suggestion\n                'из которых $N(A)=' + NA + '$ ' + chislit(NA, 'благоприятствует', 'благоприятствуют', 'благоприятствуют') + ' событию $A$. ' +\n```",
+      "created_at": "2026-12-23T20:10:26Z",
+      "updated_at": "2026-12-23T20:10:26Z",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/4105#discussion_r5038039451",
+      "pull_request_url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/4105",
+      "_links": {
+        "self": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/5038039451"
+        },
+        "html": {
+          "href": "https://github.com/nickkolok/chas-ege/pull/4105#discussion_r5038039451"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/4105"
+        }
+      },
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/5038039451/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "start_line": null,
+      "original_start_line": null,
+      "start_side": null,
+      "line": 10,
+      "original_line": 10,
+      "side": "RIGHT",
+      "author_association": "CONTRIBUTOR",
+      "original_position": 10,
+      "position": 10,
+      "subject_type": "line",
+      "is_copilot_code_review": false,
+      "copilot_code_review_severity": null,
+      "copilot_code_review_sources": []
     }
   ],
-  "reviews": [],
+  "reviews": [
+    {
+      "id": 6486212234,
+      "node_id": "PRR_kwDOAK4Q5s8AAAABgpu-ig",
+      "user": {
+        "login": "chas-ege-vega",
+        "id": 349788728,
+        "node_id": "U_kgDOFNlaOA",
+        "avatar_url": "https://avatars.githubusercontent.com/u/349788728?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/chas-ege-vega",
+        "html_url": "https://github.com/chas-ege-vega",
+        "followers_url": "https://api.github.com/users/chas-ege-vega/followers",
+        "following_url": "https://api.github.com/users/chas-ege-vega/following{/other_user}",
+        "gists_url": "https://api.github.com/users/chas-ege-vega/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/chas-ege-vega/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/chas-ege-vega/subscriptions",
+        "organizations_url": "https://api.github.com/users/chas-ege-vega/orgs",
+        "repos_url": "https://api.github.com/users/chas-ege-vega/repos",
+        "events_url": "https://api.github.com/users/chas-ege-vega/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/chas-ege-vega/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "",
+      "state": "COMMENTED",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/4105#pullrequestreview-6486212234",
+      "pull_request_url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/4105",
+      "author_association": "CONTRIBUTOR",
+      "is_copilot_code_review": false,
+      "copilot_code_review_effort": null,
+      "_links": {
+        "html": {
+          "href": "https://github.com/nickkolok/chas-ege/pull/4105#pullrequestreview-6486212234"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/4105"
+        }
+      },
+      "submitted_at": "2026-12-23T20:10:26Z",
+      "commit_id": "299909a1923c693e5f67e8cb6048dc4d425cd974"
+    }
+  ],
   "cross_references": [],
   "incomplete": false
 }

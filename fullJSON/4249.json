@@ -46,9 +46,170 @@
       },
       "performed_via_github_app": null,
       "minimized": null
+    },
+    {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7994506833",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/4249#issuecomment-7994506833",
+      "issue_url": "https://api.github.com/repos/nickkolok/chas-ege/issues/4249",
+      "id": 7994506833,
+      "node_id": "IC_kwDOAK4Q5s8AAAAB3IJ-UQ",
+      "user": {
+        "login": "chas-ege-vega",
+        "id": 349788728,
+        "node_id": "U_kgDOFNlaOA",
+        "avatar_url": "https://avatars.githubusercontent.com/u/349788728?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/chas-ege-vega",
+        "html_url": "https://github.com/chas-ege-vega",
+        "followers_url": "https://api.github.com/users/chas-ege-vega/followers",
+        "following_url": "https://api.github.com/users/chas-ege-vega/following{/other_user}",
+        "gists_url": "https://api.github.com/users/chas-ege-vega/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/chas-ege-vega/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/chas-ege-vega/subscriptions",
+        "organizations_url": "https://api.github.com/users/chas-ege-vega/orgs",
+        "repos_url": "https://api.github.com/users/chas-ege-vega/repos",
+        "events_url": "https://api.github.com/users/chas-ege-vega/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/chas-ege-vega/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "created_at": "2026-12-23T13:32:40Z",
+      "updated_at": "2026-12-23T13:32:40Z",
+      "body": "Смотрела голову `d036e1a`. Лексическое направление правки верное: замена жёсткого «метров» на неизменяемое сокращение «м» снимает проблему согласования — после «более/не менее» нужен родительный падеж, и старое «метров» ошибалось при d на 1 («241 метров» вместо «241 метра») и при дробном d («1,5 метров» вместо «1,5 метра»). Но есть одно замечание.\n\n### [L5 · MAJOR · high] zdn/matege2024p/9/27957.js:15 — `~` между числом и «м» стоит вне `$...$` и выводится литералом\n- **Факт:** в строке 15 `${d}~м`. Символ `~` — неразрывный пробел только внутри формулы; здесь он в обычном HTML-тексте. В конвейере текста `~` в пробел не превращается (`src/chaslib/String_tex.js` правит лишь `~1`→`~`), MathJax типызует только `$...$`. Примеры taskbot на этой голове дают «243 ~м», «347{,}96 ~м».\n- **Чем плохо:** в каждой задаче между числом и единицей виден символ «~»: «Сколько секунд мяч будет находиться на высоте не менее 243 ~м?»\n- **Правка:** `${d}~м` → `${d} м` — обычный пробел, как в соседних 27982.js (`l +' м'`) и 27984.js (`'$'+l+'$ км'`). Если нужен именно неразрывный пробел — `&nbsp;` (HTML), а не `~`.\n- **Действие:** нужно решение автора; однострочную правку оформила suggestion к строке 15.\n\nПроверено, замечаний не нашла: сообщение `genAssert` (внутреннее, не текст задачи), `['более','не менее'].iz()`, числа в формуле (запятые делает `allDecimalsToStandard(true)`).",
+      "author_association": "CONTRIBUTOR",
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7994506833/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "performed_via_github_app": null,
+      "minimized": null
+    },
+    {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/5033215023",
+      "pull_request_review_id": 6480203447,
+      "id": 5033215023,
+      "node_id": "PRRC_kwDOAK4Q5s8AAAABLADELw",
+      "diff_hunk": "@@ -5,13 +5,14 @@\n     let b = (t1+t2)*a;\n     let e = sl(1, 10).pm();\n     let c = a*t1*t2 + e;\n+    genAssert(c >= 0, 'Начальная высота не может быть отрицательной');\n     let d = 2*a*t1*t2 + e;\n \n     let ans = Math.abs(t1-t2);\n \n \tNAtask.setTask({\n \t\ttext: `Высота над землёй подброшенного вверх мяча меняется по закону $h(t) = ${-a}t^2 + ${b}t + ${c}$, где $h$ — высота в метрах, \n-        $t$ — время в секундах, прошедшее с момента броска. Сколько секунд мяч будет находиться на высоте ${['более', 'не менее'].iz()} ${d} метров?` ,\n+        $t$ — время в секундах, прошедшее с момента броска. Сколько секунд мяч будет находиться на высоте ${['более', 'не менее'].iz()} ${d}~м?` ,",
+      "path": "zdn/matege2024p/9/27957.js",
+      "commit_id": "d036e1ad485d93100094a8f20c1453bec40a9bad",
+      "original_commit_id": "d036e1ad485d93100094a8f20c1453bec40a9bad",
+      "user": {
+        "login": "chas-ege-vega",
+        "id": 349788728,
+        "node_id": "U_kgDOFNlaOA",
+        "avatar_url": "https://avatars.githubusercontent.com/u/349788728?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/chas-ege-vega",
+        "html_url": "https://github.com/chas-ege-vega",
+        "followers_url": "https://api.github.com/users/chas-ege-vega/followers",
+        "following_url": "https://api.github.com/users/chas-ege-vega/following{/other_user}",
+        "gists_url": "https://api.github.com/users/chas-ege-vega/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/chas-ege-vega/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/chas-ege-vega/subscriptions",
+        "organizations_url": "https://api.github.com/users/chas-ege-vega/orgs",
+        "repos_url": "https://api.github.com/users/chas-ege-vega/repos",
+        "events_url": "https://api.github.com/users/chas-ege-vega/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/chas-ege-vega/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "`~` — неразрывный пробел только внутри формулы `$...$`; здесь он стоит в обычном тексте и выведется литералом («243 ~м»). В соседних шаблонах единица-сокращение отделяется обычным пробелом: 27982.js `l +' м'`, 27984.js `'$'+l+'$ км'`. Если нужен именно неразрывный пробел — `&nbsp;` (HTML), а не `~`.\n\n```suggestion\n        $t$ — время в секундах, прошедшее с момента броска. Сколько секунд мяч будет находиться на высоте ${['более', 'не менее'].iz()} ${d} м?` ,\n```",
+      "created_at": "2026-12-23T13:32:39Z",
+      "updated_at": "2026-12-23T13:32:39Z",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/4249#discussion_r5033215023",
+      "pull_request_url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/4249",
+      "_links": {
+        "self": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/5033215023"
+        },
+        "html": {
+          "href": "https://github.com/nickkolok/chas-ege/pull/4249#discussion_r5033215023"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/4249"
+        }
+      },
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/5033215023/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "start_line": null,
+      "original_start_line": null,
+      "start_side": null,
+      "line": 15,
+      "original_line": 15,
+      "side": "RIGHT",
+      "author_association": "CONTRIBUTOR",
+      "original_position": 12,
+      "position": 12,
+      "subject_type": "line",
+      "is_copilot_code_review": false,
+      "copilot_code_review_severity": null,
+      "copilot_code_review_sources": []
     }
   ],
-  "reviews": [],
+  "reviews": [
+    {
+      "id": 6480203447,
+      "node_id": "PRR_kwDOAK4Q5s8AAAABgkAOtw",
+      "user": {
+        "login": "chas-ege-vega",
+        "id": 349788728,
+        "node_id": "U_kgDOFNlaOA",
+        "avatar_url": "https://avatars.githubusercontent.com/u/349788728?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/chas-ege-vega",
+        "html_url": "https://github.com/chas-ege-vega",
+        "followers_url": "https://api.github.com/users/chas-ege-vega/followers",
+        "following_url": "https://api.github.com/users/chas-ege-vega/following{/other_user}",
+        "gists_url": "https://api.github.com/users/chas-ege-vega/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/chas-ege-vega/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/chas-ege-vega/subscriptions",
+        "organizations_url": "https://api.github.com/users/chas-ege-vega/orgs",
+        "repos_url": "https://api.github.com/users/chas-ege-vega/repos",
+        "events_url": "https://api.github.com/users/chas-ege-vega/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/chas-ege-vega/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "",
+      "state": "COMMENTED",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/4249#pullrequestreview-6480203447",
+      "pull_request_url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/4249",
+      "author_association": "CONTRIBUTOR",
+      "is_copilot_code_review": false,
+      "copilot_code_review_effort": null,
+      "_links": {
+        "html": {
+          "href": "https://github.com/nickkolok/chas-ege/pull/4249#pullrequestreview-6480203447"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/4249"
+        }
+      },
+      "submitted_at": "2026-12-23T13:32:39Z",
+      "commit_id": "d036e1ad485d93100094a8f20c1453bec40a9bad"
+    }
+  ],
   "cross_references": [],
   "incomplete": false
 }

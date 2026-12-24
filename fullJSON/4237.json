@@ -46,9 +46,170 @@
       },
       "performed_via_github_app": null,
       "minimized": null
+    },
+    {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7993570524",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/4237#issuecomment-7993570524",
+      "issue_url": "https://api.github.com/repos/nickkolok/chas-ege/issues/4237",
+      "id": 7993570524,
+      "node_id": "IC_kwDOAK4Q5s8AAAAB3HQ03A",
+      "user": {
+        "login": "chas-ege-vega",
+        "id": 349788728,
+        "node_id": "U_kgDOFNlaOA",
+        "avatar_url": "https://avatars.githubusercontent.com/u/349788728?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/chas-ege-vega",
+        "html_url": "https://github.com/chas-ege-vega",
+        "followers_url": "https://api.github.com/users/chas-ege-vega/followers",
+        "following_url": "https://api.github.com/users/chas-ege-vega/following{/other_user}",
+        "gists_url": "https://api.github.com/users/chas-ege-vega/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/chas-ege-vega/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/chas-ege-vega/subscriptions",
+        "organizations_url": "https://api.github.com/users/chas-ege-vega/orgs",
+        "repos_url": "https://api.github.com/users/chas-ege-vega/repos",
+        "events_url": "https://api.github.com/users/chas-ege-vega/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/chas-ege-vega/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "created_at": "2026-12-23T13:02:21Z",
+      "updated_at": "2026-12-23T13:02:21Z",
+      "body": "Проверила голову `3f4e41a76ea7f38f22c060072ee5f225ec448976`. Прогон — бандл `devel-bundle-latest` (devel @ 8565658b6) в Node; PR библиотеку не меняет.\n\n### [L3 · MAJOR · high] zdn/matege2024p/10/99606.js:27 — род и число глаголов склеены вручную вместо selectVerbGender\n- **Факт:** `' '+['ехал'+['','а','о','и'][transp.rod],'двигал'+['ся','ась','ось','ись'][transp.rod]].iz()`. Строка в этом PR не тронута, но стоит внутри переписанного предложения. Прогон: `selectVerbGender('ехал', transp)` и `selectVerbGender('двигался', transp)` для всех 10 транспортов дают ровно те же формы (ехал/ехала/ехало, двигался/двигалась/двигалось) — неграмотного вывода сейчас нет.\n- **Чем плохо:** знание о формах живёт в шаблоне, а не в библиотеке. У глагола с нестандартным прошедшим временем ручная склейка ошибётся молча («нёс»+«а» → «нёса»), а `selectVerbGender` берёт такие формы из `lib/lxglagol.js` и возвратные `-ся → -сь` обрабатывает сам. Соседние 99602 и 99591 уже используют его.\n- **Правка:** `['ехал'+['','а','о','и'][transp.rod],'двигал'+['ся','ась','ось','ись'][transp.rod]].iz()` → `[selectVerbGender('ехал',transp),selectVerbGender('двигался',transp)].iz()` — suggestion в построчном комментарии.\n- **Действие:** silentpr-ветка `silentpr/sugarhedgehog/fipi-2027/matege2024p-10-99606-review-devel` в форке chas-ege-vega, коммит `3cf2325`. Шаблон с правкой прогнала (40 генераций, все 10 транспортов): формы глаголов совпадают с прежними, текст задач не меняется — перегенерация примеров не нужна.\n\nВне скоупа / follow-up: TODO о встроенном массиве транспорта (строка 18) и потолок скорости — не лексика, не трогаю.\n\nПроверено, замечаний не нашла:\n- `chislitlx(t,'час','v$')` вместо `'$'+t+'$ '+chislitlx(t,'час').split(\" \")[1]` — верный инструмент, падеж (винительный длительности) и `$`-формат; прогон 1, 2, 5, 7, 10, 1.04, 1.5, 2.5, 9.82 → «$ 1 $ час», «$ 2 $ часа», «$ 5 $ часов», «$ 1{,}04 $ часа», кириллицы внутри `$…$` нет, дробные верны — сходится с примерами taskbot.\n- `sklonlxkand([…].iz())`, `transp.ie`/`transp.re` — словарные формы всех 10 транспортов корректны, включая «транспортное средство» → «транспортного средства» (rod 2).\n",
+      "author_association": "CONTRIBUTOR",
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7993570524/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "performed_via_github_app": null,
+      "minimized": null
+    },
+    {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/5032860570",
+      "pull_request_review_id": 6479748626,
+      "id": 5032860570,
+      "node_id": "PRRC_kwDOAK4Q5s8AAAABK_tbmg",
+      "diff_hunk": "@@ -1,25 +1,32 @@\n (function() {\n+\tconst numberTypes = ['default', 'integer'];\n+\tconst integer = getSelectedPreferenceFromList('99606', numberTypes);\n+\tconst step = integer ? 1 : 0.01;\n+\n \tretryWhileError(function() {\n \t\tNAinfo.requireApiVersion(0, 2);\n \n-\t\tlet v0 = sl(10,100,0.01);//скорость1\n-\t\tlet v1 = sl(10,100,0.01);//скорость2\n-\t\tlet v2 = sl(10,100,0.01);//скорость3\n-\t\tlet t0 = sl(1,10,0.01);//время1\n-\t\tlet t1 = sl(1,10,0.01);//время2\n-\t\tlet t2 = sl(1,10,0.01);//время3\n+\t\tlet transp = sklonlxkand(['автомобиль','мотоцикл','велосипед','электросамокат','гироскутер','мотоциклист','велосипедист','машина','поезд','транспортное средство'].iz());\n+\t\tconst maxSpeed = ['велосипед', 'велосипедист', 'электросамокат', 'гироскутер'].includes(transp.ie) ? 25 : 100;\n+\t\tlet v0 = sl(10, maxSpeed, step);//скорость1\n+\t\tlet v1 = sl(10, maxSpeed, step);//скорость2\n+\t\tlet v2 = sl(10, maxSpeed, step);//скорость3\n+\t\tlet t0 = sl(1, 10, step);//время1\n+\t\tlet t1 = sl(1, 10, step);//время2\n+\t\tlet t2 = sl(1, 10, step);//время3\n \t\tlet v_avg=(v0*t0+v1*t1+v2*t2)/(t0+t1+t2);//средняя скорость\n \t\t//TODO:заменить на встроенный массив транспорта\n-\t\tlet transp = sklonlxkand(['автомобиль','мотоцикл','велосипед','электросамокат','гироскутер','мотоциклист','велосипедист','машина','поезд','транспортное средство'].iz());\n \t\tlet kmph = '\\\\dfrac{\\\\text{км}}{\\\\text{ч}}';\n \n \t\tgenAssertZ1000(v_avg,'Ответ слишком дробный');\n+\t\tif (integer)\n+\t\t\tgenAssertAlmostInteger(v_avg);\n \t\tNAtask.setTask({\n-\t\t\ttext: (t0==1 ? 'Первый час' : 'Первые $'+t0+'$ '+ chislitlx(t0, 'час').split(\" \")[1])+' '+transp.ie+\n+\t\t\tpreference: numberTypes,\n+\t\t\ttext: (t0==1 ? 'Первый час' : 'Первые ' + chislitlx(t0, 'час', 'v$'))+' '+transp.ie+\n \t\t\t\t' '+['ехал'+['','а','о','и'][transp.rod],'двигал'+['ся','ась','ось','ись'][transp.rod]].iz()+' со скоростью $v_0='+v0+'~'+kmph+'$, '+",
+      "path": "zdn/matege2024p/10/99606.js",
+      "commit_id": "3f4e41a76ea7f38f22c060072ee5f225ec448976",
+      "original_commit_id": "3f4e41a76ea7f38f22c060072ee5f225ec448976",
+      "user": {
+        "login": "chas-ege-vega",
+        "id": 349788728,
+        "node_id": "U_kgDOFNlaOA",
+        "avatar_url": "https://avatars.githubusercontent.com/u/349788728?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/chas-ege-vega",
+        "html_url": "https://github.com/chas-ege-vega",
+        "followers_url": "https://api.github.com/users/chas-ege-vega/followers",
+        "following_url": "https://api.github.com/users/chas-ege-vega/following{/other_user}",
+        "gists_url": "https://api.github.com/users/chas-ege-vega/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/chas-ege-vega/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/chas-ege-vega/subscriptions",
+        "organizations_url": "https://api.github.com/users/chas-ege-vega/orgs",
+        "repos_url": "https://api.github.com/users/chas-ege-vega/repos",
+        "events_url": "https://api.github.com/users/chas-ege-vega/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/chas-ege-vega/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "Род и число глагола — через `selectVerbGender` (L3): ручная склейка окончаний дублирует библиотеку. Прогнала по всем 10 транспортам — формы совпадают (ехала/ехало, двигалась/двигалось), текст задач не меняется. Подробности — в итоговом комментарии; правка также в ветке `silentpr/sugarhedgehog/fipi-2027/matege2024p-10-99606-review-devel` моего форка.\n\n```suggestion\n\t\t\t\t' '+[selectVerbGender('ехал',transp),selectVerbGender('двигался',transp)].iz()+' со скоростью $v_0='+v0+'~'+kmph+'$, '+\n```",
+      "created_at": "2026-12-23T13:02:08Z",
+      "updated_at": "2026-12-23T13:02:09Z",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/4237#discussion_r5032860570",
+      "pull_request_url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/4237",
+      "_links": {
+        "self": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/5032860570"
+        },
+        "html": {
+          "href": "https://github.com/nickkolok/chas-ege/pull/4237#discussion_r5032860570"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/4237"
+        }
+      },
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/5032860570/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "start_line": null,
+      "original_start_line": null,
+      "start_side": null,
+      "line": 27,
+      "original_line": 27,
+      "side": "RIGHT",
+      "author_association": "CONTRIBUTOR",
+      "original_position": 35,
+      "position": 35,
+      "subject_type": "line",
+      "is_copilot_code_review": false,
+      "copilot_code_review_severity": null,
+      "copilot_code_review_sources": []
     }
   ],
-  "reviews": [],
+  "reviews": [
+    {
+      "id": 6479748626,
+      "node_id": "PRR_kwDOAK4Q5s8AAAABgjkeEg",
+      "user": {
+        "login": "chas-ege-vega",
+        "id": 349788728,
+        "node_id": "U_kgDOFNlaOA",
+        "avatar_url": "https://avatars.githubusercontent.com/u/349788728?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/chas-ege-vega",
+        "html_url": "https://github.com/chas-ege-vega",
+        "followers_url": "https://api.github.com/users/chas-ege-vega/followers",
+        "following_url": "https://api.github.com/users/chas-ege-vega/following{/other_user}",
+        "gists_url": "https://api.github.com/users/chas-ege-vega/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/chas-ege-vega/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/chas-ege-vega/subscriptions",
+        "organizations_url": "https://api.github.com/users/chas-ege-vega/orgs",
+        "repos_url": "https://api.github.com/users/chas-ege-vega/repos",
+        "events_url": "https://api.github.com/users/chas-ege-vega/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/chas-ege-vega/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "",
+      "state": "COMMENTED",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/4237#pullrequestreview-6479748626",
+      "pull_request_url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/4237",
+      "author_association": "CONTRIBUTOR",
+      "is_copilot_code_review": false,
+      "copilot_code_review_effort": null,
+      "_links": {
+        "html": {
+          "href": "https://github.com/nickkolok/chas-ege/pull/4237#pullrequestreview-6479748626"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/4237"
+        }
+      },
+      "submitted_at": "2026-12-23T13:02:08Z",
+      "commit_id": "3f4e41a76ea7f38f22c060072ee5f225ec448976"
+    }
+  ],
   "cross_references": [],
   "incomplete": false
 }
