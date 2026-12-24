@@ -1,6 +1,53 @@
 {
   "pr_number": 4237,
-  "comments": [],
+  "comments": [
+    {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7990433684",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/4237#issuecomment-7990433684",
+      "issue_url": "https://api.github.com/repos/nickkolok/chas-ege/issues/4237",
+      "id": 7990433684,
+      "node_id": "IC_kwDOAK4Q5s8AAAAB3ERXlA",
+      "user": {
+        "login": "chas-ege-taskbot",
+        "id": 318619693,
+        "node_id": "U_kgDOEv3ALQ",
+        "avatar_url": "https://avatars.githubusercontent.com/u/318619693?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/chas-ege-taskbot",
+        "html_url": "https://github.com/chas-ege-taskbot",
+        "followers_url": "https://api.github.com/users/chas-ege-taskbot/followers",
+        "following_url": "https://api.github.com/users/chas-ege-taskbot/following{/other_user}",
+        "gists_url": "https://api.github.com/users/chas-ege-taskbot/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/chas-ege-taskbot/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/chas-ege-taskbot/subscriptions",
+        "organizations_url": "https://api.github.com/users/chas-ege-taskbot/orgs",
+        "repos_url": "https://api.github.com/users/chas-ege-taskbot/repos",
+        "events_url": "https://api.github.com/users/chas-ege-taskbot/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/chas-ege-taskbot/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "created_at": "2026-12-23T11:15:48Z",
+      "updated_at": "2026-12-23T11:15:48Z",
+      "body": "<details>\n<summary>ПРИМЕРЫ_ЗАДАЧ `zdn/matege2024p/10/99606.js` 3f4e41a76ea7f38f22c060072ee5f225ec448976 сборка 5c37f5f5601ad3be40faf1c78e0bec9b76c2bcbe</summary>\n\n## Пример 1 [default]\n\nТекст задания:\n\nПервые $1{,}04$ часа гироскутер ехал со скоростью $v_0= 19{,}57 ~\\dfrac{\\text{км}}{\\text{ч}}$, следующие $9{,}82$ часа — со скоростью  $v_1= 18{,}3 ~\\dfrac{\\text{км}}{\\text{ч}}$, а затем $7{,}49$ часа — со скоростью  $v_2= 23{,}93 ~\\dfrac{\\text{км}}{\\text{ч}}$. Найдите среднюю скорость гироскутера на протяжении всего пути. Ответ дайте в $\\dfrac{\\text{км}}{\\text{ч}}$.\n\nОтвет:\n\n20,67\n\n---\n\n## Пример 2 [default]\n\nТекст задания:\n\nПервые $4{,}62$ часа поезд двигался со скоростью $v_0= 97{,}57 ~\\dfrac{\\text{км}}{\\text{ч}}$, следующие $4{,}29$ часа — со скоростью  $v_1= 49{,}13 ~\\dfrac{\\text{км}}{\\text{ч}}$, а затем $1{,}74$ часа — со скоростью  $v_2= 10{,}61 ~\\dfrac{\\text{км}}{\\text{ч}}$. Найдите среднюю скорость поезда на протяжении всего пути. Ответ дайте в $\\dfrac{\\text{км}}{\\text{ч}}$.\n\nОтвет:\n\n63,85\n\n---\n\n## Пример 3 [default]\n\nТекст задания:\n\nПервые $7{,}67$ часа поезд двигался со скоростью $v_0= 83{,}93 ~\\dfrac{\\text{км}}{\\text{ч}}$, следующие $9{,}61$ часа — со скоростью  $v_1= 65{,}75 ~\\dfrac{\\text{км}}{\\text{ч}}$, а затем $2{,}52$ часа — со скоростью  $v_2= 59{,}28 ~\\dfrac{\\text{км}}{\\text{ч}}$. Найдите среднюю скорость поезда на протяжении всего пути. Ответ дайте в $\\dfrac{\\text{км}}{\\text{ч}}$.\n\nОтвет:\n\n71,969\n\n---\n\n## Пример 4 [default]\n\nТекст задания:\n\nПервые $6{,}54$ часа велосипедист двигался со скоростью $v_0= 11{,}88 ~\\dfrac{\\text{км}}{\\text{ч}}$, следующие $6{,}07$ часа — со скоростью  $v_1= 24{,}87 ~\\dfrac{\\text{км}}{\\text{ч}}$, а затем $4{,}34$ часа — со скоростью  $v_2= 19{,}59 ~\\dfrac{\\text{км}}{\\text{ч}}$. Найдите среднюю скорость велосипедиста на протяжении всего пути. Ответ дайте в $\\dfrac{\\text{км}}{\\text{ч}}$.\n\nОтвет:\n\n18,506\n\n---\n\n## Пример 5 [default]\n\nТекст задания:\n\nПервые $6{,}33$ часа велосипедист двигался со скоростью $v_0= 13{,}1 ~\\dfrac{\\text{км}}{\\text{ч}}$, следующие $4{,}65$ часа — со скоростью  $v_1= 16{,}02 ~\\dfrac{\\text{км}}{\\text{ч}}$, а затем $6{,}42$ часа — со скоростью  $v_2= 23{,}97 ~\\dfrac{\\text{км}}{\\text{ч}}$. Найдите среднюю скорость велосипедиста на протяжении всего пути. Ответ дайте в $\\dfrac{\\text{км}}{\\text{ч}}$.\n\nОтвет:\n\n17,891\n\n---\n\n## Пример 6 [integer]\n\nТекст задания:\n\nПервые $7$ часов электросамокат ехал со скоростью $v_0=25~\\dfrac{\\text{км}}{\\text{ч}}$, следующие $7$ часов — со скоростью  $v_1=11~\\dfrac{\\text{км}}{\\text{ч}}$, а затем $7$ часов — со скоростью  $v_2=21~\\dfrac{\\text{км}}{\\text{ч}}$. Найдите среднюю скорость электросамоката на протяжении всего пути. Ответ дайте в $\\dfrac{\\text{км}}{\\text{ч}}$.\n\nОтвет:\n\n19\n\n---\n\n## Пример 7 [integer]\n\nТекст задания:\n\nПервые $8$ часов велосипедист двигался со скоростью $v_0=16~\\dfrac{\\text{км}}{\\text{ч}}$, следующие $3$ часа — со скоростью  $v_1=14~\\dfrac{\\text{км}}{\\text{ч}}$, а затем $4$ часа — со скоростью  $v_2=25~\\dfrac{\\text{км}}{\\text{ч}}$. Найдите среднюю скорость велосипедиста на протяжении всего пути. Ответ дайте в $\\dfrac{\\text{км}}{\\text{ч}}$.\n\nОтвет:\n\n18\n\n---\n\n## Пример 8 [integer]\n\nТекст задания:\n\nПервые $5$ часов транспортное средство двигалось со скоростью $v_0=31~\\dfrac{\\text{км}}{\\text{ч}}$, следующие $2$ часа — со скоростью  $v_1=59~\\dfrac{\\text{км}}{\\text{ч}}$, а затем $9$ часов — со скоростью  $v_2=55~\\dfrac{\\text{км}}{\\text{ч}}$. Найдите среднюю скорость транспортного средства на протяжении всего пути. Ответ дайте в $\\dfrac{\\text{км}}{\\text{ч}}$.\n\nОтвет:\n\n48\n\n---\n\n## Пример 9 [integer]\n\nТекст задания:\n\nПервые $10$ часов гироскутер ехал со скоростью $v_0=14~\\dfrac{\\text{км}}{\\text{ч}}$, следующие $7$ часов — со скоростью  $v_1=17~\\dfrac{\\text{км}}{\\text{ч}}$, а затем $1$ час — со скоростью  $v_2=11~\\dfrac{\\text{км}}{\\text{ч}}$. Найдите среднюю скорость гироскутера на протяжении всего пути. Ответ дайте в $\\dfrac{\\text{км}}{\\text{ч}}$.\n\nОтвет:\n\n15\n\n---\n\n## Пример 10 [integer]\n\nТекст задания:\n\nПервые $6$ часов велосипедист двигался со скоростью $v_0=12~\\dfrac{\\text{км}}{\\text{ч}}$, следующие $9$ часов — со скоростью  $v_1=17~\\dfrac{\\text{км}}{\\text{ч}}$, а затем $7$ часов — со скоростью  $v_2=15~\\dfrac{\\text{км}}{\\text{ч}}$. Найдите среднюю скорость велосипедиста на протяжении всего пути. Ответ дайте в $\\dfrac{\\text{км}}{\\text{ч}}$.\n\nОтвет:\n\n15\n\n</details>",
+      "author_association": "COLLABORATOR",
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7990433684/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "performed_via_github_app": null,
+      "minimized": null
+    }
+  ],
   "reviews": [],
   "cross_references": [],
   "incomplete": false
