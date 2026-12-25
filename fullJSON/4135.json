@@ -121,8 +121,8 @@
         "site_admin": false
       },
       "created_at": "2026-12-22T03:40:01Z",
-      "updated_at": "2026-12-23T04:20:10Z",
-      "body": "<details>\n<summary>ПРИМЕРЫ_ЗАДАЧ `zdn/matege2023p/6/77394.js` d8c6ebaed84c7a3a58f02cda27daaf6ec5dd8ed9 сборка 5c37f5f5601ad3be40faf1c78e0bec9b76c2bcbe</summary>\n\n## Пример 1\n\nТекст задания:\n\nНайдите значение выражения:\n```math\n{4}^{13}:{\\left({2}^{2}\\right)}^{10}\n```\n\n\nОтвет:\n\n64\n\n---\n\n## Пример 2\n\nТекст задания:\n\nНайдите значение выражения:\n```math\n{25}^{13}:{\\left({5}^{6}\\right)}^{3}\n```\n\n\nОтвет:\n\n390625\n\n---\n\n## Пример 3\n\nТекст задания:\n\nНайдите значение выражения:\n```math\n{2}^{25}:{\\left({4}^{3}\\right)}^{3}\n```\n\n\nОтвет:\n\n128\n\n---\n\n## Пример 4\n\nТекст задания:\n\nНайдите значение выражения:\n```math\n{\\left({9}^{10}\\right)}^{12}:{81}^{58}\n```\n\n\nОтвет:\n\n6561\n\n---\n\n## Пример 5\n\nТекст задания:\n\nНайдите значение выражения:\n```math\n{\\left({16}^{8}\\right)}^{12}:{64}^{62}\n```\n\n\nОтвет:\n\n4096\n\n</details>",
+      "updated_at": "2026-12-24T09:15:37Z",
+      "body": "<details>\n<summary>ПРИМЕРЫ_ЗАДАЧ `zdn/matege2023p/6/77394.js` d8c6ebaed84c7a3a58f02cda27daaf6ec5dd8ed9 сборка 8565658b65350c008b7d30c2aa64fb0e312ba95c</summary>\n\n## Пример 1\n\nТекст задания:\n\nНайдите значение выражения:\n```math\n{3}^{78}:{\\left({3}^{7}\\right)}^{11}\n```\n\n\nОтвет:\n\n3\n\n---\n\n## Пример 2\n\nТекст задания:\n\nНайдите значение выражения:\n```math\n{\\left({5}^{3}\\right)}^{18}:{25}^{27}\n```\n\n\nОтвет:\n\n1\n\n---\n\n## Пример 3\n\nТекст задания:\n\nНайдите значение выражения:\n```math\n{9}^{56}:{\\left({81}^{7}\\right)}^{4}\n```\n\n\nОтвет:\n\n1\n\n---\n\n## Пример 4\n\nТекст задания:\n\nНайдите значение выражения:\n```math\n{9}^{94}:{\\left({9}^{10}\\right)}^{9}\n```\n\n\nОтвет:\n\n6561\n\n---\n\n## Пример 5\n\nТекст задания:\n\nНайдите значение выражения:\n```math\n{\\left({16}^{3}\\right)}^{13}:{4}^{75}\n```\n\n\nОтвет:\n\n64\n\n</details>",
       "author_association": "COLLABORATOR",
       "reactions": {
         "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7935988396/reactions",

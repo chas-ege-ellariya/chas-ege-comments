@@ -1409,8 +1409,8 @@
         "site_admin": false
       },
       "created_at": "2026-12-09T02:26:46Z",
-      "updated_at": "2026-12-22T19:51:47Z",
-      "body": "<details>\n<summary>ПРИМЕРЫ_ЗАДАЧ `zdn/mat2014/B11/16.js` 30ea7387b6d43936018bb08f8c2c58ee9389be12 сборка 5c37f5f5601ad3be40faf1c78e0bec9b76c2bcbe</summary>\n\n## Пример 1\n\nТекст задания:\n\nНайти значение угла (в градусах)  $\\arcctg(\\ctg(-57^{\\circ}))$\n\nОтвет:\n\n123\n\n---\n\n## Пример 2\n\nТекст задания:\n\nНайти значение угла (в градусах)  $\\arcsin(\\sin(703^{\\circ}))$\n\nОтвет:\n\n-17\n\n---\n\n## Пример 3\n\nТекст задания:\n\nНайти значение угла (в градусах)  $\\arccos(\\cos(631^{\\circ}))$\n\nОтвет:\n\n89\n\n---\n\n## Пример 4\n\nТекст задания:\n\nНайти значение угла (в градусах)  $\\arccos(\\cos(-465^{\\circ}))$\n\nОтвет:\n\n105\n\n---\n\n## Пример 5\n\nТекст задания:\n\nНайти значение угла (в градусах)  $\\arccos(\\cos(-63^{\\circ}))$\n\nОтвет:\n\n63\n\n</details>",
+      "updated_at": "2026-12-24T17:06:06Z",
+      "body": "<details>\n<summary>ПРИМЕРЫ_ЗАДАЧ `zdn/mat2014/B11/16.js` 30ea7387b6d43936018bb08f8c2c58ee9389be12 сборка 8565658b65350c008b7d30c2aa64fb0e312ba95c</summary>\n\n## Пример 1\n\nТекст задания:\n\nНайти значение угла (в градусах)  $\\arccos(\\cos(-185^{\\circ}))$\n\nОтвет:\n\n175\n\n---\n\n## Пример 2\n\nТекст задания:\n\nНайти значение угла (в градусах)  $\\arcsin(\\sin(409^{\\circ}))$\n\nОтвет:\n\n49\n\n---\n\n## Пример 3\n\nТекст задания:\n\nНайти значение угла (в градусах)  $\\arccos(\\cos(-384^{\\circ}))$\n\nОтвет:\n\n24\n\n---\n\n## Пример 4\n\nТекст задания:\n\nНайти значение угла (в градусах)  $\\arcsin(\\sin(814^{\\circ}))$\n\nОтвет:\n\n86\n\n---\n\n## Пример 5\n\nТекст задания:\n\nНайти значение угла (в градусах)  $\\arctg(\\tg(-511^{\\circ}))$\n\nОтвет:\n\n29\n\n</details>",
       "author_association": "COLLABORATOR",
       "reactions": {
         "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7538165674/reactions",

@@ -121,8 +121,8 @@
         "site_admin": false
       },
       "created_at": "2026-12-23T05:44:15Z",
-      "updated_at": "2026-12-23T05:44:15Z",
-      "body": "<details>\n<summary>ПРИМЕРЫ_ЗАДАЧ `zdn/mat2014/B7/26650.js` 3da0e3af8445b7591dd0c94a5fc7514132d08309 сборка 5c37f5f5601ad3be40faf1c78e0bec9b76c2bcbe</summary>\n\n## Пример 1\n\nТекст задания:\n\nНайдите корень уравнения \n```math\n{7776}^{x-4}-\\frac{1}{7776}=0\n```\n\n\nОтвет:\n\n3\n\n---\n\n## Пример 2\n\nТекст задания:\n\nНайдите корень уравнения \n```math\n625-\\left(\\frac{1}{5}\\right)^{-32+7x}=0\n```\n\n\nОтвет:\n\n4\n\n---\n\n## Пример 3\n\nТекст задания:\n\nНайдите корень уравнения \n```math\n{7}^{-12+7x}=49\n```\n\n\nОтвет:\n\n2\n\n---\n\n## Пример 4\n\nТекст задания:\n\nНайдите корень уравнения \n```math\n\\left(\\frac{1}{1679616}\\right)^{-3+x}=1296\n```\n\n\nОтвет:\n\n2,5\n\n---\n\n## Пример 5\n\nТекст задания:\n\nНайдите корень уравнения \n```math\n\\left(\\frac{1}{5}\\right)^{x-12}-3125=0\n```\n\n\nОтвет:\n\n7\n\n</details>",
+      "updated_at": "2026-12-24T07:57:19Z",
+      "body": "<details>\n<summary>ПРИМЕРЫ_ЗАДАЧ `zdn/mat2014/B7/26650.js` 3da0e3af8445b7591dd0c94a5fc7514132d08309 сборка 8565658b65350c008b7d30c2aa64fb0e312ba95c</summary>\n\n## Пример 1\n\nТекст задания:\n\nНайдите корень уравнения \n```math\n\\left(\\frac{1}{6}\\right)^{-8x+23}=7776\n```\n\n\nОтвет:\n\n3,5\n\n---\n\n## Пример 2\n\nТекст задания:\n\nНайдите корень уравнения \n```math\n\\left(\\frac{1}{6}\\right)^{x+1}=\\frac{1}{7776}\n```\n\n\nОтвет:\n\n4\n\n---\n\n## Пример 3\n\nТекст задания:\n\nНайдите корень уравнения \n```math\n0,25^{-4x+39}=\\frac{1}{256}\n```\n\n\nОтвет:\n\n8,75\n\n---\n\n## Пример 4\n\nТекст задания:\n\nНайдите корень уравнения \n```math\n{7}^{-1,5x+17,35}=2401\n```\n\n\nОтвет:\n\n8,9\n\n---\n\n## Пример 5\n\nТекст задания:\n\nНайдите корень уравнения \n```math\n{5}^{-1+x}=625\n```\n\n\nОтвет:\n\n5\n\n</details>",
       "author_association": "COLLABORATOR",
       "reactions": {
         "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/7981154689/reactions",
