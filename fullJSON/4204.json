@@ -140,7 +140,50 @@
       "minimized": null
     }
   ],
-  "reviews": [],
+  "reviews": [
+    {
+      "id": 6524352735,
+      "node_id": "PRR_kwDOAK4Q5s8AAAABhOG43w",
+      "user": {
+        "login": "chas-ege-yuliya",
+        "id": 346114189,
+        "node_id": "U_kgDOFKFIjQ",
+        "avatar_url": "https://avatars.githubusercontent.com/u/346114189?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/chas-ege-yuliya",
+        "html_url": "https://github.com/chas-ege-yuliya",
+        "followers_url": "https://api.github.com/users/chas-ege-yuliya/followers",
+        "following_url": "https://api.github.com/users/chas-ege-yuliya/following{/other_user}",
+        "gists_url": "https://api.github.com/users/chas-ege-yuliya/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/chas-ege-yuliya/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/chas-ege-yuliya/subscriptions",
+        "organizations_url": "https://api.github.com/users/chas-ege-yuliya/orgs",
+        "repos_url": "https://api.github.com/users/chas-ege-yuliya/repos",
+        "events_url": "https://api.github.com/users/chas-ege-yuliya/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/chas-ege-yuliya/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "`om.secondaryLineWidth` не определён нигде в проекте. В `lib/osnmas.js` есть только `om.primaryLineWidth = 2;`, а `secondaryLineWidth` отсутствует. В результате `ctx.lineWidth` получит значение `undefined`, и «прямой угол» нарисован не будет (или будет нарисован с дефолтной толщиной).\n\nНужно либо добавить `om.secondaryLineWidth` в `osnmas.js`, либо оставить числовое значение.",
+      "state": "COMMENTED",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/4204#pullrequestreview-6524352735",
+      "pull_request_url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/4204",
+      "author_association": "NONE",
+      "is_copilot_code_review": false,
+      "copilot_code_review_effort": null,
+      "_links": {
+        "html": {
+          "href": "https://github.com/nickkolok/chas-ege/pull/4204#pullrequestreview-6524352735"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/4204"
+        }
+      },
+      "submitted_at": "2026-12-27T23:17:18Z",
+      "commit_id": "d699909030c2973205886b94ae8826a673e66285"
+    }
+  ],
   "cross_references": [],
   "incomplete": false
 }
