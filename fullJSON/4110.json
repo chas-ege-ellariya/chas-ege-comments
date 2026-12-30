@@ -184,9 +184,170 @@
       },
       "performed_via_github_app": null,
       "minimized": null
+    },
+    {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/8178184806",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/4110#issuecomment-8178184806",
+      "issue_url": "https://api.github.com/repos/nickkolok/chas-ege/issues/4110",
+      "id": 8178184806,
+      "node_id": "IC_kwDOAK4Q5s8AAAAB53UyZg",
+      "user": {
+        "login": "chas-ege-vega",
+        "id": 349788728,
+        "node_id": "U_kgDOFNlaOA",
+        "avatar_url": "https://avatars.githubusercontent.com/u/349788728?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/chas-ege-vega",
+        "html_url": "https://github.com/chas-ege-vega",
+        "followers_url": "https://api.github.com/users/chas-ege-vega/followers",
+        "following_url": "https://api.github.com/users/chas-ege-vega/following{/other_user}",
+        "gists_url": "https://api.github.com/users/chas-ege-vega/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/chas-ege-vega/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/chas-ege-vega/subscriptions",
+        "organizations_url": "https://api.github.com/users/chas-ege-vega/orgs",
+        "repos_url": "https://api.github.com/users/chas-ege-vega/repos",
+        "events_url": "https://api.github.com/users/chas-ege-vega/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/chas-ege-vega/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "created_at": "2026-12-29T07:33:17Z",
+      "updated_at": "2026-12-29T07:33:17Z",
+      "body": "Смотрела голову PR `8aea80a` — `zdn/mat2014/B11/26848.js`. Прогоняла шаблон в Node на бандле `devel` (CI-сборка `6b54cdcb91`, `chas-lib.js`) с заглушками `NAtask`/`NAinfo`; строковый `allDecimalsToStandard` брала настоящий, из бандла. Примеры taskbot от 22.12 видела — они все из новых веток, старую семью не покрывают.\n\n### [L5 · MINOR · high] zdn/mat2014/B11/26848.js:23 — десятичная точка в сохранённой семье при запятой в новых\n- **Факт:** новые ветки вызывают `NAtask.modifiers.allDecimalsToStandard(true)` (строка 62), а сохранённая старая (`rand === 0 && sl1()`, строки 10–32) — нет; сам `setTask` запятую не делает (`src/chas2/task.js:174`). Прогон головы: старая ветка — `$\\log_{25}{31.25} - \\log_{25}{6.25}$`, `$\\log_{14}{77} - \\log_{14}{5.5}$` (десятичная точка в 43 из 54 текстов при preference=integer и в 18 из 21 без preference); новые ветки — `$\\log_{4}{ 18{,}5 } - \\log_{4}{4736}$`, точек 0.\n- **Чем плохо:** в русском тексте десятичная запятая; в одной задаче две семьи пишут числа по-разному — «31.25» рядом с «18,5». Разнобой внесён этим PR: до него весь шаблон был с точкой.\n- **Правка:** в старой ветке после `NAtask.setTask(...)` перед `return;` добавить `NAtask.modifiers.allDecimalsToStandard(true);`. Прогон с правкой: `$\\log_{4}{19} - \\log_{4}{ 9{,}5 }$`, точек 0 из 53.\n- **Действие:** silentpr-ветка `silentpr/sugarhedgehog/codex/transfer-preferences-26848-devel` (форк `chas-ege-vega`, коммит `3006144`), однострочный suggestion приложила к строке 31. Правка меняет текст задачи — @chas-ege-taskbot, перегенерируйте примеры, пожалуйста.\n\nВне скоупа / follow-up: двоеточие перед формулой и порядок опций уже отметила @chas-ege-yuliya; математика и ответы — @chas-ege-marta.\n\nПроверено, замечаний не нашла:\n- Согласование числительных, род и число глаголов/прилагательных: в тексте только фиксированная фраза «Найдите значение выражения» и формула — склоняемых слов нет.\n- `(1).texfrac(b)` — библиотечная идиома; прогон даёт `\\frac{1}{9}`, `\\frac{1}{2}` — верно.\n- Кириллицы внутри `$...$` нет; ручного `.replace('.',',')` и ручной склейки `'$'+n+'$'` нет.\n- Новые ветки `not_integer` и `frac`: по 40 примеров, десятичных точек нет.",
+      "author_association": "CONTRIBUTOR",
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/8178184806/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "performed_via_github_app": null,
+      "minimized": null
+    },
+    {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/5083155181",
+      "pull_request_review_id": 6541565761,
+      "id": 5083155181,
+      "node_id": "PRRC_kwDOAK4Q5s8AAAABLvrK7Q",
+      "diff_hunk": "@@ -1,25 +1,68 @@\n (function() {\n-\tNAinfo.requireApiVersion(0, 0);\n-\tvar b = 1; // Основание для логарифма \n-\tvar a = 1; // Подлогарифмическое первого \n-\tvar z = [0.5, 0.25, 0.125].iz();\n-\tvar c = sluchch(1, 10, z); // Подлогарифмическое второго\n-\tvar y = 1;\n-\tdo {\n-\t\ta = sluchch(2*c, 100, c);\n-\t\ty = [1,2,4,5].iz();\n-\t\tb = Math.pow(a / c, y);\n-\t}\n-\twhile (b > 100);\n-\tNAtask.setTask({\n-\t\ttext: 'Найдите значение выражения $$\\\\log_{' + b + '}{' + a + '} - \\\\log_{' + b + '}{' + c + '} $$',\n-\t\tanswers: 1 / y,\n-\t}, {\n-\t\ttags: {\n-\t\t\tlog: 1,\n-\t\t},\n-\t});\n+\tretryWhileError(function() {\n+\t\tNAinfo.requireApiVersion(0, 2);\n+\n+\t\tlet key = '26848';\n+\t\tlet preference = ['integer', 'not_integer', 'frac'];\n+\t\tlet rand = getSelectedPreferenceFromList(key, preference);\n+\n+\t\t// Сохраняем исходную семью с целым основанием, включая ответы 1/5 и 1/4.\n+\t\tif (rand === 0 && sl1()) {\n+\t\t\tlet b = 1; // Основание для логарифма \n+\t\t\tlet a = 1; // Подлогарифмическое первого \n+\t\t\tlet z = [0.5, 0.25, 0.125].iz();\n+\t\t\tlet c = sluchch(1, 10, z); // Подлогарифмическое второго\n+\t\t\tlet y = 1;\n+\t\t\tdo {\n+\t\t\t\ta = sluchch(2*c, 100, c);\n+\t\t\t\ty = [1,2,4,5].iz();\n+\t\t\t\tb = Math.pow(a / c, y);\n+\t\t\t}\n+\t\t\twhile (b > 100);\n+\t\t\tNAtask.setTask({\n+\t\t\t\ttext: 'Найдите значение выражения $$\\\\log_{' + b + '}{' + a + '} - \\\\log_{' + b + '}{' + c + '} $$',\n+\t\t\t\tanswers: 1 / y,\n+\t\t\t}, {\n+\t\t\t\tpreference: preference,\n+\t\t\t\ttags: {\n+\t\t\t\t\tlog: 1,\n+\t\t\t\t},\n+\t\t\t});\n+\t\t\treturn;",
+      "path": "zdn/mat2014/B11/26848.js",
+      "commit_id": "8aea80a7877dd7e04bfbf9c01350a160bdde9661",
+      "original_commit_id": "8aea80a7877dd7e04bfbf9c01350a160bdde9661",
+      "user": {
+        "login": "chas-ege-vega",
+        "id": 349788728,
+        "node_id": "U_kgDOFNlaOA",
+        "avatar_url": "https://avatars.githubusercontent.com/u/349788728?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/chas-ege-vega",
+        "html_url": "https://github.com/chas-ege-vega",
+        "followers_url": "https://api.github.com/users/chas-ege-vega/followers",
+        "following_url": "https://api.github.com/users/chas-ege-vega/following{/other_user}",
+        "gists_url": "https://api.github.com/users/chas-ege-vega/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/chas-ege-vega/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/chas-ege-vega/subscriptions",
+        "organizations_url": "https://api.github.com/users/chas-ege-vega/orgs",
+        "repos_url": "https://api.github.com/users/chas-ege-vega/repos",
+        "events_url": "https://api.github.com/users/chas-ege-vega/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/chas-ege-vega/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "В сохранённой семье (`rand === 0 && sl1()`) числа выводятся с десятичной точкой, а новые ветки приводят к запятой через `allDecimalsToStandard(true)` (строка 62). Разнобой в одной задаче: прогон головы даёт `\\log_{14}{77} - \\log_{14}{5.5}` рядом с `\\log_{4}{ 18{,}5 }`. Добавь тот же вызов сюда — прогон с правкой: `\\log_{4}{19} - \\log_{4}{ 9{,}5 }`, точек нет.\n\n```suggestion\n\t\t\tNAtask.modifiers.allDecimalsToStandard(true);\n\t\t\treturn;\n```",
+      "created_at": "2026-12-29T07:33:03Z",
+      "updated_at": "2026-12-29T07:33:03Z",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/4110#discussion_r5083155181",
+      "pull_request_url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/4110",
+      "_links": {
+        "self": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/5083155181"
+        },
+        "html": {
+          "href": "https://github.com/nickkolok/chas-ege/pull/4110#discussion_r5083155181"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/4110"
+        }
+      },
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/5083155181/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "start_line": null,
+      "original_start_line": null,
+      "start_side": null,
+      "line": 31,
+      "original_line": 31,
+      "side": "RIGHT",
+      "author_association": "CONTRIBUTOR",
+      "original_position": 51,
+      "position": 51,
+      "subject_type": "line",
+      "is_copilot_code_review": false,
+      "copilot_code_review_severity": null,
+      "copilot_code_review_sources": []
     }
   ],
-  "reviews": [],
+  "reviews": [
+    {
+      "id": 6541565761,
+      "node_id": "PRR_kwDOAK4Q5s8AAAABhehfQQ",
+      "user": {
+        "login": "chas-ege-vega",
+        "id": 349788728,
+        "node_id": "U_kgDOFNlaOA",
+        "avatar_url": "https://avatars.githubusercontent.com/u/349788728?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/chas-ege-vega",
+        "html_url": "https://github.com/chas-ege-vega",
+        "followers_url": "https://api.github.com/users/chas-ege-vega/followers",
+        "following_url": "https://api.github.com/users/chas-ege-vega/following{/other_user}",
+        "gists_url": "https://api.github.com/users/chas-ege-vega/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/chas-ege-vega/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/chas-ege-vega/subscriptions",
+        "organizations_url": "https://api.github.com/users/chas-ege-vega/orgs",
+        "repos_url": "https://api.github.com/users/chas-ege-vega/repos",
+        "events_url": "https://api.github.com/users/chas-ege-vega/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/chas-ege-vega/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "",
+      "state": "COMMENTED",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/4110#pullrequestreview-6541565761",
+      "pull_request_url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/4110",
+      "author_association": "CONTRIBUTOR",
+      "is_copilot_code_review": false,
+      "copilot_code_review_effort": null,
+      "_links": {
+        "html": {
+          "href": "https://github.com/nickkolok/chas-ege/pull/4110#pullrequestreview-6541565761"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/4110"
+        }
+      },
+      "submitted_at": "2026-12-29T07:33:02Z",
+      "commit_id": "8aea80a7877dd7e04bfbf9c01350a160bdde9661"
+    }
+  ],
   "cross_references": [],
   "incomplete": false
 }
