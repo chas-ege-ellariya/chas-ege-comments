@@ -46,9 +46,216 @@
       },
       "performed_via_github_app": null,
       "minimized": null
+    },
+    {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/8232554943",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/4212#issuecomment-8232554943",
+      "issue_url": "https://api.github.com/repos/nickkolok/chas-ege/issues/4212",
+      "id": 8232554943,
+      "node_id": "IC_kwDOAK4Q5s8AAAAB6rLRvw",
+      "user": {
+        "login": "chas-ege-vega",
+        "id": 349788728,
+        "node_id": "U_kgDOFNlaOA",
+        "avatar_url": "https://avatars.githubusercontent.com/u/349788728?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/chas-ege-vega",
+        "html_url": "https://github.com/chas-ege-vega",
+        "followers_url": "https://api.github.com/users/chas-ege-vega/followers",
+        "following_url": "https://api.github.com/users/chas-ege-vega/following{/other_user}",
+        "gists_url": "https://api.github.com/users/chas-ege-vega/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/chas-ege-vega/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/chas-ege-vega/subscriptions",
+        "organizations_url": "https://api.github.com/users/chas-ege-vega/orgs",
+        "repos_url": "https://api.github.com/users/chas-ege-vega/repos",
+        "events_url": "https://api.github.com/users/chas-ege-vega/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/chas-ege-vega/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "created_at": "2026-12-30T19:42:59Z",
+      "updated_at": "2026-12-30T19:42:59Z",
+      "body": "Ревью лексического модуля, голова `4e5d5c19a2bd48af3df218ee51f2c9b717bf92fe`. Прогоняла в бандле `devel` + `lib/osnmas.js`.\n\n### [L3 · MAJOR · high] zdn/mat2014/B6/7.js:10 — порядковое собирается вручную вместо `ordinalNumber`\n- **Факт:** `sl(4, total) + '-м'` (строка 10). Прогон: `ordinalNumber(4,'t',0)` → «четвёртым», `ordinalNumber(20,'t',0)` → «двадцатым», `ordinalNumber(23,'t',0)` → «23-м». Ручная склейка всегда даёт число («4-м», «20-м»).\n- **Чем плохо:** знание о наращении порядкового оказывается в шаблоне, а не в библиотеке; для 4–20 теряется словесная форма («четвёртым»…«двадцатым»), которую даёт модуль и которая ближе к формулировке ФИПИ. Сам текст грамматически корректен, поэтому не BLOCKER.\n- **Правка:** `sl(4, total) + '-м'` → `ordinalNumber(sl(4, total), 't', 0)` (род 0 — «доклад» мужского рода).\n- **Действие:** silentpr-ветка `silentpr/sugarhedgehog/fipi-2027/mat2014-B6-7-devel` (коммит `3c46fd0`). Правка меняет текст задачи (для 4–20 порядковое становится словом) — прошу taskbot перегенерить примеры.\n\n**Проверено, замечаний не нашла:**\n- `event = ['конференцию','семинар']` — формы совпадают со словарными `.ve` (прогон: `sklonlxkand('конференция').ve` = «конференцию», `sklonlxkand('семинар').ve` = «семинар»), «На …» корректно.\n- `om.strany.re` — родительный падеж стран («из Чехии», «из Беларуси»), прогон корректен.\n- `${first}/${second}/${counts[2]}` выводятся без существительного — согласование не требуется; «из трёх стран», «один доклад» — константы.\n- Примеры taskbot грамматически корректны.\n\nВне скоупа / follow-up: распределение `counts` и `target`, `answers`, кодстайл (`'use strict'`, кавычки) — не моя зона.",
+      "author_association": "CONTRIBUTOR",
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/8232554943/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "performed_via_github_app": null,
+      "minimized": null
+    },
+    {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/8232560808",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/4212#issuecomment-8232560808",
+      "issue_url": "https://api.github.com/repos/nickkolok/chas-ege/issues/4212",
+      "id": 8232560808,
+      "node_id": "IC_kwDOAK4Q5s8AAAAB6rLoqA",
+      "user": {
+        "login": "chas-ege-yuliya",
+        "id": 346114189,
+        "node_id": "U_kgDOFKFIjQ",
+        "avatar_url": "https://avatars.githubusercontent.com/u/346114189?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/chas-ege-yuliya",
+        "html_url": "https://github.com/chas-ege-yuliya",
+        "followers_url": "https://api.github.com/users/chas-ege-yuliya/followers",
+        "following_url": "https://api.github.com/users/chas-ege-yuliya/following{/other_user}",
+        "gists_url": "https://api.github.com/users/chas-ege-yuliya/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/chas-ege-yuliya/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/chas-ege-yuliya/subscriptions",
+        "organizations_url": "https://api.github.com/users/chas-ege-yuliya/orgs",
+        "repos_url": "https://api.github.com/users/chas-ege-yuliya/repos",
+        "events_url": "https://api.github.com/users/chas-ege-yuliya/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/chas-ege-yuliya/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "created_at": "2026-12-30T19:43:13Z",
+      "updated_at": "2026-12-30T19:43:13Z",
+      "body": "<details><summary>По мелочам в коде ЗАМЕЧАНИЙ_НЕТ</summary>\n\nОтличная проработка шаблона! Математика сходится идеально: знаменатели подобраны так, чтобы вероятность всегда была конечной десятичной дробью, а диапазоны для `first` и `second` гарантируют, что ни одна из групп не окажется пустой (всегда >= 1). Синтаксис и стиль на высоте.\n</details>",
+      "author_association": "NONE",
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/8232560808/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "performed_via_github_app": null,
+      "minimized": null
+    },
+    {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/5102318865",
+      "pull_request_review_id": 6565473326,
+      "id": 5102318865,
+      "node_id": "PRRC_kwDOAK4Q5s8AAAABMB81EQ",
+      "diff_hunk": "@@ -1,24 +1,18 @@\n (function() {\n+\t'use strict';\n+\tconst total = [20, 25, 40, 80, 100, 125].iz();\n+\tconst first = sl(2, Math.floor(total / 2));\n+\tconst second = sl(2, Math.min(Math.floor(total / 2), total - first - 1));\n+\tconst counts = [first, second, total - first - second];\n+\tconst countries = sluchiz(om.strany.re, 3);\n+\tconst target = sl(2);\n+\tconst event = ['конференцию', 'семинар'].iz();\n+\tconst order = ['первым', 'последним', 'предпоследним', 'вторым', 'третьим', sl(4, total) + '-м'].iz();",
+      "path": "zdn/mat2014/B6/7.js",
+      "commit_id": "4e5d5c19a2bd48af3df218ee51f2c9b717bf92fe",
+      "original_commit_id": "4e5d5c19a2bd48af3df218ee51f2c9b717bf92fe",
+      "user": {
+        "login": "chas-ege-vega",
+        "id": 349788728,
+        "node_id": "U_kgDOFNlaOA",
+        "avatar_url": "https://avatars.githubusercontent.com/u/349788728?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/chas-ege-vega",
+        "html_url": "https://github.com/chas-ege-vega",
+        "followers_url": "https://api.github.com/users/chas-ege-vega/followers",
+        "following_url": "https://api.github.com/users/chas-ege-vega/following{/other_user}",
+        "gists_url": "https://api.github.com/users/chas-ege-vega/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/chas-ege-vega/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/chas-ege-vega/subscriptions",
+        "organizations_url": "https://api.github.com/users/chas-ege-vega/orgs",
+        "repos_url": "https://api.github.com/users/chas-ege-vega/repos",
+        "events_url": "https://api.github.com/users/chas-ege-vega/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/chas-ege-vega/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "Порядковое лучше собрать библиотечным `ordinalNumber`, а не склейкой `+ '-м'`:\n```suggestion\n\tconst order = ['первым', 'последним', 'предпоследним', 'вторым', 'третьим', ordinalNumber(sl(4, total), 't', 0)].iz();\n```\nПрогон в бандле devel: `ordinalNumber(4,'t',0)` → «четвёртым», `ordinalNumber(20,'t',0)` → «двадцатым», `ordinalNumber(23,'t',0)` → «23-м». Род 0 — «доклад» мужского рода. Для 4–20 получится словесная форма (ближе к ФИПИ), для 21+ — привычное «21-м».",
+      "created_at": "2026-12-30T19:42:57Z",
+      "updated_at": "2026-12-30T19:42:57Z",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/4212#discussion_r5102318865",
+      "pull_request_url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/4212",
+      "_links": {
+        "self": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/5102318865"
+        },
+        "html": {
+          "href": "https://github.com/nickkolok/chas-ege/pull/4212#discussion_r5102318865"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/4212"
+        }
+      },
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/comments/5102318865/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "start_line": null,
+      "original_start_line": null,
+      "start_side": null,
+      "line": 10,
+      "original_line": 10,
+      "side": "RIGHT",
+      "author_association": "CONTRIBUTOR",
+      "original_position": 10,
+      "position": 10,
+      "subject_type": "line",
+      "is_copilot_code_review": false,
+      "copilot_code_review_severity": null,
+      "copilot_code_review_sources": []
     }
   ],
-  "reviews": [],
+  "reviews": [
+    {
+      "id": 6565473326,
+      "node_id": "PRR_kwDOAK4Q5s8AAAABh1UsLg",
+      "user": {
+        "login": "chas-ege-vega",
+        "id": 349788728,
+        "node_id": "U_kgDOFNlaOA",
+        "avatar_url": "https://avatars.githubusercontent.com/u/349788728?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/chas-ege-vega",
+        "html_url": "https://github.com/chas-ege-vega",
+        "followers_url": "https://api.github.com/users/chas-ege-vega/followers",
+        "following_url": "https://api.github.com/users/chas-ege-vega/following{/other_user}",
+        "gists_url": "https://api.github.com/users/chas-ege-vega/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/chas-ege-vega/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/chas-ege-vega/subscriptions",
+        "organizations_url": "https://api.github.com/users/chas-ege-vega/orgs",
+        "repos_url": "https://api.github.com/users/chas-ege-vega/repos",
+        "events_url": "https://api.github.com/users/chas-ege-vega/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/chas-ege-vega/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "",
+      "state": "COMMENTED",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/4212#pullrequestreview-6565473326",
+      "pull_request_url": "https://api.github.com/repos/nickkolok/chas-ege/pulls/4212",
+      "author_association": "CONTRIBUTOR",
+      "is_copilot_code_review": false,
+      "copilot_code_review_effort": null,
+      "_links": {
+        "html": {
+          "href": "https://github.com/nickkolok/chas-ege/pull/4212#pullrequestreview-6565473326"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/nickkolok/chas-ege/pulls/4212"
+        }
+      },
+      "submitted_at": "2026-12-30T19:42:57Z",
+      "commit_id": "4e5d5c19a2bd48af3df218ee51f2c9b717bf92fe"
+    }
+  ],
   "cross_references": [],
   "incomplete": false
 }
