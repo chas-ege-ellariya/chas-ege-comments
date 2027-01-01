@@ -1107,6 +1107,17 @@
     }
   ],
   "reviews": [],
-  "cross_references": [],
+  "cross_references": [
+    {
+      "actor": "kira-dry-everywhere",
+      "created_at": "2027-01-01T14:39:36Z",
+      "source_number": 4215,
+      "source_title": "[zdn][fix] matege2024p-12-26702 — учитывать выбор наибольшего или наименьшего значения функции с тангенсом",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/4215",
+      "source_is_pr": true,
+      "source_state": "open",
+      "source_user": "SugarHedgehog"
+    }
+  ],
   "incomplete": false
 }
