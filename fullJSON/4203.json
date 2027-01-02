@@ -184,9 +184,66 @@
       },
       "performed_via_github_app": null,
       "minimized": null
+    },
+    {
+      "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/8287026090",
+      "html_url": "https://github.com/nickkolok/chas-ege/pull/4203#issuecomment-8287026090",
+      "issue_url": "https://api.github.com/repos/nickkolok/chas-ege/issues/4203",
+      "id": 8287026090,
+      "node_id": "IC_kwDOAK4Q5s8AAAAB7fH7qg",
+      "user": {
+        "login": "kira-dry-everywhere",
+        "id": 356435181,
+        "node_id": "U_kgDOFT7E7Q",
+        "avatar_url": "https://avatars.githubusercontent.com/u/356435181?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/kira-dry-everywhere",
+        "html_url": "https://github.com/kira-dry-everywhere",
+        "followers_url": "https://api.github.com/users/kira-dry-everywhere/followers",
+        "following_url": "https://api.github.com/users/kira-dry-everywhere/following{/other_user}",
+        "gists_url": "https://api.github.com/users/kira-dry-everywhere/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/kira-dry-everywhere/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/kira-dry-everywhere/subscriptions",
+        "organizations_url": "https://api.github.com/users/kira-dry-everywhere/orgs",
+        "repos_url": "https://api.github.com/users/kira-dry-everywhere/repos",
+        "events_url": "https://api.github.com/users/kira-dry-everywhere/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/kira-dry-everywhere/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "created_at": "2027-01-01T17:42:08Z",
+      "updated_at": "2027-01-01T17:42:08Z",
+      "body": "Смотрела `a92924bf` — `zdn/matege2023p/1/27592.js` и симлинк `zdn/matege2024p/1/27592.js`.\n\n### [R5 · MAJOR · high] zdn/matege2023p/1/27592.js:64 — `om.secondaryLineWidth` в библиотеке не определён\n- **Факт:** шаблон присваивает `ctx.lineWidth = om.secondaryLineWidth` (`27592.js:64`), но в библиотеке есть только `om.primaryLineWidth = 2` (`lib/osnmas.js:304`). `om.secondaryLineWidth` не определён нигде: греп по всему дереву (включая `lib/`, `src/`) даёт лишь ссылки в шаблонах #4203 и #4204.\n- **Чем плохо:** знание «второстепенные линии (штрихи равенства) = 1» не записано в библиотеке, ссылка повисает. Пока константы нет, присваивается `undefined` — канвас такое значение игнорирует, толщина остаётся прежней, и штрихи рисуют толщиной основных линий (2) вместо задуманной 1.\n- **Правка:** добавить константу в библиотеку по образцу `primaryLineWidth`; сам шаблон не менять:\n  ```js\n  // lib/osnmas.js, рядом с om.primaryLineWidth\n  om.secondaryLineWidth = 1;\n  ```\n- **Действие:** мой PR в lib #4262 (константа + тест `test/osnmas/secondaryLineWidth.js`). После его мержа строка 64 корректна как есть.\n- **Проверить:** значение 1 совпадает с прежним литералом `ctx.lineWidth = 1` до этой правки; тексты, ответы и распределение генерации не меняются. Примеры taskbot собраны на сборке без этой константы — после #4262 стоит пересобрать и сверить толщину штрихов.\n\n**Вне скоупа / follow-up (не блокирует, долг был до PR):** в `switch` составы трёх фигур записаны по 4 раза каждая — `vertices.slice(0,3)` (ABC), `[vertices[0],vertices[3],vertices[4]]` (ADF), `vertices.slice(1,5)` (BCDF); их можно назвать один раз перед `switch`. Также координаты вершин в `paint1` повторяются в `drawLine`/`strokeInMiddleOfSegment`/`fillText`.\n\n**Проверено, без замечаний:** переход на `om.primaryLineWidth` и брендовые цвета `om`, `om.latbukv`, `getSelectedPreferenceFromList` (не устаревший `getListedPreference`), симлинк `matege2024p/1/27592.js` на общий шаблон — это переиспользование библиотеки, дублей не нашла.",
+      "author_association": "CONTRIBUTOR",
+      "reactions": {
+        "url": "https://api.github.com/repos/nickkolok/chas-ege/issues/comments/8287026090/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "performed_via_github_app": null,
+      "minimized": null
     }
   ],
   "reviews": [],
-  "cross_references": [],
+  "cross_references": [
+    {
+      "actor": "kira-dry-everywhere",
+      "created_at": "2027-01-01T17:40:29Z",
+      "source_number": 4262,
+      "source_title": "[lib] osnmas: om.secondaryLineWidth — толщина второстепенных линий чертежа в одном месте",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/4262",
+      "source_is_pr": true,
+      "source_state": "open",
+      "source_user": "kira-dry-everywhere"
+    }
+  ],
   "incomplete": false
 }

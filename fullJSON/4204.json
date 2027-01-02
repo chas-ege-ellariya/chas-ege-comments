@@ -184,6 +184,27 @@
       "commit_id": "d699909030c2973205886b94ae8826a673e66285"
     }
   ],
-  "cross_references": [],
+  "cross_references": [
+    {
+      "actor": "kira-dry-everywhere",
+      "created_at": "2027-01-01T17:40:29Z",
+      "source_number": 4262,
+      "source_title": "[lib] osnmas: om.secondaryLineWidth — толщина второстепенных линий чертежа в одном месте",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/4262",
+      "source_is_pr": true,
+      "source_state": "open",
+      "source_user": "kira-dry-everywhere"
+    },
+    {
+      "actor": "kira-dry-everywhere",
+      "created_at": "2027-01-01T17:42:09Z",
+      "source_number": 4203,
+      "source_title": "Обновить зависимости шаблона matege2026p/1/27592.js",
+      "source_url": "https://github.com/nickkolok/chas-ege/pull/4203",
+      "source_is_pr": true,
+      "source_state": "open",
+      "source_user": "SugarHedgehog"
+    }
+  ],
   "incomplete": false
 }
